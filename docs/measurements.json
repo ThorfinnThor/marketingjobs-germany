@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-10-26T22:56:41.833Z",
+  "recorded_at": "2026-10-26T23:00:30.416Z",
   "repository": {
     "url": "https://github.com/ThorfinnThor/marketingjobs-germany",
     "visibility": "PRIVATE",
@@ -7,76 +7,82 @@
   },
   "deployment": {
     "url": "https://marketingjob-atlas-de.shuu9599.workers.dev",
-    "version_id": "18e58898-1bf3-4857-ac0a-8806134fcff0",
+    "version_id": "12b25cc5-5ad3-44d1-a731-7f14d56f7324",
+    "public_hash": "1d920bb5966047d0bde144399a081b5a77c20b2031ed2770adfeefa068e0e170",
     "live_checks": [
       {
         "path": "/",
         "status": 200,
-        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/",
-        "bytes": 13129
+        "bytes": 14344,
+        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/"
       },
       {
         "path": "/jobs/",
         "status": 200,
-        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/",
-        "bytes": 29778
+        "bytes": 67894,
+        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/"
       },
       {
-        "path": "/jobs/junior-performance-marketing-manager-x-w-m-84d1d0a072/",
+        "path": "/jobs/senior-google-ads-manager-m-w-d-66a78631b3/",
         "status": 200,
-        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/junior-performance-marketing-manager-x-w-m-84d1d0a072/",
-        "bytes": 4075
+        "bytes": 4057,
+        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/senior-google-ads-manager-m-w-d-66a78631b3/"
       },
       {
-        "path": "/companies/allright-group-flightright/",
+        "path": "/companies/jungluck/",
         "status": 200,
-        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/companies/allright-group-flightright/",
-        "bytes": 3408
+        "bytes": 3466,
+        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/companies/jungluck/"
       },
       {
         "path": "/methodology/",
         "status": 200,
-        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/methodology/",
-        "bytes": 7918
+        "bytes": 15481,
+        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/methodology/"
       },
       {
-        "path": "/not-a-real-page-404/",
+        "path": "/missing-expansion-test-404/",
         "status": 404,
-        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/404.html",
-        "bytes": 1850
+        "bytes": 1861,
+        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/404.html"
       },
       {
-        "path": "/data/source-state.json",
+        "path": "/data/sources.json",
         "status": 404,
-        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/404.html",
-        "bytes": 1850
+        "bytes": 1861,
+        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/404.html"
       },
       {
         "path": "/.env",
         "status": 404,
-        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/404.html",
-        "bytes": 1850
+        "bytes": 1861,
+        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/404.html"
       },
       {
         "path": "/build-hash.txt",
         "status": 200,
         "bytes": 65,
-        "hash": "33e9323c904f10f021e26e18042757905e0014dbf6d741d6eb6dd3bf14118ebf"
+        "hash": "1d920bb5966047d0bde144399a081b5a77c20b2031ed2770adfeefa068e0e170"
+      },
+      {
+        "path": "/data/search-index.json",
+        "status": 200,
+        "unique_jobs": 79,
+        "combined_filter_results": 1
       }
     ],
     "scheduled_deploy_secret_configured": true,
+    "token_expiration": "2027-10-26",
     "github_workflow": {
-      "url": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40412766537",
+      "url": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40416334661",
       "conclusion": "success",
       "refresh": true,
       "force_deploy": true,
-      "snapshot_commit": "70dec07",
-      "snapshot_job_seconds": 32,
-      "deploy_job_seconds": 24,
-      "total_runner_wall_seconds": 56
-    },
-    "public_hash": "c0a6a3e2ea31547fee5534350349998a189aebd6b64a053c030b1314a1de7e80",
-    "token_expiration": "2027-10-26"
+      "snapshot_commit": "85ddcb4",
+      "snapshot_job_seconds": 46,
+      "deploy_job_seconds": 23,
+      "total_runner_wall_seconds": 69
+    }
   },
   "data": {
     "researched_candidates": 86,
@@ -88,15 +94,15 @@
   },
   "ingest": {
     "environment": "GitHub Actions ubuntu-latest / Node 24.22.1",
-    "requests": 45,
-    "duration_ms": 14020,
+    "requests": 116,
+    "duration_ms": 29116,
     "max_requests": 300,
     "max_duration_ms": 480000,
-    "attempted": 15,
-    "successful": 15,
+    "attempted": 55,
+    "successful": 55,
     "failed": 0,
-    "active": 32,
-    "review": 11
+    "active_before_unique_deduplication": 80,
+    "review": 57
   },
   "offline_tests": {
     "passed": 70,
@@ -105,16 +111,16 @@
   "assets": {
     "environment": "GitHub Actions Node 24.22.1 gzip",
     "initial_js_gzip_bytes": 1421,
-    "search_index_gzip_bytes": 2341,
+    "search_index_gzip_bytes": 5765,
     "css_gzip_bytes": 5068
   },
   "projection": {
     "basis": "Projection from one measured successful refresh-and-publish run, not a billing measurement or free-tier guarantee.",
     "planned_runs_per_year": 104,
-    "projected_import_requests_per_year": 4680,
-    "projected_import_minutes_per_year": 24.301,
-    "projected_total_runner_wall_minutes_per_year": 97.067,
-    "additional_ci_and_code_deploy_runs": "Excluded from the recurring projection. One bootstrap code-push run safely aborted after main advanced; one manual refresh/publish succeeded. Future PR/code deployments are additional."
+    "projected_import_requests_per_year": 12064,
+    "projected_import_minutes_per_year": 50.468,
+    "projected_total_runner_wall_minutes_per_year": 119.6,
+    "additional_ci_and_code_deploy_runs": "Excluded from recurring projection. One expansion code-push publication additionally completed; its measured job durations are recorded separately. Future PR/code deployments are additional."
   },
   "blockers": [
     "Operator identity, address and contact not supplied. User explicitly requested early public deployment."
@@ -174,7 +180,7 @@
     }
   },
   "source_expansion": {
-    "status": "local verification complete; publication verification pending",
+    "status": "published; live pages, search index, detail, canonical URLs, 404s and automated refresh/deploy verified",
     "new_sources": 40,
     "active_adapters": [
       "personio",
@@ -184,6 +190,21 @@
     ],
     "known_withheld_jobs": [
       "mawave-personio:746630"
-    ]
+    ],
+    "code_push_workflow": {
+      "url": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40416268862",
+      "jobs": [
+        {
+          "name": "snapshot",
+          "conclusion": "success",
+          "seconds": 16
+        },
+        {
+          "name": "deploy",
+          "conclusion": "success",
+          "seconds": 28
+        }
+      ]
+    }
   }
 }
