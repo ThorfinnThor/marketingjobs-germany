@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-10-26T22:27:34.466Z",
+  "recorded_at": "2026-10-26T22:31:52.132Z",
   "repository": {
     "url": "https://github.com/ThorfinnThor/marketingjobs-germany",
     "visibility": "PRIVATE",
@@ -7,7 +7,7 @@
   },
   "deployment": {
     "url": "https://marketingjob-atlas-de.shuu9599.workers.dev",
-    "version_id": "a2d95ebc-87f0-4693-bcab-f1ca89faa13c",
+    "version_id": "18e58898-1bf3-4857-ac0a-8806134fcff0",
     "live_checks": [
       {
         "path": "/",
@@ -64,7 +64,19 @@
         "hash": "33e9323c904f10f021e26e18042757905e0014dbf6d741d6eb6dd3bf14118ebf"
       }
     ],
-    "scheduled_deploy_secret_configured": false
+    "scheduled_deploy_secret_configured": true,
+    "github_workflow": {
+      "url": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40412766537",
+      "conclusion": "success",
+      "refresh": true,
+      "force_deploy": true,
+      "snapshot_commit": "70dec07",
+      "snapshot_job_seconds": 32,
+      "deploy_job_seconds": 24,
+      "total_runner_wall_seconds": 56
+    },
+    "public_hash": "c0a6a3e2ea31547fee5534350349998a189aebd6b64a053c030b1314a1de7e80",
+    "token_expiration": "2027-10-26"
   },
   "data": {
     "researched_candidates": 40,
@@ -75,8 +87,9 @@
     "failed_enabled_sources": 0
   },
   "ingest": {
+    "environment": "GitHub Actions ubuntu-latest / Node 24.22.1",
     "requests": 45,
-    "duration_ms": 12817,
+    "duration_ms": 14020,
     "max_requests": 300,
     "max_duration_ms": 480000,
     "attempted": 15,
@@ -90,19 +103,36 @@
     "failed": 0
   },
   "assets": {
+    "environment": "GitHub Actions Node 24.22.1 gzip",
+    "initial_js_gzip_bytes": 1421,
+    "search_index_gzip_bytes": 2341,
+    "css_gzip_bytes": 5068
+  },
+  "projection": {
+    "basis": "Projection from one measured successful refresh-and-publish run, not a billing measurement or free-tier guarantee.",
+    "planned_runs_per_year": 104,
+    "projected_import_requests_per_year": 4680,
+    "projected_import_minutes_per_year": 24.301,
+    "projected_total_runner_wall_minutes_per_year": 97.067,
+    "additional_ci_and_code_deploy_runs": "Excluded from the recurring projection. One bootstrap code-push run safely aborted after main advanced; one manual refresh/publish succeeded. Future PR/code deployments are additional."
+  },
+  "blockers": [
+    "Operator identity, address and contact not supplied. User explicitly requested early public deployment."
+  ],
+  "ingest_local": {
+    "requests": 45,
+    "duration_ms": 12817,
+    "max_requests": 300,
+    "max_duration_ms": 480000,
+    "attempted": 15,
+    "successful": 15,
+    "failed": 0,
+    "active": 32,
+    "review": 11
+  },
+  "assets_local": {
     "initial_js_gzip_bytes": 1422,
     "search_index_gzip_bytes": 2359,
     "css_gzip_bytes": 5077
-  },
-  "projection": {
-    "basis": "Last measured local import only; excludes runner startup, dependency install, tests, build and deployment. Projection is not a measured bill or free-tier guarantee.",
-    "planned_runs_per_year": 104,
-    "projected_import_requests_per_year": 4680,
-    "projected_import_minutes_per_year": 22.216,
-    "additional_ci_and_code_deploy_runs": "Separate, not yet measured on GitHub."
-  },
-  "blockers": [
-    "Operator identity, address and contact not supplied. User explicitly requested early public deployment.",
-    "Scheduled deployment requires a scoped Cloudflare API token in the repository secret store."
-  ]
+  }
 }
