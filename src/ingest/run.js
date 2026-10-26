@@ -1,0 +1,68 @@
+import { fileURLToPath } from 'node:url';
+import { join } from 'node:path';
+import { readJson,saveSnapshot,mergeSource,atomicJson } from '../lib/store.js';
+import { normalizeJob } from '../lib/normalize.js';
+import { HttpClient,PartialError,robotsAllowed } from './http.js';
+import { fetchBoard } from './adapters/index.js';
+import { validateData } from '../lib/validate.js';
+import { readFile } from 'node:fs/promises';
+import { hash } from '../lib/safe.js';
+
+const root=fileURLToPath(new URL('../..',import.meta.url));
+export async function ingest({rootDir=root,client=new HttpClient(),now=new Date().toISOString()}={}) {
+  const [sources,companies,oldJobs,oldState,oldReview]=await Promise.all(['sources','companies','jobs','source-state','review'].map(f=>readJson(join(rootDir,`data/${f}.json`))));
+  const processingVersion=hash(await Promise.all(['lib/normalize.js','lib/taxonomy.js','lib/geo.js','ingest/adapters/personio.js','ingest/adapters/personio-html.js','ingest/adapters/ashby.js'].map(f=>readFile(new URL(`../${f}`,import.meta.url),'utf8'))));
+  const state={...oldState}, bySource=new Map(sources.map(s=>[s.id,oldJobs.filter(j=>j.source_id===s.id)]));
+  const review=oldReview.filter(j=>!sources.find(s=>s.id===j.source_id)?.enabled);
+  const robots=new Map();
+  async function checkRobots(source,url) {
+    const u=new URL(url),origin=u.origin;
+    if(!robots.has(origin))robots.set(origin,(async()=>{
+      try {return (await client.get(`${origin}/robots.txt`,{hosts:source.allowed_hosts})).body;}catch(e){if(e.message==='HTTP 404')return '';throw e;}
+    })());
+    if(!robotsAllowed(await robots.get(origin),u.pathname+u.search)) throw new Error('robots.txt untersagt den Endpoint');
+  }
+  const enabled=sources.filter(s=>s.enabled);
+  // Fixed worker pool, at most three global requests; client serializes each host.
+  let next=0;
+  async function worker() {while(next<enabled.length){
+    const source=enabled[next++],prev=oldState[source.id]||{};
+    try {
+      if(source.approval!=='metadata-only-approved'||!source.official_link_verified||!source.endpoint_verified_at||!source.terms_reviewed_at)throw new Error('Quellenfreigabe unvollständig');
+      await checkRobots(source,source.endpoint);
+      const result=await fetchBoard(source,client,prev.processing_version===processingVersion?prev:{},checkRobots);
+      const normalized=result.jobs.map(j=>normalizeJob(j,source,now));
+      const observed=result.status==='not_modified'?prev.observed_ids:result.jobs.map(j=>String(j.id));
+      const accepted=normalized.filter(j=>j.classification.decision==='publish');
+      const uncertain=normalized.filter(j=>j.classification.decision==='review');
+      // Quarantine suspicious empty/massive drops; only two independently complete confirmations release them.
+      const oldCount=prev.raw_count||0, newCount=result.jobs.length;
+      const suspicious=result.status==='complete'&&oldCount>0&&(newCount===0||newCount<oldCount*0.5);
+      const repeat=suspicious&&prev.pending_drop_count===newCount;
+      if(suspicious&&!repeat) {
+        state[source.id]={...prev,status:'review',last_attempt:now,error:'Leeres/stark eingebrochenes Board zur Bestätigung zurückgestellt',pending_drop_count:newCount};
+        review.push(...oldReview.filter(j=>j.source_id===source.id));continue;
+      }
+      const closed_ids=normalized.filter(j=>j.status==='closed').map(j=>j.source_job_id);
+      bySource.set(source.id,mergeSource(bySource.get(source.id)||[],accepted,{status:result.status,observed_ids:observed,closed_ids},now));
+      review.push(...uncertain);
+      state[source.id]={status:result.status,last_attempt:now,last_success:now,complete_snapshot:true,raw_count:result.status==='not_modified'?prev.raw_count:newCount,
+        accepted_count:result.status==='not_modified'?prev.accepted_count:accepted.length,observed_ids:observed,processing_version:processingVersion,etag:result.etag,last_modified:result.last_modified,error:null};
+      if(result.status==='not_modified')review.push(...oldReview.filter(j=>j.source_id===source.id));
+    } catch(error) {
+      state[source.id]={...prev,status:error instanceof PartialError?'partial':'error',last_attempt:now,error:error.message};
+      review.push(...oldReview.filter(j=>j.source_id===source.id));
+    }
+  }}
+  await Promise.all(Array.from({length:Math.min(3,enabled.length)},worker));
+  const snapshot={jobs:[...bySource.values()].flat(),state,review};
+  validateData({...snapshot,companies,sources});
+  await saveSnapshot(rootDir,snapshot);
+  const report={...client.metrics(),attempted:enabled.length,successful:enabled.filter(s=>['complete','not_modified'].includes(state[s.id]?.status)).length,
+    failed:enabled.filter(s=>['error','partial','review'].includes(state[s.id]?.status)).length,
+    active:snapshot.jobs.filter(j=>j.status==='active').length,review:review.length};
+  await atomicJson(join(rootDir,'work/last-ingest.json'),report).catch(()=>{});
+  console.log(JSON.stringify(report));
+  return report;
+}
+if(process.argv[1]===fileURLToPath(import.meta.url))await ingest();

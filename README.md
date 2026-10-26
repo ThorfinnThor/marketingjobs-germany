@@ -1,0 +1,150 @@
+# MarketingJob Atlas
+
+Statischer Deutschland-Atlas für Marketing-Stellen aus offiziellen Firmenquellen.
+Node 24 LTS für Import/Tests/Build, Vanilla JS/CSS im Browser. Keine Datenbank und
+kein Produktionsserver. Ein privates Repository macht die Website nicht privat.
+
+## Installation und Vorschau
+
+Node aus `.node-version`, dann:
+
+```sh
+npm ci --ignore-scripts --no-audit --no-fund
+npm test
+npm run validate:data
+npm run build
+npm run check:budget
+npm run dev
+```
+
+Vorschau: `http://localhost:4174`, alternativ `PORT=4187 npm run dev`.
+Normale Tests und Builds crawlen nicht. Bei einem lokalen CA-Problem den korrekten
+Truststore per `NODE_EXTRA_CA_CERTS` angeben; TLS-Prüfung nicht abschalten.
+Auf diesem Mac war `NODE_EXTRA_CA_CERTS=/etc/ssl/cert.pem` nötig.
+
+## Quellen und Aktualisierung
+
+```sh
+npm run ingest
+npm run validate:data
+npm test
+SITE_URL=https://TATSAECHLICHE-WORKER-ORIGIN npm run build
+npm run check:budget
+```
+
+Registry und letzter guter Stand liegen unter `data/`; unsichere Treffer in
+`review.json`, 40 dokumentierte Kandidaten in `company-backlog.json`. Keine
+Roh-HTML-Archive. Vollbeschreibungen werden nur vorübergehend verarbeitet;
+veröffentlicht werden Fakten und eigene Kurzfassungen. Unbekanntes bleibt null.
+
+Onboarding: offizielle Firma -> exakten ATS-Link belegen (auch konkrete offizielle
+JS-Konfiguration möglich), robots und Bedingungen prüfen, Endpoint/DE-Bezug testen,
+Status/Blocker/Beleg/Prüfdatum dokumentieren. Firma und Quelle eintragen, exakte
+Hosts erlauben, Offline-Fixture für neue aktive Adapter ergänzen. Aktivierung
+erfordert `approval: "metadata-only-approved"`, offizielle Verlinkung sowie
+Endpoint- und Bedingungs-Prüfdatum. Bei Unsicherheit zurückstellen. Öffentliche
+Erreichbarkeit ist keine Volltextlizenz und keine pauschale Rechtsfreigabe.
+
+Aktiv: Personio XML und das beobachtete Personio-HTML-Template. Ashby implementiert
+und getestet, nach 401 jedoch deaktiviert. Vorhandene Greenhouse/Lever/
+SmartRecruiters-Adapter wurden geprüft, ohne verifizierte Quellen nicht kopiert.
+Keine automatisierten Indeed-/LinkedIn-Abfragen. Allright/Flightright einmal zählen.
+Das auffällige Projecter-Gehalt wird nicht übernommen.
+
+Ausfälle erhalten gute Snapshots. Leere/stark eingebrochene Boards erfordern
+eine zweite vollständige Bestätigung. Bloßes Fehlen schließt erst nach zwei
+vollständigen erfolgreichen Abrufen; 304 bestätigt nur zuletzt beobachtete IDs.
+Nach zehn Tagen unbestätigt: stale, außerhalb aktiver Zählung. Atlas/Suche/Karte
+teilen eine Unique-Job-Basis. Remote wird nicht am Firmensitz verortet.
+
+## Cloudflare und Actions
+
+Nur `dist/` wird mit `wrangler.jsonc` veröffentlicht. Worker:
+`marketingjob-atlas-de`; echte 404, kein Script, SSR, SPA-Fallback oder
+`run_worker_first`. Keine Custom Domain oder zusätzliche Git-Build-Integration.
+
+```sh
+npx --no-install wrangler login --device --browser=false --scopes account:read user:read workers_scripts:write
+npx --no-install wrangler whoami
+SITE_URL=https://marketingjob-atlas-de.DEINE-SUBDOMAIN.workers.dev npm run build
+npm test
+npm run check:budget
+SITE_URL=https://marketingjob-atlas-de.DEINE-SUBDOMAIN.workers.dev npm run deploy
+```
+
+Für unbeaufsichtigtes Deployment einen API-Token mit **Account / Workers Scripts /
+Edit**, beschränkt auf das Zielkonto, anlegen. Keine DNS-/KV-/Storage-Berechtigung.
+Account Read nur bei Bedarf für den gewählten Authentifizierungsweg ergänzen.
+Kurzlebige OAuth-Tokens nicht als dauerhaften CI-Token verwenden. Secret interaktiv
+setzen, niemals im Chat oder Code eintragen:
+
+```sh
+gh secret set CLOUDFLARE_API_TOKEN --repo ThorfinnThor/marketingjobs-germany
+gh variable set CLOUDFLARE_ACCOUNT_ID --repo ThorfinnThor/marketingjobs-germany --body DEINE_ACCOUNT_ID
+gh variable set SITE_URL --repo ThorfinnThor/marketingjobs-germany --body https://marketingjob-atlas-de.DEINE-SUBDOMAIN.workers.dev
+gh workflow run publish.yml --repo ThorfinnThor/marketingjobs-germany -f refresh=true -f force_deploy=true
+gh run list --repo ThorfinnThor/marketingjobs-germany --workflow publish.yml --limit 3
+```
+
+`ci.yml`: PRs, offline, keine Secrets/Deployments. `publish.yml`: main-Code-Push
+baut vorhandene Daten; manuell mit Refresh oder Dienstag/Freitag **03:17 UTC**
+importieren, testen, nur geänderte Daten committen und in derselben Pipeline
+deployen. Nur der Snapshot-Job hat `contents:write`; Publish ist serialisiert.
+Überholter main-Stand wird abgewiesen, kein Force-Push. Öffentliche Build-Hashes
+verhindern unveränderte Deployments; `force_deploy=true` erlaubt Wiederholung.
+Keine Keep-alive-Commits oder dauerhaften Build-Artefakte. Fehlende Deploy-Secrets
+werden als Fehler gemeldet, während geprüfte Snapshots erhalten bleiben.
+
+## Budget und Wiederherstellung
+
+Import: global 3 / je Host 1 Request, mindestens 1 s Host-Abstand, 15 s Timeout,
+maximal 2 Retries mit Retry-After, 300 Requests / 8 Minuten, 8 MiB je Antwort.
+Redirects/DNS werden geprüft, die Verbindung verwendet validierte IPs. Partial/
+Parserfehler gelten nie als erfolgreich leer. Eigene initiale JS-Dateien maximal
+80.000 Bytes gzip, Suchindex ohne Vollbeschreibungen maximal 500.000 Bytes gzip;
+sonst blockiert die Budgetprüfung. Messwerte: `docs/measurements.json`.
+Jahresprojektion: gemessene Importsekunden × 104 geplante Läufe / 60 Minuten.
+Installation/CI/Build/Deployment sowie zusätzliche PR-/Code-Läufe separat rechnen.
+Lokale Messung ist keine GitHub-Abrechnung; keine Gratis-/Indexierungsgarantie.
+
+Normalerweise braucht ein Quellenausfall keinen Rollback. Bei Bedarf einen in
+`git log -- data/` geprüften Stand auf einem neuen Branch wiederherstellen:
+
+```sh
+git switch -c restore-reviewed-snapshot
+git restore --source=GEPRUEFTER_COMMIT -- data/jobs.json data/source-state.json data/review.json
+npm run validate:data
+npm test
+npm run build
+npm run check:budget
+git add data/jobs.json data/source-state.json data/review.json
+git commit -m 'Restore reviewed last good snapshot'
+git push -u origin restore-reviewed-snapshot
+```
+
+Per PR übernehmen. Stale-Daten nicht mit erfundenen Zeitstempeln reaktivieren.
+Für vollständigen Code-Rollback nach Prüfung `git revert` verwenden.
+
+## Offene Angaben und Herkunft
+
+Name, Anschrift, Kontakt und gegebenenfalls weitere Betreiberangaben fehlen.
+`operator.json` und die öffentlichen Rechtstexte benennen die Lücke. Das bleibt
+eine offene Launch-Anforderung; der Nutzer hat den vorgezogenen Live-Stand gewünscht.
+
+Neue Git-Historie; nur lesende Vorlage:
+[ThorfinnThor/biojobs-germany](https://github.com/ThorfinnThor/biojobs-germany),
+main `aab1e5d82bee2fe7de4e10ce738969786e101339`. Geprüft: AGENTS/HANDOFF,
+package/README/public, Importadapter, normalize/taxonomy/geo/search/stats/seo/store
+und Tests. Adaptiert: Atlas-Konzept, Renderer-Ansätze, Personio-Feldextraktion,
+Standort-Aliase, Unique-Zählung. Keine alten Jobs/Seeds/Domains/Hosting-Configs.
+
+Am 26.10.2026 geprüft:
+[Cloudflare Static Assets](https://developers.cloudflare.com/workers/static-assets/),
+[Wrangler](https://developers.cloudflare.com/workers/wrangler/configuration/),
+[HTML-Routing](https://developers.cloudflare.com/workers/static-assets/routing/advanced/html-handling/),
+[Node-LTS](https://nodejs.org/en/about/previous-releases),
+[Ashby-API](https://developers.ashbyhq.com/docs/public-job-posting-api).
+Exakte Dependencies und Lockfile. Lokale Karte:
+[Natural Earth](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson),
+[Public Domain](https://www.naturalearthdata.com/about/terms-of-use/);
+Provenienz zusätzlich in `public/assets/germany.json`.

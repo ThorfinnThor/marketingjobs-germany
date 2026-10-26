@@ -1,0 +1,15 @@
+{
+  "apiVersion":"1",
+  "jobs":[{
+    "id":"fixture-ashby",
+    "title":"Growth Marketing Manager",
+    "location":"Berlin",
+    "secondaryLocations":[{"location":"London","address":{"addressLocality":"London","addressCountry":"GBR"}}],
+    "address":{"postalAddress":{"addressLocality":"Berlin","addressCountry":"DEU"}},
+    "isListed":true,"isRemote":true,"workplaceType":"Remote",
+    "descriptionPlain":"Your responsibilities: Own paid social campaigns with Meta Ads. About us: We build software.",
+    "publishedAt":"2026-10-20T10:00:00Z","employmentType":"FullTime",
+    "jobUrl":"https://jobs.ashbyhq.com/example/fixture-ashby",
+    "applyUrl":"https://jobs.ashbyhq.com/example/fixture-ashby/application"
+  }]
+}

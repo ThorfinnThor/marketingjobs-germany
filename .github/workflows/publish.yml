@@ -1,0 +1,124 @@
+name: Refresh and publish
+on:
+  push:
+    branches: [main]
+    paths:
+      - src/**
+      - scripts/**
+      - public/**
+      - data/**
+      - test/**
+      - package.json
+      - package-lock.json
+      - .node-version
+      - wrangler.jsonc
+      - .github/workflows/**
+  workflow_dispatch:
+    inputs:
+      refresh:
+        description: Import approved sources before publishing
+        type: boolean
+        default: false
+      force_deploy:
+        description: Deploy even if public content is unchanged
+        type: boolean
+        default: false
+  schedule:
+    - cron: '17 3 * * 2,5'
+permissions:
+  contents: read
+concurrency:
+  group: marketingjob-atlas-publish
+  cancel-in-progress: false
+jobs:
+  snapshot:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    permissions:
+      contents: write
+    outputs:
+      sha: ${{ steps.commit.outputs.sha }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.3.1
+        with:
+          fetch-depth: 1
+          ref: ${{ github.sha }}
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Require current main
+        run: test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
+      - name: Refresh approved sources
+        if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh)
+        run: npm run ingest
+        timeout-minutes: 9
+      - run: npm test
+      - run: npm run validate:data
+      - run: npm run build && npm run check:budget
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://marketingjob-atlas.example' }}
+      - name: Commit changed snapshots without another workflow
+        id: commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "${{ github.sha }}"
+          git add data/jobs.json data/source-state.json data/review.json
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh verified marketing snapshots'
+            git push origin HEAD:main
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  deploy:
+    needs: snapshot
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4.3.1
+        with:
+          fetch-depth: 1
+          ref: ${{ needs.snapshot.outputs.sha }}
+          persist-credentials: false
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4.4.0
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - name: Validate current main before build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_SHA: ${{ needs.snapshot.outputs.sha }}
+        run: test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" = "$EXPECTED_SHA"
+      - run: npm run build && npm run check:budget
+        env:
+          SITE_URL: ${{ vars.SITE_URL || 'https://marketingjob-atlas.example' }}
+      - name: Deploy changed public content
+        env:
+          GH_TOKEN: ${{ github.token }}
+          EXPECTED_SHA: ${{ needs.snapshot.outputs.sha }}
+          SITE_URL: ${{ vars.SITE_URL }}
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID || vars.CLOUDFLARE_ACCOUNT_ID }}
+          FORCE_DEPLOY: ${{ inputs.force_deploy || false }}
+          WRANGLER_SEND_METRICS: 'false'
+        shell: bash
+        run: |
+          set -euo pipefail
+          if [ -z "$SITE_URL" ] || [ -z "$CLOUDFLARE_API_TOKEN" ] || [ -z "$CLOUDFLARE_ACCOUNT_ID" ]; then
+            echo '::error::Configure SITE_URL, CLOUDFLARE_API_TOKEN and CLOUDFLARE_ACCOUNT_ID. Snapshot checks completed; deployment requires these settings.'
+            exit 1
+          fi
+          test "$(gh api "repos/$GITHUB_REPOSITORY/git/ref/heads/main" --jq .object.sha)" = "$EXPECTED_SHA"
+          current=$(curl --fail --silent --show-error --max-time 15 "$SITE_URL/build-hash.txt" || true)
+          expected=$(cat dist/build-hash.txt)
+          if [ "$FORCE_DEPLOY" != 'true' ] && [ "$current" = "$expected" ]; then
+            echo 'Public content unchanged; deployment skipped.'
+            exit 0
+          fi
+          npm run deploy
+          test "$(curl --fail --silent --show-error --max-time 20 "$SITE_URL/build-hash.txt")" = "$expected"
+          test "$(curl --silent --output /dev/null --write-out '%{http_code}' --max-time 15 "$SITE_URL/this-page-must-not-exist-404/")" = '404'

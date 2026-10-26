@@ -1,0 +1,442 @@
+[
+  {
+    "id": "adbaker-personio",
+    "company_id": "adbaker",
+    "ats": "personio",
+    "board_identifier": "adbaker-gmbh",
+    "board_url": "https://adbaker-gmbh.jobs.personio.de/",
+    "endpoint": "https://adbaker-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "adbaker-gmbh.jobs.personio.de",
+      "adbaker-gmbh.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.adbaker.de/karriere",
+      "target": "https://adbaker-gmbh.jobs.personio.de/",
+      "method": "Visible OFFENE STELLEN anchor, target adbaker-gmbh.jobs.personio.de.",
+      "checked_at": "2026-10-26T21:59:47.005247Z"
+    },
+    "endpoint_verified_at": "2026-10-26T22:01:45.914Z",
+    "terms_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "terms_urls": [
+      "https://www.adbaker.de/agb"
+    ],
+    "robots_url": "https://adbaker-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "verified_at": "2026-10-26T22:01:45.914Z"
+  },
+  {
+    "id": "allright-group-personio",
+    "company_id": "allright-group",
+    "ats": "personio",
+    "board_identifier": "flightright-group",
+    "board_url": "https://flightright-group.jobs.personio.de/",
+    "endpoint": "https://flightright-group.jobs.personio.de/xml?language=de",
+    "allowed_hosts": [
+      "flightright-group.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.allright.de/stellenangebote",
+      "target": "https://flightright-group.jobs.personio.de",
+      "method": "Official site dynamically imports section-personio-1 component; webpack-resolved chunk directly links to the ATS and fetches its exact XML feed.",
+      "asset_url": "https://www.allright.de/_next/static/chunks/938.6809842532193cd1.js"
+    },
+    "endpoint_verified_at": "2026-10-26T22:19:05.777Z",
+    "terms_reviewed_at": "2026-10-26T22:19:05.777Z",
+    "terms_urls": [
+      "https://www.allright.de/agb"
+    ],
+    "robots_url": "https://flightright-group.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-26T22:19:05.777Z",
+    "verified_at": "2026-10-26T22:19:05.777Z"
+  },
+  {
+    "id": "bears-with-benefits-personio",
+    "company_id": "bears-with-benefits",
+    "ats": "personio",
+    "board_identifier": "bears-with-benefits",
+    "board_url": "https://bears-with-benefits.jobs.personio.de/",
+    "endpoint": "https://bears-with-benefits.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "bears-with-benefits.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.bears-with-benefits.com/pages/karriere",
+      "kind": "official_anchor",
+      "anchor_text": "Bears with Benefits Jobs",
+      "target": "https://bears-with-benefits.jobs.personio.de/?language=de",
+      "observed_lines": "web open: line 198, anchor 59; clicked successfully 2026-10-26"
+    },
+    "endpoint_verified_at": "2026-10-26T22:01:45.914Z",
+    "terms_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "terms_urls": [
+      "https://www.bears-with-benefits.com/pages/karriere"
+    ],
+    "robots_url": "https://bears-with-benefits.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "verified_at": "2026-10-26T22:01:45.914Z"
+  },
+  {
+    "id": "customlytics-personio-html",
+    "company_id": "customlytics",
+    "ats": "personio-html",
+    "board_identifier": "customlytics",
+    "board_url": "https://customlytics.jobs.personio.de/",
+    "endpoint": "https://customlytics.jobs.personio.de/",
+    "allowed_hosts": [
+      "customlytics.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://customlytics.com/jobs/",
+      "target": "https://customlytics.jobs.personio.de/",
+      "method": "Visible official anchor/iframe inspected with web tool on 2026-10-26"
+    },
+    "endpoint_verified_at": "2026-10-26T22:14:13.210Z",
+    "terms_reviewed_at": "2026-10-26T22:14:13.210Z",
+    "terms_urls": [
+      "https://customlytics.com/jobs/"
+    ],
+    "robots_url": "https://customlytics.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-26T22:14:13.210Z",
+    "verified_at": "2026-10-26T22:14:13.210Z"
+  },
+  {
+    "id": "entityx-personio",
+    "company_id": "entityx",
+    "ats": "personio",
+    "board_identifier": "entityx",
+    "board_url": "https://entityx.jobs.personio.de/",
+    "endpoint": "https://entityx.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "entityx.jobs.personio.de",
+      "entityx.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://entityx.com/karriere/",
+      "target": "https://entityx.jobs.personio.de/",
+      "method": "Visible official anchor/iframe inspected with web tool on 2026-10-26"
+    },
+    "endpoint_verified_at": "2026-10-26T22:01:45.914Z",
+    "terms_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "terms_urls": [
+      "https://entityx.com/karriere/"
+    ],
+    "robots_url": "https://entityx.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "verified_at": "2026-10-26T22:01:45.914Z"
+  },
+  {
+    "id": "hr-pioneers-personio",
+    "company_id": "hr-pioneers",
+    "ats": "personio",
+    "board_identifier": "hr-pioneers",
+    "board_url": "https://hr-pioneers.jobs.personio.de/",
+    "endpoint": "https://hr-pioneers.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "hr-pioneers.jobs.personio.de",
+      "hr-pioneers.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://hr-pioneers.com/jobs/",
+      "target": "https://hr-pioneers.jobs.personio.de/",
+      "method": "Visible Unsere offenen Stellenangebote anchor points to hr-pioneers.jobs.personio.de.",
+      "checked_at": "2026-10-26T21:59:47.005247Z"
+    },
+    "endpoint_verified_at": "2026-10-26T22:01:45.914Z",
+    "terms_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "terms_urls": [
+      "https://hr-pioneers.com/agb/"
+    ],
+    "robots_url": "https://hr-pioneers.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "verified_at": "2026-10-26T22:01:45.914Z"
+  },
+  {
+    "id": "justaddsugar-personio-html",
+    "company_id": "justaddsugar",
+    "ats": "personio-html",
+    "board_identifier": "justaddsugar",
+    "board_url": "https://justaddsugar.jobs.personio.de/",
+    "endpoint": "https://justaddsugar.jobs.personio.de/",
+    "allowed_hosts": [
+      "justaddsugar.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.justaddsugar.de/de-de/career",
+      "target": "https://justaddsugar.jobs.personio.de/",
+      "method": "Official career page embeds iframe pointing to justaddsugar.jobs.personio.de.",
+      "checked_at": "2026-10-26T21:59:47.005247Z"
+    },
+    "endpoint_verified_at": "2026-10-26T22:14:13.210Z",
+    "terms_reviewed_at": "2026-10-26T22:14:13.210Z",
+    "terms_urls": [
+      "https://www.justaddsugar.de/de-de/career"
+    ],
+    "robots_url": "https://justaddsugar.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-26T22:14:13.210Z",
+    "verified_at": "2026-10-26T22:14:13.210Z"
+  },
+  {
+    "id": "lemundo-personio",
+    "company_id": "lemundo",
+    "ats": "personio",
+    "board_identifier": "lemundo",
+    "board_url": "https://lemundo.jobs.personio.de/",
+    "endpoint": "https://lemundo.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "lemundo.jobs.personio.de",
+      "lemundo.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.lemundo.de/uber-uns/jobs/",
+      "target": "https://lemundo.jobs.personio.de/",
+      "method": "Visible Jetzt initiativ bewerben anchor to lemundo.jobs.personio.de establishes board ownership; current role links also present.",
+      "checked_at": "2026-10-26T21:59:47.005247Z"
+    },
+    "endpoint_verified_at": "2026-10-26T22:01:45.914Z",
+    "terms_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "terms_urls": [
+      "https://www.lemundo.de/uber-uns/jobs/"
+    ],
+    "robots_url": "https://lemundo.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "verified_at": "2026-10-26T22:01:45.914Z"
+  },
+  {
+    "id": "peakace-personio",
+    "company_id": "peakace",
+    "ats": "personio",
+    "board_identifier": "peakace",
+    "board_url": "https://peakace.jobs.personio.de/",
+    "endpoint": "https://peakace.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "peakace.jobs.personio.de",
+      "peakace.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://peakace.agency/de/karriere/",
+      "target": "https://peakace.jobs.personio.de/",
+      "method": "Visible official anchor/iframe inspected with web tool on 2026-10-26"
+    },
+    "endpoint_verified_at": "2026-10-26T22:01:45.914Z",
+    "terms_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "terms_urls": [
+      "https://peakace.agency/de/karriere/"
+    ],
+    "robots_url": "https://peakace.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "verified_at": "2026-10-26T22:01:45.914Z"
+  },
+  {
+    "id": "peter-park-personio",
+    "company_id": "peter-park",
+    "ats": "personio",
+    "board_identifier": "peter-park",
+    "board_url": "https://peter-park.jobs.personio.de/",
+    "endpoint": "https://peter-park.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "peter-park.jobs.personio.de",
+      "peter-park.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.peter-park.de/unternehmen/karriere",
+      "target": "https://peter-park.jobs.personio.de/",
+      "method": "Visible Finde deine Stelle and Hier geht es zu unseren offenen Stellen anchors.",
+      "checked_at": "2026-10-26T21:59:47.005247Z"
+    },
+    "endpoint_verified_at": "2026-10-26T22:01:45.914Z",
+    "terms_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "terms_urls": [
+      "https://www.peter-park.de/unternehmen/karriere"
+    ],
+    "robots_url": "https://peter-park.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "verified_at": "2026-10-26T22:01:45.914Z"
+  },
+  {
+    "id": "projecter-personio-html",
+    "company_id": "projecter",
+    "ats": "personio-html",
+    "board_identifier": "projecter",
+    "board_url": "https://projecter.jobs.personio.com/",
+    "endpoint": "https://projecter.jobs.personio.com/",
+    "allowed_hosts": [
+      "projecter.jobs.personio.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.projecter.de/jobs/junior-specialist-sea-suchmaschinenmarketing-m-w-d-gesucht/",
+      "kind": "official_anchor",
+      "anchor_text": "jetzt bewerben",
+      "target": "https://projecter.jobs.personio.com/job/2774362?language=de",
+      "observed_lines": "web open line 156 anchor 61; clicked successfully"
+    },
+    "endpoint_verified_at": "2026-10-26T22:16:55.466Z",
+    "terms_reviewed_at": "2026-10-26T22:16:55.466Z",
+    "terms_urls": [
+      "https://www.projecter.de/jobs/junior-specialist-sea-suchmaschinenmarketing-m-w-d-gesucht/"
+    ],
+    "robots_url": "https://projecter.jobs.personio.com/robots.txt",
+    "robots_reviewed_at": "2026-10-26T22:16:55.466Z",
+    "verified_at": "2026-10-26T22:16:55.466Z"
+  },
+  {
+    "id": "rosental-organics-personio-html",
+    "company_id": "rosental-organics",
+    "ats": "personio-html",
+    "board_identifier": "rosental-organics-gmbh",
+    "board_url": "https://rosental-organics-gmbh.jobs.personio.de/",
+    "endpoint": "https://rosental-organics-gmbh.jobs.personio.de/",
+    "allowed_hosts": [
+      "rosental-organics-gmbh.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://rosental.de/pages/karriere-1",
+      "target": "https://rosental-organics-gmbh.jobs.personio.de/",
+      "method": "Visible official anchor/iframe inspected with web tool on 2026-10-26"
+    },
+    "endpoint_verified_at": "2026-10-26T22:14:13.210Z",
+    "terms_reviewed_at": "2026-10-26T22:14:13.210Z",
+    "terms_urls": [
+      "https://rosental.de/pages/karriere-1"
+    ],
+    "robots_url": "https://rosental-organics-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-26T22:14:13.210Z",
+    "verified_at": "2026-10-26T22:14:13.210Z"
+  },
+  {
+    "id": "ujam-personio",
+    "company_id": "ujam",
+    "ats": "personio",
+    "board_identifier": "ujam",
+    "board_url": "https://ujam.jobs.personio.de/",
+    "endpoint": "https://ujam.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "ujam.jobs.personio.de",
+      "ujam.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.ujam.com/company/careers/",
+      "target": "https://ujam.jobs.personio.de/",
+      "method": "Visible official anchor/iframe inspected with web tool on 2026-10-26"
+    },
+    "endpoint_verified_at": "2026-10-26T22:01:45.914Z",
+    "terms_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "terms_urls": [
+      "https://www.ujam.com/company/careers/"
+    ],
+    "robots_url": "https://ujam.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "verified_at": "2026-10-26T22:01:45.914Z"
+  },
+  {
+    "id": "verbi-software-personio",
+    "company_id": "verbi-software",
+    "ats": "personio",
+    "board_identifier": "verbi-software-gmbh",
+    "board_url": "https://verbi-software-gmbh.jobs.personio.de/",
+    "endpoint": "https://verbi-software-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "verbi-software-gmbh.jobs.personio.de",
+      "verbi-software-gmbh.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.maxqda.com/jobs",
+      "target": "https://verbi-software-gmbh.jobs.personio.de/",
+      "method": "Visible official anchor/iframe inspected with web tool on 2026-10-26"
+    },
+    "endpoint_verified_at": "2026-10-26T22:01:45.914Z",
+    "terms_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "terms_urls": [
+      "https://www.maxqda.com/terms"
+    ],
+    "robots_url": "https://verbi-software-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "verified_at": "2026-10-26T22:01:45.914Z"
+  },
+  {
+    "id": "yogi-tea-personio",
+    "company_id": "yogi-tea",
+    "ats": "personio",
+    "board_identifier": "yogi-tea-gmbh",
+    "board_url": "https://yogi-tea-gmbh.jobs.personio.de/",
+    "endpoint": "https://yogi-tea-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "yogi-tea-gmbh.jobs.personio.de",
+      "yogi-tea-gmbh.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://yogi-life.com/de-DE/careers",
+      "target": "https://yogi-tea-gmbh.jobs.personio.de/",
+      "method": "Visible Offene Stellen anzeigen anchor points to yogi-tea-gmbh.jobs.personio.de.",
+      "checked_at": "2026-10-26T21:59:47.005247Z"
+    },
+    "endpoint_verified_at": "2026-10-26T22:01:45.914Z",
+    "terms_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "terms_urls": [
+      "https://yogi-life.com/de-DE/terms-and-conditions"
+    ],
+    "robots_url": "https://yogi-tea-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-26T22:01:45.914Z",
+    "verified_at": "2026-10-26T22:01:45.914Z"
+  }
+]

@@ -1,0 +1,1978 @@
+[
+  {
+    "company_id": "acture",
+    "name": "Acture Germany",
+    "employer_type": "digital_services",
+    "official_website": null,
+    "careers_url": null,
+    "ats": "personio",
+    "board_identifier": "acture-germany",
+    "board_url": "https://acture-germany.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://acture-germany.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://acture-germany.jobs.personio.de/job/2829268?language=de"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager (m/w/d)",
+      "evidence_url": "https://acture-germany.jobs.personio.de/job/2829268?language=de",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://acture-germany.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "adbaker",
+    "name": "Adbaker GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.adbaker.de/",
+    "careers_url": "https://www.adbaker.de/karriere",
+    "ats": "personio",
+    "board_identifier": "adbaker-gmbh",
+    "board_url": "https://adbaker-gmbh.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://adbaker-gmbh.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.adbaker.de/karriere",
+      "target": "https://adbaker-gmbh.jobs.personio.de/",
+      "method": "Visible OFFENE STELLEN anchor, target adbaker-gmbh.jobs.personio.de.",
+      "checked_at": "2026-10-26T21:59:47.005247Z"
+    },
+    "de_connection": {
+      "evidence": "Köln; remote Germany",
+      "url": "https://adbaker-gmbh.jobs.personio.de/?language=en"
+    },
+    "example_role": {
+      "title": "Senior Performance Marketing Manager (Remote in DE) - all genders",
+      "evidence_url": "https://adbaker-gmbh.jobs.personio.de/?language=en",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://adbaker-gmbh.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import."
+    ]
+  },
+  {
+    "company_id": "admkrs",
+    "name": "ADMKRS GmbH",
+    "employer_type": "agency",
+    "official_website": null,
+    "careers_url": null,
+    "ats": "personio",
+    "board_identifier": "admkrs-gmbh",
+    "board_url": "https://admkrs-gmbh.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://admkrs-gmbh.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://admkrs-gmbh.jobs.personio.de/job/2841691"
+    },
+    "example_role": {
+      "title": "Senior Performance Marketing Manager für Meta & Google Ads (m/w/d)",
+      "evidence_url": "https://admkrs-gmbh.jobs.personio.de/job/2841691",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://admkrs-gmbh.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "allright-group",
+    "name": "Allright Group / Flightright",
+    "employer_type": "legaltech",
+    "official_website": "https://www.allright.de/",
+    "careers_url": "https://www.allright.de/stellenangebote",
+    "ats": "personio",
+    "board_identifier": "flightright-group",
+    "board_url": "https://flightright-group.jobs.personio.de/",
+    "endpoint": "https://flightright-group.jobs.personio.de/xml?language=de",
+    "endpoint_candidate": "https://flightright-group.jobs.personio.de/xml?language=de",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.allright.de/stellenangebote",
+      "target": "https://flightright-group.jobs.personio.de",
+      "method": "Official site dynamically imports section-personio-1 component; webpack-resolved chunk directly links to the ATS and fetches its exact XML feed.",
+      "asset_url": "https://www.allright.de/_next/static/chunks/938.6809842532193cd1.js"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://flightright-group.jobs.personio.de/?language=de"
+    },
+    "example_role": {
+      "title": "Junior Performance Marketing Manager (x/w/m)",
+      "evidence_url": "https://flightright-group.jobs.personio.de/?language=de",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "approved-metadata-only",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://flightright-group.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "reviewed_at": "2026-10-26T22:19:05.777Z",
+      "urls": [
+        "https://www.allright.de/agb"
+      ],
+      "scope": "Structured facts and own summary; no original text republication license asserted",
+      "full_description_republication": false
+    },
+    "blockers": [],
+    "rechecked_web_evidence": true,
+    "technical_verification": {
+      "company_id": "allright-group",
+      "checked_at": "2026-10-26T22:19:05.777Z",
+      "robots_allowed": true,
+      "robots_excerpt": "User-agent: *\nAllow: /\n",
+      "endpoint": "https://flightright-group.jobs.personio.de/xml?language=de",
+      "raw_count": 8,
+      "technical_verified": true,
+      "official_target_present": true,
+      "terms_urls": [
+        "https://www.allright.de/agb"
+      ],
+      "restriction_matches": [],
+      "terms_reviewed": true,
+      "roles": [
+        {
+          "id": "2776974",
+          "title": "Growth Marketing Manager (x/w/m)",
+          "url": "https://flightright-group.jobs.personio.de/job/2776974",
+          "locations": [
+            {
+              "label": "Berlin"
+            }
+          ]
+        },
+        {
+          "id": "505024",
+          "title": "Junior Performance Marketing Manager (x/w/m)",
+          "url": "https://flightright-group.jobs.personio.de/job/505024",
+          "locations": [
+            {
+              "label": "Berlin"
+            }
+          ]
+        }
+      ],
+      "metadata_only_candidate": true
+    }
+  },
+  {
+    "company_id": "bears-with-benefits",
+    "name": "Bears with Benefits",
+    "employer_type": "ecommerce",
+    "official_website": "https://www.bears-with-benefits.com/",
+    "careers_url": "https://www.bears-with-benefits.com/pages/karriere",
+    "ats": "personio",
+    "board_identifier": "bears-with-benefits",
+    "board_url": "https://bears-with-benefits.jobs.personio.de/?language=de",
+    "endpoint": "https://bears-with-benefits.jobs.personio.de/xml",
+    "endpoint_candidate": "https://bears-with-benefits.jobs.personio.de/xml",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.bears-with-benefits.com/pages/karriere",
+      "kind": "official_anchor",
+      "anchor_text": "Bears with Benefits Jobs",
+      "target": "https://bears-with-benefits.jobs.personio.de/?language=de",
+      "observed_lines": "web open: line 198, anchor 59; clicked successfully 2026-10-26"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://bears-with-benefits.jobs.personio.de/job/2725469"
+    },
+    "example_role": {
+      "title": "Paid Search Manager – SEA & Feed Performance (m/f/d)",
+      "evidence_url": "https://bears-with-benefits.jobs.personio.de/job/2725469",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "approved-metadata-only",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://bears-with-benefits.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "reviewed_at": "2026-10-26T22:01:45.914Z",
+      "urls": [
+        "https://www.bears-with-benefits.com/pages/karriere"
+      ],
+      "scope": "Structured facts and original short summaries only; no full-description republication license asserted",
+      "full_description_republication": false
+    },
+    "blockers": [],
+    "rechecked_web_evidence": true,
+    "technical_verification": {
+      "company_id": "bears-with-benefits",
+      "checked_at": "2026-10-26T22:01:45.914Z",
+      "robots_allowed": true,
+      "robots_excerpt": "User-agent: *\nAllow: /\n",
+      "endpoint": "https://bears-with-benefits.jobs.personio.de/xml",
+      "raw_count": 7,
+      "technical_verified": true,
+      "official_target_present": false,
+      "terms_urls": [
+        "https://www.bears-with-benefits.com/pages/karriere"
+      ],
+      "restriction_matches": [],
+      "terms_reviewed": true,
+      "roles": [
+        {
+          "id": "2565537",
+          "title": "(Senior) CRM Manager (m/w/d)",
+          "url": "https://bears-with-benefits.jobs.personio.de/job/2565537",
+          "locations": [
+            {
+              "label": "München"
+            }
+          ]
+        },
+        {
+          "id": "2707886",
+          "title": "Junior Influencer Marketing Manager DACH & BENELUX (m/f/d)",
+          "url": "https://bears-with-benefits.jobs.personio.de/job/2707886",
+          "locations": [
+            {
+              "label": "München"
+            }
+          ]
+        },
+        {
+          "id": "2725469",
+          "title": "Paid Search Manager – SEA & Feed Performance (m/f/d)",
+          "url": "https://bears-with-benefits.jobs.personio.de/job/2725469",
+          "locations": [
+            {
+              "label": "München"
+            }
+          ]
+        },
+        {
+          "id": "2725477",
+          "title": "Performance Marketing Manager - Paid Social and Search (m/f/d)",
+          "url": "https://bears-with-benefits.jobs.personio.de/job/2725477",
+          "locations": [
+            {
+              "label": "München"
+            }
+          ]
+        },
+        {
+          "id": "2725461",
+          "title": "Performance Marketing Manager – Paid Social & Creative Strategy (m/f/d)",
+          "url": "https://bears-with-benefits.jobs.personio.de/job/2725461",
+          "locations": [
+            {
+              "label": "München"
+            }
+          ]
+        }
+      ],
+      "metadata_only_candidate": true
+    }
+  },
+  {
+    "company_id": "certa",
+    "name": "CERTA Immobiliengutachten",
+    "employer_type": "digital_services",
+    "official_website": null,
+    "careers_url": null,
+    "ats": "personio",
+    "board_identifier": "certa-gmbh",
+    "board_url": "https://certa-gmbh.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://certa-gmbh.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Köln",
+      "url": "https://certa-gmbh.jobs.personio.de/job/2844671"
+    },
+    "example_role": {
+      "title": "Senior Performance Marketing Manager (m/w/d) - Fokus Google Ads / SEA",
+      "evidence_url": "https://certa-gmbh.jobs.personio.de/job/2844671",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://certa-gmbh.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "customlytics",
+    "name": "Customlytics",
+    "employer_type": "agency",
+    "official_website": "https://customlytics.com/",
+    "careers_url": "https://customlytics.com/jobs/",
+    "ats": "personio-html",
+    "board_identifier": "customlytics",
+    "board_url": "https://customlytics.jobs.personio.de/",
+    "endpoint": "https://customlytics.jobs.personio.de/",
+    "endpoint_candidate": "https://customlytics.jobs.personio.de/",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://customlytics.com/jobs/",
+      "target": "https://customlytics.jobs.personio.de/",
+      "method": "Visible official anchor/iframe inspected with web tool on 2026-10-26"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://customlytics.jobs.personio.de/?language=en"
+    },
+    "example_role": {
+      "title": "(Senior) Performance Marketing Manager in Berlin - German speaking (m/w/d)",
+      "evidence_url": "https://customlytics.jobs.personio.de/?language=en",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "approved-metadata-only",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://customlytics.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "reviewed_at": "2026-10-26T22:14:13.210Z",
+      "urls": [
+        "https://customlytics.com/jobs/"
+      ],
+      "scope": "Structured facts and original short summaries only; no full-description republication license asserted",
+      "full_description_republication": false
+    },
+    "blockers": [],
+    "technical_verification": {
+      "company_id": "customlytics",
+      "checked_at": "2026-10-26T22:14:13.210Z",
+      "robots_allowed": true,
+      "robots_excerpt": "User-agent: *\nAllow: /\n",
+      "endpoint": "https://customlytics.jobs.personio.de/",
+      "raw_count": 5,
+      "technical_verified": true,
+      "official_target_present": true,
+      "terms_urls": [
+        "https://customlytics.com/jobs/"
+      ],
+      "restriction_matches": [],
+      "terms_reviewed": true,
+      "roles": [
+        {
+          "id": "2425035",
+          "title": "Mobile CRM Team Lead in Berlin - German Speaking (m/w/d)",
+          "url": "https://customlytics.jobs.personio.de/job/2425035",
+          "locations": []
+        },
+        {
+          "id": "2425042",
+          "title": "Senior Mobile CRM Manager in Berlin - German Speaking (m/w/d)",
+          "url": "https://customlytics.jobs.personio.de/job/2425042",
+          "locations": []
+        },
+        {
+          "id": "2424837",
+          "title": "Senior Marketing Consultant in Berlin - German Speaking (m/w/d)",
+          "url": "https://customlytics.jobs.personio.de/job/2424837",
+          "locations": []
+        },
+        {
+          "id": "2424926",
+          "title": "(Senior) Performance Marketing Manager in Berlin - German speaking (m/w/d)",
+          "url": "https://customlytics.jobs.personio.de/job/2424926",
+          "locations": []
+        }
+      ],
+      "metadata_only_candidate": true
+    }
+  },
+  {
+    "company_id": "deepset",
+    "name": "deepset",
+    "employer_type": "saas",
+    "official_website": "https://www.deepset.ai/",
+    "careers_url": "https://www.deepset.ai/careers",
+    "ats": "ashby",
+    "board_identifier": "deepsetai",
+    "board_url": "https://jobs.ashbyhq.com/deepsetai",
+    "endpoint": null,
+    "endpoint_candidate": "https://api.ashbyhq.com/posting-api/job-board/deepsetai",
+    "endpoint_verified": false,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.deepset.ai/careers",
+      "target": "https://jobs.ashbyhq.com/deepsetai",
+      "method": "Visible official anchor/iframe inspected with web tool on 2026-10-26"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://www.deepset.ai/careers"
+    },
+    "example_role": null,
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://jobs.ashbyhq.com/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import."
+    ]
+  },
+  {
+    "company_id": "entityx",
+    "name": "entity x",
+    "employer_type": "agency",
+    "official_website": "https://entityx.com/",
+    "careers_url": "https://entityx.com/karriere/",
+    "ats": "personio",
+    "board_identifier": "entityx",
+    "board_url": "https://entityx.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://entityx.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://entityx.com/karriere/",
+      "target": "https://entityx.jobs.personio.de/",
+      "method": "Visible official anchor/iframe inspected with web tool on 2026-10-26"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://entityx.jobs.personio.de/"
+    },
+    "example_role": {
+      "title": "(Senior) Performance Marketing Manager (Lead Gen Fokus)",
+      "evidence_url": "https://entityx.jobs.personio.de/",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://entityx.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import."
+    ]
+  },
+  {
+    "company_id": "friendventure",
+    "name": "Friends Digital Group / Friendventure",
+    "employer_type": "agency",
+    "official_website": null,
+    "careers_url": null,
+    "ats": "personio",
+    "board_identifier": "friendventure",
+    "board_url": "https://friendventure.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://friendventure.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Köln",
+      "url": "https://friendventure.jobs.personio.de/job/723686?language=de"
+    },
+    "example_role": {
+      "title": "Senior Performance Marketing Manager (m/w/d)",
+      "evidence_url": "https://friendventure.jobs.personio.de/job/723686?language=de",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://friendventure.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "hr-pioneers",
+    "name": "HR Pioneers GmbH",
+    "employer_type": "consultancy",
+    "official_website": "https://hr-pioneers.com/",
+    "careers_url": "https://hr-pioneers.com/jobs/",
+    "ats": "personio",
+    "board_identifier": "hr-pioneers",
+    "board_url": "https://hr-pioneers.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://hr-pioneers.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://hr-pioneers.com/jobs/",
+      "target": "https://hr-pioneers.jobs.personio.de/",
+      "method": "Visible Unsere offenen Stellenangebote anchor points to hr-pioneers.jobs.personio.de.",
+      "checked_at": "2026-10-26T21:59:47.005247Z"
+    },
+    "de_connection": {
+      "evidence": "Köln hybrid",
+      "url": "https://hr-pioneers.jobs.personio.de/job/2725453?language=de"
+    },
+    "example_role": {
+      "title": "Performance Marketing & Growth Manager:in B2B (w/m/d)",
+      "evidence_url": "https://hr-pioneers.jobs.personio.de/job/2725453?language=de",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://hr-pioneers.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import."
+    ]
+  },
+  {
+    "company_id": "iwoca",
+    "name": "iwoca",
+    "employer_type": "fintech",
+    "official_website": "https://www.iwoca.co.uk/",
+    "careers_url": "https://www.iwoca.co.uk/careers",
+    "ats": "ashby",
+    "board_identifier": "iwoca.co.uk",
+    "board_url": "https://jobs.ashbyhq.com/iwoca.co.uk",
+    "endpoint": null,
+    "endpoint_candidate": "https://api.ashbyhq.com/posting-api/job-board/iwoca.co.uk",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Berlin; Germany",
+      "url": "https://jobs.ashbyhq.com/iwoca.co.uk/687c7a92-c8e8-4d08-8289-be52b18c9040"
+    },
+    "example_role": {
+      "title": "Growth Marketing Performance Manager (Germany) - deutschsprachig",
+      "evidence_url": "https://jobs.ashbyhq.com/iwoca.co.uk/687c7a92-c8e8-4d08-8289-be52b18c9040",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://jobs.ashbyhq.com/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "julie-grace",
+    "name": "Julie & Grace GmbH",
+    "employer_type": "ecommerce",
+    "official_website": null,
+    "careers_url": null,
+    "ats": "personio",
+    "board_identifier": "julie-grace",
+    "board_url": "https://julie-grace.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://julie-grace.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Hamburg",
+      "url": "https://julie-grace.jobs.personio.de/job/2655742"
+    },
+    "example_role": {
+      "title": "(Senior) Performance Marketing Manager",
+      "evidence_url": "https://julie-grace.jobs.personio.de/job/2655742",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "review",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://julie-grace.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content.",
+      "English job page About us contains Personio fictional Demo Daten GmbH boilerplate; manual authenticity review required."
+    ]
+  },
+  {
+    "company_id": "jumingo",
+    "name": "JUMiNGO",
+    "employer_type": "digital_services",
+    "official_website": null,
+    "careers_url": null,
+    "ats": "personio",
+    "board_identifier": "jumingo",
+    "board_url": "https://jumingo.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://jumingo.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Köln hybrid",
+      "url": "https://jumingo.jobs.personio.de/job/2755334?language=de"
+    },
+    "example_role": {
+      "title": "Senior SEA Manager - Performance Marketing (m/w/d)",
+      "evidence_url": "https://jumingo.jobs.personio.de/job/2755334?language=de",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://jumingo.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "justaddsugar",
+    "name": "Justaddsugar",
+    "employer_type": "agency",
+    "official_website": "https://www.justaddsugar.de/",
+    "careers_url": "https://www.justaddsugar.de/de-de/career",
+    "ats": "personio-html",
+    "board_identifier": "justaddsugar",
+    "board_url": "https://justaddsugar.jobs.personio.de/",
+    "endpoint": "https://justaddsugar.jobs.personio.de/",
+    "endpoint_candidate": "https://justaddsugar.jobs.personio.de/",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.justaddsugar.de/de-de/career",
+      "target": "https://justaddsugar.jobs.personio.de/",
+      "method": "Official career page embeds iframe pointing to justaddsugar.jobs.personio.de.",
+      "checked_at": "2026-10-26T21:59:47.005247Z"
+    },
+    "de_connection": {
+      "evidence": "Hamburg hybrid",
+      "url": "https://justaddsugar.jobs.personio.de/?language=en"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager*in (m/w/d)",
+      "evidence_url": "https://justaddsugar.jobs.personio.de/?language=en",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "approved-metadata-only",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://justaddsugar.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "reviewed_at": "2026-10-26T22:14:13.210Z",
+      "urls": [
+        "https://www.justaddsugar.de/de-de/career"
+      ],
+      "scope": "Structured facts and original short summaries only; no full-description republication license asserted",
+      "full_description_republication": false
+    },
+    "blockers": [],
+    "technical_verification": {
+      "company_id": "justaddsugar",
+      "checked_at": "2026-10-26T22:14:13.210Z",
+      "robots_allowed": true,
+      "robots_excerpt": "User-agent: *\nAllow: /\n",
+      "endpoint": "https://justaddsugar.jobs.personio.de/",
+      "raw_count": 5,
+      "technical_verified": true,
+      "official_target_present": true,
+      "terms_urls": [
+        "https://www.justaddsugar.de/de-de/career"
+      ],
+      "restriction_matches": [],
+      "terms_reviewed": true,
+      "roles": [
+        {
+          "id": "2777057",
+          "title": "Performance Marketing Manager*in (m/w/d)",
+          "url": "https://justaddsugar.jobs.personio.de/job/2777057",
+          "locations": []
+        },
+        {
+          "id": "2784464",
+          "title": "Senior Performance Marketing Manager*in (m/w/d)",
+          "url": "https://justaddsugar.jobs.personio.de/job/2784464",
+          "locations": []
+        }
+      ],
+      "metadata_only_candidate": true
+    }
+  },
+  {
+    "company_id": "langdock",
+    "name": "Langdock",
+    "employer_type": "saas",
+    "official_website": "https://langdock.com/",
+    "careers_url": "https://langdock.com/careers",
+    "ats": "ashby",
+    "board_identifier": "langdock",
+    "board_url": "https://jobs.ashbyhq.com/langdock",
+    "endpoint": null,
+    "endpoint_candidate": "https://api.ashbyhq.com/posting-api/job-board/langdock",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://jobs.ashbyhq.com/langdock/dd1baab4-925f-4b31-9da8-ae57db3275c2"
+    },
+    "example_role": {
+      "title": "Growth Marketing Manager - m/f/d",
+      "evidence_url": "https://jobs.ashbyhq.com/langdock/dd1baab4-925f-4b31-9da8-ae57db3275c2",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://jobs.ashbyhq.com/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "leapsome",
+    "name": "Leapsome",
+    "employer_type": "saas",
+    "official_website": "https://www.leapsome.com/",
+    "careers_url": "https://site.leapsome.com/careers",
+    "ats": "ashby",
+    "board_identifier": "Leapsome",
+    "board_url": "https://jobs.ashbyhq.com/Leapsome",
+    "endpoint": null,
+    "endpoint_candidate": "https://api.ashbyhq.com/posting-api/job-board/Leapsome",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://jobs.ashbyhq.com/Leapsome/19760a50-c111-4dae-8fa3-ab15a4ac4290/"
+    },
+    "example_role": {
+      "title": "Head of Growth Marketing and Lifecycle (d/m/f) NYC or Berlin",
+      "evidence_url": "https://jobs.ashbyhq.com/Leapsome/19760a50-c111-4dae-8fa3-ab15a4ac4290/",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://jobs.ashbyhq.com/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "lemundo",
+    "name": "Lemundo",
+    "employer_type": "agency",
+    "official_website": "https://www.lemundo.de/",
+    "careers_url": "https://www.lemundo.de/uber-uns/jobs/",
+    "ats": "personio",
+    "board_identifier": "lemundo",
+    "board_url": "https://lemundo.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://lemundo.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.lemundo.de/uber-uns/jobs/",
+      "target": "https://lemundo.jobs.personio.de/",
+      "method": "Visible Jetzt initiativ bewerben anchor to lemundo.jobs.personio.de establishes board ownership; current role links also present.",
+      "checked_at": "2026-10-26T21:59:47.005247Z"
+    },
+    "de_connection": {
+      "evidence": "Hamburg; remote within Germany",
+      "url": "https://lemundo.jobs.personio.de/"
+    },
+    "example_role": {
+      "title": "Senior Paid Social Performance Marketing Manager - Senior Social Growth Consultant (w/m/d)",
+      "evidence_url": "https://lemundo.jobs.personio.de/",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://lemundo.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import."
+    ]
+  },
+  {
+    "company_id": "mawave",
+    "name": "Mawave Marketing GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.mawave.com/",
+    "careers_url": "https://www.mawave.com/career/trainee-performance-marketing-d-w-m",
+    "ats": "personio",
+    "board_identifier": "mawave-marketing-gmbh",
+    "board_url": "https://mawave-marketing-gmbh.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://mawave-marketing-gmbh.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.mawave.com/career/trainee-performance-marketing-d-w-m",
+      "target": "https://mawave-marketing-gmbh.jobs.personio.de/",
+      "method": "Official role page links Bewerbung to mawave-marketing-gmbh.jobs.personio.de. Role itself says Stelle nicht aktiv; feed conflict needs review.",
+      "checked_at": "2026-10-26T21:59:47.005247Z"
+    },
+    "de_connection": {
+      "evidence": "München; remote requires eligibility detail review",
+      "url": "https://mawave-marketing-gmbh.jobs.personio.de/"
+    },
+    "example_role": {
+      "title": "Trainee Performance Marketing Paid Social (d/w/m)",
+      "evidence_url": "https://mawave-marketing-gmbh.jobs.personio.de/",
+      "status": "conflict: official company role page states inactive while ATS board search result lists trainee"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "review",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://mawave-marketing-gmbh.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official Trainee role page explicitly states Stelle nicht aktiv / Diese Stelle ist nicht mehr aktiv; do not publish trainee unless reconciled with current source."
+    ]
+  },
+  {
+    "company_id": "morefire",
+    "name": "morefire",
+    "employer_type": "agency",
+    "official_website": "https://www.more-fire.com/",
+    "careers_url": "https://www.more-fire.com/jobs-karriere/",
+    "ats": null,
+    "board_identifier": null,
+    "board_url": null,
+    "endpoint": null,
+    "endpoint_candidate": null,
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Köln",
+      "url": "https://www.more-fire.com/jobs-karriere/"
+    },
+    "example_role": null,
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": null,
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "neuronation",
+    "name": "NeuroNation / Synaptikon GmbH",
+    "employer_type": "digital_health",
+    "official_website": "https://www.neuronation.com/",
+    "careers_url": null,
+    "ats": "personio",
+    "board_identifier": "neuronation",
+    "board_url": "https://neuronation.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://neuronation.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://neuronation.jobs.personio.de/job/2617255"
+    },
+    "example_role": {
+      "title": "Performance Marketing Specialist (m/f/d)",
+      "evidence_url": "https://neuronation.jobs.personio.de/job/2617255",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://neuronation.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "omos-media",
+    "name": "omos media / MetaFlow",
+    "employer_type": "ecommerce",
+    "official_website": null,
+    "careers_url": "https://karriere.metaflow.de/?redirect=true",
+    "ats": "personio",
+    "board_identifier": "omos-media-gmbh",
+    "board_url": "https://omos-media-gmbh.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://omos-media-gmbh.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Berlin; remote country eligibility requires detail review",
+      "url": "https://omos-media-gmbh.jobs.personio.de/job/2659536"
+    },
+    "example_role": {
+      "title": "(Senior) Performance Marketing Manager (m/w/d)",
+      "evidence_url": "https://omos-media-gmbh.jobs.personio.de/job/2659536",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://omos-media-gmbh.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "oviva",
+    "name": "Oviva",
+    "employer_type": "digital_health",
+    "official_website": "https://oviva.com/",
+    "careers_url": "https://oviva.com/global/en/career/",
+    "ats": "ashby",
+    "board_identifier": "oviva",
+    "board_url": "https://jobs.ashbyhq.com/oviva",
+    "endpoint": null,
+    "endpoint_candidate": "https://api.ashbyhq.com/posting-api/job-board/oviva",
+    "endpoint_verified": false,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://oviva.com/global/en/career/",
+      "target": "https://jobs.ashbyhq.com/oviva",
+      "method": "Visible official anchor/iframe inspected with web tool on 2026-10-26"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://jobs.ashbyhq.com/oviva/d0522c49-ac56-41d9-bfed-4134ff82f2f5/"
+    },
+    "example_role": {
+      "title": "Sr. Growth Marketing Manager (a)",
+      "evidence_url": "https://jobs.ashbyhq.com/oviva/d0522c49-ac56-41d9-bfed-4134ff82f2f5/",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://jobs.ashbyhq.com/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import."
+    ]
+  },
+  {
+    "company_id": "pammys",
+    "name": "Pammys / dieseo GmbH",
+    "employer_type": "ecommerce",
+    "official_website": null,
+    "careers_url": null,
+    "ats": "personio",
+    "board_identifier": "dieseo-gmbh",
+    "board_url": "https://dieseo-gmbh.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://dieseo-gmbh.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Hamburg; Kiel-Mitte",
+      "url": "https://dieseo-gmbh.jobs.personio.de/"
+    },
+    "example_role": {
+      "title": "Senior SEA Manager – E-Commerce (m/w/d)",
+      "evidence_url": "https://dieseo-gmbh.jobs.personio.de/",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://dieseo-gmbh.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "peakace",
+    "name": "Peak Ace AG",
+    "employer_type": "agency",
+    "official_website": "https://peakace.agency/",
+    "careers_url": "https://peakace.agency/de/karriere/",
+    "ats": "personio",
+    "board_identifier": "peakace",
+    "board_url": "https://peakace.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://peakace.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://peakace.agency/de/karriere/",
+      "target": "https://peakace.jobs.personio.de/",
+      "method": "Visible official anchor/iframe inspected with web tool on 2026-10-26"
+    },
+    "de_connection": {
+      "evidence": "Berlin; remote Germany per official careers",
+      "url": "https://peakace.jobs.personio.de/"
+    },
+    "example_role": {
+      "title": "SEO / GEO Junior Manager (m/w/d)",
+      "evidence_url": "https://peakace.jobs.personio.de/",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://peakace.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import."
+    ]
+  },
+  {
+    "company_id": "peter-park",
+    "name": "Peter Park",
+    "employer_type": "saas",
+    "official_website": "https://www.peter-park.de/",
+    "careers_url": "https://www.peter-park.de/unternehmen/karriere",
+    "ats": "personio",
+    "board_identifier": "peter-park",
+    "board_url": "https://peter-park.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://peter-park.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.peter-park.de/unternehmen/karriere",
+      "target": "https://peter-park.jobs.personio.de/",
+      "method": "Visible Finde deine Stelle and Hier geht es zu unseren offenen Stellen anchors.",
+      "checked_at": "2026-10-26T21:59:47.005247Z"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://peter-park.jobs.personio.de/job/2632346"
+    },
+    "example_role": {
+      "title": "Performance & Growth Marketing Manager (m/w/d)",
+      "evidence_url": "https://peter-park.jobs.personio.de/job/2632346",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://peter-park.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import."
+    ]
+  },
+  {
+    "company_id": "praxipal",
+    "name": "praxipal",
+    "employer_type": "saas",
+    "official_website": null,
+    "careers_url": null,
+    "ats": "ashby",
+    "board_identifier": "praxipal",
+    "board_url": "https://jobs.ashbyhq.com/praxipal",
+    "endpoint": null,
+    "endpoint_candidate": "https://api.ashbyhq.com/posting-api/job-board/praxipal",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://jobs.ashbyhq.com/praxipal/d9ecfc69-0332-434c-9178-0c6319e33f6d"
+    },
+    "example_role": {
+      "title": "Growth Marketing Specialist",
+      "evidence_url": "https://jobs.ashbyhq.com/praxipal/d9ecfc69-0332-434c-9178-0c6319e33f6d",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://jobs.ashbyhq.com/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "projecter",
+    "name": "Projecter",
+    "employer_type": "agency",
+    "official_website": "https://www.projecter.de/",
+    "careers_url": "https://www.projecter.de/jobs/junior-specialist-sea-suchmaschinenmarketing-m-w-d-gesucht/",
+    "ats": "personio-html",
+    "board_identifier": "projecter",
+    "board_url": "https://projecter.jobs.personio.com/",
+    "endpoint": "https://projecter.jobs.personio.com/",
+    "endpoint_candidate": "https://projecter.jobs.personio.com/",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.projecter.de/jobs/junior-specialist-sea-suchmaschinenmarketing-m-w-d-gesucht/",
+      "kind": "official_anchor",
+      "anchor_text": "jetzt bewerben",
+      "target": "https://projecter.jobs.personio.com/job/2774362?language=de",
+      "observed_lines": "web open line 156 anchor 61; clicked successfully"
+    },
+    "de_connection": {
+      "evidence": "Leipzig",
+      "url": "https://projecter.jobs.personio.com/?language=de"
+    },
+    "example_role": {
+      "title": "Trainee Performance Marketing/ SEA & Analytics (m/w/d)",
+      "evidence_url": "https://projecter.jobs.personio.com/?language=de",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "approved-metadata-only",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://projecter.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "reviewed_at": "2026-10-26T22:16:55.466Z",
+      "urls": [
+        "https://www.projecter.de/jobs/junior-specialist-sea-suchmaschinenmarketing-m-w-d-gesucht/"
+      ],
+      "scope": "Structured facts and original short summaries only; no full-description republication license asserted",
+      "full_description_republication": false
+    },
+    "blockers": [],
+    "rechecked_web_evidence": true,
+    "technical_verification": {
+      "company_id": "projecter",
+      "checked_at": "2026-10-26T22:16:55.466Z",
+      "robots_allowed": true,
+      "robots_excerpt": "User-agent: *\nAllow: /\n",
+      "endpoint": "https://projecter.jobs.personio.com/",
+      "raw_count": 6,
+      "technical_verified": true,
+      "official_target_present": true,
+      "terms_urls": [
+        "https://www.projecter.de/jobs/junior-specialist-sea-suchmaschinenmarketing-m-w-d-gesucht/"
+      ],
+      "restriction_matches": [],
+      "terms_reviewed": true,
+      "roles": [
+        {
+          "id": "2814831",
+          "title": "(Senior) SEO Specialist (m/w/d)",
+          "url": "https://projecter.jobs.personio.com/job/2814831",
+          "locations": []
+        },
+        {
+          "id": "2821069",
+          "title": "Online Marketing Manager Data & Analytics (m/w/d)",
+          "url": "https://projecter.jobs.personio.com/job/2821069",
+          "locations": []
+        },
+        {
+          "id": "2658779",
+          "title": "SEA (Senior) Specialist (m/w/d) - Online Marketing",
+          "url": "https://projecter.jobs.personio.com/job/2658779",
+          "locations": []
+        },
+        {
+          "id": "2774362",
+          "title": "Trainee Performance Marketing/ SEA & Analytics (m/w/d)",
+          "url": "https://projecter.jobs.personio.com/job/2774362",
+          "locations": []
+        }
+      ],
+      "metadata_only_candidate": true
+    }
+  },
+  {
+    "company_id": "revive",
+    "name": "Revive GmbH",
+    "employer_type": "ecommerce",
+    "official_website": null,
+    "careers_url": null,
+    "ats": "personio",
+    "board_identifier": "revive",
+    "board_url": "https://revive.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://revive.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Köln-Lövenich",
+      "url": "https://revive.jobs.personio.de/job/2696842"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager (SEA, Meta & Growth) (m/w/d)",
+      "evidence_url": "https://revive.jobs.personio.de/job/2696842",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://revive.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "rosental-organics",
+    "name": "Rosental Organics",
+    "employer_type": "ecommerce",
+    "official_website": "https://rosental.de/",
+    "careers_url": "https://rosental.de/pages/karriere-1",
+    "ats": "personio-html",
+    "board_identifier": "rosental-organics-gmbh",
+    "board_url": "https://rosental-organics-gmbh.jobs.personio.de/",
+    "endpoint": "https://rosental-organics-gmbh.jobs.personio.de/",
+    "endpoint_candidate": "https://rosental-organics-gmbh.jobs.personio.de/",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://rosental.de/pages/karriere-1",
+      "target": "https://rosental-organics-gmbh.jobs.personio.de/",
+      "method": "Visible official anchor/iframe inspected with web tool on 2026-10-26"
+    },
+    "de_connection": {
+      "evidence": "Berlin hybrid",
+      "url": "https://rosental-organics-gmbh.jobs.personio.de/job/2571045?language=de"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager - UGC Cooperations (m/w/d)",
+      "evidence_url": "https://rosental-organics-gmbh.jobs.personio.de/job/2571045?language=de",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "approved-metadata-only",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://rosental-organics-gmbh.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "reviewed_at": "2026-10-26T22:14:13.210Z",
+      "urls": [
+        "https://rosental.de/pages/karriere-1"
+      ],
+      "scope": "Structured facts and original short summaries only; no full-description republication license asserted",
+      "full_description_republication": false
+    },
+    "blockers": [],
+    "technical_verification": {
+      "company_id": "rosental-organics",
+      "checked_at": "2026-10-26T22:14:13.210Z",
+      "robots_allowed": true,
+      "robots_excerpt": "User-agent: *\nAllow: /\n",
+      "endpoint": "https://rosental-organics-gmbh.jobs.personio.de/",
+      "raw_count": 15,
+      "technical_verified": true,
+      "official_target_present": false,
+      "terms_urls": [
+        "https://rosental.de/pages/karriere-1"
+      ],
+      "restriction_matches": [],
+      "terms_reviewed": true,
+      "roles": [
+        {
+          "id": "2674061",
+          "title": "CRM Manager - Retention & Engagement (m/w/d) – Data & CLV",
+          "url": "https://rosental-organics-gmbh.jobs.personio.de/job/2674061",
+          "locations": []
+        },
+        {
+          "id": "2598864",
+          "title": "Senior CRM Manager - Klaviyo & Automation/ E-Mail Marketing Manager (m/w/d)",
+          "url": "https://rosental-organics-gmbh.jobs.personio.de/job/2598864",
+          "locations": []
+        },
+        {
+          "id": "2742931",
+          "title": "Team Lead CRM - Klaviyo (m/w/d)",
+          "url": "https://rosental-organics-gmbh.jobs.personio.de/job/2742931",
+          "locations": []
+        },
+        {
+          "id": "2858617",
+          "title": "Werkstudent:in Influencer Marketing & Affiliate (m/w/d)",
+          "url": "https://rosental-organics-gmbh.jobs.personio.de/job/2858617",
+          "locations": []
+        },
+        {
+          "id": "2840968",
+          "title": "(Senior) Paid Social Manager (m/w/d)",
+          "url": "https://rosental-organics-gmbh.jobs.personio.de/job/2840968",
+          "locations": []
+        },
+        {
+          "id": "2571045",
+          "title": "Performance Marketing Manager - UGC Cooperations (m/w/d)",
+          "url": "https://rosental-organics-gmbh.jobs.personio.de/job/2571045",
+          "locations": []
+        }
+      ],
+      "metadata_only_candidate": true
+    }
+  },
+  {
+    "company_id": "smalt",
+    "name": "Smalt",
+    "employer_type": "digital_services",
+    "official_website": null,
+    "careers_url": null,
+    "ats": "personio",
+    "board_identifier": "blueocean-technologies-gmbh",
+    "board_url": "https://blueocean-technologies-gmbh.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://blueocean-technologies-gmbh.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://blueocean-technologies-gmbh.jobs.personio.de/job/2800406"
+    },
+    "example_role": {
+      "title": "Senior Performance Marketing Manager (m/f/d)",
+      "evidence_url": "https://blueocean-technologies-gmbh.jobs.personio.de/job/2800406",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://blueocean-technologies-gmbh.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "smarketer",
+    "name": "Smarketer",
+    "employer_type": "agency",
+    "official_website": "https://www.smarketer.de/",
+    "careers_url": "https://www.smarketer.de/karriere/",
+    "ats": null,
+    "board_identifier": null,
+    "board_url": null,
+    "endpoint": null,
+    "endpoint_candidate": null,
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://www.smarketer.de/karriere/"
+    },
+    "example_role": null,
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": null,
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "sunday-natural",
+    "name": "Sunday Natural",
+    "employer_type": "ecommerce",
+    "official_website": null,
+    "careers_url": null,
+    "ats": "ashby",
+    "board_identifier": "sunday-natural",
+    "board_url": "https://jobs.ashbyhq.com/sunday-natural",
+    "endpoint": null,
+    "endpoint_candidate": "https://api.ashbyhq.com/posting-api/job-board/sunday-natural",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://jobs.ashbyhq.com/sunday-natural/9190d08a-e2e6-45b3-967f-a47189675450"
+    },
+    "example_role": {
+      "title": "(Senior) CRM Manager – Analytics & Automation (all genders)",
+      "evidence_url": "https://jobs.ashbyhq.com/sunday-natural/9190d08a-e2e6-45b3-967f-a47189675450",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://jobs.ashbyhq.com/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "ujam",
+    "name": "UJAM Music Technology GmbH",
+    "employer_type": "software",
+    "official_website": "https://www.ujam.com/",
+    "careers_url": "https://www.ujam.com/company/careers/",
+    "ats": "personio",
+    "board_identifier": "ujam",
+    "board_url": "https://ujam.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://ujam.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.ujam.com/company/careers/",
+      "target": "https://ujam.jobs.personio.de/",
+      "method": "Visible official anchor/iframe inspected with web tool on 2026-10-26"
+    },
+    "de_connection": {
+      "evidence": "Bremen; remote from Europe including Germany",
+      "url": "https://ujam.jobs.personio.de/job/2798211"
+    },
+    "example_role": {
+      "title": "Growth & Performance Marketing (m/f/d)",
+      "evidence_url": "https://ujam.jobs.personio.de/job/2798211",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://ujam.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import."
+    ]
+  },
+  {
+    "company_id": "verbi-software",
+    "name": "VERBI Software GmbH / MAXQDA",
+    "employer_type": "software",
+    "official_website": "https://www.maxqda.com/",
+    "careers_url": "https://www.maxqda.com/jobs",
+    "ats": "personio",
+    "board_identifier": "verbi-software-gmbh",
+    "board_url": "https://verbi-software-gmbh.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://verbi-software-gmbh.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.maxqda.com/jobs",
+      "target": "https://verbi-software-gmbh.jobs.personio.de/",
+      "method": "Visible official anchor/iframe inspected with web tool on 2026-10-26"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://verbi-software-gmbh.jobs.personio.de/job/2789844"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager (m/w/d)",
+      "evidence_url": "https://verbi-software-gmbh.jobs.personio.de/job/2789844",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://verbi-software-gmbh.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import."
+    ]
+  },
+  {
+    "company_id": "voize",
+    "name": "voize",
+    "employer_type": "saas",
+    "official_website": "https://www.voize.ai/",
+    "careers_url": "https://www.voize.ai/de/karriere",
+    "ats": "ashby",
+    "board_identifier": "voize",
+    "board_url": "https://jobs.ashbyhq.com/voize",
+    "endpoint": null,
+    "endpoint_candidate": "https://api.ashbyhq.com/posting-api/job-board/voize",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://jobs.ashbyhq.com/voize/305a8dd2-1922-4e94-9dcd-ee5bc2b7af00"
+    },
+    "example_role": {
+      "title": "Growth Marketing Manager (f/m/d)",
+      "evidence_url": "https://jobs.ashbyhq.com/voize/305a8dd2-1922-4e94-9dcd-ee5bc2b7af00",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://jobs.ashbyhq.com/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "xpose360",
+    "name": "xpose360 GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.xpose360.de/",
+    "careers_url": "https://www.xpose360.de/karriere/",
+    "ats": "softgarden",
+    "board_identifier": "xpose360",
+    "board_url": "https://xpose360.softgarden.io/en/vacancies",
+    "endpoint": null,
+    "endpoint_candidate": null,
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Augsburg",
+      "url": "https://xpose360.softgarden.io/en/vacancies"
+    },
+    "example_role": null,
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://xpose360.softgarden.io/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content.",
+      "Search-accessible board states no active advertisements; do not count as currently hiring."
+    ]
+  },
+  {
+    "company_id": "yazio",
+    "name": "YAZIO",
+    "employer_type": "digital_services",
+    "official_website": "https://www.yazio.com/",
+    "careers_url": "https://www.yazio.com/en/open-positions",
+    "ats": "ashby",
+    "board_identifier": "yazio",
+    "board_url": "https://jobs.ashbyhq.com/yazio",
+    "endpoint": null,
+    "endpoint_candidate": "https://api.ashbyhq.com/posting-api/job-board/yazio",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Remote Germany explicitly included",
+      "url": "https://jobs.ashbyhq.com/yazio/7c72c903-a071-40e6-b806-d047feaa328e/"
+    },
+    "example_role": {
+      "title": "Marketing Operations & Automation Manager",
+      "evidence_url": "https://jobs.ashbyhq.com/yazio/7c72c903-a071-40e6-b806-d047feaa328e/",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://jobs.ashbyhq.com/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "yogi-tea",
+    "name": "Yogi Tea GmbH",
+    "employer_type": "consumer_brand",
+    "official_website": "https://yogi-life.com/",
+    "careers_url": "https://yogi-life.com/de-DE/careers",
+    "ats": "personio",
+    "board_identifier": "yogi-tea-gmbh",
+    "board_url": "https://yogi-tea-gmbh.jobs.personio.de/",
+    "endpoint": null,
+    "endpoint_candidate": "https://yogi-tea-gmbh.jobs.personio.de/xml",
+    "endpoint_verified": false,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://yogi-life.com/de-DE/careers",
+      "target": "https://yogi-tea-gmbh.jobs.personio.de/",
+      "method": "Visible Offene Stellen anzeigen anchor points to yogi-tea-gmbh.jobs.personio.de.",
+      "checked_at": "2026-10-26T21:59:47.005247Z"
+    },
+    "de_connection": {
+      "evidence": "Hamburg",
+      "url": "https://yogi-tea-gmbh.jobs.personio.de/job/2840738"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager (m/f/x)",
+      "evidence_url": "https://yogi-tea-gmbh.jobs.personio.de/job/2840738",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://yogi-tea-gmbh.jobs.personio.de/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import."
+    ]
+  },
+  {
+    "company_id": "zeit-ai",
+    "name": "Zeit AI",
+    "employer_type": "saas",
+    "official_website": "https://zeit-ai.com/",
+    "careers_url": null,
+    "ats": "ashby",
+    "board_identifier": "zeit-ai",
+    "board_url": "https://jobs.ashbyhq.com/zeit-ai",
+    "endpoint": null,
+    "endpoint_candidate": "https://api.ashbyhq.com/posting-api/job-board/zeit-ai",
+    "endpoint_verified": false,
+    "official_link_verified": false,
+    "official_link_evidence": null,
+    "de_connection": {
+      "evidence": "Munich",
+      "url": "https://jobs.ashbyhq.com/zeit-ai/9bc7c5e3-35a0-40f7-8fce-2f378cc0614b"
+    },
+    "example_role": {
+      "title": "Growth Marketing Manager",
+      "evidence_url": "https://jobs.ashbyhq.com/zeit-ai/9bc7c5e3-35a0-40f7-8fce-2f378cc0614b",
+      "status": "observed_on_public_source; needs live feed confirmation"
+    },
+    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verification_scope": "manual research; not import/republication approval",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://jobs.ashbyhq.com/robots.txt",
+      "status": "unverified"
+    },
+    "terms": {
+      "status": "unverified",
+      "reuse_permission": null,
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
+      "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  }
+]
