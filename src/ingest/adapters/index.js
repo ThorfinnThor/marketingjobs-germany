@@ -1,5 +1,6 @@
 import { parsePersonio } from './personio.js';
 import { parseAshby } from './ashby.js';
+import { parseGreenhouse } from './greenhouse.js';
 import { parsePersonioBoard,parsePersonioDetail } from './personio-html.js';
 import { classify } from '../../lib/taxonomy.js';
 
@@ -23,7 +24,7 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
     }
     return {status:'complete',jobs,etag:null,last_modified:null};
   }
-  const parser={personio:parsePersonio,ashby:parseAshby}[source.ats];
+  const parser={personio:parsePersonio,ashby:parseAshby,greenhouse:parseGreenhouse}[source.ats];
   if(!parser) throw new Error(`Nicht aktivierter Adapter: ${source.ats}`);
   const payload=source.ats==='personio'?response.body:JSON.parse(response.body);
   const jobs=parser(payload,source);

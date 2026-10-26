@@ -33,7 +33,7 @@ npm run check:budget
 ```
 
 Registry und letzter guter Stand liegen unter `data/`; unsichere Treffer in
-`review.json`, 40 dokumentierte Kandidaten in `company-backlog.json`. Keine
+`review.json`, 86 dokumentierte Kandidaten in `company-backlog.json`. Keine
 Roh-HTML-Archive. Vollbeschreibungen werden nur vorübergehend verarbeitet;
 veröffentlicht werden Fakten und eigene Kurzfassungen. Unbekanntes bleibt null.
 
@@ -45,11 +45,23 @@ erfordert `approval: "metadata-only-approved"`, offizielle Verlinkung sowie
 Endpoint- und Bedingungs-Prüfdatum. Bei Unsicherheit zurückstellen. Öffentliche
 Erreichbarkeit ist keine Volltextlizenz und keine pauschale Rechtsfreigabe.
 
-Aktiv: Personio XML und das beobachtete Personio-HTML-Template. Ashby implementiert
-und getestet, nach 401 jedoch deaktiviert. Vorhandene Greenhouse/Lever/
-SmartRecruiters-Adapter wurden geprüft, ohne verifizierte Quellen nicht kopiert.
+Aktiv: 55 verifizierte Quellen über Personio XML, das beobachtete Personio-HTML-
+Template, die öffentliche Ashby Posting API und die Greenhouse Job Board API.
+Greenhouse prüft `meta.total`; Änderungsdaten ersetzen keine Veröffentlichungsdaten.
+Lever/SmartRecruiters bleiben ohne vollständig freigegebene Quelle zurückgestellt.
+Ashbys `/robots.txt` antwortet 401, seine dokumentierte öffentliche Posting API 200.
+Nur für diesen dokumentierten öffentlichen API-Host gilt die Unavailable-Regel aus
+RFC 9309 §2.3.1.3; 401 am eigentlichen Job-Endpoint, 429, Serverfehler und explizite
+Robots-Verbote werden nicht ignoriert.
 Keine automatisierten Indeed-/LinkedIn-Abfragen. Allright/Flightright einmal zählen.
-Das auffällige Projecter-Gehalt wird nicht übernommen.
+Das auffällige Projecter-Gehalt wird nicht übernommen. Mawaves Trainee-Anzeige
+746630 bleibt wegen widersprüchlicher offizieller Statusangaben in Review;
+`withheld_job_ids` und der Beleg stehen an der Quelle.
+
+Die Erweiterung umfasst Agenturen, SaaS/FinTech, D2C und digitale Dienste, etwa
+Touchpoint, Remazing, deepset, iwoca, Raisin, OMR, SNOCKS, NATURTREU, mammaly
+und Bikeleasing. Eine aktiv überwachte Quelle ohne passenden offenen Job zählt
+nicht als einstellende Firma. Sperren und ungeklärte Quellen bleiben im Backlog.
 
 Ausfälle erhalten gute Snapshots. Leere/stark eingebrochene Boards erfordern
 eine zweite vollständige Bestätigung. Bloßes Fehlen schließt erst nach zwei
@@ -143,7 +155,9 @@ Am 26.10.2026 geprüft:
 [Wrangler](https://developers.cloudflare.com/workers/wrangler/configuration/),
 [HTML-Routing](https://developers.cloudflare.com/workers/static-assets/routing/advanced/html-handling/),
 [Node-LTS](https://nodejs.org/en/about/previous-releases),
-[Ashby-API](https://developers.ashbyhq.com/docs/public-job-posting-api).
+[Ashby-API](https://developers.ashbyhq.com/docs/public-job-posting-api),
+[Greenhouse Job Board API](https://developers.greenhouse.io/job-board.html),
+[Robots-Standard RFC 9309](https://www.rfc-editor.org/rfc/rfc9309.html).
 Exakte Dependencies und Lockfile. Lokale Karte:
 [Natural Earth](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_110m_admin_0_countries.geojson),
 [Public Domain](https://www.naturalearthdata.com/about/terms-of-use/);

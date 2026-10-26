@@ -1,0 +1,11 @@
+// Adapted from the reference adapter without description-based country inference
+// or the incorrect updated_at -> date_posted fallback.
+export function parseGreenhouse(payload) {
+  if(!Array.isArray(payload.jobs)||!Number.isInteger(payload.meta?.total)||payload.meta.total!==payload.jobs.length)throw new Error('Unvollständiges Greenhouse-Board');
+  return payload.jobs.map(job=>{
+    if(!job.id||!job.title||!job.absolute_url)throw new Error('Greenhouse-Position ohne Pflichtangaben');
+    return {id:String(job.id),title:job.title,description:job.content||'',locations:[{label:job.location?.name||''}],
+      date_posted:job.first_published||null,url:job.absolute_url,apply_url:job.absolute_url,
+      remote_type:/^remote\b|\bremote$/i.test(job.location?.name||'')?'Remote':/\bhybrid\b/i.test(job.location?.name||'')?'Hybrid':null,eligible_countries:[]};
+  });
+}

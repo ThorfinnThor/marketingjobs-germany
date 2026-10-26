@@ -4,6 +4,14 @@ import { isIP } from 'node:net';
 import { performance } from 'node:perf_hooks';
 
 export class PartialError extends Error { constructor(message) { super(message); this.name='PartialError'; } }
+export function unavailableRobots(error,source) {
+  if(error.message==='HTTP 404')return true;
+  // RFC 9309 §2.3.1.3: a 4xx robots resource can be unavailable even where the
+  // documented public posting API is accessible. Never ignore a 401 on a feed.
+  return error.message==='HTTP 401' && source.ats==='ashby'
+    && new URL(source.endpoint).hostname==='api.ashbyhq.com'
+    && source.public_api_documentation==='https://developers.ashbyhq.com/docs/public-job-posting-api';
+}
 export function publicAddress(address) {
   if (isIP(address)===4) {
     const [a,b]=address.split('.').map(Number);

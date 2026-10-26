@@ -1,13 +1,15 @@
 import { hash, plain, canonicalJobUrl, httpUrl, slugify, isoDate, keyText } from './safe.js';
 import { classify, extractSkills, seniority } from './taxonomy.js';
-import { locations, germanyEligible } from './geo.js';
+import { locations, germanyEligible, explicitGermanRemote } from './geo.js';
 
 export function normalizeJob(raw, source, now = new Date().toISOString()) {
   if (!raw.id || !plain(raw.title) || !httpUrl(raw.url) || !httpUrl(raw.apply_url || raw.url)) throw new Error('Job-Pflichtfelder/URL ungültig');
   const title = plain(raw.title), description = plain(raw.description), classification = classify(title, description);
   const locationRows = locations(raw.locations);
+  const remoteEvidence=explicitGermanRemote(title,description);
   const eligible = [...new Set((raw.eligible_countries || []).filter(c=>c === 'DE'))];
-  const remote = ['Remote','Hybrid','Vor Ort'].includes(raw.remote_type) ? raw.remote_type : null;
+  const remote = ['Remote','Hybrid','Vor Ort'].includes(raw.remote_type) ? raw.remote_type : remoteEvidence?'Remote':null;
+  if(remoteEvidence&&!eligible.includes('DE'))eligible.push('DE');
   // An ATS Germany address explicitly scopes a remote job to Germany, not to its headquarters.
   if (remote === 'Remote' && locationRows.some(l=>l.country==='DE') && !eligible.includes('DE')) eligible.push('DE');
   const skillEvidence = extractSkills(title, description);
@@ -18,7 +20,7 @@ export function normalizeJob(raw, source, now = new Date().toISOString()) {
     tags:skillEvidence.map(s=>s.tag).sort(), skill_evidence:skillEvidence,
     seniority:seniority(title), employment_type:raw.employment_type || null,
     experience:raw.experience || null, salary:raw.salary || null,
-    locations:locationRows, remote_type:remote, eligible_countries:eligible,
+    locations:locationRows, remote_type:remote, eligible_countries:eligible,geography_evidence:remoteEvidence,
     language:['de','en'].includes(raw.language) ? raw.language : detectLanguage(description),
     description_or_summary:null, description_kind:'own_summary', description_reuse_allowed:false,
     source_url:canonicalJobUrl(raw.url), apply_url:httpUrl(raw.apply_url || raw.url),
@@ -34,6 +36,7 @@ export function normalizeJob(raw, source, now = new Date().toISOString()) {
   }
   if (raw.closed || (job.valid_through && job.valid_through < now)) job.status='closed';
   if (!germanyEligible(job)) job.classification = {...classification,decision:'reject',reasons:[...classification.reasons,'Beschäftigung in Deutschland nicht belegt']};
+  if(source.withheld_job_ids?.includes(String(raw.id)))job.classification={...job.classification,decision:'review',reasons:[...job.classification.reasons,'Widersprüchliche Statusangabe auf offizieller Karriereseite; manuelle Prüfung erforderlich']};
   job.content_hash = hash(publicContent(job));
   return job;
 }

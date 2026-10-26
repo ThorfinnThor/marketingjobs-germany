@@ -12,7 +12,7 @@ export function validateData({jobs,sources,companies,state={},review=[]}) {
   const cats=new Set(categories.map(c=>c.id));
   for(const s of sources) {
     assert(companyIds.has(s.company_id),'Quelle ohne Firma');
-    assert(['personio','personio-html','ashby'].includes(s.ats),'Nicht unterstützter aktiver Adapter');
+    assert(['personio','personio-html','ashby','greenhouse'].includes(s.ats),'Nicht unterstützter aktiver Adapter');
     assert(httpUrl(s.endpoint)&&s.allowed_hosts?.includes(new URL(s.endpoint).hostname),'Endpoint nicht freigegeben');
     if(s.enabled)assert(s.approval==='metadata-only-approved'&&s.official_link_verified&&s.endpoint_verified_at&&s.terms_reviewed_at,'Freigabe fehlt');
   }

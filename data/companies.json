@@ -1,5 +1,29 @@
 [
   {
+    "id": "1komma5grad",
+    "name": "1KOMMA5°",
+    "slug": "1komma5",
+    "employer_type": "ecommerce",
+    "website": "https://1komma5.com/",
+    "careers_url": "https://1komma5.com/de/ueber-uns/jobs/"
+  },
+  {
+    "id": "achtung",
+    "name": "Achtung!",
+    "slug": "achtung",
+    "employer_type": "agency",
+    "website": "https://achtung.de/",
+    "careers_url": "https://achtung.de/karriere"
+  },
+  {
+    "id": "ad-agents",
+    "name": "ad agents GmbH",
+    "slug": "ad-agents-gmbh",
+    "employer_type": "agency",
+    "website": "https://www.ad-agents.com/",
+    "careers_url": "https://www.ad-agents.com/agentur/jobs/"
+  },
+  {
     "id": "adbaker",
     "name": "Adbaker GmbH",
     "slug": "adbaker-gmbh",
@@ -24,12 +48,92 @@
     "careers_url": "https://www.bears-with-benefits.com/pages/karriere"
   },
   {
+    "id": "bedrop",
+    "name": "bedrop",
+    "slug": "bedrop",
+    "employer_type": "ecommerce",
+    "website": "https://bedrop.de/",
+    "careers_url": "https://bedrop.de/pages/jobs"
+  },
+  {
+    "id": "beilmann-marketing",
+    "name": "Beilmann Marketing GmbH",
+    "slug": "beilmann-marketing-gmbh",
+    "employer_type": "agency",
+    "website": "https://www.beilmann-marketing.de/",
+    "careers_url": "https://www.beilmann-marketing.de/"
+  },
+  {
+    "id": "bike-components",
+    "name": "bike-components",
+    "slug": "bike-components",
+    "employer_type": "ecommerce",
+    "website": "https://www.bike-components.de/",
+    "careers_url": "https://job.bike-components.de/"
+  },
+  {
+    "id": "bikeleasing",
+    "name": "Bikeleasing Gruppe",
+    "slug": "bikeleasing-gruppe",
+    "employer_type": "ecommerce",
+    "website": "https://bikeleasing.de/",
+    "careers_url": "https://bikeleasing.de/karriere"
+  },
+  {
+    "id": "buddybrand",
+    "name": "Buddybrand",
+    "slug": "buddybrand",
+    "employer_type": "agency",
+    "website": "https://www.buddybrand.com/",
+    "careers_url": "https://www.buddybrand.com/jobs/"
+  },
+  {
     "id": "customlytics",
     "name": "Customlytics",
     "slug": "customlytics",
     "employer_type": "agency",
     "website": "https://customlytics.com/",
     "careers_url": "https://customlytics.com/jobs/"
+  },
+  {
+    "id": "deepl",
+    "name": "DeepL",
+    "slug": "deepl",
+    "employer_type": "saas",
+    "website": "https://www.deepl.com/",
+    "careers_url": "https://www.deepl.com/en/careers"
+  },
+  {
+    "id": "deepset",
+    "name": "deepset",
+    "slug": "deepset",
+    "employer_type": "saas",
+    "website": "https://www.deepset.ai/",
+    "careers_url": "https://www.deepset.ai/careers"
+  },
+  {
+    "id": "e-dialog",
+    "name": "e-dialog",
+    "slug": "e-dialog",
+    "employer_type": "agency",
+    "website": "https://e-dialog.group/",
+    "careers_url": "https://e-dialog.group/jobs/"
+  },
+  {
+    "id": "easygenerator",
+    "name": "Easygenerator",
+    "slug": "easygenerator",
+    "employer_type": "saas",
+    "website": "https://www.easygenerator.com/",
+    "careers_url": "https://www.easygenerator.com/en/careers/"
+  },
+  {
+    "id": "eminded",
+    "name": "eMinded GmbH",
+    "slug": "eminded-gmbh",
+    "employer_type": "agency",
+    "website": "https://eminded.de/",
+    "careers_url": "https://eminded.de/karriere/jobs/"
   },
   {
     "id": "entityx",
@@ -40,12 +144,52 @@
     "careers_url": "https://entityx.com/karriere/"
   },
   {
+    "id": "finway",
+    "name": "finway",
+    "slug": "finway",
+    "employer_type": "fintech",
+    "website": "https://finway.de/",
+    "careers_url": "https://finway.de/karriere/"
+  },
+  {
+    "id": "getyourguide",
+    "name": "GetYourGuide",
+    "slug": "getyourguide",
+    "employer_type": "saas",
+    "website": "https://www.getyourguide.com/",
+    "careers_url": "https://www.getyourguide.careers/open-roles"
+  },
+  {
     "id": "hr-pioneers",
     "name": "HR Pioneers GmbH",
     "slug": "hr-pioneers-gmbh",
     "employer_type": "consultancy",
     "website": "https://hr-pioneers.com/",
     "careers_url": "https://hr-pioneers.com/jobs/"
+  },
+  {
+    "id": "iwoca",
+    "name": "iwoca",
+    "slug": "iwoca",
+    "employer_type": "fintech",
+    "website": "https://www.iwoca.co.uk/",
+    "careers_url": "https://www.iwoca.co.uk/careers"
+  },
+  {
+    "id": "jung-von-matt",
+    "name": "Jung von Matt",
+    "slug": "jung-von-matt",
+    "employer_type": "agency",
+    "website": "https://www.jvm.com/",
+    "careers_url": "https://www.jvm.com/jobs/"
+  },
+  {
+    "id": "junglueck",
+    "name": "JUNGLÜCK",
+    "slug": "jungluck",
+    "employer_type": "ecommerce",
+    "website": "https://junglueck.de/",
+    "careers_url": "https://junglueck.de/pages/karriere"
   },
   {
     "id": "justaddsugar",
@@ -64,6 +208,62 @@
     "careers_url": "https://www.lemundo.de/uber-uns/jobs/"
   },
   {
+    "id": "mammaly",
+    "name": "mammaly",
+    "slug": "mammaly",
+    "employer_type": "ecommerce",
+    "website": "https://www.mammaly.de/",
+    "careers_url": "https://www.mammaly.de/pages/careers"
+  },
+  {
+    "id": "mawave",
+    "name": "Mawave Marketing GmbH",
+    "slug": "mawave-marketing-gmbh",
+    "employer_type": "agency",
+    "website": "https://www.mawave.com/",
+    "careers_url": "https://www.mawave.com/careers"
+  },
+  {
+    "id": "n8n",
+    "name": "n8n",
+    "slug": "n8n",
+    "employer_type": "saas",
+    "website": "https://n8n.io/",
+    "careers_url": "https://n8n.io/careers/"
+  },
+  {
+    "id": "naturtreu",
+    "name": "NATURTREU",
+    "slug": "naturtreu",
+    "employer_type": "ecommerce",
+    "website": "https://naturtreu.de/",
+    "careers_url": "https://naturtreu.de/pages/karriere"
+  },
+  {
+    "id": "ogilvy-germany",
+    "name": "Ogilvy Germany",
+    "slug": "ogilvy-germany",
+    "employer_type": "agency",
+    "website": "https://www.ogilvy.com/de",
+    "careers_url": "https://www.ogilvy.com/de/careers"
+  },
+  {
+    "id": "omr",
+    "name": "OMR / Ramp106 GmbH",
+    "slug": "omr-ramp106-gmbh",
+    "employer_type": "digital_services",
+    "website": "https://omr.com/",
+    "careers_url": "https://omr.com/de/career"
+  },
+  {
+    "id": "oviva",
+    "name": "Oviva",
+    "slug": "oviva",
+    "employer_type": "digital_services",
+    "website": "https://oviva.com/",
+    "careers_url": "https://oviva.com/global/en/career/"
+  },
+  {
     "id": "peakace",
     "name": "Peak Ace AG",
     "slug": "peak-ace-ag",
@@ -80,6 +280,22 @@
     "careers_url": "https://www.peter-park.de/unternehmen/karriere"
   },
   {
+    "id": "plantura",
+    "name": "Plantura",
+    "slug": "plantura",
+    "employer_type": "ecommerce",
+    "website": "https://www.plantura.garden/",
+    "careers_url": "https://www.plantura.garden/karriere"
+  },
+  {
+    "id": "pleo",
+    "name": "Pleo",
+    "slug": "pleo",
+    "employer_type": "fintech",
+    "website": "https://www.pleo.io/",
+    "careers_url": "https://www.pleo.io/en/careers"
+  },
+  {
     "id": "projecter",
     "name": "Projecter",
     "slug": "projecter",
@@ -88,12 +304,92 @@
     "careers_url": "https://www.projecter.de/jobs/junior-specialist-sea-suchmaschinenmarketing-m-w-d-gesucht/"
   },
   {
+    "id": "quality-group",
+    "name": "The Quality Group",
+    "slug": "the-quality-group",
+    "employer_type": "ecommerce",
+    "website": "https://www.tqgg.com/",
+    "careers_url": "https://www.tqgg.com/de/jobs/"
+  },
+  {
+    "id": "raisin",
+    "name": "Raisin",
+    "slug": "raisin",
+    "employer_type": "fintech",
+    "website": "https://www.raisin.com/",
+    "careers_url": "https://www.raisin.com/en/corporate/careers/"
+  },
+  {
+    "id": "reishunger",
+    "name": "Reishunger GmbH",
+    "slug": "reishunger-gmbh",
+    "employer_type": "ecommerce",
+    "website": "https://www.reishunger.de/",
+    "careers_url": "https://www.reishunger.de/jobs"
+  },
+  {
+    "id": "remazing",
+    "name": "Remazing GmbH",
+    "slug": "remazing-gmbh",
+    "employer_type": "agency",
+    "website": "https://remazing.eu/",
+    "careers_url": "https://remazing.eu/de/careers"
+  },
+  {
     "id": "rosental-organics",
     "name": "Rosental Organics",
     "slug": "rosental-organics",
     "employer_type": "ecommerce",
     "website": "https://rosental.de/",
     "careers_url": "https://rosental.de/pages/karriere-1"
+  },
+  {
+    "id": "sastrify",
+    "name": "Sastrify",
+    "slug": "sastrify",
+    "employer_type": "saas",
+    "website": "https://www.sastrify.com/",
+    "careers_url": "https://www.sastrify.com/careers"
+  },
+  {
+    "id": "snocks",
+    "name": "SNOCKS Group",
+    "slug": "snocks-group",
+    "employer_type": "ecommerce",
+    "website": "https://snocks.com/",
+    "careers_url": "https://snocks.com/pages/jobs"
+  },
+  {
+    "id": "syzygy",
+    "name": "SYZYGY Deutschland",
+    "slug": "syzygy-deutschland",
+    "employer_type": "agency",
+    "website": "https://www.syzygy.de/",
+    "careers_url": "https://www.syzygy.de/jobs/"
+  },
+  {
+    "id": "taktile",
+    "name": "Taktile",
+    "slug": "taktile",
+    "employer_type": "saas",
+    "website": "https://taktile.com/",
+    "careers_url": "https://taktile.com/careers"
+  },
+  {
+    "id": "touchpoint",
+    "name": "Touchpoint GmbH",
+    "slug": "touchpoint-gmbh",
+    "employer_type": "agency",
+    "website": "https://touchpoint.agency/",
+    "careers_url": "https://touchpoint.agency/en/careers"
+  },
+  {
+    "id": "trawa",
+    "name": "trawa",
+    "slug": "trawa",
+    "employer_type": "saas",
+    "website": "https://www.trawa.de/",
+    "careers_url": "https://www.trawa.de/karriere"
   },
   {
     "id": "ujam",
@@ -110,6 +406,30 @@
     "employer_type": "software",
     "website": "https://www.maxqda.com/",
     "careers_url": "https://www.maxqda.com/jobs"
+  },
+  {
+    "id": "wecreate-germany",
+    "name": "WeCreate Germany",
+    "slug": "wecreate-germany",
+    "employer_type": "agency",
+    "website": "https://wecreate.media/",
+    "careers_url": "https://wecreate.media/jobs/"
+  },
+  {
+    "id": "yazio",
+    "name": "YAZIO",
+    "slug": "yazio",
+    "employer_type": "digital_services",
+    "website": "https://www.yazio.com/",
+    "careers_url": "https://www.yazio.com/en/open-positions"
+  },
+  {
+    "id": "yfood",
+    "name": "yfood Labs GmbH",
+    "slug": "yfood-labs-gmbh",
+    "employer_type": "ecommerce",
+    "website": "https://yfood.com/",
+    "careers_url": "https://yfood.com/pages/career"
   },
   {
     "id": "yogi-tea",

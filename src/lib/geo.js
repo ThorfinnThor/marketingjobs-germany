@@ -20,17 +20,36 @@ export const cities = [
   ['Saarbrücken','Saarland',6.997,49.24,['saarbrucken','saarbruecken']], ['Erfurt','Thüringen',11.029,50.978,['erfurt']],
   ['Magdeburg','Sachsen-Anhalt',11.628,52.12,['magdeburg']], ['Darmstadt','Hessen',8.652,49.872,['darmstadt']],
   ['Regensburg','Bayern',12.102,49.014,['regensburg']], ['Bochum','Nordrhein-Westfalen',7.216,51.481,['bochum']],
-  ['Chemnitz','Sachsen',12.922,50.827,['chemnitz']], ['Kassel','Hessen',9.479,51.313,['kassel']]
+  ['Chemnitz','Sachsen',12.922,50.827,['chemnitz']], ['Kassel','Hessen',9.479,51.313,['kassel']],
+  ['Flensburg','Schleswig-Holstein',9.437,54.793,['flensburg']], ['Oldenburg','Niedersachsen',8.214,53.143,['oldenburg']],
+  ['Göttingen','Niedersachsen',9.935,51.534,['gottingen','goettingen']], ['Würzburg','Bayern',9.953,49.792,['wurzburg','wuerzburg']],
+  ['Ansbach','Bayern',10.572,49.3,['ansbach']], ['Herrenberg','Baden-Württemberg',8.869,48.596,['herrenberg']],
+  ['Jena','Thüringen',11.589,50.928,['jena']], ['Koblenz','Rheinland-Pfalz',7.588,50.357,['koblenz']],
+  ['Kempten','Bayern',10.313,47.727,['kempten']], ['Wuppertal','Nordrhein-Westfalen',7.15,51.256,['wuppertal']],
+  ['Braunschweig','Niedersachsen',10.527,52.269,['braunschweig','brunswick']], ['Duisburg','Nordrhein-Westfalen',6.763,51.434,['duisburg']],
+  ['Dreieich','Hessen',8.697,50.018,['dreieich']], ['Offenbach','Hessen',8.766,50.096,['offenbach']],
+  ['Erlangen','Bayern',11.005,49.589,['erlangen']], ['Fürth','Bayern',10.988,49.477,['furth','fuerth']],
+  ['Bergisch Gladbach','Nordrhein-Westfalen',7.133,50.993,['bergisch gladbach']], ['Krefeld','Nordrhein-Westfalen',6.565,51.331,['krefeld']],
+  ['Ulm','Baden-Württemberg',9.988,48.401,['ulm']], ['Heilbronn','Baden-Württemberg',9.218,49.142,['heilbronn']],
+  ['Bayreuth','Bayern',11.578,49.948,['bayreuth']], ['Wunstorf','Niedersachsen',9.427,52.428,['wunstorf']],
+  ['Vellmar','Hessen',9.464,51.359,['vellmar']], ['Uslar','Niedersachsen',9.635,51.658,['uslar']]
 ].map(([name,region,lon,lat,aliases])=>({name,region,lon,lat,aliases}));
 
 const regions = [...new Set(cities.map(c=>c.region))];
 export const project = (lon,lat) => ({x:+((lon-5.5)*38).toFixed(1),y:+((55.1-lat)*65).toFixed(1)});
+export function explicitGermanRemote(title,description) {
+  const text=String(title||'')+'\n'+String(description||'');
+  const pattern=/(?:remote|remotely|home.office)[^\n.;]{0,45}(?:innerhalb (?:von )?deutschlands|within germany|from germany|in germany|in deutschland|in DE\b)|(?:100\s*%|vollständig|fully)\s*remote[^\n.;]{0,60}\b(?:deutschland|germany)\b/ig;
+  let hit;while((hit=pattern.exec(text))){const context=text.slice(Math.max(0,hit.index-60),hit.index+hit[0].length+60).split(/[\n.;]/).filter(part=>part.includes(hit[0])).join(' ');if(!/not available|not eligible|not allowed|cannot|can't|can’t|not be|excluding|nicht möglich|nicht erlaubt|nicht remote|kein remote/i.test(context))return hit[0];}
+  return null;
+}
 export function locations(raw) {
   const values = (raw || []).map(v => typeof v === 'string' ? {label:v} : v).filter(Boolean);
   const found = [];
   for (const value of values) {
     const text = keyText(value.label || value.city || '');
     const country = value.country ? (/^(de|deu|germany|deutschland)$/i.test(value.country) ? 'DE' : value.country) : null;
+    if(!country && /\b(?:united states|usa|new hampshire|united kingdom|australia|canada)\b/.test(text) && !/\b(?:germany|deutschland)\b/.test(text))continue;
     const hits = cities.filter(c => c.aliases.some(a => new RegExp(`(?:^|[^a-z])${a}(?:$|[^a-z])`).test(text)));
     for (const c of hits) if (!country || country === 'DE') found.push({city:c.name,region:c.region,country:'DE',lon:c.lon,lat:c.lat});
     if (!hits.length && (country === 'DE' || /\b(germany|deutschland)\b/.test(text))) found.push({city:value.city || null,region:value.region || null,country:'DE',lon:null,lat:null});

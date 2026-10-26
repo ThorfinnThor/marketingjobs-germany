@@ -2,7 +2,7 @@ import { fileURLToPath } from 'node:url';
 import { join } from 'node:path';
 import { readJson,saveSnapshot,mergeSource,atomicJson } from '../lib/store.js';
 import { normalizeJob } from '../lib/normalize.js';
-import { HttpClient,PartialError,robotsAllowed } from './http.js';
+import { HttpClient,PartialError,robotsAllowed,unavailableRobots } from './http.js';
 import { fetchBoard } from './adapters/index.js';
 import { validateData } from '../lib/validate.js';
 import { readFile } from 'node:fs/promises';
@@ -11,14 +11,14 @@ import { hash } from '../lib/safe.js';
 const root=fileURLToPath(new URL('../..',import.meta.url));
 export async function ingest({rootDir=root,client=new HttpClient(),now=new Date().toISOString()}={}) {
   const [sources,companies,oldJobs,oldState,oldReview]=await Promise.all(['sources','companies','jobs','source-state','review'].map(f=>readJson(join(rootDir,`data/${f}.json`))));
-  const processingVersion=hash(await Promise.all(['lib/normalize.js','lib/taxonomy.js','lib/geo.js','ingest/adapters/personio.js','ingest/adapters/personio-html.js','ingest/adapters/ashby.js'].map(f=>readFile(new URL(`../${f}`,import.meta.url),'utf8'))));
+  const processingVersion=hash(await Promise.all(['lib/normalize.js','lib/taxonomy.js','lib/geo.js','ingest/adapters/personio.js','ingest/adapters/personio-html.js','ingest/adapters/ashby.js','ingest/adapters/greenhouse.js'].map(f=>readFile(new URL(`../${f}`,import.meta.url),'utf8'))));
   const state={...oldState}, bySource=new Map(sources.map(s=>[s.id,oldJobs.filter(j=>j.source_id===s.id)]));
   const review=oldReview.filter(j=>!sources.find(s=>s.id===j.source_id)?.enabled);
   const robots=new Map();
   async function checkRobots(source,url) {
     const u=new URL(url),origin=u.origin;
     if(!robots.has(origin))robots.set(origin,(async()=>{
-      try {return (await client.get(`${origin}/robots.txt`,{hosts:source.allowed_hosts})).body;}catch(e){if(e.message==='HTTP 404')return '';throw e;}
+      try {return (await client.get(`${origin}/robots.txt`,{hosts:source.allowed_hosts})).body;}catch(e){if(unavailableRobots(e,source))return '';throw e;}
     })());
     if(!robotsAllowed(await robots.get(origin),u.pathname+u.search)) throw new Error('robots.txt untersagt den Endpoint');
   }
