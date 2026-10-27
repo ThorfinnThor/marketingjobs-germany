@@ -4,14 +4,14 @@ export const categories = [
   ['performance-marketing','Performance Marketing', /performance[ -]?marketing/i, true],
   ['growth-marketing','Growth Marketing', /growth[ -]?(marketing|marketer)|wachstumsmarketing/i, true],
   ['paid-search','Paid Search / SEA / PPC', /paid search|\bSEA\b|\bPPC\b|google ads|microsoft (?:ads|advertising)|bing ads|search engine advertising|suchmaschinenwerbung/i, true],
-  ['paid-social','Paid Social', /paid social|meta ads|facebook ads|tiktok ads/i, true],
+  ['paid-social','Paid Social', /paid social|social media ads|meta ads|facebook ads|tiktok ads/i, true],
   ['paid-media','Paid Media / Media Buying', /paid media|media buy(?:ing|er)|retail media|marketplace advertising|amazon advertising|paid advertising/i, true],
   ['user-acquisition','User Acquisition', /user acquisition/i, true],
   ['crm-lifecycle','CRM / Lifecycle / Retention', /\bCRM\b|lifecycle|retention marketing/i, false],
   ['email-automation','E-Mail / Marketing Automation', /e[ -]?mail[ -]?marketing|marketing(?: operations\s*[&/]\s*|[ -])automation/i, false],
   ['cro-experimentation','CRO / Experimentation', /conversion[ -]?rate[ -]?optimi[sz]|\bCRO\b|marketing experimentation/i, false],
   ['demand-generation','Demand Generation', /demand gen(?:eration)?/i, false],
-  ['analytics-tracking','Marketing Analytics / Tracking', /marketing analy(?:tics|st)|marketing[ -]?tracking|web analy(?:tics|st)/i, false],
+  ['analytics-tracking','Marketing Analytics / Tracking', /marketing analy(?:tics|st)|marketing[ -]?tracking|marketing.{0,18}data\s*[&/]\s*analytics|web[ -]?analy(?:tics|st)/i, false],
   ['seo-organic','SEO / Organic Growth', /\bSEO\b|organic growth|suchmaschinenoptimierung/i, false],
   ['affiliate-partnerships','Affiliate / Partnership Marketing', /affiliate|partnerships? marketing|partnerships?\s*[&/]\s*influencer marketing/i, false],
   ['digital-marketing','Digital / Product Marketing', /(?:online|digital|product|produkt)[ -]?(?:marketing|marketer)/i, false]
@@ -39,10 +39,11 @@ export function roleTasks(description) {
 
 export function classify(title, description = '') {
   const t = plain(title), tasks = roleTasks(description), reasons = [];
+  if(/initiativbewerbung|speculative application|open application|talent\s*(?:pool|community)|future (?:talent|opportunities)/i.test(t))return {decision:'reject',category:null,confidence:0.99,reasons:['Talentpool/Initiativbewerbung ohne konkrete offene Stelle'],version:'marketing-de-en-v3'};
   const excluded = /\b(?:software|backend|frontend|full[ -]?stack|performance|growth)\s+(?:engineer|developer)|\b(?:sales|vertrieb|recruit(?:er|ing)|talent acquisition|public relations|event manager|graphic designer|grafikdesign|creative designer|art director|video editor|videograf|people.{0,5}culture|HR.{0,5}office)\b/i;
   const strong = categories.filter(c => c.core && c.pattern.test(t));
-  if (excluded.test(t) || /\b(?:engineer|developer|entwickler|product manager|decision scientist|data scientist)\b/i.test(t)) return { decision:'reject', category:null, confidence:0.99, reasons:['Ausgeschlossene Rollenfamilie im Titel'], version:'marketing-de-en-v2' };
-  const titleHits = categories.filter(c => c.pattern.test(t));
+  if (excluded.test(t) || /\b(?:engineer|developer|entwickler|product manager|decision scientist|data scientist|business development|account executive|customer success)\b/i.test(t)) return { decision:'reject', category:null, confidence:0.99, reasons:['Ausgeschlossene Rollenfamilie im Titel'], version:'marketing-de-en-v3' };
+  const titleHits = categories.filter(c => c.pattern.test(t) && (c.id!=='crm-lifecycle'||/\bCRM\b|(?:customer|user|marketing|email) lifecycle|lifecycle marketing|retention marketing/i.test(t)));
   const taskHits = categories.filter(c => c.pattern.test(tasks) && (c.id!=='crm-lifecycle'||/\bCRM\b|(?:customer|user|marketing|email) lifecycle|lifecycle marketing|retention marketing/i.test(tasks)));
   const marketingTitle = /marketing|marketer|\bSEA\b|\bSEO\b|\bPPC\b|paid (?:social|media|search)|media buy|user acquisition|demand gen|\bCRM\b|lifecycle|conversion rate|social media|(?:performance|growth) (?:manager|lead|director)|(?:head|director) (?:of )?(?:performance|growth)/i.test(t);
   let match = titleHits.find(c => c.core) || titleHits[0];
@@ -52,11 +53,11 @@ export function classify(title, description = '') {
     const channel=/google ads|microsoft (?:ads|advertising)|bing ads/i.test(tasks)?'paid-search':/meta ads|facebook ads|tiktok ads/i.test(tasks)?'paid-social':null;
     if(channel){match=categories.find(c=>c.id===channel);reasons.push(`Konkrete Kampagnenaufgabe: ${match.label}`);}
   }
-  if (!match) return { decision:taskHits.length ? 'review':'reject', category:null, confidence:taskHits.length ? 0.45:0.1, reasons:['Kein belastbarer Marketing-Rollenbezug im Titel'], version:'marketing-de-en-v2' };
+  if (!match) return { decision:taskHits.length ? 'review':'reject', category:null, confidence:taskHits.length ? 0.45:0.1, reasons:['Kein belastbarer Marketing-Rollenbezug im Titel'], version:'marketing-de-en-v3' };
   const general = match.id === 'digital-marketing';
-  if (general && !/kampagn|campaign|ads\b|funnel|conversion|lead gener|marketing strateg|go.to.market|positionierung|positioning|customer acquisition/i.test(tasks)) return {decision:'review', category:match.id, confidence:0.6, reasons:[...reasons,'Allgemeines Marketing: konkrete Aufgabe noch prüfen'],version:'marketing-de-en-v2'};
-  if (/social media|content creator|content manager|communications|kommunikation/i.test(t) && !strong.length && !taskHits.some(c=>c.core)) return {decision:'reject',category:null,confidence:0.95,reasons:['Content-/Kommunikationsrolle ohne Performance-/Growth-Aufgabe'],version:'marketing-de-en-v2'};
-  return {decision:'publish', category:match.id, confidence:strong.length ? 0.97 : titleHits.length ? 0.9 : 0.83, reasons, version:'marketing-de-en-v2'};
+  if (general && !/kampagn|campaign|ads\b|funnel|conversion|lead gener|marketing strateg|go.to.market|positionierung|positioning|customer acquisition/i.test(tasks)) return {decision:'review', category:match.id, confidence:0.6, reasons:[...reasons,'Allgemeines Marketing: konkrete Aufgabe noch prüfen'],version:'marketing-de-en-v3'};
+  if (/social media|content creator|content manager|communications|kommunikation/i.test(t) && !strong.length && !taskHits.some(c=>c.core)) return {decision:'reject',category:null,confidence:0.95,reasons:['Content-/Kommunikationsrolle ohne Performance-/Growth-Aufgabe'],version:'marketing-de-en-v3'};
+  return {decision:'publish', category:match.id, confidence:strong.length ? 0.97 : titleHits.length ? 0.9 : 0.83, reasons, version:'marketing-de-en-v3'};
 }
 
 export function extractSkills(title, description) {

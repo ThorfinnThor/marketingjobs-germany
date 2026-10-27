@@ -26,7 +26,9 @@ test('real snapshot builds readable atlas, search, real detail, companies, and a
   assert.ok(files.every(f=>!/(?:node_modules|\.github|company-backlog|source-state|operator\.json|review\.json|\.env|\.git|\.map$)/.test(f)));
   for(const file of files) {
     const text=await readFile(file,'utf8');
-    assert.ok(!/biojob|biotech|supabase|vercel|\/api\//i.test(text),file);
+    // Supabase is also a genuine employer in the source registry. Reject old
+    // backend/deployment configuration, rather than legitimate company names.
+    assert.ok(!/biojob|biotech|supabase\.co\b|@supabase\/|supabase-js|SUPABASE_(?:URL|ANON|SERVICE)|vercel\.app|VERCEL_(?:URL|ENV|TOKEN)|\/api\//i.test(text),file);
     assert.ok(!/fixture-|example\.com\/job|ghp_[A-Za-z0-9]|gho_[A-Za-z0-9]|CLOUDFLARE_API_TOKEN=\S/.test(text),file);
   }
   assert.ok((await readFile(join(root,'dist/sitemap.xml'),'utf8')).includes('https://atlas.example/jobs/'));

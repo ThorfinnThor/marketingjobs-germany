@@ -84,3 +84,24 @@ test('end-to-end ingestion retains data on errors and quarantines first suspicio
     assert.deepEqual(JSON.parse(await readFile(join(root,'data/jobs.json'))),[j]);
   }finally{await rm(root,{recursive:true,force:true});}
 });
+
+test('source-specific review changes invalidate conditional feeds before reconfirming stored jobs',async()=>{
+  const root=await mkdtemp(join(tmpdir(),'atlas-config-'));await mkdir(join(root,'data'));
+  const values={sources:[source],companies:[{id:'fixture',name:'Fixture',slug:'fixture'}],jobs:[],review:[],'source-state':{}};
+  for(const [name,data] of Object.entries(values))await writeFile(join(root,`data/${name}.json`),JSON.stringify(data));
+  const requests=[];
+  const client={get:async(url,options)=>{
+    if(url.endsWith('robots.txt'))return {status:200,body:'User-agent: *\nAllow: /',headers:{}};
+    requests.push(options.headers);
+    return options.headers['if-none-match']?{status:304,body:'',headers:{}}:{status:200,body:xml,headers:{etag:'same-feed'}};
+  },metrics:()=>({requests:2,duration_ms:1})};
+  try{
+    await ingest({rootDir:root,client,now:'2026-10-26T12:00:00Z'});
+    const id=parsePersonio(xml,source)[0].id;
+    await writeFile(join(root,'data/sources.json'),JSON.stringify([{...source,withheld_job_ids:[String(id)]}]));
+    await ingest({rootDir:root,client,now:'2026-10-27T12:00:00Z'});
+    assert.equal(requests.length,2);assert.equal(requests[1]['if-none-match'],undefined);
+    const jobs=JSON.parse(await readFile(join(root,'data/jobs.json')));
+    assert.equal(jobs[0].status,'review');
+  }finally{await rm(root,{recursive:true,force:true});}
+});

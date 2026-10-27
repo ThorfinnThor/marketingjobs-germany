@@ -11,7 +11,7 @@ import { hash } from '../lib/safe.js';
 const root=fileURLToPath(new URL('../..',import.meta.url));
 export async function ingest({rootDir=root,client=new HttpClient(),now=new Date().toISOString()}={}) {
   const [sources,companies,oldJobs,oldState,oldReview]=await Promise.all(['sources','companies','jobs','source-state','review'].map(f=>readJson(join(rootDir,`data/${f}.json`))));
-  const processingVersion=hash(await Promise.all(['lib/normalize.js','lib/taxonomy.js','lib/geo.js','ingest/adapters/personio.js','ingest/adapters/personio-html.js','ingest/adapters/ashby.js','ingest/adapters/greenhouse.js'].map(f=>readFile(new URL(`../${f}`,import.meta.url),'utf8'))));
+  const processingVersion=hash(await Promise.all(['lib/normalize.js','lib/taxonomy.js','lib/geo.js','ingest/adapters/personio.js','ingest/adapters/personio-html.js','ingest/adapters/ashby.js','ingest/adapters/greenhouse.js','ingest/adapters/smarketer.js'].map(f=>readFile(new URL(`../${f}`,import.meta.url),'utf8'))));
   const state={...oldState}, bySource=new Map(sources.map(s=>[s.id,oldJobs.filter(j=>j.source_id===s.id)]));
   const review=oldReview.filter(j=>!sources.find(s=>s.id===j.source_id)?.enabled);
   const robots=new Map();
@@ -27,10 +27,11 @@ export async function ingest({rootDir=root,client=new HttpClient(),now=new Date(
   let next=0;
   async function worker() {while(next<enabled.length){
     const source=enabled[next++],prev=oldState[source.id]||{};
+    const sourceProcessingVersion=hash({processingVersion,ats:source.ats,endpoint:source.endpoint,board_url:source.board_url,reuse:source.reuse,language:source.language||null,location_evidence:source.location_evidence||[],withheld_job_ids:source.withheld_job_ids||[]});
     try {
       if(source.approval!=='metadata-only-approved'||!source.official_link_verified||!source.endpoint_verified_at||!source.terms_reviewed_at)throw new Error('Quellenfreigabe unvollständig');
       await checkRobots(source,source.endpoint);
-      const result=await fetchBoard(source,client,prev.processing_version===processingVersion?prev:{},checkRobots);
+      const result=await fetchBoard(source,client,prev.processing_version===sourceProcessingVersion?prev:{},checkRobots);
       const normalized=result.jobs.map(j=>normalizeJob(j,source,now));
       const observed=result.status==='not_modified'?prev.observed_ids:result.jobs.map(j=>String(j.id));
       const accepted=normalized.filter(j=>j.classification.decision==='publish');
@@ -47,7 +48,7 @@ export async function ingest({rootDir=root,client=new HttpClient(),now=new Date(
       bySource.set(source.id,mergeSource(bySource.get(source.id)||[],accepted,{status:result.status,observed_ids:observed,closed_ids},now));
       review.push(...uncertain);
       state[source.id]={status:result.status,last_attempt:now,last_success:now,complete_snapshot:true,raw_count:result.status==='not_modified'?prev.raw_count:newCount,
-        accepted_count:result.status==='not_modified'?prev.accepted_count:accepted.length,observed_ids:observed,processing_version:processingVersion,etag:result.etag,last_modified:result.last_modified,error:null};
+        accepted_count:result.status==='not_modified'?prev.accepted_count:accepted.length,observed_ids:observed,processing_version:sourceProcessingVersion,etag:result.etag,last_modified:result.last_modified,error:null};
       if(result.status==='not_modified')review.push(...oldReview.filter(j=>j.source_id===source.id));
     } catch(error) {
       state[source.id]={...prev,status:error instanceof PartialError?'partial':'error',last_attempt:now,error:error.message};

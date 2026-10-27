@@ -5,7 +5,12 @@ import { locations, germanyEligible, explicitGermanRemote } from './geo.js';
 export function normalizeJob(raw, source, now = new Date().toISOString()) {
   if (!raw.id || !plain(raw.title) || !httpUrl(raw.url) || !httpUrl(raw.apply_url || raw.url)) throw new Error('Job-Pflichtfelder/URL ungültig');
   const title = plain(raw.title), description = plain(raw.description), classification = classify(title, description);
-  const locationRows = locations(raw.locations);
+  const located=(raw.locations||[]).map(value=>{
+    const row=typeof value==='string'?{label:value}:value;
+    const evidence=source.location_evidence?.find(e=>keyText(e.label)===keyText(row.label||'')&&e.country==='DE'&&e.verified_at&&httpUrl(e.evidence_url));
+    return evidence&&!row.country?{...row,country:evidence.country,city:evidence.city||row.city,region:evidence.region||row.region}:row;
+  });
+  const locationRows = locations(located);
   const remoteEvidence=explicitGermanRemote(title,description);
   const eligible = [...new Set((raw.eligible_countries || []).filter(c=>c === 'DE'))];
   const remote = ['Remote','Hybrid','Vor Ort'].includes(raw.remote_type) ? raw.remote_type : remoteEvidence?'Remote':null;

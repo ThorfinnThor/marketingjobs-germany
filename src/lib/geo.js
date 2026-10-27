@@ -47,7 +47,7 @@ export function locations(raw) {
   const values = (raw || []).map(v => typeof v === 'string' ? {label:v} : v).filter(Boolean);
   const found = [];
   for (const value of values) {
-    const text = keyText(value.label || value.city || '');
+    const text = keyText([value.label,value.city].filter(Boolean).join(' '));
     const country = value.country ? (/^(de|deu|germany|deutschland)$/i.test(value.country) ? 'DE' : value.country) : null;
     if(!country && /\b(?:united states|usa|new hampshire|united kingdom|australia|canada)\b/.test(text) && !/\b(?:germany|deutschland)\b/.test(text))continue;
     const hits = cities.filter(c => c.aliases.some(a => new RegExp(`(?:^|[^a-z])${a}(?:$|[^a-z])`).test(text)));

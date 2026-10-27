@@ -33,7 +33,7 @@ npm run check:budget
 ```
 
 Registry und letzter guter Stand liegen unter `data/`; unsichere Treffer in
-`review.json`, 86 dokumentierte Kandidaten in `company-backlog.json`. Keine
+`review.json`, 132 dokumentierte Kandidaten in `company-backlog.json`. Keine
 Roh-HTML-Archive. Vollbeschreibungen werden nur vorübergehend verarbeitet;
 veröffentlicht werden Fakten und eigene Kurzfassungen. Unbekanntes bleibt null.
 
@@ -45,8 +45,11 @@ erfordert `approval: "metadata-only-approved"`, offizielle Verlinkung sowie
 Endpoint- und Bedingungs-Prüfdatum. Bei Unsicherheit zurückstellen. Öffentliche
 Erreichbarkeit ist keine Volltextlizenz und keine pauschale Rechtsfreigabe.
 
-Aktiv: 55 verifizierte Quellen über Personio XML, das beobachtete Personio-HTML-
+Aktiv: 95 aktivierte Quellen über Personio XML, das beobachtete Personio-HTML-
 Template, die öffentliche Ashby Posting API und die Greenhouse Job Board API.
+Dazu kommt die geprüfte eigene Stellenliste der Smarketer Group: vollständiges
+eingebettetes JSON wird gegen die sichtbare Stellenanzahl geprüft; relevante
+Detailseiten brauchen passende JobPosting-Daten. Eingebetteter Code wird nicht ausgeführt.
 Greenhouse prüft `meta.total`; Änderungsdaten ersetzen keine Veröffentlichungsdaten.
 Lever/SmartRecruiters bleiben ohne vollständig freigegebene Quelle zurückgestellt.
 Ashbys `/robots.txt` antwortet 401, seine dokumentierte öffentliche Posting API 200.
@@ -61,7 +64,14 @@ Das auffällige Projecter-Gehalt wird nicht übernommen. Mawaves Trainee-Anzeige
 Die Erweiterung umfasst Agenturen, SaaS/FinTech, D2C und digitale Dienste, etwa
 Touchpoint, Remazing, deepset, iwoca, Raisin, OMR, SNOCKS, NATURTREU, mammaly
 und Bikeleasing. Eine aktiv überwachte Quelle ohne passenden offenen Job zählt
-nicht als einstellende Firma. Sperren und ungeklärte Quellen bleiben im Backlog.
+nicht als einstellende Firma. Sperren und ungeklärte Quellen bleiben im Backlog. Die WENKO-Detailquelle bleibt
+nach fehlenden strukturierten Stellendaten deaktiviert. Quellen ohne passende
+Jobs werden überwacht und nicht als einstellende Firma gezählt.
+
+Einzelne unklare ATS-Office-Labels werden nur mit exaktem geprüftem Stellenbeleg
+aufgelöst (`location_evidence`), nie durch den allgemeinen Firmensitz. Änderungen
+an solchen Belegen und zurückgestellten Job-IDs erzwingen vor einer 304-Bestätigung
+eine erneute Verarbeitung der Quelle.
 
 Ausfälle erhalten gute Snapshots. Leere/stark eingebrochene Boards erfordern
 eine zweite vollständige Bestätigung. Bloßes Fehlen schließt erst nach zwei
@@ -99,7 +109,7 @@ gh run list --repo ThorfinnThor/marketingjobs-germany --workflow publish.yml --l
 ```
 
 `ci.yml`: PRs, offline, keine Secrets/Deployments. `publish.yml`: main-Code-Push
-baut vorhandene Daten; manuell mit Refresh oder Dienstag/Freitag **03:17 UTC**
+baut vorhandene Daten; manuell mit Refresh oder täglich **03:17 UTC**
 importieren, testen, nur geänderte Daten committen und in derselben Pipeline
 deployen. Nur der Snapshot-Job hat `contents:write`; Publish ist serialisiert.
 Überholter main-Stand wird abgewiesen, kein Force-Push. Öffentliche Build-Hashes
@@ -115,9 +125,10 @@ Redirects/DNS werden geprüft, die Verbindung verwendet validierte IPs. Partial/
 Parserfehler gelten nie als erfolgreich leer. Eigene initiale JS-Dateien maximal
 80.000 Bytes gzip, Suchindex ohne Vollbeschreibungen maximal 500.000 Bytes gzip;
 sonst blockiert die Budgetprüfung. Messwerte: `docs/measurements.json`.
-Jahresprojektion: gemessene Importsekunden × 104 geplante Läufe / 60 Minuten.
+Jahresprojektion: gemessene Importsekunden × 365 geplante Läufe / 60 Minuten.
 Installation/CI/Build/Deployment sowie zusätzliche PR-/Code-Läufe separat rechnen.
 Lokale Messung ist keine GitHub-Abrechnung; keine Gratis-/Indexierungsgarantie.
+Die Kosteneinordnung für tägliche JSON-Updates steht in `docs/costs.md`.
 
 Normalerweise braucht ein Quellenausfall keinen Rollback. Bei Bedarf einen in
 `git log -- data/` geprüften Stand auf einem neuen Branch wiederherstellen:
