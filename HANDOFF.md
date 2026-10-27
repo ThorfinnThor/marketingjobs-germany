@@ -12,8 +12,9 @@ complete list and matching structured details. Recruitee public XML, observed
 complete Softgarden HTML and first-party Havas metadata are now supported.
 Grouped evidence-based skill checkboxes use AND, with DE/EN query aliases.
 Daily schedule: 03:17 UTC.
-Prepared local snapshot: 215 unique active jobs / 78 hiring companies; final
-publication is recorded in docs/measurements.json. Ashby robots-only 401 exception
+Latest verified published snapshot: 215 unique active jobs / 78 hiring companies.
+88 tests and 13 final live checks passed;112/112 sources refreshed successfully.
+Publication and measured budgets are recorded in docs/measurements.json. Ashby robots-only 401 exception
 is restricted to its documented public API host (RFC 9309); feed errors still fail.
 No universal crawler or automated Indeed/LinkedIn import. Known contradictory
 Mawave trainee listing 746630 is withheld in review with official evidence.
