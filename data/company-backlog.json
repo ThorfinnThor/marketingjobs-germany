@@ -8342,5 +8342,405 @@
       "reviewed_at": "2026-10-27T14:11:16.193Z",
       "note": "Express private/noncommercial use only and website-content reuse prohibition; no BITE bypass."
     }
+  },
+  {
+    "company_id": "uzin-utz",
+    "name": "Uzin Utz SE",
+    "employer_type": "manufacturing",
+    "official_website": "https://de.uzin-utz.com/",
+    "careers_url": "https://de.uzin-utz.com/karriere/jobportal",
+    "ats": "employer-native",
+    "endpoint": "https://de.uzin-utz.com/karriere/jobportal",
+    "board_url": "https://de.uzin-utz.com/karriere/jobportal",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://de.uzin-utz.com/karriere/jobportal",
+      "target": "https://de.uzin-utz.com/karriere/jobportal",
+      "method": "Current complete first-party list and current matching employer detail checked; only literal links and published form values used."
+    },
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://de.uzin-utz.com/impressum",
+        "https://de.uzin-utz.com/agb"
+      ],
+      "reviewed_at": "2026-10-27T15:20:42.725Z",
+      "note": "Full linked imprint and relevant conditions read. No explicit private-only page-copy/commercial automation restriction observed. Protected original text/images/layout not reproduced; factual metadata and original short summaries only. No licence inferred."
+    }
+  },
+  {
+    "company_id": "seeberger",
+    "name": "Seeberger GmbH",
+    "employer_type": "consumer_brand",
+    "official_website": "https://gruppe.seeberger.de/",
+    "careers_url": "https://gruppe.seeberger.de/de/karriere/",
+    "ats": "employer-native",
+    "endpoint": "https://gruppe.seeberger.de/de/karriere/",
+    "board_url": "https://gruppe.seeberger.de/de/karriere/",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://gruppe.seeberger.de/de/karriere/",
+      "target": "https://seeberger.dvinci.de/de/p/2024/jobs/61053/e-commerce-automation-ai-manager-mwd",
+      "method": "Current complete first-party list and current matching employer detail checked; only literal links and published form values used. Exact employer list href61053 and61057 observed. Literal detail URLs return structured public JSON with the ordinary application/json Accept header, not a guessed API."
+    },
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://gruppe.seeberger.de/de/impressum/",
+        "https://gruppe.seeberger.de/de/agb/"
+      ],
+      "reviewed_at": "2026-10-27T15:20:42.725Z",
+      "note": "Full linked imprint and relevant conditions read. No explicit private-only page-copy/commercial automation restriction observed. Protected original text/images/layout not reproduced; factual metadata and original short summaries only. No licence inferred."
+    }
+  },
+  {
+    "company_id": "hammer-sport",
+    "name": "HAMMER Sport AG",
+    "employer_type": "consumer_brand",
+    "official_website": "https://www.hammer.de/",
+    "careers_url": "https://www.hammer.de/karriere-bei-hammer",
+    "ats": "employer-native",
+    "endpoint": "https://www.hammer.de/karriere-bei-hammer",
+    "board_url": "https://www.hammer.de/karriere-bei-hammer",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.hammer.de/karriere-bei-hammer",
+      "target": "https://www.hammer.de/karriere-bei-hammer",
+      "method": "Current complete first-party list and current matching employer detail checked; only literal links and published form values used."
+    },
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://www.hammer.de/impressum",
+        "https://www.hammer.de/agb"
+      ],
+      "reviewed_at": "2026-10-27T15:20:42.725Z",
+      "note": "Full linked imprint and relevant conditions read. No explicit private-only page-copy/commercial automation restriction observed. Protected original text/images/layout not reproduced; factual metadata and original short summaries only. No licence inferred. HAMMER generic protected-originals restriction is observed: no source descriptions/images copied. Shop AGB govern retail purchases; no public-metadata/automation clause found."
+    }
+  },
+  {
+    "company_id": "diehl",
+    "name": "Diehl Gruppe",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.diehl.com/",
+    "careers_url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/",
+    "ats": "employer-native",
+    "endpoint": "https://new.diehl.com/career/de/vacancy/search-result?c%5Bdc284%5D%5B%5D=414&co%5B%5D=DE",
+    "board_url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/",
+      "target": "https://new.diehl.com/career/de/vacancy/search-result?c%5Bdc284%5D%5B%5D=414&co%5B%5D=DE",
+      "method": "Current complete first-party list and current matching employer detail checked; only literal links and published form values used. Official HTML form hx-get=/career/de/vacancy/search-result, function c[dc284][]=414 (Marketing/Public Relations), country co[]=DE. Current filtered result says2 jobs, both complete rows present; mixed Sales leadership excluded, Laupheim student included."
+    },
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://new.diehl.com/career/de/impressum2"
+      ],
+      "reviewed_at": "2026-10-27T15:20:42.725Z",
+      "note": "Full linked imprint and relevant conditions read. No explicit private-only page-copy/commercial automation restriction observed. Protected original text/images/layout not reproduced; factual metadata and original short summaries only. No licence inferred."
+    }
+  },
+  {
+    "company_id": "erwin-hymer-group",
+    "name": "Erwin Hymer Group",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.erwinhymergroup.com/",
+    "careers_url": "https://www.erwinhymergroup.com/de/karriere/stellenangebote",
+    "ats": "employer-native",
+    "endpoint": "https://www.erwinhymergroup.com/de/karriere/stellenangebote",
+    "board_url": "https://www.erwinhymergroup.com/de/karriere/stellenangebote",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.erwinhymergroup.com/de/karriere/stellenangebote",
+      "target": "https://www.erwinhymergroup.com/de/karriere/stellenangebote",
+      "method": "Current complete first-party list and current matching employer detail checked; only literal links and published form values used."
+    },
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://www.erwinhymergroup.com/de/footer/impressum",
+        "https://www.erwinhymergroup.com/de/footer/rechtliche-hinweise"
+      ],
+      "reviewed_at": "2026-10-27T15:20:42.725Z",
+      "note": "Full linked imprint and relevant conditions read. No explicit private-only page-copy/commercial automation restriction observed. Protected original text/images/layout not reproduced; factual metadata and original short summaries only. No licence inferred."
+    }
+  },
+  {
+    "company_id": "kaercher",
+    "name": "Alfred Kärcher SE & Co. KG",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.karcher.com/de/de/",
+    "careers_url": "https://www.karcher.com/de/de/karriere",
+    "ats": "employer-native",
+    "endpoint": "https://careers.kaercher.com/search/",
+    "board_url": "https://careers.kaercher.com/search/",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.karcher.com/de/de/karriere",
+      "target": "https://careers.kaercher.com/?locale=de_DE",
+      "method": "Current complete first-party list and current matching employer detail checked; only literal links and published form values used. Corporate WOW-JOBS anchor to exact career host; literal /search/ and six actually linked pagination URLs. Total259, last range251–259 observed. Runtime total/range/unique-ID checks, max500. Local TLS uses existing Node bundled trusted CAs, validation always enabled."
+    },
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://www.karcher.com/de/de/impressum"
+      ],
+      "reviewed_at": "2026-10-27T15:20:42.725Z",
+      "note": "Full linked imprint and relevant conditions read. No explicit private-only page-copy/commercial automation restriction observed. Protected original text/images/layout not reproduced; factual metadata and original short summaries only. No licence inferred."
+    }
+  },
+  {
+    "company_id": "acaluna",
+    "name": "Acaluna",
+    "careers_url": "https://acaluna.com/karriere",
+    "status": "held-policy",
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "reason": "Explicit private/noncommercial page-copy restriction.",
+    "blockers": [
+      "explicit_use_restriction"
+    ],
+    "terms": {
+      "urls": [
+        "https://acaluna.com/impressum"
+      ],
+      "reviewed_at": "2026-10-27T15:20:42.725Z",
+      "note": "Explicit private/noncommercial page-copy restriction."
+    }
+  },
+  {
+    "company_id": "beurer",
+    "name": "Beurer",
+    "careers_url": "https://www.beurer.com/de/karriere/stellenangebote.php/",
+    "status": "held-policy",
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "reason": "Explicit whole/partial website-text reproduction restriction; no ATS bypass.",
+    "blockers": [
+      "explicit_use_restriction"
+    ],
+    "terms": {
+      "urls": [
+        "https://www.beurer.com/de/impressum/"
+      ],
+      "reviewed_at": "2026-10-27T15:20:42.725Z",
+      "note": "Explicit whole/partial website-text reproduction restriction; no ATS bypass."
+    }
+  },
+  {
+    "company_id": "peri",
+    "name": "PERI",
+    "careers_url": "https://www.peri.com/de/karriere.html",
+    "status": "held-policy",
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "reason": "Explicit commercial use and automated indexing/scraping prohibition.",
+    "blockers": [
+      "explicit_use_restriction"
+    ],
+    "terms": {
+      "urls": [
+        "https://www.peri.com/de/nutzungsbedingungen.html"
+      ],
+      "reviewed_at": "2026-10-27T15:20:42.725Z",
+      "note": "Explicit commercial use and automated indexing/scraping prohibition."
+    }
+  },
+  {
+    "company_id": "gardena-husqvarna",
+    "name": "GARDENA / Husqvarna",
+    "careers_url": "https://karriere.husqvarnagroup.de/de/berufserfahrene",
+    "status": "held-policy",
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "reason": "Express reuse/commercial and processing-system collection restriction; not imported.",
+    "blockers": [
+      "explicit_use_restriction"
+    ],
+    "terms": {
+      "urls": [
+        "https://karriere.husqvarnagroup.de/de/impressum"
+      ],
+      "reviewed_at": "2026-10-27T15:20:42.725Z",
+      "note": "Express reuse/commercial and processing-system collection restriction; not imported."
+    }
+  },
+  {
+    "company_id": "breuninger",
+    "name": "Breuninger",
+    "careers_url": "https://www.e-breuninger.de/de/karriere/",
+    "status": "held-policy",
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "reason": "Explicit copying for commerce or other websites requires approval.",
+    "blockers": [
+      "explicit_use_restriction"
+    ],
+    "terms": {
+      "urls": [
+        "https://www.e-breuninger.de/de/legal/impressum/"
+      ],
+      "reviewed_at": "2026-10-27T15:20:42.725Z",
+      "note": "Explicit copying for commerce or other websites requires approval."
+    }
+  },
+  {
+    "company_id": "outletcity",
+    "name": "OUTLETCITY Metzingen",
+    "careers_url": "https://karriere.outletcity.com/stellenanzeigen",
+    "status": "held-policy",
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "reason": "Portal conditions2.10 restrict commercial access/copying/storage; no Jobbase bypass.",
+    "blockers": [
+      "explicit_use_restriction"
+    ],
+    "terms": {
+      "urls": [
+        "https://www.outletcity.com/de/metzingen/agb/"
+      ],
+      "reviewed_at": "2026-10-27T15:20:42.725Z",
+      "note": "Portal conditions2.10 restrict commercial access/copying/storage; no Jobbase bypass."
+    }
+  },
+  {
+    "company_id": "trumpf",
+    "name": "TRUMPF",
+    "careers_url": "https://www.trumpf.com/de_DE/karriere/",
+    "status": "held-policy",
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "reason": "Explicit use in other publications requires consent; not imported.",
+    "blockers": [
+      "explicit_use_restriction"
+    ],
+    "terms": {
+      "urls": [
+        "https://www.trumpf.com/de_DE/meta/copyright-und-markenzeichen/"
+      ],
+      "reviewed_at": "2026-10-27T15:20:42.725Z",
+      "note": "Explicit use in other publications requires consent; not imported."
+    }
+  },
+  {
+    "company_id": "starmate",
+    "name": "starmate",
+    "careers_url": "https://www.starmate.io/de/jobs/",
+    "status": "researched-no-current-match",
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "reason": "Explicit no open jobs; displayed roles are examples for talent pool."
+  },
+  {
+    "company_id": "woelfle",
+    "name": "Wölfle",
+    "careers_url": "https://www.woelfle-gmbh.de/de/karriere/stellenangebote/",
+    "status": "researched-no-current-match",
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "reason": "Official Personio list currently zero matching marketing roles."
+  },
+  {
+    "company_id": "vaude",
+    "name": "VAUDE",
+    "careers_url": "https://www.vaude.com/de/de/unternehmen/karriere/",
+    "status": "researched-no-current-match",
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "reason": "Current13-job list no matching marketing roles."
+  },
+  {
+    "company_id": "jermi",
+    "name": "JERMI",
+    "careers_url": "https://www.jermi.de/karriere/",
+    "status": "researched-no-current-match",
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "reason": "Productmanagement204 is documentation/packaging regulation, no demonstrated marketing work."
+  },
+  {
+    "company_id": "liqui-moly",
+    "name": "LIQUI MOLY GmbH",
+    "official_website": "https://www.liqui-moly.com",
+    "careers_url": "https://www.liqui-moly.com/de/de/unternehmen/karriere/ulm.html",
+    "board_url": "https://liqui-moly-gmbh.jobs.personio.com/",
+    "status": "pending-verification",
+    "verified_at": "2026-10-27T15:11:12.110638+00:00",
+    "blockers": [
+      "robots_validation",
+      "full_additional_terms_review",
+      "role_taxonomy_decision"
+    ],
+    "terms": {
+      "urls": [
+        "https://www.liqui-moly.com/de/de/service/impressum.html"
+      ],
+      "reviewed_at": null
+    },
+    "reference_jobs": [
+      {
+        "title": "Leiter Produktmanagement (m/w/d), R261501",
+        "url": "https://liqui-moly-gmbh.jobs.personio.com/job/2735632",
+        "location": "Ulm",
+        "status": "unapproved-candidate-not-counted"
+      }
+    ]
+  },
+  {
+    "company_id": "hartmann",
+    "name": "PAUL HARTMANN AG",
+    "official_website": "https://www.hartmann.info",
+    "careers_url": "https://careers.hartmann.info/",
+    "board_url": "https://careers.hartmann.info/",
+    "status": "pending-verification",
+    "verified_at": "2026-10-27T15:11:12.110638+00:00",
+    "blockers": [
+      "robots_validation",
+      "full_additional_terms_review",
+      "current_details_and_complete_list_validation"
+    ],
+    "terms": {
+      "urls": [
+        "https://www.hartmann.info/de-de/impressum"
+      ],
+      "reviewed_at": null
+    },
+    "reference_jobs": [
+      {
+        "title": "Global Brand Specialist (w/m/d)",
+        "url": "https://careers.hartmann.info/HARTMANN/job/Heidenheim-Global-Brand-Specialist-BW-89522/1443182533/",
+        "location": "Heidenheim",
+        "status": "unapproved-candidate-not-counted"
+      }
+    ]
+  },
+  {
+    "company_id": "wieland",
+    "name": "Wieland-Werke AG",
+    "official_website": "https://www.wieland.com",
+    "careers_url": "https://www.wieland.com/de/karriere",
+    "board_url": "https://jobs.wieland.com/de/p/ulm-jobs/jobs",
+    "status": "pending-verification",
+    "verified_at": "2026-10-27T15:11:12.110638+00:00",
+    "blockers": [
+      "robots_validation",
+      "no_confirmed_eligible_role",
+      "terms_unresolved",
+      "exact_board_embed_unverified"
+    ],
+    "terms": {
+      "urls": [],
+      "reviewed_at": null
+    },
+    "reference_jobs": []
   }
 ]

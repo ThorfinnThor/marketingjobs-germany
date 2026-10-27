@@ -21,11 +21,14 @@ export function normalizeJob(raw, source, now = new Date().toISOString()) {
   const skillEvidence = extractSkills(title, description);
   const id = `${source.id}:${raw.id}`;
   const section=source.allow_source_sections&&/^[a-zA-Z][\w-]{0,100}$/.test(raw.section_id||'')&&new URL(raw.url).hash==='#'+raw.section_id?raw.section_id:null;
+  // Reviewed CMS records can share one real URL without invented URL fragments.
+  const inline=source.ats==='employer-native'&&source.detail_template==='hammer-inline'&&source.inline_positions?.[raw.inline_id]?.title===title&&canonicalJobUrl(raw.url)===canonicalJobUrl(source.board_url)?raw.inline_id:null;
   const job = {
     id, source_job_id:String(raw.id), company_id:source.company_id, source_id:source.id,
     ...(partner?{source_type:'partner-feed',source_label:partnerLabel,source_home:partnerHome}:{}),
     ...(raw.position_id?{source_position_id:String(raw.position_id)}:{}),
     ...(section?{source_section:section}:{}),
+    ...(inline?{source_inline_id:inline}:{}),
     title, slug:`${slugify(title)}-${hash(id).slice(0,10)}`, category:classification.category,focus:categories.find(c=>c.id===classification.category)?.broader?'broader':'specialist',
     tags:skillEvidence.map(s=>s.tag).sort(), skill_evidence:skillEvidence,
     seniority:seniority(title), employment_type:raw.employment_type || null,
@@ -62,7 +65,7 @@ export function publicContent(job) {
 export function dedupeJobs(jobs) {
   const accepted=[], ids=new Map(), urls=new Map(), signatures=new Map(),positions=new Map();
   for (const job of [...jobs].sort((a,b)=>Number(a.source_type==='partner-feed')-Number(b.source_type==='partner-feed')||a.id.localeCompare(b.id))) {
-    const url = canonicalJobUrl(job.source_url)+(job.source_section?'#'+job.source_section:'');
+    const url = canonicalJobUrl(job.source_url)+(job.source_section?'#'+job.source_section:'')+(job.source_inline_id?'|inline:'+job.source_inline_id:'');
     const title=keyText(job.title).replace(/\((?:[mfwad]\s*[/|]\s*){1,2}[mfwad]\)|\(all genders\)/g,'');
     const signature = [job.company_id,title.replace(/[^a-z0-9]/g,''),JSON.stringify(job.locations),job.locations.length?'':JSON.stringify(job.eligible_countries)].join('|');
     const position=job.source_position_id?`${job.source_id}:${job.source_position_id}`:null;

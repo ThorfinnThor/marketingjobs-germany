@@ -91,7 +91,7 @@ function networkRequest(url,records,headers,timeout,{method='GET',body=null}={})
   return new Promise((resolve,reject)=>{
     // Pin the validated DNS results to this connection to prevent DNS rebinding.
     const lookup=(_hostname,options,callback)=> options?.all ? callback(null,records) : callback(null,records[0].address,records[0].family);
-    const request=https.request(url,{method,headers,lookup,agent:false,timeout},response=>{
+    const request=https.request(url,{method,headers,lookup,agent:false,timeout,maxHeaderSize:64*1024},response=>{
       const chunks=[]; let size=0;
       response.on('data',chunk=>{size+=chunk.length;if(size>8*1024*1024) response.destroy(new PartialError('Antwort größer als 8 MiB'));else chunks.push(chunk);});
       response.on('end',()=>{try{resolve({status:response.statusCode,headers:response.headers,body:decodeResponseBody(Buffer.concat(chunks),response.headers['content-encoding'])});}catch(error){reject(error);}});

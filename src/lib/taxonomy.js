@@ -10,7 +10,7 @@ export const categories = [
   ['user-acquisition','User Acquisition', /user acquisition/i, true],
   ['crm-lifecycle','CRM / Lifecycle / Retention', /\bCRM\b|lifecycle|retention marketing/i, false],
   ['email-automation','E-Mail / Marketing Automation', /e[ -]?mail[ -]?marketing|marketing(?: operations\s*[&/]\s*|[ -])automation/i, false],
-  ['cro-experimentation','CRO / Experimentation', /conversion[ -]?rate[ -]?optimi[sz]|\bCRO\b|marketing experimentation/i, false],
+  ['cro-experimentation','CRO / Experimentation', /conversion[ -]?(?:rate[ -]?)?optimi(?:[sz]|er)|\bCRO\b|marketing experimentation/i, false],
   ['demand-generation','Demand Generation', /demand gen(?:eration)?/i, false],
   ['analytics-tracking','Marketing Analytics / Tracking', /marketing (?:data )?analy(?:tics|st)|marketing[ -]?tracking|marketing.{0,18}data\s*[&/]\s*analytics|web[ -]?analy(?:tics|st)/i, false],
   ['seo-organic','SEO / Organic Growth', /\bSEO\b|organic growth|suchmaschinenoptimierung/i, false],
@@ -18,7 +18,7 @@ export const categories = [
   ['digital-marketing','Digital / Product Marketing', /(?:online|digital|product|produkt)[ -]?(?:marketing|marketer)/i, false],
   ['brand-marketing','Brand / Markenmarketing', /brand[ -]?(?:marketing|manager|management|strateg|communication)|marken(?:marketing|manager|management|strategie)/i, false, true],
   ['content-marketing','Content Marketing', /content[ -]?(?:marketing|manager|management|strateg|creator)|content writer/i, false, true],
-  ['social-media-marketing','Social Media / Community Marketing', /social[ -]?media|social[ -]?strategy|social[ -]?marketing|community[ -]?marketing/i, false, true],
+  ['social-media-marketing','Social Media / Community Marketing', /social[ -]?media|social[ -]?strategy|social[ -]?marketing|social[ -]?commerce|community[ -]?marketing/i, false, true],
   ['influencer-marketing','Influencer / Creator Marketing', /influencer[ -]?(?:marketing|manager|management|expert)|creator[ -]?marketing/i, false, true],
   ['media-campaign-strategy','Mediaplanung / Kampagnenstrategie', /media(?:[ -]| & client )?(?:plann|consult|strateg|management|manager|investment)|mediaplan|mediastrateg|kampagnenmanage|campaign manage/i, false, true],
   ['marketing-management','Marketing Management / Strategie', /\bmarketing\b|\bCMO\b|chief marketing officer/i, false, true]
@@ -43,6 +43,9 @@ export function classify(title, description = '') {
   if (excluded.test(t) || /\b(?:engineer|developer|entwickler|product manager|decision scientist|data scientist|business development|new business|account executive|customer success|finance|financial|accounting|procurement|sourcing|FP&A|commercial media|IT inhouse|ERP|system administrator)\b/i.test(t)) return { decision:'reject', category:null, confidence:0.99, reasons:['Ausgeschlossene Rollenfamilie im Titel'], version:'marketing-de-en-v5' };
   const titleHits = categories.filter(c => c.pattern.test(t) && (c.id!=='crm-lifecycle'||/\bCRM\b|(?:customer|user|marketing|email) lifecycle|lifecycle marketing|retention marketing/i.test(t)));
   const taskHits = categories.filter(c => c.pattern.test(tasks) && (c.id!=='crm-lifecycle'||/\bCRM\b|(?:customer|user|marketing|email) lifecycle|lifecycle marketing|retention marketing/i.test(tasks)));
+  const commerce=/\be[ -]?commerce\b/i.test(t)&&/\b(?:manager|specialist|lead|head)\b/i.test(t);
+  if(commerce&&/\bA\s*\/\s*B[ -]*Tests?\b/i.test(tasks)&&/\bCR\b|conversion[ -]?rate/i.test(tasks)&&!taskHits.some(c=>c.id==='cro-experimentation'))taskHits.push(categories.find(c=>c.id==='cro-experimentation'));
+  const commerceMarketing=commerce&&taskHits.some(c=>['seo-organic','cro-experimentation','email-automation','analytics-tracking','paid-search','paid-social','performance-marketing'].includes(c.id));
   const creative=/graphic designer|grafikdesign|creative designer|art director|video editor|videograf|performance designer|creative strategist|performance creative|content creator/i.test(t);
   const coreTask=taskHits.some(c=>c.core);
   const broaderTitle=titleHits.some(c=>c.broader&&c.id!=='marketing-management');
@@ -52,7 +55,7 @@ export function classify(title, description = '') {
   const marketingTitle = creative&&coreTask||taskProvenConsulting||marketingTask&&/social.*(?:project manager|strategy|planning)/i.test(t)||/marketing|marketer|\bSEA\b|\bSEO\b|\bPPC\b|paid (?:social|media|search)|media buy|(?:digital )?media (?:plann|consult|strateg|manager|investment)|mediaplan|user acquisition|demand gen|\bCRM\b|lifecycle|conversion rate|social media|(?:performance|growth) (?:manager|lead|director|strateg)|(?:head|director) (?:of )?(?:performance|growth)/i.test(t);
   let match = titleHits.find(c => c.core) || titleHits[0];
   if (match) reasons.push(`Titel: ${match.label}`);
-  if (!match && marketingTitle && taskHits.length) { match = taskHits[0]; reasons.push(`Aufgabenabschnitt: ${match.label}`); }
+  if (!match && (marketingTitle||commerceMarketing) && taskHits.length) { match = taskHits[0]; reasons.push(`Aufgabenabschnitt: ${match.label}`); }
   if(!match&&marketingTitle&&/kampagn|campaign|funnel|budget|conversion/i.test(tasks)) {
     const channel=/google ads|microsoft (?:ads|advertising)|bing ads/i.test(tasks)?'paid-search':/meta ads|facebook ads|tiktok ads/i.test(tasks)?'paid-social':null;
     if(channel){match=categories.find(c=>c.id===channel);reasons.push(`Konkrete Kampagnenaufgabe: ${match.label}`);}
@@ -84,7 +87,7 @@ export function shouldFetchMarketingDetail(title) {
   const result=classify(title);
   if(result.decision!=='reject')return true;
   if(result.reasons.some(r=>/Ausgeschlossene|Talentpool/.test(r)))return false;
-  return /marketing|marketer|\bCRM\b|social media|paid (?:social|media|search)|performance (?:creative|designer|strateg)|creative strategist|(?:digital )?media (?:plann|consult|strateg|manager|investment)|mediaplan|campaign manage|kampagnenmanage|media & client|social.*(?:project manager|strategy|planning)|client service|consultant.*(?:strategy|transformation|insights)|conversion|growth (?:manager|lead)/i.test(title);
+  return /marketing|marketer|\bCRM\b|social media|social commerce|e[ -]?commerce.*(?:manager|specialist)|paid (?:social|media|search)|performance (?:creative|designer|strateg)|creative strategist|(?:digital )?media (?:plann|consult|strateg|manager|investment)|mediaplan|campaign manage|kampagnenmanage|media & client|social.*(?:project manager|strategy|planning)|client service|consultant.*(?:strategy|transformation|insights)|conversion|growth (?:manager|lead)/i.test(title);
 }
 export function seniority(title) {
   const t = keyText(title);

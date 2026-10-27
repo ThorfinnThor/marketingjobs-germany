@@ -1005,6 +1005,36 @@
     "public_api_documentation": "https://docs.greenhouse.io/job-board.html"
   },
   {
+    "id": "diehl-native",
+    "company_id": "diehl",
+    "ats": "employer-native",
+    "detail_template": "diehl-marketing",
+    "board_identifier": "diehl",
+    "board_url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/",
+    "endpoint": "https://new.diehl.com/career/de/vacancy/search-result?c%5Bdc284%5D%5B%5D=414&co%5B%5D=DE",
+    "allowed_hosts": [
+      "new.diehl.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/",
+      "target": "https://new.diehl.com/career/de/vacancy/search-result?c%5Bdc284%5D%5B%5D=414&co%5B%5D=DE",
+      "method": "Current complete first-party list and current matching employer detail checked; only literal links and published form values used. Official HTML form hx-get=/career/de/vacancy/search-result, function c[dc284][]=414 (Marketing/Public Relations), country co[]=DE. Current filtered result says2 jobs, both complete rows present; mixed Sales leadership excluded, Laupheim student included."
+    },
+    "endpoint_verified_at": "2026-10-27T15:20:42.725Z",
+    "terms_reviewed_at": "2026-10-27T15:20:42.725Z",
+    "terms_urls": [
+      "https://new.diehl.com/career/de/impressum2"
+    ],
+    "terms_review_method": "Full linked imprint and relevant conditions read. No explicit private-only page-copy/commercial automation restriction observed. Protected original text/images/layout not reproduced; factual metadata and original short summaries only. No licence inferred.",
+    "robots_url": "https://new.diehl.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T15:20:42.725Z",
+    "verified_at": "2026-10-27T15:20:42.725Z"
+  },
+  {
     "id": "dymatrix-personio",
     "company_id": "dymatrix",
     "ats": "personio",
@@ -1215,6 +1245,37 @@
     "verified_at": "2026-10-26T22:01:45.914Z"
   },
   {
+    "id": "erwin-hymer-group-native",
+    "company_id": "erwin-hymer-group",
+    "ats": "employer-native",
+    "detail_template": "ehg-native",
+    "board_identifier": "erwin-hymer-group",
+    "board_url": "https://www.erwinhymergroup.com/de/karriere/stellenangebote",
+    "endpoint": "https://www.erwinhymergroup.com/de/karriere/stellenangebote",
+    "allowed_hosts": [
+      "www.erwinhymergroup.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.erwinhymergroup.com/de/karriere/stellenangebote",
+      "target": "https://www.erwinhymergroup.com/de/karriere/stellenangebote",
+      "method": "Current complete first-party list and current matching employer detail checked; only literal links and published form values used."
+    },
+    "endpoint_verified_at": "2026-10-27T15:20:42.725Z",
+    "terms_reviewed_at": "2026-10-27T15:20:42.725Z",
+    "terms_urls": [
+      "https://www.erwinhymergroup.com/de/footer/impressum",
+      "https://www.erwinhymergroup.com/de/footer/rechtliche-hinweise"
+    ],
+    "terms_review_method": "Full linked imprint and relevant conditions read. No explicit private-only page-copy/commercial automation restriction observed. Protected original text/images/layout not reproduced; factual metadata and original short summaries only. No licence inferred.",
+    "robots_url": "https://www.erwinhymergroup.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T15:20:42.725Z",
+    "verified_at": "2026-10-27T15:20:42.725Z"
+  },
+  {
     "id": "eucalyptus-greenhouse",
     "company_id": "eucalyptus",
     "ats": "greenhouse",
@@ -1421,6 +1482,67 @@
     "robots_reviewed_at": "2026-10-26T22:46:22.877Z",
     "verified_at": "2026-10-26T22:46:22.877Z",
     "public_api_documentation": "https://docs.greenhouse.io/job-board.html"
+  },
+  {
+    "id": "hammer-sport-native",
+    "company_id": "hammer-sport",
+    "ats": "employer-native",
+    "detail_template": "hammer-inline",
+    "board_identifier": "hammer-sport",
+    "board_url": "https://www.hammer.de/karriere-bei-hammer",
+    "endpoint": "https://www.hammer.de/karriere-bei-hammer",
+    "allowed_hosts": [
+      "www.hammer.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.hammer.de/karriere-bei-hammer",
+      "target": "https://www.hammer.de/karriere-bei-hammer",
+      "method": "Current complete first-party list and current matching employer detail checked; only literal links and published form values used."
+    },
+    "endpoint_verified_at": "2026-10-27T15:20:42.725Z",
+    "terms_reviewed_at": "2026-10-27T15:20:42.725Z",
+    "terms_urls": [
+      "https://www.hammer.de/impressum",
+      "https://www.hammer.de/agb"
+    ],
+    "terms_review_method": "Full linked imprint and relevant conditions read. No explicit private-only page-copy/commercial automation restriction observed. Protected original text/images/layout not reproduced; factual metadata and original short summaries only. No licence inferred. HAMMER generic protected-originals restriction is observed: no source descriptions/images copied. Shop AGB govern retail purchases; no public-metadata/automation clause found.",
+    "robots_url": "https://www.hammer.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T15:20:42.725Z",
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "inline_positions": {
+      "AFHHOWW": {
+        "title": "Werkstudent Social Media/Marketing (m/w/d)",
+        "cities": [
+          "Neu-Ulm"
+        ]
+      },
+      "ONNKN1M": {
+        "title": "E-Commerce Manager (m/w/d)",
+        "cities": [
+          "Neu-Ulm",
+          "München"
+        ]
+      }
+    },
+    "inline_position_evidence": {
+      "url": "https://www.hammer.de/karriere-bei-hammer",
+      "reviewed_at": "2026-10-27T15:20:42.725Z",
+      "reason": "Actual distinct h3 job blocks, parent data-pb-style CMS identities, tasks/profile boundaries and explicit workplace prose. Same real URL, no invented anchors. AFHHOWW says vor Ort in Neu-Ulm; ONNKN1M explicitly Einsatzort Neu-Ulm, München."
+    },
+    "withheld_job_ids": [
+      "RAACGB2",
+      "JHLV40F",
+      "IYKUN0N"
+    ],
+    "withheld_job_reasons": {
+      "RAACGB2": "Aktuelle Marketingrolle, aber der konkrete Einsatzort ist neben der Bewerbungs-Kontaktadresse nicht separat belegt; manuell prüfen, keinen Firmensitz als Arbeitsort übernehmen.",
+      "JHLV40F": "Aktuelle Marketingrolle, aber der konkrete Einsatzort ist neben der Bewerbungs-Kontaktadresse nicht separat belegt; manuell prüfen, keinen Firmensitz als Arbeitsort übernehmen.",
+      "IYKUN0N": "Aktuelle Marketingrolle, aber der konkrete Einsatzort ist neben der Bewerbungs-Kontaktadresse nicht separat belegt; manuell prüfen, keinen Firmensitz als Arbeitsort übernehmen."
+    }
   },
   {
     "id": "havas-media-havas-html",
@@ -1840,6 +1962,45 @@
     "robots_url": "https://kabs-service-logistik-gmbh.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-10-27T09:04:57.758Z",
     "verified_at": "2026-10-27T09:04:57.758Z"
+  },
+  {
+    "id": "kaercher-native",
+    "company_id": "kaercher",
+    "ats": "employer-native",
+    "detail_template": "kaercher-native",
+    "board_identifier": "kaercher",
+    "board_url": "https://careers.kaercher.com/search/",
+    "endpoint": "https://careers.kaercher.com/search/",
+    "allowed_hosts": [
+      "careers.kaercher.com",
+      "www.karcher.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.karcher.com/de/de/karriere",
+      "target": "https://careers.kaercher.com/?locale=de_DE",
+      "method": "Current complete first-party list and current matching employer detail checked; only literal links and published form values used. Corporate WOW-JOBS anchor to exact career host; literal /search/ and six actually linked pagination URLs. Total259, last range251–259 observed. Runtime total/range/unique-ID checks, max500. Local TLS uses existing Node bundled trusted CAs, validation always enabled."
+    },
+    "endpoint_verified_at": "2026-10-27T15:20:42.725Z",
+    "terms_reviewed_at": "2026-10-27T15:20:42.725Z",
+    "terms_urls": [
+      "https://www.karcher.com/de/de/impressum"
+    ],
+    "terms_review_method": "Full linked imprint and relevant conditions read. No explicit private-only page-copy/commercial automation restriction observed. Protected original text/images/layout not reproduced; factual metadata and original short summaries only. No licence inferred.",
+    "robots_url": "https://careers.kaercher.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T15:20:42.725Z",
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "withheld_job_ids": [
+      "1365005555",
+      "1364895955"
+    ],
+    "withheld_job_reasons": {
+      "1364895955": "Überwiegend Grafik-/Layoutproduktion ohne belegte Performance-/Kampagnenaufgabe; manuelle fachliche Prüfung statt automatischer Veröffentlichung.",
+      "1365005555": "Überwiegend Übersetzung, Terminologie und Prepress; keine eigenständige Marketing-/Growth-Verantwortung belegt. Manuelle fachliche Prüfung statt automatischer Veröffentlichung."
+    }
   },
   {
     "id": "kayzen-greenhouse",
@@ -3281,6 +3442,48 @@
     "verified_at": "2026-10-27T09:02:58.680Z"
   },
   {
+    "id": "seeberger-native",
+    "company_id": "seeberger",
+    "ats": "employer-native",
+    "detail_template": "seeberger-native",
+    "board_identifier": "seeberger",
+    "board_url": "https://gruppe.seeberger.de/de/karriere/",
+    "endpoint": "https://gruppe.seeberger.de/de/karriere/",
+    "allowed_hosts": [
+      "gruppe.seeberger.de",
+      "seeberger.dvinci.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://gruppe.seeberger.de/de/karriere/",
+      "target": "https://seeberger.dvinci.de/de/p/2024/jobs/61053/e-commerce-automation-ai-manager-mwd",
+      "method": "Current complete first-party list and current matching employer detail checked; only literal links and published form values used. Exact employer list href61053 and61057 observed. Literal detail URLs return structured public JSON with the ordinary application/json Accept header, not a guessed API."
+    },
+    "endpoint_verified_at": "2026-10-27T15:20:42.725Z",
+    "terms_reviewed_at": "2026-10-27T15:20:42.725Z",
+    "terms_urls": [
+      "https://gruppe.seeberger.de/de/impressum/",
+      "https://gruppe.seeberger.de/de/agb/"
+    ],
+    "terms_review_method": "Full linked imprint and relevant conditions read. No explicit private-only page-copy/commercial automation restriction observed. Protected original text/images/layout not reproduced; factual metadata and original short summaries only. No licence inferred.",
+    "robots_url": "https://gruppe.seeberger.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T15:20:42.725Z",
+    "verified_at": "2026-10-27T15:20:42.725Z",
+    "location_evidence": [
+      {
+        "label": "Ulm",
+        "city": "Ulm",
+        "country": "DE",
+        "evidence_url": "https://gruppe.seeberger.de/de/karriere/",
+        "verified_at": "2026-10-27T15:20:42.725Z",
+        "reason": "Exact own-list data-location=Ulm and d.vinci per-job jobOpening.location/locations=Ulm, with the country/address of this Ulm office in the same response. No office added from headquarters."
+      }
+    ]
+  },
+  {
     "id": "serviceplan-group-softgarden",
     "company_id": "serviceplan-group",
     "ats": "softgarden",
@@ -3950,6 +4153,37 @@
     "robots_reviewed_at": "2026-10-27T13:11:11.760Z",
     "verified_at": "2026-10-27T13:11:11.760Z",
     "detail_template": "userwerk-headings"
+  },
+  {
+    "id": "uzin-utz-native",
+    "company_id": "uzin-utz",
+    "ats": "employer-native",
+    "detail_template": "uzin-native",
+    "board_identifier": "uzin-utz",
+    "board_url": "https://de.uzin-utz.com/karriere/jobportal",
+    "endpoint": "https://de.uzin-utz.com/karriere/jobportal",
+    "allowed_hosts": [
+      "de.uzin-utz.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://de.uzin-utz.com/karriere/jobportal",
+      "target": "https://de.uzin-utz.com/karriere/jobportal",
+      "method": "Current complete first-party list and current matching employer detail checked; only literal links and published form values used."
+    },
+    "endpoint_verified_at": "2026-10-27T15:20:42.725Z",
+    "terms_reviewed_at": "2026-10-27T15:20:42.725Z",
+    "terms_urls": [
+      "https://de.uzin-utz.com/impressum",
+      "https://de.uzin-utz.com/agb"
+    ],
+    "terms_review_method": "Full linked imprint and relevant conditions read. No explicit private-only page-copy/commercial automation restriction observed. Protected original text/images/layout not reproduced; factual metadata and original short summaries only. No licence inferred.",
+    "robots_url": "https://de.uzin-utz.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T15:20:42.725Z",
+    "verified_at": "2026-10-27T15:20:42.725Z"
   },
   {
     "id": "verbi-software-personio",

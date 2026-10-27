@@ -23,7 +23,7 @@ export const skillCatalog = [
   ['Power BI',1,/\bpower\s*bi\b/i,['PowerBI']],
   ['Tableau',1,/\btableau\b/i,[]],
   ['A/B-Testing',1,/a\s*\/\s*b[ -]?(?:test|testing)|split[ -]?test/i,['A/B Testing','AB Testing','Split Testing','Split Tests']],
-  ['Conversion-Optimierung',1,/conversion[ -]?(?:rate[ -]?)?optimi[sz]|\bCRO\b/i,['CRO','Conversion Rate Optimization','Conversion Optimierung']],
+  ['Conversion-Optimierung',1,/conversion[ -]?(?:rate[ -]?)?optimi(?:[sz]|er)|\bCRO\b/i,['CRO','Conversion Rate Optimization','Conversion Optimierung']],
   ['Attribution',1,/\battribution\b|attributionsmodell/i,['Attributionsmodell']],
   ['CAC',1,/\bCAC\b|customer acquisition cost/i,['Customer Acquisition Cost']],
   ['ROAS',1,/\bROAS\b|return on ad spend/i,['Return on Ad Spend']],
