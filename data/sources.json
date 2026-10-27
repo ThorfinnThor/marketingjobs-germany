@@ -881,6 +881,44 @@
     "verified_at": "2026-10-26T22:14:13.210Z"
   },
   {
+    "id": "decathlon-commerce",
+    "company_id": "decathlon",
+    "ats": "regional-commerce",
+    "detail_template": "decathlon-public",
+    "board_identifier": "decathlon",
+    "board_url": "https://joinus.decathlon-karriere.de/de/annonces?brands=2185%2C2201%2C3401%2C1953",
+    "endpoint": "https://joinus.decathlon-karriere.de/de/annonces?brands=2185%2C2201%2C3401%2C1953",
+    "allowed_hosts": [
+      "joinus.decathlon-karriere.de",
+      "api.digitalrecruiters.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://decathlon-karriere.de/",
+      "target": "https://joinus.decathlon-karriere.de/de/annonces?brands=2185%2C2201%2C3401%2C1953",
+      "method": "Official decathlon.de Plochingen store links decathlon-karriere.de; its home links exact joinus.decathlon-karriere.de/de/annonces. Linked client-DdrCed0a.js declares public/v1/careers-site/job-ads read-only POST, limit20/page/locale plus filters.brands; de locale maps de-DE→de_DE. Unfiltered408 rows expose employer marketing2185, ecommerce2201, students3401, group1953 facets, filtered35rows/2pages. Same linked client declares /de/annonce routes and read-only per-job endpoint with optional addressId and JSON-LD. Composite posting identity and job_ad_id underlying opening checked; three current App locations count once. No secrets/authentication or application submission used."
+    },
+    "endpoint_verified_at": "2026-10-27T18:30:43.581Z",
+    "terms_reviewed_at": "2026-10-27T18:30:43.581Z",
+    "terms_urls": [
+      "https://decathlon-karriere.de/imprint.html",
+      "https://joinus.decathlon-karriere.de/de/legal"
+    ],
+    "terms_review_method": "Full linked imprint and relevant use/privacy conditions read. No explicit public metadata/automation restriction observed. Factual metadata, own short summaries and evidenced skill tags only; original descriptions/images/layout not republished; no licence asserted. No authentication, forms or applicant data accessed.",
+    "robots_url": "https://joinus.decathlon-karriere.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T18:30:43.581Z",
+    "verified_at": "2026-10-27T18:30:43.581Z",
+    "withheld_job_ids": [
+      "4656881-78981175"
+    ],
+    "withheld_job_reasons": {
+      "4656881-78981175": "United Membership Operations mischt Regelpflege, Store-Onboarding, interne Kommunikation und Kampagnenbriefs. Keine eindeutige eigenständige CRM-/Lifecycle-Rolle; manuell prüfen."
+    }
+  },
+  {
     "id": "deepl-ashby",
     "company_id": "deepl",
     "ats": "ashby",
@@ -2183,6 +2221,45 @@
     "verified_at": "2026-10-26T22:01:45.914Z"
   },
   {
+    "id": "lidl-commerce",
+    "company_id": "lidl",
+    "ats": "regional-commerce",
+    "detail_template": "lidl-public",
+    "board_identifier": "lidl",
+    "board_url": "https://jobs.lidl.de/berufseinsteiger-berufserfahrene/fachbereiche/marketing-werbung-und-kommunikation",
+    "endpoint": "https://jobs.lidl.de/api/v1/search?facets=%7B%22employment_area%22%3A%5B%22Communications+%26+CSR%22%2C%22PR+%26+Marketing%22%5D%7D&general=%7B%22page%22%3A1%2C%22resultsPerPage%22%3A10%2C%22sortField%22%3A%22%22%2C%22sortOrder%22%3A%22asc%22%7D",
+    "allowed_hosts": [
+      "jobs.lidl.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.lidl.de/berufseinsteiger-berufserfahrene/fachbereiche/marketing-werbung-und-kommunikation",
+      "target": "https://jobs.lidl.de/api/v1/search?facets=%7B%22employment_area%22%3A%5B%22Communications+%26+CSR%22%2C%22PR+%26+Marketing%22%5D%7D&general=%7B%22page%22%3A1%2C%22resultsPerPage%22%3A10%2C%22sortField%22%3A%22%22%2C%22sortOrder%22%3A%22asc%22%7D",
+      "method": "Official marketing page links actual /suche?facets={employment_area:[Communications & CSR,PR & Marketing]}&general=[] query. Its linked assets-lica/index-DezKwRen.js declares GET/api/v1/search and exact general pagination defaults page1/resultsPerPage10/sortField empty/sortOrder asc. Full current filtered result36rows over4pages with strict page/count/total/unique ID checks. Original duties and profile bounded before benefits; actual country/city per item; onlineFrom/modifiedTime administrative, not posting date. No guessed feed, no external ATS bypass."
+    },
+    "endpoint_verified_at": "2026-10-27T18:30:43.581Z",
+    "terms_reviewed_at": "2026-10-27T18:30:43.581Z",
+    "terms_urls": [
+      "https://jobs.lidl.de/impressum",
+      "https://jobs.lidl.de/nutzungsbedingungen"
+    ],
+    "terms_review_method": "Full linked imprint and relevant use/privacy conditions read. No explicit public metadata/automation restriction observed. Factual metadata, own short summaries and evidenced skill tags only; original descriptions/images/layout not republished; no licence asserted. No authentication, forms or applicant data accessed.",
+    "robots_url": "https://jobs.lidl.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T18:30:43.581Z",
+    "verified_at": "2026-10-27T18:30:43.581Z",
+    "withheld_job_ids": [
+      "754687",
+      "749768"
+    ],
+    "withheld_job_reasons": {
+      "749768": "Marketingprozesse/Systemanforderungen und Ländersupport; konkrete eigene Marketing-/Lifecycle-Aufgabe für Veröffentlichung noch prüfen.",
+      "754687": "Retail-Media-Titel, aber überwiegend Billing, Accounting, Verträge und Umsatzabgrenzung; keine eigene Kampagnensteuerung."
+    }
+  },
+  {
     "id": "lobeco-personio",
     "company_id": "lobeco",
     "ats": "personio",
@@ -2399,6 +2476,36 @@
     }
   },
   {
+    "id": "metzler-commerce",
+    "company_id": "metzler",
+    "ats": "regional-commerce",
+    "detail_template": "metzler-native",
+    "board_identifier": "metzler",
+    "board_url": "https://metzlergmbh.de/jobs-und-karriere/",
+    "endpoint": "https://metzlergmbh.de/jobs-und-karriere/",
+    "allowed_hosts": [
+      "metzlergmbh.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://metzlergmbh.de/jobs-und-karriere/",
+      "target": "https://metzlergmbh.de/jobs-und-karriere/",
+      "method": "Complete official native list: three actual job cards plus one speculative application, each with literal More-info URL and separate workplace/time. Current content job visible strong paragraph/canonical identity matches list. Actual work location Reutlingen–Deutschland; Swiss brand-shop content is not a Swiss workplace. Old WordPress Article date not a job posting date; unknown remains null. Productmanager is category/PIM, speculative application and support roles excluded."
+    },
+    "endpoint_verified_at": "2026-10-27T18:30:43.581Z",
+    "terms_reviewed_at": "2026-10-27T18:30:43.581Z",
+    "terms_urls": [
+      "https://metzlergmbh.de/impressum/"
+    ],
+    "terms_review_method": "Full linked imprint and relevant use/privacy conditions read. No explicit public metadata/automation restriction observed. Factual metadata, own short summaries and evidenced skill tags only; original descriptions/images/layout not republished; no licence asserted. No authentication, forms or applicant data accessed.",
+    "robots_url": "https://metzlergmbh.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T18:30:43.581Z",
+    "verified_at": "2026-10-27T18:30:43.581Z"
+  },
+  {
     "id": "mihalca-native",
     "company_id": "mihalca",
     "ats": "regional-native",
@@ -2468,6 +2575,42 @@
       "url": "https://ameo-gmbh.jobs.personio.de/job/2805637",
       "verified_at": "2026-10-27T11:08:30.531Z",
       "method": "Observed native Personio detail without JSON-LD: exact canonical origin/path, matching title, own apply link, unique job-description container and header location. No footer, other jobs or source text republished."
+    }
+  },
+  {
+    "id": "motor-presse-commerce",
+    "company_id": "motor-presse",
+    "ats": "regional-commerce",
+    "detail_template": "motor-native",
+    "board_identifier": "motor-presse",
+    "board_url": "https://jobs.motorpresse.de/index?persist_lang=de",
+    "endpoint": "https://jobs.motorpresse.de/index?persist_lang=de",
+    "allowed_hosts": [
+      "jobs.motorpresse.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.motorpresse.de/karriere/jobsuche/",
+      "target": "https://jobs.motorpresse.de/index?persist_lang=de",
+      "method": "Rendered official corporate homepage links /karriere/jobsuche/; rendered current jobsuche links exact jobs.motorpresse.de/442-paid-projektmanager-w-m-d/job.html (locale redirect to /de/job.html). Complete own ATS list declares16open/16shown,16unique current job rows. Current442 paid campaign work,434 campaign operations,456 social media student have actual Stuttgart JobPosting addresses. Corporate imprint fully read in rendered browser because raw React shell has no legal body."
+    },
+    "endpoint_verified_at": "2026-10-27T18:30:43.581Z",
+    "terms_reviewed_at": "2026-10-27T18:30:43.581Z",
+    "terms_urls": [
+      "https://www.motorpresse.de/impressum/"
+    ],
+    "terms_review_method": "Full linked imprint and relevant use/privacy conditions read. No explicit public metadata/automation restriction observed. Factual metadata, own short summaries and evidenced skill tags only; original descriptions/images/layout not republished; no licence asserted. No authentication, forms or applicant data accessed.",
+    "robots_url": "https://jobs.motorpresse.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T18:30:43.581Z",
+    "verified_at": "2026-10-27T18:30:43.581Z",
+    "withheld_job_ids": [
+      "446"
+    ],
+    "withheld_job_reasons": {
+      "446": "Media Specialist überwiegend Pre-/After-Sales; keine eindeutig belegte eigene Kampagnensteuerung, manuell prüfen."
     }
   },
   {
