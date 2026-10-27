@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-10-27T11:24:49.146Z",
+  "recorded_at": "2026-10-27T12:33:49.412Z",
   "repository": {
     "url": "https://github.com/ThorfinnThor/marketingjobs-germany",
     "visibility": "PRIVATE",
@@ -7,19 +7,19 @@
   },
   "deployment": {
     "url": "https://marketingjob-atlas-de.shuu9599.workers.dev",
-    "version_id": "dbad37e3-57d0-4d71-a73a-046c9dafec49",
-    "public_hash": "87da5e9989a07f5142c0a0256524ab97cc0217750f8bdfb24707063281782d69",
+    "version_id": "5c3f66b1-21d6-41f7-a59d-5a58e564f93d",
+    "public_hash": "2e8794bb115fcd506bfe315f91084167b247190de1cc07490b080d4d13a6f55d",
     "live_checks": [
       {
         "path": "/",
         "status": 200,
-        "bytes": 18047,
+        "bytes": 19030,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/"
       },
       {
         "path": "/jobs/",
         "status": 200,
-        "bytes": 443232,
+        "bytes": 490665,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/"
       },
       {
@@ -37,7 +37,7 @@
       {
         "path": "/methodology/",
         "status": 200,
-        "bytes": 28755,
+        "bytes": 30798,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/methodology/"
       },
       {
@@ -62,12 +62,12 @@
         "path": "/build-hash.txt",
         "status": 200,
         "bytes": 65,
-        "hash": "87da5e9989a07f5142c0a0256524ab97cc0217750f8bdfb24707063281782d69"
+        "hash": "2e8794bb115fcd506bfe315f91084167b247190de1cc07490b080d4d13a6f55d"
       },
       {
         "path": "/data/search-index.json",
         "status": 200,
-        "unique_jobs": 508,
+        "unique_jobs": 558,
         "skill_count": 50,
         "filter_results": [
           {
@@ -76,90 +76,112 @@
           },
           {
             "query": "skill=Projektmanagement",
-            "count": 46
+            "count": 51
           },
           {
             "query": "q=Project+Management",
-            "count": 46
+            "count": 51
           },
           {
             "query": "skill=Google+Ads&skill=GA4&skill=Projektmanagement&q=Berlin",
             "count": 0
+          },
+          {
+            "query": "region=Süddeutschland",
+            "count": 170
+          },
+          {
+            "query": "city=Ulm",
+            "count": 5
+          },
+          {
+            "query": "city=Stuttgart",
+            "count": 22
+          },
+          {
+            "query": "city=München",
+            "count": 108
+          },
+          {
+            "query": "city=Biberach",
+            "count": 1
+          },
+          {
+            "query": "region=Süddeutschland&focus=specialist",
+            "count": 90
           }
         ]
       },
       {
         "path": "/jobs/ai-manager-social-media-m-w-d-quereinstieg-moglich-2510701f94/",
         "status": 200,
-        "partner_attribution": true
+        "partner_attribution": "Arbeitnow"
+      },
+      {
+        "path": "/jobs/b2b-marketing-specialist-m-w-d-product-customer-value-d5106dc0e6/",
+        "status": 200,
+        "partner_attribution": "OMR Jobs"
+      },
+      {
+        "path": "/jobs/marketing-manager-a75d84b3a9/",
+        "status": 200,
+        "partner_attribution": "Jobicy"
       },
       {
         "path": "/assets/search.js",
         "status": 200,
-        "version": "d79559a34472"
+        "version": "a49eb0e62f98"
       },
       {
         "path": "/assets/filter.js",
         "status": 200,
-        "version": "d79559a34472"
+        "version": "a49eb0e62f98"
       },
       {
         "path": "/assets/skills.js",
         "status": 200,
-        "version": "d79559a34472"
+        "version": "a49eb0e62f98"
       }
     ],
-    "scheduled_deploy_secret_configured": true,
-    "token_expiration": "2027-10-26",
-    "github_workflow": {
-      "url": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40495455904",
-      "conclusion": "success",
-      "refresh": true,
-      "force_deploy": false,
-      "snapshot_commit": "5267453f5ec1b0598be53ae03bf756cb955ec47f",
-      "trigger_commit": "9f44752b9992f5d024221bfa657e558891defcf9",
-      "snapshot_job_seconds": 106,
-      "deploy_job_seconds": 30,
-      "total_runner_wall_seconds": 136,
-      "rounded_standard_linux_minutes": 3
-    }
+    "workflow_run": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40504139665"
   },
   "data": {
-    "researched_candidates": 161,
-    "configured_sources": 117,
-    "activated_sources": 116,
+    "researched_candidates": 189,
+    "configured_sources": 123,
+    "activated_sources": 122,
     "withheld_detail_sources": 1,
-    "active_unique_jobs": 508,
-    "specialist_jobs": 272,
-    "broader_marketing_jobs": 236,
-    "hiring_companies": 214,
-    "review_jobs": 309,
+    "active_unique_jobs": 558,
+    "specialist_jobs": 301,
+    "broader_marketing_jobs": 257,
+    "hiring_companies": 243,
+    "review_jobs": 327,
     "failed_enabled_sources": 0,
     "evidenced_skills_in_live_snapshot": 50
   },
   "ingest": {
-    "environment": "GitHub Actions ubuntu-latest / Node 24.22.1",
-    "requests": 197,
-    "duration_ms": 88314,
+    "environment": "GitHub Actions ubuntu-latest / Node 24",
+    "requests": 211,
+    "duration_ms": 97968,
     "max_requests": 300,
     "max_duration_ms": 480000,
-    "configured": 116,
+    "configured": 122,
     "skipped_empty": 25,
-    "attempted": 91,
-    "successful": 91,
+    "skipped_fresh": 1,
+    "attempted": 96,
+    "successful": 96,
     "failed": 0,
-    "active": 533,
-    "review": 309,
-    "active_before_unique_deduplication": 533
+    "active": 588,
+    "review": 327,
+    "active_before_unique_deduplication": 588
   },
   "offline_tests": {
-    "passed": 100,
+    "passed": 111,
     "failed": 0
   },
   "assets": {
-    "environment": "GitHub Actions Node 24.22.1 gzip",
-    "initial_js_gzip_bytes": 4340,
-    "search_index_gzip_bytes": 35279,
+    "environment": "GitHub Actions Node 24 gzip",
+    "initial_js_gzip_bytes": 4412,
+    "search_index_gzip_bytes": 39678,
     "css_gzip_bytes": 5417,
     "js_limit_bytes": 80000,
     "index_limit_bytes": 500000
@@ -168,32 +190,35 @@
     "basis": "Projection from measured job durations; each job rounded separately to whole minutes. Not an account billing measurement.",
     "planned_runs_per_year": 365,
     "planned_runs_in_31_day_month": 31,
-    "projected_import_requests_per_year": 71905,
-    "projected_import_minutes_per_year": 537.244,
-    "projected_total_runner_wall_minutes_per_year": 827.333,
-    "projected_rounded_runner_minutes_in_31_day_month": 93,
-    "projected_rounded_runner_minutes_per_year": 1095,
+    "projected_import_requests_per_year": 77015,
+    "projected_import_minutes_per_year": 595.972,
+    "projected_total_runner_wall_minutes_per_year": 900.333,
+    "projected_rounded_runner_minutes_in_31_day_month": 124,
+    "projected_rounded_runner_minutes_per_year": 1460,
     "standard_linux_2_core_usd_per_minute": 0.006,
-    "projected_runner_cost_31_days_if_entirely_above_free_allowance_usd": 0.558,
+    "projected_runner_cost_31_days_if_entirely_above_free_allowance_usd": 0.744,
     "incremental_static_assets_storage_and_requests_usd": 0,
     "free_allowance_qualification": "No additional Actions runner charge while sufficient shared plan minutes remain; account allowance usage was not queried.",
     "additional_ci_and_code_deploy_runs": "Excluded: bounded local research/imports, cache warm-up/diagnostics, code-push publication and future PR/diagnostic runs. Empty-source and per-detail weekly staggering changes daily request/duration totals; this is one measured scheduled-path run, not an account bill."
   },
   "blockers": [
-    "Operator identity, address and contact not supplied. User explicitly requested early public deployment."
+    "Operator identity, address and contact not supplied. User explicitly requested early public deployment.",
+    "Requested 1000-job target not reached. Several larger sources require reuse permission or licensed API access; none was supplied."
   ],
   "ingest_local": {
-    "requests": 232,
-    "duration_ms": 93001,
+    "environment": "macOS / Node 24, bounded final full import",
+    "requests": 211,
+    "duration_ms": 87717,
     "max_requests": 300,
     "max_duration_ms": 480000,
-    "configured": 116,
+    "configured": 122,
     "skipped_empty": 25,
-    "attempted": 91,
-    "successful": 91,
+    "skipped_fresh": 1,
+    "attempted": 96,
+    "successful": 96,
     "failed": 0,
-    "active": 535,
-    "review": 309
+    "active": 589,
+    "review": 327
   },
   "assets_local": {
     "initial_js_gzip_bytes": 4318,
@@ -307,9 +332,9 @@
     }
   },
   "storage": {
-    "public_files": 844,
-    "public_bytes": 5251545,
-    "private_data_json_bytes": 2791398
+    "public_files": 946,
+    "public_bytes": 5867165,
+    "private_data_json_bytes": 3043959
   },
   "daily_expansion": {
     "status": "published; full refresh-and-publish run and 10 live checks passed",
@@ -467,5 +492,73 @@
       "Broader focus separate; URL state restored"
     ],
     "architecture": "Static JSON snapshots + static HTML + browser JSON search; no DB/KV/D1/R2"
+  },
+  "baseline_before_thousand": {
+    "data": {
+      "researched_candidates": 161,
+      "configured_sources": 117,
+      "activated_sources": 116,
+      "withheld_detail_sources": 1,
+      "active_unique_jobs": 508,
+      "specialist_jobs": 272,
+      "broader_marketing_jobs": 236,
+      "hiring_companies": 214,
+      "review_jobs": 309,
+      "failed_enabled_sources": 0,
+      "evidenced_skills_in_live_snapshot": 50
+    },
+    "ingest": {
+      "environment": "GitHub Actions ubuntu-latest / Node 24.22.1",
+      "requests": 197,
+      "duration_ms": 88314,
+      "max_requests": 300,
+      "max_duration_ms": 480000,
+      "configured": 116,
+      "skipped_empty": 25,
+      "attempted": 91,
+      "successful": 91,
+      "failed": 0,
+      "active": 533,
+      "review": 309,
+      "active_before_unique_deduplication": 533
+    },
+    "deployment": {
+      "url": "https://marketingjob-atlas-de.shuu9599.workers.dev",
+      "version_id": "dbad37e3-57d0-4d71-a73a-046c9dafec49",
+      "public_hash": "87da5e9989a07f5142c0a0256524ab97cc0217750f8bdfb24707063281782d69"
+    }
+  },
+  "thousand_expansion": {
+    "status": "Source expansion published; target of 1000 genuine jobs remains unmet",
+    "target": 1000,
+    "target_reached": false,
+    "net_new_unique_jobs": 50,
+    "code_commit": "5a6faba",
+    "snapshot_commit": "50128da",
+    "code_push_workflow": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40503972337",
+    "refresh_workflow": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40504139665",
+    "new_sources": [
+      "deitron-native",
+      "matchandmake-native",
+      "omr-jobs-native",
+      "burda-native",
+      "pilot-native",
+      "jobicy-api"
+    ],
+    "southern_germany_jobs": 170,
+    "city_jobs": {
+      "Ulm": 5,
+      "Stuttgart": 22,
+      "München": 108,
+      "Biberach": 1
+    },
+    "browser_checks": [
+      "Local South filter:170 jobs",
+      "Local Ulm:5 jobs",
+      "Local South + specialist + Google Ads AND GA4:7 jobs",
+      "Live South:170 jobs"
+    ],
+    "architecture": "Static JSON/HTML, no database or additional paid service",
+    "additional_access": "No licensed job API access available; no account, agreement or paid service created. See docs/source-expansion-1000.md."
   }
 }

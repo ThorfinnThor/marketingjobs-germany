@@ -4,12 +4,14 @@ Statischer Deutschland-Atlas für Marketing-Stellen aus geprüften Arbeitgeberqu
 Node 24 LTS für Import/Tests/Build, Vanilla JS/CSS im Browser. Keine Datenbank und
 kein Produktionsserver. Ein privates Repository macht die Website nicht privat.
 
-Aktuell veröffentlicht und geprüft (27.10.2026): **508 eindeutige aktive Jobs bei
-214 Arbeitgebern**, davon 272 im bisherigen Fokus und 236 weitere Marketingrollen.
-116 freigegebene Quellen, täglicher Import um 03:17 UTC, separate Fokusfilter und
-50 belegte Skill-Tags. 100 Tests und der vollständige GitHub-Refresh/Deploy bestanden.
+Aktuell veröffentlicht und geprüft (27.10.2026): **558 eindeutige aktive Jobs bei
+243 Arbeitgebern**, davon 301 Performance/Growth und verwandte Rollen.
+122 aktivierte Quellen, täglich 03:17 UTC, Süddeutschland- und Skillfilter.
+111 Tests und der vollständige GitHub-Refresh/Deploy bestanden.
+**Das neue Ziel von 1.000 echten Jobs ist noch nicht erreicht.**
 [Live-Jobs](https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/) ·
-[Verifizierter Aktualisierungslauf](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40495455904).
+[Verifizierter Aktualisierungslauf](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40504139665) ·
+[Quellenprüfung und offene Zugänge](docs/source-expansion-1000.md).
 
 ## Installation und Vorschau
 
@@ -40,7 +42,7 @@ npm run check:budget
 ```
 
 Registry und letzter guter Stand liegen unter `data/`; unsichere Treffer in
-`review.json`, 161 dokumentierte Kandidaten in `company-backlog.json`. Keine
+`review.json`, 189 dokumentierte Kandidaten in `company-backlog.json`. Keine
 Roh-HTML-Archive. Vollbeschreibungen werden nur vorübergehend verarbeitet;
 veröffentlicht werden Fakten und eigene Kurzfassungen. Unbekanntes bleibt null.
 
@@ -52,7 +54,7 @@ erfordert `approval: "metadata-only-approved"`, offizielle Verlinkung sowie
 Endpoint- und Bedingungs-Prüfdatum. Bei Unsicherheit zurückstellen. Öffentliche
 Erreichbarkeit ist keine Volltextlizenz und keine pauschale Rechtsfreigabe.
 
-Aktiv: 116 aktivierte Quellen über Personio XML, das beobachtete Personio-HTML-
+Aktiv: 122 aktivierte Quellen über Personio XML, das beobachtete Personio-HTML-
 Template, die öffentliche Ashby Posting API und die Greenhouse Job Board API.
 Dazu kommt die geprüfte eigene Stellenliste der Smarketer Group: vollständiges
 eingebettetes JSON wird gegen die sichtbare Stellenanzahl geprüft; relevante
@@ -68,6 +70,13 @@ die vollständige öffentliche Vodafone-Jobsuche mit geprüften Detail-/Bewerbun
 die native Hirschen-Liste und das eigene United-Internet-Portal. Beim Feed stammen
 Arbeitgebernamen direkt aus der freigegebenen API; Branchen und Websites werden
 nicht erfunden. Der Provider-Zeitstempel ist kein ursprüngliches Veröffentlichungsdatum.
+
+Neu: native geprüfte Listen von Deitron (Ulm), matchandmake (Stuttgart), OMR Jobs,
+Burda und pilot sowie die ausdrücklich für Jobbörsen erlaubte Jobicy-API.
+Partnerquellen werden individuell gekennzeichnet. Jobicy speichert keine
+Feed-Abwesenheit als Ablauf; ältere Jobs werden per Batch-Status abgeglichen.
+Unbekannte Status bleiben ausgeblendet und werden täglich erneut geprüft, mit
+einem Mindestabstand von einer Stunde zwischen Provider-Durchläufen.
 
 Offene Stellenlisten werden täglich geprüft. Unveränderte HTML-/Vodafone-/Hirschen-
 Details werden anhand eines Fingerprints aus den aktuellen Listendaten zwischengespeichert;

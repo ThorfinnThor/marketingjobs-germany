@@ -1,48 +1,49 @@
 # Current handoff
 
-Implemented: Node 24 static generator, local SVG Germany atlas, full HTML job/
-company/city/role pages, combined browser filters, protected source importer,
-source health, offline tests, two Actions workflows and static-only Wrangler config.
-
-Registry: 161 documented employer candidates, 116 enabled sources (117 configured;
-WENKO remains disabled). Added Arbeitnow public API, Vodafone public job search,
-United Internet native list and Hirschen native feed. Existing ATS adapters remain.
-The attributed Arbeitnow feed supplies employer identities; unknown sectors/websites
-remain null. Never infer original publication dates from feed creation timestamps.
-
-Latest verified published snapshot: 508 unique active jobs / 214 hiring employers.
-272 Performance/Growth and related specialist roles; 236 broader marketing roles.
-The search has a separate focus filter; specialist roles sort first. Skill filters
-combine with AND and DE/EN aliases. All 50 catalog skills have evidence in this snapshot.
-100 offline tests and 14 final live checks passed. The real GitHub refresh/publish
-workflow succeeded: 197 requests / 88.314 seconds import, 91/91 attempted sources
-successful, 25 empty sources deferred to their staggered weekly discovery day.
-The daily schedule remains 03:17 UTC. Open-job listings are checked daily; unchanged
-HTML/Vodafone/Hirschen details use private fingerprints and staggered weekly detail
-checks. New/changed list entries fetch details immediately. Cache/config changes
-can require bounded targeted warm-up imports; never raise the 300-request/8-minute cap.
-Vodafone uses a stricter three-second host interval. Full-text descriptions are not
-stored in the cache. Source failures retain the complete last good snapshot.
-
-Greenhouse underlying position IDs merge language/location advertisements;
-expired/review aliases cannot suppress active openings. Direct sources win against
-partner duplicates. Deadlines, two complete missing confirmations and ten-day stale
-exclusion remain in force. Known Mawave trainee 746630 is withheld in review.
-Mindgruve's observed native Personio detail fallback is explicitly source-approved
-and checks canonical origin/path, title, own apply URL and bounded content/location.
-No universal crawler, guessed ATS boards or automated Indeed/LinkedIn import.
-
 Published: https://marketingjob-atlas-de.shuu9599.workers.dev/
-Cloudflare version: dbad37e3-57d0-4d71-a73a-046c9dafec49
-Snapshot commit: 5267453; code commit: 9f44752.
-Full run and measured budgets: docs/measurements.json.
+Cloudflare version: 5c3f66b1-21d6-41f7-a59d-5a58e564f93d
+Code commit: 5a6faba; snapshot commit: 50128da.
+Refresh workflow: https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40504139665
 
-No full-description reuse permission established: public pages use original
-factual summaries, so JobPosting is deliberately absent until a record qualifies.
+Verified snapshot: 558 unique active jobs / 243 hiring employers.
+301 Performance/Growth and related specialist roles; 257 broader marketing.
+170 source-confirmed BW/Bavaria locations. Ulm 5, Stuttgart 22, Munich 108, Biberach 1.
+Biberach is the feed's city label; do not invent a more specific address.
 
-Operator information is missing. The user explicitly requested an early public
-Cloudflare deployment despite that open launch requirement. Legal pages disclose
-the gap. Do not invent identity/contact information.
+IMPORTANT: The requested target of 1000 genuine jobs remains unmet. No licensed
+job-API access was supplied. Never pad with duplicates, courses, test ads, foreign
+locations or estimated source counts. docs/source-expansion-1000.md documents
+reviewed sources, concrete restrictions and remaining options.
 
-Use README.md for setup, onboarding, manual refresh and recovery.
-Actual measurements and external completion state: docs/measurements.json.
+Registry: 189 documented candidates, 122 enabled sources (123 configured;
+WENKO disabled). New sources: Deitron native ItemList + details, matchandmake
+embedded Recruitee, OMR Nuxt complete pagination/details, Burda native, pilot own
+complete widget, Jobicy public API. Original summaries and factual metadata only;
+no logos/full-text republishing. Multi-employer sources carry their own credit and
+unchanged listing/application destinations. Unknown companies keep null sectors/websites.
+
+Daily workflow: 03:17 UTC (04:17 MEZ / 05:17 MESZ). Latest real run: 211 requests,
+97968 ms; 96/96 attempted sources successful, 0 failed. 25 empty
+boards deferred weekly, 1 provider under hourly minimum retained unchanged.
+Open lists daily; new/changed details immediately, unchanged details weekly by
+private fingerprints. Jobicy seven-day discovery is NOT a closure signal: batch
+active/closed/unknown status checks include old/unknown jobs. Unknown hides but
+can recover; confirmed closure removes. At most one automated Jobicy pass/hour.
+
+Source/position/URL/conservative title-location dedup remains. matchandmake exact
+duty aliases count once and retain searchable alternate titles. CMO Contract
+Manufacturing is explicitly rejected. Expiry deadlines, two complete missing
+confirmations, ten-day stale exclusion and last-good snapshots on failure remain.
+Known Mawave trainee 746630 remains withheld. Respect robots, verified origins and
+300 requests/eight minutes. Cold parser/classifier changes can require bounded
+targeted cache warm-up; never silently raise caps. No full descriptions in caches.
+
+111 offline tests and 16 final live checks passed. Browser verified South 170, Ulm 5,
+combined South+specialist+Google Ads + GA4 = 7. Skill filters use AND and DE/EN aliases.
+Architecture remains static JSON/HTML + browser JS, no DB/KV/D1/R2 or paid service.
+Publish only dist; backlog/review/source-state/secrets stay private. No arbitrary
+crawler or automated Indeed/LinkedIn imports. Independent Worker/DNS unchanged.
+
+Operator details remain missing. User explicitly authorized early public deployment;
+do not invent identity or ask again as an unsolicited deployment gate.
+See README.md and docs/measurements.json for measurements and recovery.
