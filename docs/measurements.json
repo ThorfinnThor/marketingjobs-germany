@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-10-27T18:45:22.718Z",
+  "recorded_at": "2026-10-27T21:23:38.546Z",
   "repository": {
     "url": "https://github.com/ThorfinnThor/marketingjobs-germany",
     "visibility": "PRIVATE",
@@ -7,19 +7,19 @@
   },
   "deployment": {
     "url": "https://marketingjob-atlas-de.shuu9599.workers.dev",
-    "version_id": "64a183e9-c67b-4562-b2ef-acd3c37b67d6",
-    "public_hash": "15125addbeafcdb0c9a645dc55ad097a01ea4b98c07ba906a0e475510b37b427",
+    "version_id": "2e12e2a9-877f-4cb3-ae18-f53c6fb2c84a",
+    "public_hash": "62ea76de32d0072c79a331cd0b67b501be1696f0fb987691620fddb5e8c7d030",
     "live_checks": [
       {
         "path": "/",
         "status": 200,
-        "bytes": 18885,
+        "bytes": 18883,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/"
       },
       {
         "path": "/jobs/",
         "status": 200,
-        "bytes": 570142,
+        "bytes": 576206,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/"
       },
       {
@@ -37,7 +37,7 @@
       {
         "path": "/methodology/",
         "status": 200,
-        "bytes": 36788,
+        "bytes": 37383,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/methodology/"
       },
       {
@@ -74,12 +74,12 @@
         "path": "/build-hash.txt",
         "status": 200,
         "bytes": 65,
-        "hash": "15125addbeafcdb0c9a645dc55ad097a01ea4b98c07ba906a0e475510b37b427"
+        "hash": "62ea76de32d0072c79a331cd0b67b501be1696f0fb987691620fddb5e8c7d030"
       },
       {
         "path": "/data/search-index.json",
         "status": 200,
-        "unique_jobs": 652,
+        "unique_jobs": 659,
         "skill_count": 50,
         "filter_results": [
           {
@@ -100,11 +100,11 @@
           },
           {
             "query": "region=Süddeutschland",
-            "count": 237
+            "count": 240
           },
           {
             "query": "city=Ulm",
-            "count": 12
+            "count": 13
           },
           {
             "query": "city=Stuttgart",
@@ -120,11 +120,11 @@
           },
           {
             "query": "region=Süddeutschland&focus=specialist",
-            "count": 118
+            "count": 119
           },
           {
             "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung",
-            "count": 67
+            "count": 70
           },
           {
             "query": "city=Neu-Ulm",
@@ -148,7 +148,7 @@
           },
           {
             "query": "city=Biberach+an+der+Ri%C3%9F",
-            "count": 0
+            "count": 2
           },
           {
             "query": "city=Laupheim",
@@ -160,7 +160,7 @@
           },
           {
             "query": "employer=manufacturing",
-            "count": 7
+            "count": 8
           },
           {
             "query": "city=Waiblingen&skill=Marketing+Automation",
@@ -349,12 +349,27 @@
         "detail_status": 200
       },
       {
+        "source_employer": "carnegiea",
+        "jobs": 2,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "zwickroell",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "shopdirect-bohnacker",
+        "jobs": 2,
+        "detail_status": 200
+      },
+      {
         "mueller_observed": 890,
         "matching_jobs": 0
       },
       {
         "local_region": "Ulm, Stuttgart & Umgebung",
-        "jobs": 67,
+        "jobs": 70,
         "correct_unitex_city": true,
         "conservative_crm_alias": true
       },
@@ -374,45 +389,53 @@
         "address_postings_merged": true,
         "source_specific_mixed_roles_held": true,
         "neckarsulm_outside_local_preset": true
+      },
+      {
+        "new_employers": 3,
+        "new_unique_jobs": 5,
+        "new_verified_local_jobs": 3,
+        "biberach_amazon_ads": 1,
+        "ulm_crm_lead_filter": true,
+        "shopdirect_city_unknown": true
       }
     ],
     "workflow_run": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40504139665"
   },
   "data": {
-    "researched_candidates": 267,
-    "configured_sources": 154,
-    "activated_sources": 153,
+    "researched_candidates": 283,
+    "configured_sources": 157,
+    "activated_sources": 156,
     "withheld_detail_sources": 1,
-    "active_unique_jobs": 652,
-    "specialist_jobs": 345,
-    "broader_marketing_jobs": 307,
-    "hiring_companies": 285,
-    "review_jobs": 339,
+    "active_unique_jobs": 659,
+    "specialist_jobs": 349,
+    "broader_marketing_jobs": 310,
+    "hiring_companies": 289,
+    "review_jobs": 343,
     "failed_enabled_sources": 0,
     "evidenced_skills_in_live_snapshot": 50
   },
   "ingest": {
     "environment": "GitHub Actions ubuntu-latest / Node 24",
-    "requests": 289,
-    "duration_ms": 136902,
+    "requests": 295,
+    "duration_ms": 134273,
     "max_requests": 300,
     "max_duration_ms": 480000,
-    "configured": 153,
+    "configured": 156,
     "skipped_empty": 26,
-    "attempted": 127,
-    "successful": 127,
+    "attempted": 130,
+    "successful": 130,
     "failed": 0,
-    "active": 687,
-    "review": 338
+    "active": 693,
+    "review": 343
   },
   "offline_tests": {
-    "passed": 160,
+    "passed": 166,
     "failed": 0
   },
   "assets": {
     "environment": "GitHub Actions Node 24 gzip",
     "initial_js_gzip_bytes": 4922,
-    "search_index_gzip_bytes": 46463,
+    "search_index_gzip_bytes": 47254,
     "css_gzip_bytes": 5417,
     "js_limit_bytes": 80000,
     "index_limit_bytes": 500000
@@ -563,9 +586,9 @@
     }
   },
   "storage": {
-    "public_files": 1114,
-    "public_bytes": 6854604,
-    "private_data_json_bytes": 3566106
+    "public_files": 1126,
+    "public_bytes": 6924745,
+    "private_data_json_bytes": 3654467
   },
   "daily_expansion": {
     "status": "published; full refresh-and-publish run and 10 live checks passed",
@@ -1065,5 +1088,42 @@
       "review": 339,
       "commit": "effef73"
     }
+  },
+  "local_employer_expansion": {
+    "status": "Published and verified",
+    "baseline": {
+      "jobs": 652,
+      "core": 345,
+      "companies": 285,
+      "local": 67
+    },
+    "target": 1000,
+    "target_reached": false,
+    "net_new_unique_jobs": 7,
+    "new_employer_jobs": {
+      "carnegiea": 2,
+      "zwickroell": 1,
+      "shopdirect-bohnacker": 2
+    },
+    "new_verified_local_jobs": 3,
+    "local_region_jobs": 70,
+    "local_specialist_jobs": 35,
+    "city_jobs": {
+      "Ulm": 13,
+      "Neu-Ulm": 6,
+      "Stuttgart": 30,
+      "Biberach an der Riß": 2,
+      "Biberach": 1,
+      "Blaubeuren": 0,
+      "Laupheim": 1,
+      "Bad Waldsee": 4
+    },
+    "code_commit": "aeb3dce",
+    "snapshot_commit": "2f663fb",
+    "refresh_workflow": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40585591247",
+    "shopdirect_work_city": null,
+    "source_policy": "Factual metadata and own summaries only; copyrighted descriptions/media not republished; explicit data/automation/private-only restrictions held.",
+    "daily_schedule_utc": "03:17",
+    "database_services_added": []
   }
 }

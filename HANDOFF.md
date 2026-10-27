@@ -1,19 +1,20 @@
 # Current handoff
 
 Published: https://marketingjob-atlas-de.shuu9599.workers.dev/
-Cloudflare version: 64a183e9-c67b-4562-b2ef-acd3c37b67d6
-Code commit: effef73; snapshot commit: effef73.
-Refresh: https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40561831280
+Cloudflare version: 2e12e2a9-877f-4cb3-ae18-f53c6fb2c84a
+Code commit: aeb3dce; snapshot commit: 2f663fb.
+Refresh: https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40585591247
 
-Verified: 652 unique active jobs / 285 hiring employers.
-345 specialist Performance/Growth and related; 307 broader marketing.
-Local region 67 unique jobs (34 specialist), previously 60.
-Cities: {"Ulm":12,"Neu-Ulm":6,"Stuttgart":30,"Nersingen":3,"Ehningen":1,"Reutlingen":2,"Bad Waldsee":4,"Biberach an der Riß":0,"Biberach":1,"Weingarten":1,"Laupheim":1,"Winnenden":2,"Waiblingen":1,"Hohenstein-Oberstetten":1,"Monheim":1,"Plochingen":3,"Neckarsulm":18,"Bad Wimpfen":0}. Bare Biberach does NOT establish Biberach an der
-Riß. No new Biberach-city opening was invented; Bad Waldsee stays Bad Waldsee.
+Verified: 659 unique active jobs / 289 hiring employers.
+349 specialist Performance/Growth and related; 310 broader marketing.
+Local region 70 unique jobs (35 specialist), previously 67.
+Latest city counts: {"Ulm":13,"Neu-Ulm":6,"Stuttgart":30,"Biberach an der Riß":2,"Biberach":1,"Blaubeuren":0,"Laupheim":1,"Bad Waldsee":4}. Bare Biberach does NOT establish Biberach an der Riß.
+Carnegiea establishes two actual Biberach an der Riß jobs via JobPosting postal addresses.
+ShopDirect individual city remains null despite Blaubeuren HQ; not counted as local.
 
 Target 1000 remains unmet; no licensed API access supplied. Never pad with duplicate
 titles/translations, foreign jobs, test ads, courses, estimated or stale indexed ads.
-267 candidates, 153 enabled / 154 configured sources; WENKO disabled.
+283 candidates, 156 enabled / 157 configured sources; WENKO disabled.
 New regional commerce sources: {"decathlon":3,"lidl":18,"motor-presse":3,"metzler":1} (unique active job counts). Müller contributes
 zero matching marketing jobs despite a complete 890-entry German employer list.
 See docs/regional-commerce-expansion-2026-10-27.md and measurements.json for provenance.
@@ -31,8 +32,8 @@ pagination with offset/total/unique-ID checks. Same SSRF, TLS, rate, timeout, re
 8 MiB response and 300-request/eight-minute budgets. POST redirects rejected,
 request bodies capped at64KiB. No universal BITE customer crawler.
 
-Daily 03:17 UTC (04:17 MEZ / 05:17 MESZ). Latest CI: 289 requests,
-136902ms; 127/127 attempted sources successful, 0 failed.
+Daily 03:17 UTC (04:17 MEZ / 05:17 MESZ). Latest CI: 295 requests,
+134273ms; 130/130 attempted sources successful, 0 failed.
 Open lists daily; empty boards staggered weekly. New/changed details immediately,
 unchanged details staggered weekly. Jobicy older IDs batch active/closed/unknown;
 unknown hides and can recover; closed removes. One Jobicy pass per hour maximum.
@@ -44,7 +45,7 @@ stays compatible and includes Ehningen, Plochingen and documented Biberach-area 
 Exact municipalities precede city substrings (Neu-Ulm != Ulm), unknown coordinates
 stay null. Unitex only uses verified actual DOM sections; arbitrary fragments dedup.
 
-160 offline tests and 45 final live checks passed. Static JSON/HTML/browser
+166 offline tests and 49 final live checks passed. Static JSON/HTML/browser
 JS, no DB/KV/D1/R2 or paid service. Publish dist only; backlog/review/source-state
 and secrets private. Independent Worker/DNS unchanged. No Indeed/LinkedIn/SERP
 imports; no restricted-source ATS bypass. Raw HTML/PDFs/logs remain ignored work.
@@ -72,3 +73,18 @@ held after direct current-detail quality review, not own CRM campaign work.
 Cold parser changes require bounded warm-up, never higher caps. Operator details still
 missing; user authorized early public deployment; do not invent identity or ask
 again as an unsolicited publishing gate.
+
+Latest local employer expansion: {"carnegiea":2,"zwickroell":1,"shopdirect-bohnacker":2}. See
+docs/local-employer-expansion-2026-10-27.md and measurements.local_employer_expansion.
+Carnegiea visible9-card CMS list overrides stale Marketplace placeholder schema.
+Canonical BITE root hash/identity and exact actual Biberach address verified. Two
+E-Commerce account/project roles held for scope, despite Performance collaboration.
+ZwickRoell40-card complete native list: own campaigns + Lead Nurturing + CRM
+follow-up + campaign KPI measurement qualify one mixed team/support lead as
+broader marketing. Sales/admin without those tasks remains excluded.
+ShopDirect7 current inline headings: actual heading9/14 retained, city unknown.
+Country DE only from German careers office/presence context, never Ulm by HQ.
+Original descriptions/media/layout not republished. Generic protected-text/media
+copyright clauses distinguished from explicit metadata/data/automation/private-only
+restrictions; Sailer/HARTMANN/RSU remain held. Ravensburger source loader currently
+returns error placeholder; no current complete import established.

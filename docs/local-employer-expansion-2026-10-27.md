@@ -83,5 +83,18 @@ Die bestehenden Limits von **300 Requests / acht Minuten** bleiben unverändert.
 Kein bezahlter Feed und keine neue Datenbank oder Cloudflare-Speicherinstanz.
 
 166 Offline-Tests bestanden, darunter sechs neue Tests für diese Quellen und die
-eng begrenzte Aufgabenprüfung. Finale Veröffentlichungsdaten und Live-Prüfungen
-werden nach dem erfolgreichen GitHub-Lauf in `measurements.json` dokumentiert.
+eng begrenzte Aufgabenprüfung. Finale Veröffentlichungsdaten und 49 bestandene
+Live-Prüfungen sind in `measurements.json` dokumentiert.
+
+## Veröffentlichter Stand
+
+659 eindeutige aktive Stellen bei 289 Arbeitgebern, davon 349
+Performance/Growth und verwandte Rollen. 70 Stellen in der gemeinsamen
+Region; 2 tatsächlich Biberach an der Riß,
+13 Ulm und 6 Neu-Ulm. Das Ziel von 1.000 bleibt unerreicht.
+
+[Erfolgreicher vollständiger Aktualisierungslauf](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40585591247):
+295 Requests, 134273ms,
+130/130 versuchte Quellen erfolgreich,
+0 fehlgeschlagen. 49 Live-Prüfungen bestanden.
+Cloudflare-Version: 2e12e2a9-877f-4cb3-ae18-f53c6fb2c84a.

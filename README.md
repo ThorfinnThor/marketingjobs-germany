@@ -4,18 +4,18 @@ Statischer Deutschland-Atlas für Marketing-Stellen aus geprüften Arbeitgeberqu
 Node 24 LTS für Import/Tests/Build, Vanilla JS/CSS im Browser. Keine Datenbank und
 kein Produktionsserver. Ein privates Repository macht die Website nicht privat.
 
-Aktuell veröffentlicht und geprüft (27.10.2026): **652 eindeutige aktive Jobs bei
-285 Arbeitgebern**, davon 345 Performance/Growth und verwandte Rollen.
-153 aktivierte Quellen, täglich 03:17 UTC, Ulm/Stuttgart-, Süddeutschland- und Skillfilter.
-160 Tests und der vollständige GitHub-Refresh/Deploy bestanden.
+Aktuell veröffentlicht und geprüft (27.10.2026): **659 eindeutige aktive Jobs bei
+289 Arbeitgebern**, davon 349 Performance/Growth und verwandte Rollen.
+156 aktivierte Quellen, täglich 03:17 UTC, Ulm/Stuttgart-, Süddeutschland- und Skillfilter.
+166 Tests und der vollständige GitHub-Refresh/Deploy bestanden.
 **Das neue Ziel von 1.000 echten Jobs ist noch nicht erreicht.**
 [Live-Jobs](https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/) ·
-[Verifizierter Aktualisierungslauf](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40561831280) ·
+[Verifizierter Aktualisierungslauf](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40585591247) ·
 [Quellenprüfung und offene Zugänge](docs/source-expansion-1000.md).
 
-Weitere direkte Arbeitgeber: 67 bestätigte Jobs in der gemeinsamen Region,
-inklusive präziser Links für Neu-Ulm, Biberach an der Riß und Bad Waldsee.
-[Quellenbelege, Einschränkungen und Ortsprüfung](docs/regional-commerce-expansion-2026-10-27.md).
+Weitere lokale Arbeitgeber: Carnegiea (Biberach an der Riß), ZwickRoell (Ulm)
+und ShopDirect/Bohnacker (individuelle Stadt unbekannt). 70 bestätigte Jobs
+in der gemeinsamen Region. [Neue Quellen und Ortsprüfung](docs/local-employer-expansion-2026-10-27.md).
 
 ## Installation und Vorschau
 
@@ -46,7 +46,7 @@ npm run check:budget
 ```
 
 Registry und letzter guter Stand liegen unter `data/`; unsichere Treffer in
-`review.json`, 267 dokumentierte Kandidaten in `company-backlog.json`. Keine
+`review.json`, 283 dokumentierte Kandidaten in `company-backlog.json`. Keine
 Roh-HTML-Archive. Vollbeschreibungen werden nur vorübergehend verarbeitet;
 veröffentlicht werden Fakten und eigene Kurzfassungen. Unbekanntes bleibt null.
 
@@ -58,7 +58,7 @@ erfordert `approval: "metadata-only-approved"`, offizielle Verlinkung sowie
 Endpoint- und Bedingungs-Prüfdatum. Bei Unsicherheit zurückstellen. Öffentliche
 Erreichbarkeit ist keine Volltextlizenz und keine pauschale Rechtsfreigabe.
 
-Aktiv: 153 aktivierte Quellen über Personio XML, das beobachtete Personio-HTML-
+Aktiv: 156 aktivierte Quellen über Personio XML, das beobachtete Personio-HTML-
 Template, die öffentliche Ashby Posting API und die Greenhouse Job Board API.
 Dazu kommt die geprüfte eigene Stellenliste der Smarketer Group: vollständiges
 eingebettetes JSON wird gegen die sichtbare Stellenanzahl geprüft; relevante
