@@ -58,7 +58,8 @@ export function dedupeJobs(jobs) {
   const accepted=[], ids=new Map(), urls=new Map(), signatures=new Map();
   for (const job of [...jobs].sort((a,b)=>a.id.localeCompare(b.id))) {
     const url = canonicalJobUrl(job.source_url);
-    const signature = [job.company_id,keyText(job.title).replace(/[^a-z0-9]/g,''),JSON.stringify(job.locations),job.remote_type,JSON.stringify(job.eligible_countries)].join('|');
+    const title=keyText(job.title).replace(/\((?:[mfwad]\s*[/|]\s*){1,2}[mfwad]\)|\(all genders\)/g,'');
+    const signature = [job.company_id,title.replace(/[^a-z0-9]/g,''),JSON.stringify(job.locations),job.remote_type,JSON.stringify(job.eligible_countries)].join('|');
     const existing = ids.get(job.id)||urls.get(url)||signatures.get(signature);
     if (existing) continue;
     accepted.push(job); ids.set(job.id,job); urls.set(url,job); signatures.set(signature,job);

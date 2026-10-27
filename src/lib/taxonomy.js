@@ -1,11 +1,12 @@
 import { plain, keyText } from './safe.js';
+import { skillCatalog } from './skills.js';
 
 export const categories = [
   ['performance-marketing','Performance Marketing', /performance[ -]?marketing/i, true],
   ['growth-marketing','Growth Marketing', /growth[ -]?(marketing|marketer)|wachstumsmarketing/i, true],
   ['paid-search','Paid Search / SEA / PPC', /paid search|\bSEA\b|\bPPC\b|google ads|microsoft (?:ads|advertising)|bing ads|search engine advertising|suchmaschinenwerbung/i, true],
   ['paid-social','Paid Social', /paid social|social media ads|meta ads|facebook ads|tiktok ads/i, true],
-  ['paid-media','Paid Media / Media Buying', /paid media|media buy(?:ing|er)|retail media|marketplace advertising|amazon advertising|paid advertising/i, true],
+  ['paid-media','Paid Media / Media Buying', /paid media|media buy(?:ing|er)|retail media|marketplace advertising|amazon advertising|paid advertising|programmatic (?:advertising|campaign|trading|manager|consultant)/i, true],
   ['user-acquisition','User Acquisition', /user acquisition/i, true],
   ['crm-lifecycle','CRM / Lifecycle / Retention', /\bCRM\b|lifecycle|retention marketing/i, false],
   ['email-automation','E-Mail / Marketing Automation', /e[ -]?mail[ -]?marketing|marketing(?: operations\s*[&/]\s*|[ -])automation/i, false],
@@ -17,35 +18,27 @@ export const categories = [
   ['digital-marketing','Digital / Product Marketing', /(?:online|digital|product|produkt)[ -]?(?:marketing|marketer)/i, false]
 ].map(([id,label,pattern,core]) => ({id,label,pattern,core}));
 
-const skills = [
-  ['Google Ads', /\bgoogle ads\b|\badwords\b/i], ['Microsoft Ads', /microsoft (?:ads|advertising)|bing ads/i],
-  ['Meta Ads', /meta ads|facebook ads|meta advertising/i], ['TikTok Ads', /tiktok ads|tiktok advertising/i],
-  ['LinkedIn Ads', /linkedin ads|linkedin advertising/i], ['GA4', /\bGA4\b|google analytics 4/i],
-  ['GTM', /\bGTM\b|google tag manager/i], ['Looker Studio', /looker studio/i], ['HubSpot', /\bhubspot\b/i],
-  ['Salesforce', /\bsalesforce\b/i], ['Braze', /\bbraze\b/i], ['Klaviyo', /\bklaviyo\b/i],
-  ['SQL', /\bSQL\b/i], ['A/B-Testing', /a\s*\/\s*b[ -]?(?:test|testing)|split test/i],
-  ['CAC', /\bCAC\b|customer acquisition cost/i], ['ROAS', /\bROAS\b|return on ad spend/i],
-  ['LTV', /\bLTV\b|lifetime value/i], ['Attribution', /\battribution\b|attributionsmodell/i]
-];
-
 export function roleTasks(description) {
   const text = plain(description);
-  const start = /(?:your (?:responsibilities|tasks|mission|role)|what you(?:'|’)ll do|what you will do|the role|deine? (?:aufgaben?|rolle|mission)|ihre aufgaben|das erwartet dich|aufgaben\s*:|was dich erwartet|wo du mit anpacken)/i.exec(text);
+  const start = /(?:your (?:responsibilities|tasks|mission|role)|what you(?:'|’)ll do|what you will do|the role|deine? (?:aufgaben?|rolle|mission)|ihre aufgaben|das erwartet dich|aufgaben\s*:|was dich (?:bei uns )?erwartet|was du bei uns machst|wo du mit anpacken)/i.exec(text);
   if (!start) return '';
   const rest = text.slice(start.index + start[0].length);
-  const end = /(?:about us|über uns|was wir bieten|what we offer|dein profil|was du mitbringst|what you bring|about you|your profile|your qualifications|benefits|about the company)/i.exec(rest);
+  const end = /(?:about us|über uns|was wir bieten|what we offer|dein profil|was du mitbringst|das bringst du mit|what you bring|what you(?:'|’)ll bring|about you|your profile|your qualifications|benefits|about the company)/i.exec(rest);
   return rest.slice(0, end?.index ?? 6500);
 }
 
 export function classify(title, description = '') {
   const t = plain(title), tasks = roleTasks(description), reasons = [];
-  if(/initiativbewerbung|speculative application|open application|talent\s*(?:pool|community)|future (?:talent|opportunities)/i.test(t))return {decision:'reject',category:null,confidence:0.99,reasons:['Talentpool/Initiativbewerbung ohne konkrete offene Stelle'],version:'marketing-de-en-v3'};
-  const excluded = /\b(?:software|backend|frontend|full[ -]?stack|performance|growth)\s+(?:engineer|developer)|\b(?:sales|vertrieb|recruit(?:er|ing)|talent acquisition|public relations|event manager|graphic designer|grafikdesign|creative designer|art director|video editor|videograf|people.{0,5}culture|HR.{0,5}office)\b/i;
+  if(/initiativbewerbung|speculative application|open application|talent\s*(?:pool|community)|future (?:talent|opportunities)/i.test(t))return {decision:'reject',category:null,confidence:0.99,reasons:['Talentpool/Initiativbewerbung ohne konkrete offene Stelle'],version:'marketing-de-en-v4'};
+  const excluded = /\b(?:software|backend|frontend|full[ -]?stack|performance|growth)\s+(?:engineer|developer)|\b(?:sales|vertrieb|recruit(?:er|ing)|talent acquisition|public relations|event manager|people.{0,5}culture|HR.{0,5}office)\b/i;
   const strong = categories.filter(c => c.core && c.pattern.test(t));
-  if (excluded.test(t) || /\b(?:engineer|developer|entwickler|product manager|decision scientist|data scientist|business development|account executive|customer success)\b/i.test(t)) return { decision:'reject', category:null, confidence:0.99, reasons:['Ausgeschlossene Rollenfamilie im Titel'], version:'marketing-de-en-v3' };
+  if (excluded.test(t) || /\b(?:engineer|developer|entwickler|product manager|decision scientist|data scientist|business development|new business|account executive|customer success)\b/i.test(t)) return { decision:'reject', category:null, confidence:0.99, reasons:['Ausgeschlossene Rollenfamilie im Titel'], version:'marketing-de-en-v4' };
   const titleHits = categories.filter(c => c.pattern.test(t) && (c.id!=='crm-lifecycle'||/\bCRM\b|(?:customer|user|marketing|email) lifecycle|lifecycle marketing|retention marketing/i.test(t)));
   const taskHits = categories.filter(c => c.pattern.test(tasks) && (c.id!=='crm-lifecycle'||/\bCRM\b|(?:customer|user|marketing|email) lifecycle|lifecycle marketing|retention marketing/i.test(tasks)));
-  const marketingTitle = /marketing|marketer|\bSEA\b|\bSEO\b|\bPPC\b|paid (?:social|media|search)|media buy|user acquisition|demand gen|\bCRM\b|lifecycle|conversion rate|social media|(?:performance|growth) (?:manager|lead|director)|(?:head|director) (?:of )?(?:performance|growth)/i.test(t);
+  const creative=/graphic designer|grafikdesign|creative designer|art director|video editor|videograf|performance designer|creative strategist|performance creative|content creator/i.test(t);
+  const coreTask=taskHits.some(c=>c.core);
+  if(creative&&(!coreTask||!/creatives?|werbemittel|werbeanzeigen|\bads\b|kampagn|campaign|a\s*\/\s*b/i.test(tasks)))return {decision:'reject',category:null,confidence:0.95,reasons:['Kreativrolle ohne belegte Performance-/Growth-Aufgabe'],version:'marketing-de-en-v4'};
+  const marketingTitle = creative&&coreTask||/marketing|marketer|\bSEA\b|\bSEO\b|\bPPC\b|paid (?:social|media|search)|media buy|(?:digital )?media (?:plann|consult|strateg)|mediaplan|user acquisition|demand gen|\bCRM\b|lifecycle|conversion rate|social media|(?:performance|growth) (?:manager|lead|director)|(?:head|director) (?:of )?(?:performance|growth)/i.test(t);
   let match = titleHits.find(c => c.core) || titleHits[0];
   if (match) reasons.push(`Titel: ${match.label}`);
   if (!match && marketingTitle && taskHits.length) { match = taskHits[0]; reasons.push(`Aufgabenabschnitt: ${match.label}`); }
@@ -53,19 +46,25 @@ export function classify(title, description = '') {
     const channel=/google ads|microsoft (?:ads|advertising)|bing ads/i.test(tasks)?'paid-search':/meta ads|facebook ads|tiktok ads/i.test(tasks)?'paid-social':null;
     if(channel){match=categories.find(c=>c.id===channel);reasons.push(`Konkrete Kampagnenaufgabe: ${match.label}`);}
   }
-  if (!match) return { decision:taskHits.length ? 'review':'reject', category:null, confidence:taskHits.length ? 0.45:0.1, reasons:['Kein belastbarer Marketing-Rollenbezug im Titel'], version:'marketing-de-en-v3' };
+  if (!match) return { decision:taskHits.length ? 'review':'reject', category:null, confidence:taskHits.length ? 0.45:0.1, reasons:['Kein belastbarer Marketing-Rollenbezug im Titel'], version:'marketing-de-en-v4' };
   const general = match.id === 'digital-marketing';
-  if (general && !/kampagn|campaign|ads\b|funnel|conversion|lead gener|marketing strateg|go.to.market|positionierung|positioning|customer acquisition/i.test(tasks)) return {decision:'review', category:match.id, confidence:0.6, reasons:[...reasons,'Allgemeines Marketing: konkrete Aufgabe noch prüfen'],version:'marketing-de-en-v3'};
-  if (/social media|content creator|content manager|communications|kommunikation/i.test(t) && !strong.length && !taskHits.some(c=>c.core)) return {decision:'reject',category:null,confidence:0.95,reasons:['Content-/Kommunikationsrolle ohne Performance-/Growth-Aufgabe'],version:'marketing-de-en-v3'};
-  return {decision:'publish', category:match.id, confidence:strong.length ? 0.97 : titleHits.length ? 0.9 : 0.83, reasons, version:'marketing-de-en-v3'};
+  if (general && !/kampagn|campaign|ads\b|funnel|conversion|lead gener|marketing strateg|go.to.market|positionierung|positioning|customer acquisition/i.test(tasks)) return {decision:'review', category:match.id, confidence:0.6, reasons:[...reasons,'Allgemeines Marketing: konkrete Aufgabe noch prüfen'],version:'marketing-de-en-v4'};
+  if (/social media|content creator|content manager|communications|kommunikation/i.test(t) && !strong.length && !taskHits.some(c=>c.core)) return {decision:'reject',category:null,confidence:0.95,reasons:['Content-/Kommunikationsrolle ohne Performance-/Growth-Aufgabe'],version:'marketing-de-en-v4'};
+  return {decision:'publish', category:match.id, confidence:strong.length ? 0.97 : titleHits.length ? 0.9 : 0.83, reasons, version:'marketing-de-en-v4'};
 }
 
 export function extractSkills(title, description) {
-  const text=plain(description),start=/(?:dein profil|deine qualifikationen|was du mitbringst|your (?:profile|qualifications|skills)|what you bring|about you)/i.exec(text);
+  const text=plain(description),start=/(?:dein profil|deine qualifikationen|was du mitbringst|das bringst du mit|your (?:profile|qualifications|skills)|what you bring|what you(?:'|’)ll bring|about you)/i.exec(text);
   const rest=start?text.slice(start.index+start[0].length):'';
   const end=/(?:about us|über uns|was wir bieten|what we offer|benefits|about the company)/i.exec(rest);
   const evidenceText = `${plain(title)}\n${roleTasks(description)}\n${rest.slice(0,end?.index??4500)}`;
-  return skills.flatMap(([tag, pattern]) => { const hit = pattern.exec(evidenceText); return hit ? [{tag,evidence:hit[0]}] : []; });
+  return skillCatalog.flatMap(({label:tag,pattern}) => { const hit = pattern.exec(evidenceText); return hit ? [{tag,evidence:hit[0]}] : []; });
+}
+export function shouldFetchMarketingDetail(title) {
+  const result=classify(title);
+  if(result.decision!=='reject')return true;
+  if(result.reasons.some(r=>/Ausgeschlossene|Talentpool/.test(r)))return false;
+  return /marketing|marketer|\bCRM\b|social media|paid (?:social|media|search)|performance (?:creative|designer)|creative strategist|(?:digital )?media (?:plann|consult|strateg)|mediaplan|conversion|growth (?:manager|lead)/i.test(title);
 }
 export function seniority(title) {
   const t = keyText(title);

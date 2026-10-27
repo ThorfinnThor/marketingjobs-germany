@@ -32,7 +32,8 @@ export const cities = [
   ['Bergisch Gladbach','Nordrhein-Westfalen',7.133,50.993,['bergisch gladbach']], ['Krefeld','Nordrhein-Westfalen',6.565,51.331,['krefeld']],
   ['Ulm','Baden-Württemberg',9.988,48.401,['ulm']], ['Heilbronn','Baden-Württemberg',9.218,49.142,['heilbronn']],
   ['Bayreuth','Bayern',11.578,49.948,['bayreuth']], ['Wunstorf','Niedersachsen',9.427,52.428,['wunstorf']],
-  ['Vellmar','Hessen',9.464,51.359,['vellmar']], ['Uslar','Niedersachsen',9.635,51.658,['uslar']]
+  ['Vellmar','Hessen',9.464,51.359,['vellmar']], ['Uslar','Niedersachsen',9.635,51.658,['uslar']],
+  ['Achim','Niedersachsen',null,null,['achim']]
 ].map(([name,region,lon,lat,aliases])=>({name,region,lon,lat,aliases}));
 
 const regions = [...new Set(cities.map(c=>c.region))];
@@ -47,7 +48,7 @@ export function locations(raw) {
   const values = (raw || []).map(v => typeof v === 'string' ? {label:v} : v).filter(Boolean);
   const found = [];
   for (const value of values) {
-    const text = keyText([value.label,value.city].filter(Boolean).join(' '));
+    const text = keyText([value.label,value.city].filter(Boolean).join(' ')).replace(/\(bei [^)]*\)/g,'');
     const country = value.country ? (/^(de|deu|germany|deutschland)$/i.test(value.country) ? 'DE' : value.country) : null;
     if(!country && /\b(?:united states|usa|new hampshire|united kingdom|australia|canada)\b/.test(text) && !/\b(?:germany|deutschland)\b/.test(text))continue;
     const hits = cities.filter(c => c.aliases.some(a => new RegExp(`(?:^|[^a-z])${a}(?:$|[^a-z])`).test(text)));

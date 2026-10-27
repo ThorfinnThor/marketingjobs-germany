@@ -11,7 +11,7 @@ import { hash } from '../lib/safe.js';
 const root=fileURLToPath(new URL('../..',import.meta.url));
 export async function ingest({rootDir=root,client=new HttpClient(),now=new Date().toISOString()}={}) {
   const [sources,companies,oldJobs,oldState,oldReview]=await Promise.all(['sources','companies','jobs','source-state','review'].map(f=>readJson(join(rootDir,`data/${f}.json`))));
-  const processingVersion=hash(await Promise.all(['lib/normalize.js','lib/taxonomy.js','lib/geo.js','ingest/adapters/personio.js','ingest/adapters/personio-html.js','ingest/adapters/ashby.js','ingest/adapters/greenhouse.js','ingest/adapters/smarketer.js'].map(f=>readFile(new URL(`../${f}`,import.meta.url),'utf8'))));
+  const processingVersion=hash(await Promise.all(['lib/normalize.js','lib/taxonomy.js','lib/skills.js','lib/geo.js','ingest/adapters/personio.js','ingest/adapters/personio-html.js','ingest/adapters/ashby.js','ingest/adapters/greenhouse.js','ingest/adapters/smarketer.js','ingest/adapters/softgarden.js','ingest/adapters/recruitee.js','ingest/adapters/havas.js','ingest/adapters/index.js'].map(f=>readFile(new URL(`../${f}`,import.meta.url),'utf8'))));
   const state={...oldState}, bySource=new Map(sources.map(s=>[s.id,oldJobs.filter(j=>j.source_id===s.id)]));
   const review=oldReview.filter(j=>!sources.find(s=>s.id===j.source_id)?.enabled);
   const robots=new Map();

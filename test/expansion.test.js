@@ -49,7 +49,7 @@ test('marketing channels do not admit recruiters, engineers or product managers'
 });
 test('skill evidence may come from requirements but not company or benefits boilerplate',()=>{
   const tags=extractSkills('SEA Manager','Deine Aufgaben: Kampagnen steuern. Dein Profil: Erfahrung mit Google Ads und GA4. Was wir bieten: HubSpot und SQL Workshops.');
-  assert.deepEqual(tags.map(t=>t.tag),['Google Ads','GA4']);
+  assert.deepEqual(tags.map(t=>t.tag),['Google Ads','SEA / Paid Search','GA4']);
   assert.equal(classify('Social Media Manager','Your tasks: Plan organic social content. About You: You know paid social.').decision,'reject');
   assert.equal(classify('B2B Partnerships & Influencer Marketing Manager','Your tasks: Manage the partnership lifecycle and campaigns.').category,'affiliate-partnerships');
   assert.notEqual(classify('Marketing Manager','Your tasks: Manage the contract lifecycle.').category,'crm-lifecycle');

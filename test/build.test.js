@@ -15,6 +15,8 @@ test('real snapshot builds readable atlas, search, real detail, companies, and a
   const search=await readFile(join(root,'dist/jobs/index.html'),'utf8');
   assert.ok(homepage.includes(`${result.active_jobs} einzigartige Stellen`));
   assert.ok(search.includes(`${result.active_jobs} offene Stellen`));
+  const version=search.match(/search\.js\?v=([a-f0-9]{12})/)?.[1];assert.ok(version,'versioned browser entry point');
+  for(const name of ['search.js','filter.js'])assert.ok((await readFile(join(root,'dist/assets',name),'utf8')).includes(`skills.js?v=${version}`),'module graph shares the asset version');
   const job=jobs[0];const detail=await readFile(join(root,'dist/jobs',job.slug,'index.html'),'utf8');
   assert.ok(detail.includes(job.apply_url.replace(/&/g,'&amp;')));assert.ok(detail.includes('Zuletzt bestätigt'));
   assert.ok(!detail.includes('application/ld+json'),'Metadata-only summaries do not qualify for JobPosting');
@@ -40,6 +42,7 @@ test('public build is deterministic and excludes internal attempt timestamps and
     for(const file of await listFiles(join(root,'data')))await copyFile(file,join(temp,'data',file.split('/').at(-1)));
     for(const file of await listFiles(join(root,'public')))await copyFile(file,join(temp,'public',file.slice(join(root,'public').length+1)));
     await copyFile(join(root,'src/lib/search.js'),join(temp,'src/lib/search.js'));
+    await copyFile(join(root,'src/lib/skills.js'),join(temp,'src/lib/skills.js'));
     const before=await build({rootDir:temp,siteUrl:'https://atlas.example',now:'2026-10-26T12:00:00Z'});
     const states=JSON.parse(await readFile(join(temp,'data/source-state.json')));
     for(const state of Object.values(states)) {state.last_attempt='2026-10-26T23:59:59Z';state.etag='internal-new-etag';}

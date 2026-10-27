@@ -15,6 +15,7 @@ export async function build({rootDir=root,siteUrl=process.env.SITE_URL,now=proce
   validateData({jobs:allJobs,companies,sources,state,review});
   const jobs=activeJobs(allJobs,now).sort((a,b)=>(b.date_posted||b.first_seen).localeCompare(a.date_posted||a.first_seen)||a.id.localeCompare(b.id));
   const origin=siteOrigin(siteUrl),local=new URL(origin).hostname==='localhost',s=stats(jobs);
+  const assetVersion=hash(await Promise.all(['public/assets/search.js','public/assets/styles.css','src/lib/search.js','src/lib/skills.js'].map(p=>readFile(join(rootDir,p),'utf8')))).slice(0,12);
   const companyMap=new Map(companies.map(c=>[c.id,c]));
   const publicState=sources.filter(s=>s.enabled).map(s=>({id:s.id,status:state[s.id]?.status||'pending',last_success:state[s.id]?.last_success?.slice(0,10)||null,error:state[s.id]?.error||null}));
   // Hash public semantics only; attempt times, missing counters and conditional headers do not force deployment.
@@ -26,7 +27,7 @@ export async function build({rootDir=root,siteUrl=process.env.SITE_URL,now=proce
   async function page(path,title,description,body,{noindex=false,active='atlas'}={}) {
     const filename=path.endsWith('.html')?path.slice(1):join(path.slice(1),'index.html');
     const dest=join(dist,filename);await mkdir(dirname(dest),{recursive:true});
-    await writeFile(dest,layout({title,description,body,path,origin,noindex:noindex||local,active,snapshot}));
+    await writeFile(dest,layout({title,description,body,path,origin,noindex:noindex||local,active,snapshot,assetVersion}));
     if(!noindex&&path!=='/404.html')routes.push(path);
   }
   await page('/','Marketing-Jobs in Deutschland entdecken',`${s.total} offene Marketing-Stellen bei ${s.companies} Unternehmen. Performance, Growth, Paid Media und mehr aus offiziellen Firmenquellen.`,atlasBody({jobs,companies,sources,state,mapPath:map.path}));
@@ -55,6 +56,13 @@ export async function build({rootDir=root,siteUrl=process.env.SITE_URL,now=proce
   const assets=join(dist,'assets');await mkdir(assets,{recursive:true});
   for(const filename of ['styles.css','search.js','favicon.svg'])await copyFile(join(rootDir,'public/assets',filename),join(assets,filename));
   await copyFile(join(rootDir,'src/lib/search.js'),join(assets,'filter.js'));
+  await copyFile(join(rootDir,'src/lib/skills.js'),join(assets,'skills.js'));
+  // Version the complete module graph so returning visitors receive compatible
+  // filter code after deployments despite the one-hour static asset cache.
+  for(const name of ['search.js','filter.js']){
+    const path=join(assets,name),code=await readFile(path,'utf8');
+    await writeFile(path,code.replace(/from '\.\/(filter|skills)\.js'/g,`from './$1.js?v=${assetVersion}'`));
+  }
   await copyFile(join(rootDir,'public/_headers'),join(dist,'_headers'));
   await mkdir(join(dist,'data'),{recursive:true});
   const index=jobs.map(j=>({id:j.id,title:j.title,slug:j.slug,company:companyMap.get(j.company_id).name,company_id:j.company_id,employer_type:companyMap.get(j.company_id).employer_type,category:j.category,tags:j.tags,seniority:j.seniority,employment_type:j.employment_type,locations:j.locations.map(({city,region,country})=>({city,region,country})),remote_type:j.remote_type,language:j.language}));

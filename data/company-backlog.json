@@ -510,39 +510,47 @@
   {
     "company_id": "almedia",
     "name": "Almedia",
-    "employer_type": "saas",
-    "official_website": "https://almedia.co/",
+    "employer_type": "digital_services",
+    "official_website": "https://almedia.co",
     "careers_url": "https://almedia.co/careers",
     "ats": "ashby",
     "board_identifier": "almedia",
     "board_url": "https://jobs.ashbyhq.com/almedia",
-    "endpoint": null,
-    "endpoint_verified": false,
-    "official_link_verified": false,
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/almedia",
+    "endpoint_verified": true,
+    "official_link_verified": true,
     "official_link_evidence": {
-      "url": "https://almedia.co/privacy-notice-for-recruitment",
-      "method": "Official Privacy Notice7.2 explicitly confirms Ashby. Official careers page currently lists exact Growth/CRM/UA/Paid Social Berlin roles. Direct site-to-Ashby anchor dynamic and not yet visible. Supplemental primary company representative posts below point to exact namespace."
+      "url": "https://almedia.co/careers",
+      "target": "https://jobs.ashbyhq.com/almedia",
+      "method": "Official raw HTML inline CONFIG endpoint window.location.origin + /api/jobs; source local work/official-almedia-primary.html Official endpoint JSON has success true and jobs pointing to exact jobs.ashbyhq.com/almedia namespace; local work/research-almedia-api.txt"
     },
-    "de_connection": null,
-    "example_role": null,
-    "verified_at": "2026-10-27T09:04:57.758Z",
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://jobs.ashbyhq.com/almedia/ee0d5e28-4394-41e9-8a79-7972bb1eb631"
+    },
+    "example_role": {
+      "title": "Director of Customer Lifecycle (CRM)",
+      "evidence_url": "https://jobs.ashbyhq.com/almedia/ee0d5e28-4394-41e9-8a79-7972bb1eb631",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T09:52:47.150Z",
     "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
-    "status": "pending",
-    "publication_mode": "metadata-only-proposed",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
     "robots": {
-      "url": null,
-      "status": "unverified",
-      "policy": null
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "status": 401,
+      "policy": "RFC9309-unavailable-public-api"
     },
     "terms": {
-      "status": "unverified-or-restricted",
-      "urls": [],
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://almedia.co/careers"
+      ],
       "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
       "full_description_republication": false
     },
-    "blockers": [
-      "Official provenance missing"
-    ]
+    "blockers": []
   },
   {
     "company_id": "alphapet-ventures",
@@ -666,6 +674,50 @@
       "status": "reviewed-metadata-only",
       "urls": [
         "https://asellerate.com/jobs"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": []
+  },
+  {
+    "company_id": "autoscout24",
+    "name": "AutoScout24",
+    "employer_type": "digital_services",
+    "careers_url": "https://www.autoscout24.de/as24-career-pages/search-roles/",
+    "ats": "greenhouse",
+    "board_identifier": "autoscout24",
+    "board_url": "https://job-boards.greenhouse.io/autoscout24",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/autoscout24/jobs?content=true",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.autoscout24.de/as24-career-pages/",
+      "target": "https://job-boards.greenhouse.io/autoscout24",
+      "method": "ApplyNow0 -> /as24-career-pages/search-roles/; official searchroles Apply10 exact https://job-boards.greenhouse.io/autoscout24/jobs/8035361003"
+    },
+    "de_connection": {
+      "evidence": "Munich (Germany)",
+      "url": "https://job-boards.greenhouse.io/autoscout24/jobs/8035361003"
+    },
+    "example_role": {
+      "title": "Senior SEO Manager Content & AEO (m/w/d)",
+      "evidence_url": "https://job-boards.greenhouse.io/autoscout24/jobs/8035361003",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T10:00:00.151Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "robots": {
+      "url": "https://boards-api.greenhouse.io/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://www.autoscout24.de/as24-career-pages/search-roles/"
       ],
       "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
       "full_description_republication": false
@@ -1040,6 +1092,51 @@
     "blockers": []
   },
   {
+    "company_id": "braineffect",
+    "name": "BRAINEFFECT",
+    "employer_type": "ecommerce",
+    "official_website": "https://brain-effect.com/",
+    "careers_url": "https://brain-effect.com/fr-fr/pages/jobs",
+    "ats": "greenhouse",
+    "board_identifier": "braineffectjobs",
+    "board_url": "https://job-boards.greenhouse.io/braineffectjobs",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/braineffectjobs/jobs?content=true",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://brain-effect.com/fr-fr/pages/jobs",
+      "target": "https://job-boards.greenhouse.io/embed/job_board?for=braineffectjobs",
+      "method": "Official French careerspage GreenhouseJobBoard link25 at line161 clicked to exact employerboard. All6Marketingcurrentroles Berlin. Observed embed query for=braineffectjobs; transient validityToken omitted in stored evidence."
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://job-boards.greenhouse.io/braineffectjobs/jobs/6220209004"
+    },
+    "example_role": {
+      "title": "Content Creator- Performance / Paid Social (f/m/x)",
+      "evidence_url": "https://job-boards.greenhouse.io/braineffectjobs/jobs/6220209004",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T09:52:47.150Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "robots": {
+      "url": "https://boards-api.greenhouse.io/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://brain-effect.com/fr-fr/pages/jobs"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": []
+  },
+  {
     "company_id": "buddybrand",
     "name": "Buddybrand",
     "employer_type": "agency",
@@ -1271,6 +1368,45 @@
     ]
   },
   {
+    "company_id": "commercetools",
+    "name": "commercetools",
+    "employer_type": "digital_services",
+    "careers_url": "https://commercetools.com/careers",
+    "ats": "greenhouse",
+    "board_identifier": "commercetools",
+    "board_url": "https://job-boards.greenhouse.io/commercetools",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/commercetools/jobs?content=true",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://commercetools.com/careers",
+      "target": "https://job-boards.greenhouse.io/commercetools",
+      "method": "Official career HTML work/research-commercetools.txt declares const BOARD = 'commercetools'; fetch('https://boards-api.greenhouse.io/v1/boards/' + BOARD + '/jobs?content=true')"
+    },
+    "de_connection": null,
+    "example_role": null,
+    "verified_at": "2026-10-27T09:56:02.180Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "verified-inactive",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://boards-api.greenhouse.io/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "unverified-or-restricted",
+      "urls": [
+        "https://commercetools.com/careers"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "No currently eligible German marketing job confirmed; not activated to preserve the daily import budget."
+    ]
+  },
+  {
     "company_id": "construktiv",
     "name": "construktiv GmbH",
     "employer_type": "agency",
@@ -1306,6 +1442,46 @@
     },
     "blockers": [
       "Official provenance missing"
+    ]
+  },
+  {
+    "company_id": "contentful",
+    "name": "Contentful",
+    "employer_type": "digital_services",
+    "official_website": "https://www.contentful.com",
+    "careers_url": "https://www.contentful.com/careers/",
+    "ats": "greenhouse",
+    "board_identifier": "contentful",
+    "board_url": "https://job-boards.greenhouse.io/contentful",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/contentful/jobs?content=true",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.contentful.com/careers/",
+      "target": "https://job-boards.greenhouse.io/contentful",
+      "method": "Official anchor68 links https://job-boards.greenhouse.io/contentful/jobs/8221365 Senior Software Engineer Personalization Berlin (ownership only)"
+    },
+    "de_connection": null,
+    "example_role": null,
+    "verified_at": "2026-10-27T09:52:47.150Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "verified-inactive",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://boards-api.greenhouse.io/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "unverified-or-restricted",
+      "urls": [
+        "https://www.contentful.com/careers/"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "No currently eligible German marketing job confirmed; not activated to preserve the daily import budget."
     ]
   },
   {
@@ -1583,6 +1759,93 @@
     "blockers": []
   },
   {
+    "company_id": "digital-loop",
+    "name": "Digital Loop GmbH",
+    "employer_type": "agency",
+    "official_website": "https://digital-loop.com/",
+    "careers_url": "https://digital-loop.com/karriere",
+    "ats": "personio",
+    "board_identifier": "digital-loop",
+    "board_url": "https://digital-loop.jobs.personio.de/",
+    "endpoint": "https://digital-loop.jobs.personio.de/xml",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://digital-loop.com/karriere",
+      "target": "https://digital-loop.jobs.personio.de/",
+      "method": "Official career https://digital-loop.com/karriere anchor6 links exact digital-loop.jobs.personio.de job application. Current target URL not clicked because only technical product role."
+    },
+    "de_connection": null,
+    "example_role": null,
+    "verified_at": "2026-10-27T10:00:00.151Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "verified-inactive",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://digital-loop.jobs.personio.de/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "unverified-or-restricted",
+      "urls": [
+        "https://digital-loop.com/agb"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "No currently eligible German marketing job confirmed; not activated to preserve the daily import budget."
+    ]
+  },
+  {
+    "company_id": "doctolib",
+    "name": "Doctolib",
+    "employer_type": "digital_services",
+    "official_website": "https://www.doctolib.de",
+    "careers_url": "https://careers.doctolib.com/",
+    "ats": "greenhouse",
+    "board_identifier": "doctolib",
+    "board_url": "https://job-boards.greenhouse.io/doctolib",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/doctolib/jobs?content=true",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://careers.doctolib.com/",
+      "target": "https://job-boards.greenhouse.io/doctolib",
+      "method": "Official fetched HTML work/research-doctolib.txt embeds list JSON with151jobs and absolute_url exactjob-boards.greenhouse.io/doctolib/jobs URLs. Parsedto work/doctolib-embedded.json"
+    },
+    "de_connection": {
+      "evidence": "Berlin, Berlin, Germany",
+      "url": "https://job-boards.greenhouse.io/doctolib/jobs/8037214003"
+    },
+    "example_role": {
+      "title": "Praktikum Product Marketing (x/f/m)",
+      "evidence_url": "https://job-boards.greenhouse.io/doctolib/jobs/8037214003",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T09:52:47.150Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://boards-api.greenhouse.io/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "unverified-or-restricted",
+      "urls": [
+        "https://careers.doctolib.com/"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Official provenance or reuse review incomplete"
+    ]
+  },
+  {
     "company_id": "e-dialog",
     "name": "e-dialog",
     "employer_type": "agency",
@@ -1664,6 +1927,102 @@
       "full_description_republication": false
     },
     "blockers": []
+  },
+  {
+    "company_id": "elephant-digital",
+    "name": "Elephant Digital",
+    "employer_type": "agency",
+    "official_website": "https://elephant-digital.de/",
+    "careers_url": "https://elephant-digital.de/",
+    "ats": "recruitee",
+    "board_identifier": "elephantdigital",
+    "board_url": "https://elephantdigital.recruitee.com/",
+    "endpoint": "https://elephantdigital.recruitee.com/api/offers.xml",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://elephant-digital.de/",
+      "target": "https://elephantdigital.recruitee.com/",
+      "method": "Official homepage topnavigation JOBS link4 clicked to exact Recruiteeboard; fourexplicitPerformanceMarketingjobtitles current."
+    },
+    "de_connection": {
+      "evidence": "Düsseldorf, 40549 ",
+      "url": "https://karriere.elephant-digital.de/o/performance-marketing-manager-mwd-google-ads-meta-dusseldorf"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager (m/w/d) – Google Ads & Meta | Düsseldorf",
+      "evidence_url": "https://karriere.elephant-digital.de/o/performance-marketing-manager-mwd-google-ads-meta-dusseldorf",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T09:52:47.150Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "robots": {
+      "url": "https://elephantdigital.recruitee.com/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://elephant-digital.de/agb/"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": [],
+    "endpoint_verified_at": "2026-10-27T10:08:13.948Z",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "feed_access_note": "Documented public XML feed; does not use the Careers Site JSON API scheduled to require employer tokens in February 2027."
+  },
+  {
+    "company_id": "emetriq",
+    "name": "emetriq GmbH",
+    "employer_type": "digital_services",
+    "official_website": "https://www.emetriq.com/",
+    "careers_url": "https://www.emetriq.com/karriere/jobs/",
+    "ats": "recruitee",
+    "board_identifier": "emetriq",
+    "board_url": "https://emetriq.recruitee.com/",
+    "endpoint": "https://emetriq.recruitee.com/api/offers.xml",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.emetriq.com/karriere/jobs/",
+      "target": "https://emetriq.recruitee.com/api/offers/",
+      "method": "Official HTML embeds https://www.emetriq.com/wp-content/plugins/recruitee-job-plugin/app.js ; supplied raw script sets apiEndpoint to exact public Recruitee offers URL. Evidence files research-emetriq.txt and research-emetriq-js.txt. No authorization required by the frontend headers."
+    },
+    "de_connection": {
+      "evidence": "Bonn; Hamburg",
+      "url": "https://emetriq.recruitee.com/o/senior-manager-sea-mwd-3"
+    },
+    "example_role": {
+      "title": "Senior Manager SEA (m/w/d)",
+      "evidence_url": "https://emetriq.recruitee.com/o/senior-manager-sea-mwd-3",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T10:00:00.151Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "robots": {
+      "url": "https://emetriq.recruitee.com/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://www.emetriq.com/agb/"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": [],
+    "endpoint_verified_at": "2026-10-27T10:08:13.948Z",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "feed_access_note": "Documented public XML feed; does not use the Careers Site JSON API scheduled to require employer tokens in February 2027."
   },
   {
     "company_id": "eminded",
@@ -2045,6 +2404,51 @@
     ]
   },
   {
+    "company_id": "havas-media",
+    "name": "Havas Media Germany",
+    "employer_type": "agency",
+    "official_website": "https://havasmedia.de/",
+    "careers_url": "https://havasmedia.de/karriere/",
+    "ats": "havas-html",
+    "board_identifier": "havas-media-official",
+    "board_url": "https://havasmedia.de/karriere/",
+    "endpoint": "https://havasmedia.de/karriere/",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://havasmedia.de/karriere/",
+      "target": "https://havasmedia.de/karriere/#offene-stellen",
+      "method": "Official first-party complete Havas jobs widget lists titles, German locations and exact Workday job links. Only structured list metadata used; no Workday API crawling."
+    },
+    "de_connection": {
+      "evidence": "Hamburg, Frankfurt, DE",
+      "url": "https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/Frankfurt/Consultant-fr-Performance-Marketing--all-gender-_JR0098958-1"
+    },
+    "example_role": {
+      "title": "Consultant für Performance Marketing (all gender)",
+      "evidence_url": "https://wd3.myworkdaysite.com/recruiting/havas/GroupExternalCareerSite/job/Frankfurt/Consultant-fr-Performance-Marketing--all-gender-_JR0098958-1",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T09:58:05.565Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "robots": {
+      "url": "https://havasmedia.de/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://havasmedia.de/karriere/"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": []
+  },
+  {
     "company_id": "hemro",
     "name": "Hemro Group",
     "employer_type": "ecommerce",
@@ -2131,6 +2535,46 @@
     ]
   },
   {
+    "company_id": "hometogo",
+    "name": "HomeToGo",
+    "employer_type": "digital_services",
+    "official_website": "https://www.hometogo.com/",
+    "careers_url": "https://www.hometogo.com/careers/",
+    "ats": "personio-html",
+    "board_identifier": "hometogo",
+    "board_url": "https://hometogo.jobs.personio.de/",
+    "endpoint": "https://hometogo.jobs.personio.de/",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.hometogo.com/careers/",
+      "target": "https://hometogo.jobs.personio.de/",
+      "method": "Official careers page iframe link25 clicked to exact Personio board. SEO/GEO product role; include only if taxonomy permits direct SEO product ownership."
+    },
+    "de_connection": null,
+    "example_role": null,
+    "verified_at": "2026-10-27T09:56:02.180Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "verified-inactive",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://hometogo.jobs.personio.de/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "unverified-or-restricted",
+      "urls": [
+        "https://www.hometogo.com/careers/"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "No currently eligible German marketing job confirmed; not activated to preserve the daily import budget."
+    ]
+  },
+  {
     "company_id": "hr-pioneers",
     "name": "HR Pioneers GmbH",
     "employer_type": "consultancy",
@@ -2181,37 +2625,47 @@
     "name": "IPG Mediabrands / Omnicom Media",
     "employer_type": "agency",
     "official_website": "https://www.ipgmediabrands.com/",
-    "careers_url": "https://careers.ipgmediabrands.com/postings/",
+    "careers_url": "https://careers.ipgmediabrands.com/posting-greenhouse/",
     "ats": "greenhouse",
     "board_identifier": "mediabrands",
     "board_url": "https://job-boards.greenhouse.io/mediabrands",
-    "endpoint": null,
-    "endpoint_verified": false,
-    "official_link_verified": false,
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/mediabrands/jobs?content=true",
+    "endpoint_verified": true,
+    "official_link_verified": true,
     "official_link_evidence": {
-      "url": "https://careers.ipgmediabrands.com/postings/",
-      "target": "https://job-boards.greenhouse.io/mediabrands",
-      "method": "Exact ATS board observed; official-site ownership link needs raw HTML/asset verification."
+      "url": "https://careers.ipgmediabrands.com/posting-greenhouse/?job_id=5091546007",
+      "target": "https://boards.greenhouse.io/embed/job_board/js?for=mediabrands",
+      "method": "Official job-detail HTML fetched by parent HttpClient (work/research-ipg-detail.txt) directly includes exact embed script; inspected locally."
     },
-    "de_connection": null,
-    "example_role": null,
-    "verified_at": "2026-10-27T09:02:58.680Z",
+    "de_connection": {
+      "evidence": "Düsseldorf, North Rhine-Westphalia, Germany; Frankfurt am Main, Hesse, Germany; Germany; Hamburg, Hamburg, Germany",
+      "url": "https://job-boards.greenhouse.io/mediabrands/jobs/5091546007"
+    },
+    "example_role": {
+      "title": "Campaign Manager Paid Social (all gender)",
+      "evidence_url": "https://job-boards.greenhouse.io/mediabrands/jobs/5091546007",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T09:52:47.150Z",
     "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
     "status": "pending",
     "publication_mode": "metadata-only-proposed",
     "robots": {
-      "url": null,
-      "status": "unverified",
-      "policy": null
+      "url": "https://boards-api.greenhouse.io/robots.txt",
+      "status": 200,
+      "policy": "parsed"
     },
     "terms": {
       "status": "unverified-or-restricted",
-      "urls": [],
+      "urls": [
+        "https://www.ipgmediabrands.com/terms-of-use/",
+        "https://www.ipgmediabrands.com/privacy-notice/"
+      ],
       "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
       "full_description_republication": false
     },
     "blockers": [
-      "Official provenance missing"
+      "getaddrinfo ENOTFOUND www.ipgmediabrands.com"
     ]
   },
   {
@@ -2513,6 +2967,89 @@
     }
   },
   {
+    "company_id": "justdice",
+    "name": "justDice",
+    "employer_type": "digital_services",
+    "careers_url": "https://justdice.io/jobs/",
+    "ats": "ashby",
+    "board_identifier": "justDice",
+    "board_url": "https://jobs.ashbyhq.com/justDice",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/justDice",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://justdice.io/jobs/",
+      "target": "https://jobs.ashbyhq.com/justDice",
+      "method": "Official jobs listing -> https://applike-group.com/jobs/837ac361-7035-4a57-831a-b3574a06780d/ Apply13 -> https://jobs.ashbyhq.com/justDice/837ac361-7035-4a57-831a-b3574a06780d"
+    },
+    "de_connection": {
+      "evidence": "Hamburg",
+      "url": "https://jobs.ashbyhq.com/justDice/837ac361-7035-4a57-831a-b3574a06780d"
+    },
+    "example_role": {
+      "title": "Working Student/Intern - Marketing (f/m/d)",
+      "evidence_url": "https://jobs.ashbyhq.com/justDice/837ac361-7035-4a57-831a-b3574a06780d",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T10:00:00.151Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "status": 401,
+      "policy": "RFC9309-unavailable-public-api"
+    },
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://justdice.io/jobs/"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": []
+  },
+  {
+    "company_id": "justplay",
+    "name": "JustPlay GmbH",
+    "employer_type": "digital_services",
+    "careers_url": "https://www.justplayengine.com/careers",
+    "ats": "ashby",
+    "board_identifier": "justplay-gmbh",
+    "board_url": "https://jobs.ashbyhq.com/justplay-gmbh",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/justplay-gmbh",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.justplayengine.com/careers",
+      "target": "https://jobs.ashbyhq.com/justplay-gmbh",
+      "method": "Official career Exploreopenpositions anchor0 direct https://jobs.ashbyhq.com/justplay-gmbh"
+    },
+    "de_connection": null,
+    "example_role": null,
+    "verified_at": "2026-10-27T10:00:00.151Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "verified-inactive",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "status": 401,
+      "policy": "RFC9309-unavailable-public-api"
+    },
+    "terms": {
+      "status": "unverified-or-restricted",
+      "urls": [
+        "https://www.justplayengine.com/careers"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "No currently eligible German marketing job confirmed; not activated to preserve the daily import budget."
+    ]
+  },
+  {
     "company_id": "kabs-service-logistik-gmbh",
     "name": "Kabs",
     "employer_type": "ecommerce",
@@ -2812,6 +3349,96 @@
     "blockers": []
   },
   {
+    "company_id": "lobeco",
+    "name": "LOBECO GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.lobeco.de/",
+    "careers_url": "https://www.lobeco.de/karriere/",
+    "ats": "personio",
+    "board_identifier": "lobeco-gmbh",
+    "board_url": "https://lobeco-gmbh.jobs.personio.de/",
+    "endpoint": "https://lobeco-gmbh.jobs.personio.de/xml",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.lobeco.de/karriere/",
+      "target": "https://lobeco-gmbh.jobs.personio.de/",
+      "method": "Official rawHTML work/research-lobeco.txt contains Borlabs base64 data-borlabs-cookie-content; decoded iframe id=personio-iframe src=https://lobeco-gmbh.jobs.personio.de/."
+    },
+    "de_connection": {
+      "evidence": "München; Berlin",
+      "url": "https://lobeco-gmbh.jobs.personio.de/job/2825849"
+    },
+    "example_role": {
+      "title": "(Senior) Performance Consultant (m/w/d) - Paid Social",
+      "evidence_url": "https://lobeco-gmbh.jobs.personio.de/job/2825849",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T10:00:00.151Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "robots": {
+      "url": "https://lobeco-gmbh.jobs.personio.de/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://www.lobeco.de/karriere/"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": []
+  },
+  {
+    "company_id": "mai-group",
+    "name": "MAI Marketing Automation Intelligence GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.mai-group.com/",
+    "careers_url": "https://www.mai-group.com/",
+    "ats": "personio",
+    "board_identifier": "mai-group",
+    "board_url": "https://mai-group.jobs.personio.de/",
+    "endpoint": "https://mai-group.jobs.personio.de/xml",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.mai-group.com/",
+      "target": "https://mai-group.jobs.personio.de/xml",
+      "method": "Official rawHTML work/research-mai.txt lines3661/3767 explicitly embeds exact Personio XML and links board."
+    },
+    "de_connection": {
+      "evidence": "Augsburg; Hybrid",
+      "url": "https://mai-group.jobs.personio.de/job/2798091"
+    },
+    "example_role": {
+      "title": "(Senior) Performance Marketing (SEA / PPC) Manager (all genders) Augsburg",
+      "evidence_url": "https://mai-group.jobs.personio.de/job/2798091",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T09:52:47.150Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "robots": {
+      "url": "https://mai-group.jobs.personio.de/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://www.mai-group.com/"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": []
+  },
+  {
     "company_id": "mammaly",
     "name": "mammaly",
     "employer_type": "ecommerce",
@@ -2855,6 +3482,54 @@
       "full_description_republication": false
     },
     "blockers": []
+  },
+  {
+    "company_id": "maniko",
+    "name": "Maniko Nails GmbH",
+    "employer_type": "ecommerce",
+    "official_website": "https://www.maniko-nails.de/",
+    "careers_url": "https://www.maniko-nails.de/",
+    "ats": "recruitee",
+    "board_identifier": "manikonailsgmbh",
+    "board_url": "https://manikonailsgmbh.recruitee.com/",
+    "endpoint": "https://manikonailsgmbh.recruitee.com/api/offers.xml",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.maniko-nails.de/",
+      "target": "https://manikonailsgmbh.recruitee.com/",
+      "method": "Official homepage footer ÜberManiko Karriere link42 at webreader lines275,278, clicked successfully to Recruitee board. Current board lists4 jobs incl3 relevant marketing/creative positions."
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://manikonailsgmbh.recruitee.com/o/senior-performance-marketing-manager-all-genders-d2c-beauty"
+    },
+    "example_role": {
+      "title": "Senior Performance Marketing Manager (all genders) – D2C Beauty",
+      "evidence_url": "https://manikonailsgmbh.recruitee.com/o/senior-performance-marketing-manager-all-genders-d2c-beauty",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T09:52:47.150Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "robots": {
+      "url": "https://manikonailsgmbh.recruitee.com/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://www.maniko-nails.de/policies/terms-of-service"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": [],
+    "endpoint_verified_at": "2026-10-27T10:08:13.948Z",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "feed_access_note": "Documented public XML feed; does not use the Careers Site JSON API scheduled to require employer tokens in February 2027."
   },
   {
     "company_id": "mawave",
@@ -2976,6 +3651,46 @@
     "blockers": [
       "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
       "Official company-to-ATS link not yet established from accessible page content."
+    ]
+  },
+  {
+    "company_id": "motelamiio",
+    "name": "Motel a Miio",
+    "employer_type": "digital_services",
+    "official_website": "https://www.motelamiio.com/",
+    "careers_url": "https://www.motelamiio.com/en/pages/jobs",
+    "ats": "personio-html",
+    "board_identifier": "motelamiio",
+    "board_url": "https://motelamiio.jobs.personio.de/",
+    "endpoint": "https://motelamiio.jobs.personio.de/",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.motelamiio.com/en/pages/jobs",
+      "target": "https://motelamiio.jobs.personio.de/",
+      "method": "Official English jobs page iframe link161 at line475 clicked to https://motelamiio.jobs.personio.de/?language=en."
+    },
+    "de_connection": null,
+    "example_role": null,
+    "verified_at": "2026-10-27T09:56:02.180Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://motelamiio.jobs.personio.de/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "unverified-or-restricted",
+      "urls": [
+        "https://www.motelamiio.com/en/pages/jobs"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Official provenance or reuse review incomplete"
     ]
   },
   {
@@ -3180,6 +3895,51 @@
       "status": "reviewed-metadata-only",
       "urls": [
         "https://www.ogilvy.com/de/careers"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": []
+  },
+  {
+    "company_id": "omnicom-media-germany",
+    "name": "Omnicom Media Germany",
+    "employer_type": "agency",
+    "official_website": "https://omnicommedia.com/germany/",
+    "careers_url": "https://media-karriere.de/jobs-de/",
+    "ats": "greenhouse",
+    "board_identifier": "omggermany",
+    "board_url": "https://job-boards.greenhouse.io/omggermany",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/omggermany/jobs?content=true",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://media-karriere.de/jobs-de/",
+      "target": "https://boards.greenhouse.io/embed/job_board/js?for=omggermany",
+      "method": "Official career page HTML fetched by parent HttpClient (work/research-omnicom.txt) directly includes exact embed script; inspected locally."
+    },
+    "de_connection": {
+      "evidence": "Berlin; Düsseldorf ; Hamburg; Köln ; München ",
+      "url": "https://media-karriere.de/jobs-de/apply/?gh_jid=5268069007"
+    },
+    "example_role": {
+      "title": "Group Head eCommerce & Retail Media Expert (mensch)",
+      "evidence_url": "https://media-karriere.de/jobs-de/apply/?gh_jid=5268069007",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T09:52:47.150Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "robots": {
+      "url": "https://boards-api.greenhouse.io/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://media-karriere.de/"
       ],
       "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
       "full_description_republication": false
@@ -3450,6 +4210,51 @@
     "blockers": []
   },
   {
+    "company_id": "pergolux",
+    "name": "PERGOLUX",
+    "employer_type": "ecommerce",
+    "official_website": "https://pergolux.de/",
+    "careers_url": "https://pergolux.careers/",
+    "ats": "ashby",
+    "board_identifier": "pergolux",
+    "board_url": "https://jobs.ashbyhq.com/pergolux",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/pergolux",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://pergolux.careers/",
+      "target": "https://api.ashbyhq.com/posting-api/job-board/pergolux",
+      "method": "Official HTML includes px-careers.js, supplied asset sets API_URL to exact Ashby postingAPI."
+    },
+    "de_connection": {
+      "evidence": "Berlin | Global Team",
+      "url": "https://jobs.ashbyhq.com/pergolux/82eecfea-670a-43ff-a801-4cd69b594b98"
+    },
+    "example_role": {
+      "title": "Marketing Analyst",
+      "evidence_url": "https://jobs.ashbyhq.com/pergolux/82eecfea-670a-43ff-a801-4cd69b594b98",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T09:52:47.150Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "status": 401,
+      "policy": "RFC9309-unavailable-public-api"
+    },
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://pergolux.careers/"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": []
+  },
+  {
     "company_id": "peter-park",
     "name": "Peter Park",
     "employer_type": "saas",
@@ -3662,6 +4467,51 @@
       "status": "reviewed-metadata-only",
       "urls": [
         "https://www.pleo.io/en/careers"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": []
+  },
+  {
+    "company_id": "pomelo-co",
+    "name": "Pomélo+Co.",
+    "employer_type": "ecommerce",
+    "official_website": "https://www.pomelo-co.de/",
+    "careers_url": "https://www.pomelo-co.de/",
+    "ats": "personio",
+    "board_identifier": "pomelo-co",
+    "board_url": "https://pomelo-co.jobs.personio.de/",
+    "endpoint": "https://pomelo-co.jobs.personio.de/xml",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.pomelo-co.de/",
+      "target": "https://pomelo-co.jobs.personio.de/",
+      "method": "Official shop footer Jobs link44 clicked to exact Personio board; board lists CRM and influencer role, count CRM only."
+    },
+    "de_connection": {
+      "evidence": "Hybrid; Berlin",
+      "url": "https://pomelo-co.jobs.personio.de/job/2750289"
+    },
+    "example_role": {
+      "title": "(Senior) CRM Manager:in (m/w/d) - Montags & Freitags Remote",
+      "evidence_url": "https://pomelo-co.jobs.personio.de/job/2750289",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T09:56:02.180Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "robots": {
+      "url": "https://pomelo-co.jobs.personio.de/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://www.pomelo-co.de/policies/terms-of-service"
       ],
       "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
       "full_description_republication": false
@@ -4527,6 +5377,91 @@
     ]
   },
   {
+    "company_id": "seokratie",
+    "name": "Seokratie GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.seokratie.de/",
+    "careers_url": "https://www.seokratie.de/jobs/",
+    "ats": "personio",
+    "board_identifier": "seokratie-gmbh",
+    "board_url": "https://seokratie-gmbh.jobs.personio.de/",
+    "endpoint": "https://seokratie-gmbh.jobs.personio.de/xml",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.seokratie.de/jobs/",
+      "target": "https://seokratie-gmbh.jobs.personio.de/?language=de",
+      "method": "Manual primary-source web research2026-10-27; see estimate_basis for provenance gaps."
+    },
+    "de_connection": null,
+    "example_role": null,
+    "verified_at": "2026-10-27T10:00:00.151Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "verified-inactive",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://seokratie-gmbh.jobs.personio.de/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "unverified-or-restricted",
+      "urls": [
+        "https://www.seokratie.de/jobs/"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "No currently eligible German marketing job confirmed; not activated to preserve the daily import budget."
+    ]
+  },
+  {
+    "company_id": "serviceplan-group",
+    "name": "House of Communication / Serviceplan Group",
+    "employer_type": "agency",
+    "official_website": "https://www.house-of-communication.com/",
+    "careers_url": "https://www.house-of-communication.com/de/de/career/jobs.html",
+    "ats": "softgarden",
+    "board_identifier": "serviceplan",
+    "board_url": "https://serviceplan.softgarden.io/de/vacancies",
+    "endpoint": "https://serviceplan.softgarden.io/de/vacancies",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.house-of-communication.com/de/de/career/jobs.html",
+      "target": "https://serviceplan.softgarden.io/de/vacancies",
+      "method": "Official career page embeds the exact Softgarden vacancies board; complete server-rendered list has explicit complete_job_id_list and matching per-role rows."
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://serviceplan.softgarden.io/job/68187226/-Junior-SEO-Consultant-all-genders-?jobDbPVId=288827323&l=de"
+    },
+    "example_role": {
+      "title": "(Junior) SEO Consultant (all genders)",
+      "evidence_url": "https://serviceplan.softgarden.io/job/68187226/-Junior-SEO-Consultant-all-genders-?jobDbPVId=288827323&l=de",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T09:55:12.942Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "robots": {
+      "url": "https://serviceplan.softgarden.io/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://www.house-of-communication.com/de/de/career/jobs.html"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": []
+  },
+  {
     "company_id": "smalt",
     "name": "Smalt",
     "employer_type": "digital_services",
@@ -4734,6 +5669,50 @@
     "blockers": []
   },
   {
+    "company_id": "sosafe",
+    "name": "SoSafe",
+    "employer_type": "saas",
+    "careers_url": "https://sosafe-awareness.com/careers/jobs/",
+    "ats": "ashby",
+    "board_identifier": "sosafe",
+    "board_url": "https://jobs.ashbyhq.com/sosafe",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/sosafe",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://sosafe-awareness.com/careers/jobs/",
+      "target": "https://jobs.ashbyhq.com/sosafe",
+      "method": "Official career HTML work/research-sosafe.txt contains talent community anchor https://jobs.ashbyhq.com/sosafe/form/talent-community and loads firstparty /sosafe-files/themes/sosafe/js/jobs-listing.js"
+    },
+    "de_connection": {
+      "evidence": "Cologne; Berlin; London",
+      "url": "https://jobs.ashbyhq.com/sosafe/2633119f-62af-483a-b38b-4619c007554b"
+    },
+    "example_role": {
+      "title": "Revenue Operations Manager - Demand Generation ",
+      "evidence_url": "https://jobs.ashbyhq.com/sosafe/2633119f-62af-483a-b38b-4619c007554b",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T09:56:02.180Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "status": 401,
+      "policy": "RFC9309-unavailable-public-api"
+    },
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://sosafe-awareness.com/careers/jobs/"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": []
+  },
+  {
     "company_id": "stackfuel",
     "name": "StackFuel",
     "employer_type": "saas",
@@ -4777,6 +5756,45 @@
       "full_description_republication": false
     },
     "blockers": []
+  },
+  {
+    "company_id": "staffbase",
+    "name": "Staffbase",
+    "employer_type": "digital_services",
+    "careers_url": "https://staffbase.com/careers/jobs",
+    "ats": "greenhouse",
+    "board_identifier": "staffbase",
+    "board_url": "https://job-boards.greenhouse.io/staffbase",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/staffbase/jobs?content=true",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://staffbase.com/careers/jobs",
+      "target": "https://job-boards.greenhouse.io/staffbase",
+      "method": "Official career HTML work/research-staffbase.txt embeds script src https://boards.greenhouse.io/embed/job_board/js?for=staffbase"
+    },
+    "de_connection": null,
+    "example_role": null,
+    "verified_at": "2026-10-27T09:56:02.180Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "verified-inactive",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://boards-api.greenhouse.io/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "unverified-or-restricted",
+      "urls": [
+        "https://staffbase.com/careers/jobs"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "No currently eligible German marketing job confirmed; not activated to preserve the daily import budget."
+    ]
   },
   {
     "company_id": "suchmeisterei",
@@ -5061,6 +6079,51 @@
       "status": "reviewed-metadata-only",
       "urls": [
         "https://taktile.com/careers"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": []
+  },
+  {
+    "company_id": "teveo-gmbh",
+    "name": "TEVEO GmbH",
+    "employer_type": "ecommerce",
+    "official_website": "https://teveo.com/",
+    "careers_url": "https://teveo.com/",
+    "ats": "personio",
+    "board_identifier": "teveo-gmbh",
+    "board_url": "https://teveo-gmbh.jobs.personio.de/",
+    "endpoint": "https://teveo-gmbh.jobs.personio.de/xml",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://teveo.com/",
+      "target": "https://teveo-gmbh.jobs.personio.de/",
+      "method": "Official shop footer Karriere link413, clicked successfully. Board lists Teamlead and Video Editor/Cutter in Performance Marketing; excludes pure social/influencer/event roles."
+    },
+    "de_connection": {
+      "evidence": "Ansbach",
+      "url": "https://teveo-gmbh.jobs.personio.de/job/2832137"
+    },
+    "example_role": {
+      "title": "Teamlead Performance Marketing (m/w/d)",
+      "evidence_url": "https://teveo-gmbh.jobs.personio.de/job/2832137",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T10:00:00.151Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "robots": {
+      "url": "https://teveo-gmbh.jobs.personio.de/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://teveo.com/policies/terms-of-service"
       ],
       "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
       "full_description_republication": false
@@ -5456,6 +6519,53 @@
     "blockers": []
   },
   {
+    "company_id": "wefra-life",
+    "name": "WEFRA LIFE",
+    "employer_type": "agency",
+    "official_website": "https://www.wefra.life/",
+    "careers_url": "https://www.wefra.life/",
+    "ats": "personio",
+    "board_identifier": "wefralife",
+    "board_url": "https://wefralife.jobs.personio.de/",
+    "endpoint": "https://wefralife.jobs.personio.de/xml",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.wefra.life/",
+      "target": "https://wefralife.jobs.personio.de/",
+      "method": "Official homepage footer Karriere anchor26 directly clicked in web tool; exact Personio board observed."
+    },
+    "de_connection": {
+      "evidence": "Neu-Isenburg; München",
+      "url": "https://wefralife.jobs.personio.de/job/2381930"
+    },
+    "example_role": {
+      "title": "Junior Media Buyer / Junior Media Einkäufer*in (m/w/d)",
+      "evidence_url": "https://wefralife.jobs.personio.de/job/2381930",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T10:00:00.151Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "pending",
+    "publication_mode": "metadata-only-proposed",
+    "robots": {
+      "url": "https://wefralife.jobs.personio.de/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "unverified-or-restricted",
+      "urls": [
+        "https://cdn.prod.website-files.com/68dc67004abff1ccf6b867fd/6a2815867a5c4d5394b81cae_2026-06_WEFRA_LIFE_AGB.pdf"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "URL/Host nicht freigegeben"
+    ]
+  },
+  {
     "company_id": "wenko-wenselaar",
     "name": "WENKO-Wenselaar GmbH & Co. KG",
     "employer_type": "ecommerce",
@@ -5494,6 +6604,51 @@
     "blockers": [
       "Detail returned no required JobPosting content during live import; withheld until a compatible, verified detail source is established."
     ]
+  },
+  {
+    "company_id": "westwing",
+    "name": "Westwing",
+    "employer_type": "ecommerce",
+    "official_website": "https://www.westwing.com/",
+    "careers_url": "https://www.westwing.com/careers/",
+    "ats": "personio",
+    "board_identifier": "westwing",
+    "board_url": "https://westwing.jobs.personio.de/",
+    "endpoint": "https://westwing.jobs.personio.de/xml",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.westwing.com/careers/",
+      "target": "https://westwing.jobs.personio.de/xml",
+      "method": "Official HTML includes /app.js, local supplied script sets exact feedconstant b=https://westwing.jobs.personio.de/xml."
+    },
+    "de_connection": {
+      "evidence": "Munich Office",
+      "url": "https://westwing.jobs.personio.de/job/2778762"
+    },
+    "example_role": {
+      "title": "Marketing Budget Analyst (m/f/d)",
+      "evidence_url": "https://westwing.jobs.personio.de/job/2778762",
+      "status": "Observed in verified board; final normalization decides publication"
+    },
+    "verified_at": "2026-10-27T09:52:47.150Z",
+    "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "robots": {
+      "url": "https://westwing.jobs.personio.de/robots.txt",
+      "status": 200,
+      "policy": "parsed"
+    },
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://www.westwing.com/careers/"
+      ],
+      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": []
   },
   {
     "company_id": "whatnot",

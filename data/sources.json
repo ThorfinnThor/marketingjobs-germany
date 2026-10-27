@@ -264,6 +264,37 @@
     "verified_at": "2026-10-26T22:19:05.777Z"
   },
   {
+    "id": "almedia-ashby",
+    "company_id": "almedia",
+    "ats": "ashby",
+    "board_identifier": "almedia",
+    "board_url": "https://jobs.ashbyhq.com/almedia",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/almedia",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://almedia.co/careers",
+      "target": "https://jobs.ashbyhq.com/almedia",
+      "method": "Official raw HTML inline CONFIG endpoint window.location.origin + /api/jobs; source local work/official-almedia-primary.html Official endpoint JSON has success true and jobs pointing to exact jobs.ashbyhq.com/almedia namespace; local work/research-almedia-api.txt"
+    },
+    "endpoint_verified_at": "2026-10-27T09:52:47.150Z",
+    "terms_reviewed_at": "2026-10-27T09:59:58.973Z",
+    "terms_urls": [
+      "https://almedia.co/careers"
+    ],
+    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T09:52:47.150Z",
+    "verified_at": "2026-10-27T09:52:47.150Z",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api"
+  },
+  {
     "id": "alphapet-ventures-personio",
     "company_id": "alphapet-ventures",
     "ats": "personio",
@@ -351,6 +382,37 @@
     "robots_url": "https://asellerate-gmbh.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-10-27T09:04:57.758Z",
     "verified_at": "2026-10-27T09:04:57.758Z"
+  },
+  {
+    "id": "autoscout24-greenhouse",
+    "company_id": "autoscout24",
+    "ats": "greenhouse",
+    "board_identifier": "autoscout24",
+    "board_url": "https://job-boards.greenhouse.io/autoscout24",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/autoscout24/jobs?content=true",
+    "allowed_hosts": [
+      "boards-api.greenhouse.io",
+      "job-boards.greenhouse.io"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.autoscout24.de/as24-career-pages/",
+      "target": "https://job-boards.greenhouse.io/autoscout24",
+      "method": "ApplyNow0 -> /as24-career-pages/search-roles/; official searchroles Apply10 exact https://job-boards.greenhouse.io/autoscout24/jobs/8035361003"
+    },
+    "endpoint_verified_at": "2026-10-27T10:00:00.151Z",
+    "terms_reviewed_at": "2026-10-27T10:01:18.422Z",
+    "terms_urls": [
+      "https://www.autoscout24.de/as24-career-pages/search-roles/"
+    ],
+    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "robots_url": "https://boards-api.greenhouse.io/robots.txt",
+    "robots_reviewed_at": "2026-10-27T10:00:00.151Z",
+    "verified_at": "2026-10-27T10:00:00.151Z",
+    "public_api_documentation": "https://docs.greenhouse.io/job-board.html"
   },
   {
     "id": "bears-with-benefits-personio",
@@ -527,6 +589,37 @@
     "robots_url": "https://bitop.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-10-27T09:04:57.758Z",
     "verified_at": "2026-10-27T09:04:57.758Z"
+  },
+  {
+    "id": "braineffect-greenhouse",
+    "company_id": "braineffect",
+    "ats": "greenhouse",
+    "board_identifier": "braineffectjobs",
+    "board_url": "https://job-boards.greenhouse.io/braineffectjobs",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/braineffectjobs/jobs?content=true",
+    "allowed_hosts": [
+      "boards-api.greenhouse.io",
+      "job-boards.greenhouse.io"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://brain-effect.com/fr-fr/pages/jobs",
+      "target": "https://job-boards.greenhouse.io/embed/job_board?for=braineffectjobs",
+      "method": "Official French careerspage GreenhouseJobBoard link25 at line161 clicked to exact employerboard. All6Marketingcurrentroles Berlin. Observed embed query for=braineffectjobs; transient validityToken omitted in stored evidence."
+    },
+    "endpoint_verified_at": "2026-10-27T09:52:47.150Z",
+    "terms_reviewed_at": "2026-10-27T09:59:58.973Z",
+    "terms_urls": [
+      "https://brain-effect.com/fr-fr/pages/jobs"
+    ],
+    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "robots_url": "https://boards-api.greenhouse.io/robots.txt",
+    "robots_reviewed_at": "2026-10-27T09:52:47.150Z",
+    "verified_at": "2026-10-27T09:52:47.150Z",
+    "public_api_documentation": "https://docs.greenhouse.io/job-board.html"
   },
   {
     "id": "buddybrand-personio",
@@ -778,6 +871,68 @@
     "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api"
   },
   {
+    "id": "elephant-digital-recruitee",
+    "company_id": "elephant-digital",
+    "ats": "recruitee",
+    "board_identifier": "elephantdigital",
+    "board_url": "https://elephantdigital.recruitee.com/",
+    "endpoint": "https://elephantdigital.recruitee.com/api/offers.xml",
+    "allowed_hosts": [
+      "elephantdigital.recruitee.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://elephant-digital.de/",
+      "target": "https://elephantdigital.recruitee.com/",
+      "method": "Official homepage topnavigation JOBS link4 clicked to exact Recruiteeboard; fourexplicitPerformanceMarketingjobtitles current."
+    },
+    "endpoint_verified_at": "2026-10-27T10:08:13.943Z",
+    "terms_reviewed_at": "2026-10-27T09:59:58.973Z",
+    "terms_urls": [
+      "https://elephant-digital.de/agb/"
+    ],
+    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "robots_url": "https://elephantdigital.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T09:52:47.150Z",
+    "verified_at": "2026-10-27T09:52:47.150Z",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "feed_access_note": "Documented public XML feed; does not use the Careers Site JSON API scheduled to require employer tokens in February 2027."
+  },
+  {
+    "id": "emetriq-recruitee",
+    "company_id": "emetriq",
+    "ats": "recruitee",
+    "board_identifier": "emetriq",
+    "board_url": "https://emetriq.recruitee.com/",
+    "endpoint": "https://emetriq.recruitee.com/api/offers.xml",
+    "allowed_hosts": [
+      "emetriq.recruitee.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.emetriq.com/karriere/jobs/",
+      "target": "https://emetriq.recruitee.com/api/offers/",
+      "method": "Official HTML embeds https://www.emetriq.com/wp-content/plugins/recruitee-job-plugin/app.js ; supplied raw script sets apiEndpoint to exact public Recruitee offers URL. Evidence files research-emetriq.txt and research-emetriq-js.txt. No authorization required by the frontend headers."
+    },
+    "endpoint_verified_at": "2026-10-27T10:08:13.943Z",
+    "terms_reviewed_at": "2026-10-27T10:01:18.422Z",
+    "terms_urls": [
+      "https://www.emetriq.com/agb/"
+    ],
+    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "robots_url": "https://emetriq.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T10:00:00.151Z",
+    "verified_at": "2026-10-27T10:00:00.151Z",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "feed_access_note": "Documented public XML feed; does not use the Careers Site JSON API scheduled to require employer tokens in February 2027."
+  },
+  {
     "id": "eminded-personio",
     "company_id": "eminded",
     "ats": "personio",
@@ -986,6 +1141,35 @@
     "public_api_documentation": "https://docs.greenhouse.io/job-board.html"
   },
   {
+    "id": "havas-media-havas-html",
+    "company_id": "havas-media",
+    "ats": "havas-html",
+    "board_identifier": "havas-media-official",
+    "board_url": "https://havasmedia.de/karriere/",
+    "endpoint": "https://havasmedia.de/karriere/",
+    "allowed_hosts": [
+      "havasmedia.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://havasmedia.de/karriere/",
+      "target": "https://havasmedia.de/karriere/#offene-stellen",
+      "method": "Official first-party complete Havas jobs widget lists titles, German locations and exact Workday job links. Only structured list metadata used; no Workday API crawling."
+    },
+    "endpoint_verified_at": "2026-10-27T09:58:05.565Z",
+    "terms_reviewed_at": "2026-10-27T09:59:58.973Z",
+    "terms_urls": [
+      "https://havasmedia.de/karriere/"
+    ],
+    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "robots_url": "https://havasmedia.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T09:58:05.565Z",
+    "verified_at": "2026-10-27T09:58:05.565Z"
+  },
+  {
     "id": "hemro-personio",
     "company_id": "hemro",
     "ats": "personio",
@@ -1165,6 +1349,37 @@
     "verified_at": "2026-10-26T22:14:13.210Z"
   },
   {
+    "id": "justdice-ashby",
+    "company_id": "justdice",
+    "ats": "ashby",
+    "board_identifier": "justDice",
+    "board_url": "https://jobs.ashbyhq.com/justDice",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/justDice",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://justdice.io/jobs/",
+      "target": "https://jobs.ashbyhq.com/justDice",
+      "method": "Official jobs listing -> https://applike-group.com/jobs/837ac361-7035-4a57-831a-b3574a06780d/ Apply13 -> https://jobs.ashbyhq.com/justDice/837ac361-7035-4a57-831a-b3574a06780d"
+    },
+    "endpoint_verified_at": "2026-10-27T10:00:00.151Z",
+    "terms_reviewed_at": "2026-10-27T10:01:18.422Z",
+    "terms_urls": [
+      "https://justdice.io/jobs/"
+    ],
+    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T10:00:00.151Z",
+    "verified_at": "2026-10-27T10:00:00.151Z",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api"
+  },
+  {
     "id": "kabs-service-logistik-gmbh-personio",
     "company_id": "kabs-service-logistik-gmbh",
     "ats": "personio",
@@ -1313,6 +1528,64 @@
     "verified_at": "2026-10-26T22:01:45.914Z"
   },
   {
+    "id": "lobeco-personio",
+    "company_id": "lobeco",
+    "ats": "personio",
+    "board_identifier": "lobeco-gmbh",
+    "board_url": "https://lobeco-gmbh.jobs.personio.de/",
+    "endpoint": "https://lobeco-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "lobeco-gmbh.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.lobeco.de/karriere/",
+      "target": "https://lobeco-gmbh.jobs.personio.de/",
+      "method": "Official rawHTML work/research-lobeco.txt contains Borlabs base64 data-borlabs-cookie-content; decoded iframe id=personio-iframe src=https://lobeco-gmbh.jobs.personio.de/."
+    },
+    "endpoint_verified_at": "2026-10-27T10:00:00.151Z",
+    "terms_reviewed_at": "2026-10-27T10:01:18.421Z",
+    "terms_urls": [
+      "https://www.lobeco.de/karriere/"
+    ],
+    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "robots_url": "https://lobeco-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T10:00:00.151Z",
+    "verified_at": "2026-10-27T10:00:00.151Z"
+  },
+  {
+    "id": "mai-group-personio",
+    "company_id": "mai-group",
+    "ats": "personio",
+    "board_identifier": "mai-group",
+    "board_url": "https://mai-group.jobs.personio.de/",
+    "endpoint": "https://mai-group.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "mai-group.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.mai-group.com/",
+      "target": "https://mai-group.jobs.personio.de/xml",
+      "method": "Official rawHTML work/research-mai.txt lines3661/3767 explicitly embeds exact Personio XML and links board."
+    },
+    "endpoint_verified_at": "2026-10-27T09:52:47.150Z",
+    "terms_reviewed_at": "2026-10-27T09:59:58.972Z",
+    "terms_urls": [
+      "https://www.mai-group.com/"
+    ],
+    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "robots_url": "https://mai-group.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T09:52:47.150Z",
+    "verified_at": "2026-10-27T09:52:47.150Z"
+  },
+  {
     "id": "mammaly-personio",
     "company_id": "mammaly",
     "ats": "personio",
@@ -1340,6 +1613,37 @@
     "robots_url": "https://mammaly.jobs.personio.com/robots.txt",
     "robots_reviewed_at": "2026-10-26T22:51:17.717Z",
     "verified_at": "2026-10-26T22:51:17.717Z"
+  },
+  {
+    "id": "maniko-recruitee",
+    "company_id": "maniko",
+    "ats": "recruitee",
+    "board_identifier": "manikonailsgmbh",
+    "board_url": "https://manikonailsgmbh.recruitee.com/",
+    "endpoint": "https://manikonailsgmbh.recruitee.com/api/offers.xml",
+    "allowed_hosts": [
+      "manikonailsgmbh.recruitee.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.maniko-nails.de/",
+      "target": "https://manikonailsgmbh.recruitee.com/",
+      "method": "Official homepage footer ÜberManiko Karriere link42 at webreader lines275,278, clicked successfully to Recruitee board. Current board lists4 jobs incl3 relevant marketing/creative positions."
+    },
+    "endpoint_verified_at": "2026-10-27T10:08:13.943Z",
+    "terms_reviewed_at": "2026-10-27T09:59:58.973Z",
+    "terms_urls": [
+      "https://www.maniko-nails.de/policies/terms-of-service"
+    ],
+    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "robots_url": "https://manikonailsgmbh.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T09:52:47.150Z",
+    "verified_at": "2026-10-27T09:52:47.150Z",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "feed_access_note": "Documented public XML feed; does not use the Careers Site JSON API scheduled to require employer tokens in February 2027."
   },
   {
     "id": "mawave-personio",
@@ -1530,6 +1834,37 @@
     "public_api_documentation": "https://docs.greenhouse.io/job-board.html"
   },
   {
+    "id": "omnicom-media-germany-greenhouse",
+    "company_id": "omnicom-media-germany",
+    "ats": "greenhouse",
+    "board_identifier": "omggermany",
+    "board_url": "https://job-boards.greenhouse.io/omggermany",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/omggermany/jobs?content=true",
+    "allowed_hosts": [
+      "boards-api.greenhouse.io",
+      "job-boards.greenhouse.io"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://media-karriere.de/jobs-de/",
+      "target": "https://boards.greenhouse.io/embed/job_board/js?for=omggermany",
+      "method": "Official career page HTML fetched by parent HttpClient (work/research-omnicom.txt) directly includes exact embed script; inspected locally."
+    },
+    "endpoint_verified_at": "2026-10-27T09:52:47.150Z",
+    "terms_reviewed_at": "2026-10-27T09:59:58.973Z",
+    "terms_urls": [
+      "https://media-karriere.de/"
+    ],
+    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "robots_url": "https://boards-api.greenhouse.io/robots.txt",
+    "robots_reviewed_at": "2026-10-27T09:52:47.150Z",
+    "verified_at": "2026-10-27T09:52:47.150Z",
+    "public_api_documentation": "https://docs.greenhouse.io/job-board.html"
+  },
+  {
     "id": "omr-personio",
     "company_id": "omr",
     "ats": "personio",
@@ -1646,6 +1981,37 @@
     "robots_url": "https://peakace.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-10-26T22:01:45.914Z",
     "verified_at": "2026-10-26T22:01:45.914Z"
+  },
+  {
+    "id": "pergolux-ashby",
+    "company_id": "pergolux",
+    "ats": "ashby",
+    "board_identifier": "pergolux",
+    "board_url": "https://jobs.ashbyhq.com/pergolux",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/pergolux",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://pergolux.careers/",
+      "target": "https://api.ashbyhq.com/posting-api/job-board/pergolux",
+      "method": "Official HTML includes px-careers.js, supplied asset sets API_URL to exact Ashby postingAPI."
+    },
+    "endpoint_verified_at": "2026-10-27T09:52:47.150Z",
+    "terms_reviewed_at": "2026-10-27T09:59:58.973Z",
+    "terms_urls": [
+      "https://pergolux.careers/"
+    ],
+    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T09:52:47.150Z",
+    "verified_at": "2026-10-27T09:52:47.150Z",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api"
   },
   {
     "id": "peter-park-personio",
@@ -1796,6 +2162,35 @@
     "robots_reviewed_at": "2026-10-26T22:46:22.877Z",
     "verified_at": "2026-10-26T22:46:22.877Z",
     "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api"
+  },
+  {
+    "id": "pomelo-co-personio",
+    "company_id": "pomelo-co",
+    "ats": "personio",
+    "board_identifier": "pomelo-co",
+    "board_url": "https://pomelo-co.jobs.personio.de/",
+    "endpoint": "https://pomelo-co.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "pomelo-co.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.pomelo-co.de/",
+      "target": "https://pomelo-co.jobs.personio.de/",
+      "method": "Official shop footer Jobs link44 clicked to exact Personio board; board lists CRM and influencer role, count CRM only."
+    },
+    "endpoint_verified_at": "2026-10-27T09:56:02.180Z",
+    "terms_reviewed_at": "2026-10-27T09:59:58.973Z",
+    "terms_urls": [
+      "https://www.pomelo-co.de/policies/terms-of-service"
+    ],
+    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "robots_url": "https://pomelo-co.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T09:56:02.180Z",
+    "verified_at": "2026-10-27T09:56:02.180Z"
   },
   {
     "id": "projecter-personio-html",
@@ -2195,6 +2590,35 @@
     "verified_at": "2026-10-27T09:02:58.680Z"
   },
   {
+    "id": "serviceplan-group-softgarden",
+    "company_id": "serviceplan-group",
+    "ats": "softgarden",
+    "board_identifier": "serviceplan",
+    "board_url": "https://serviceplan.softgarden.io/de/vacancies",
+    "endpoint": "https://serviceplan.softgarden.io/de/vacancies",
+    "allowed_hosts": [
+      "serviceplan.softgarden.io"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.house-of-communication.com/de/de/career/jobs.html",
+      "target": "https://serviceplan.softgarden.io/de/vacancies",
+      "method": "Official career page embeds the exact Softgarden vacancies board; complete server-rendered list has explicit complete_job_id_list and matching per-role rows."
+    },
+    "endpoint_verified_at": "2026-10-27T09:55:12.942Z",
+    "terms_reviewed_at": "2026-10-27T09:59:58.973Z",
+    "terms_urls": [
+      "https://www.house-of-communication.com/de/de/career/jobs.html"
+    ],
+    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "robots_url": "https://serviceplan.softgarden.io/robots.txt",
+    "robots_reviewed_at": "2026-10-27T09:55:12.942Z",
+    "verified_at": "2026-10-27T09:55:12.942Z"
+  },
+  {
     "id": "smarketer-group-smarketer-html",
     "company_id": "smarketer-group",
     "ats": "smarketer-html",
@@ -2283,6 +2707,37 @@
     "robots_url": "https://snocks.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-10-26T22:46:22.877Z",
     "verified_at": "2026-10-26T22:46:22.877Z"
+  },
+  {
+    "id": "sosafe-ashby",
+    "company_id": "sosafe",
+    "ats": "ashby",
+    "board_identifier": "sosafe",
+    "board_url": "https://jobs.ashbyhq.com/sosafe",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/sosafe",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://sosafe-awareness.com/careers/jobs/",
+      "target": "https://jobs.ashbyhq.com/sosafe",
+      "method": "Official career HTML work/research-sosafe.txt contains talent community anchor https://jobs.ashbyhq.com/sosafe/form/talent-community and loads firstparty /sosafe-files/themes/sosafe/js/jobs-listing.js"
+    },
+    "endpoint_verified_at": "2026-10-27T09:56:02.180Z",
+    "terms_reviewed_at": "2026-10-27T09:59:58.973Z",
+    "terms_urls": [
+      "https://sosafe-awareness.com/careers/jobs/"
+    ],
+    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T09:56:02.180Z",
+    "verified_at": "2026-10-27T09:56:02.180Z",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api"
   },
   {
     "id": "stackfuel-ashby",
@@ -2538,6 +2993,35 @@
     "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api"
   },
   {
+    "id": "teveo-gmbh-personio",
+    "company_id": "teveo-gmbh",
+    "ats": "personio",
+    "board_identifier": "teveo-gmbh",
+    "board_url": "https://teveo-gmbh.jobs.personio.de/",
+    "endpoint": "https://teveo-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "teveo-gmbh.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://teveo.com/",
+      "target": "https://teveo-gmbh.jobs.personio.de/",
+      "method": "Official shop footer Karriere link413, clicked successfully. Board lists Teamlead and Video Editor/Cutter in Performance Marketing; excludes pure social/influencer/event roles."
+    },
+    "endpoint_verified_at": "2026-10-27T10:00:00.151Z",
+    "terms_reviewed_at": "2026-10-27T10:01:18.422Z",
+    "terms_urls": [
+      "https://teveo.com/policies/terms-of-service"
+    ],
+    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "robots_url": "https://teveo-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T10:00:00.151Z",
+    "verified_at": "2026-10-27T10:00:00.151Z"
+  },
+  {
     "id": "touchpoint-personio",
     "company_id": "touchpoint",
     "ats": "personio",
@@ -2743,6 +3227,35 @@
     "robots_reviewed_at": "2026-10-27T09:04:57.758Z",
     "verified_at": "2026-10-27T09:04:57.758Z",
     "disabled_reason": "Detail returned no required JobPosting content during live import; withheld until a compatible, verified detail source is established."
+  },
+  {
+    "id": "westwing-personio",
+    "company_id": "westwing",
+    "ats": "personio",
+    "board_identifier": "westwing",
+    "board_url": "https://westwing.jobs.personio.de/",
+    "endpoint": "https://westwing.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "westwing.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.westwing.com/careers/",
+      "target": "https://westwing.jobs.personio.de/xml",
+      "method": "Official HTML includes /app.js, local supplied script sets exact feedconstant b=https://westwing.jobs.personio.de/xml."
+    },
+    "endpoint_verified_at": "2026-10-27T09:52:47.150Z",
+    "terms_reviewed_at": "2026-10-27T09:59:58.973Z",
+    "terms_urls": [
+      "https://www.westwing.com/careers/"
+    ],
+    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "robots_url": "https://westwing.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T09:52:47.150Z",
+    "verified_at": "2026-10-27T09:52:47.150Z"
   },
   {
     "id": "yazio-ashby",

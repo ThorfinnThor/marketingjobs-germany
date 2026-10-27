@@ -33,7 +33,7 @@ npm run check:budget
 ```
 
 Registry und letzter guter Stand liegen unter `data/`; unsichere Treffer in
-`review.json`, 132 dokumentierte Kandidaten in `company-backlog.json`. Keine
+`review.json`, 158 dokumentierte Kandidaten in `company-backlog.json`. Keine
 Roh-HTML-Archive. Vollbeschreibungen werden nur vorübergehend verarbeitet;
 veröffentlicht werden Fakten und eigene Kurzfassungen. Unbekanntes bleibt null.
 
@@ -45,13 +45,19 @@ erfordert `approval: "metadata-only-approved"`, offizielle Verlinkung sowie
 Endpoint- und Bedingungs-Prüfdatum. Bei Unsicherheit zurückstellen. Öffentliche
 Erreichbarkeit ist keine Volltextlizenz und keine pauschale Rechtsfreigabe.
 
-Aktiv: 95 aktivierte Quellen über Personio XML, das beobachtete Personio-HTML-
+Aktiv: 112 aktivierte Quellen über Personio XML, das beobachtete Personio-HTML-
 Template, die öffentliche Ashby Posting API und die Greenhouse Job Board API.
 Dazu kommt die geprüfte eigene Stellenliste der Smarketer Group: vollständiges
 eingebettetes JSON wird gegen die sichtbare Stellenanzahl geprüft; relevante
 Detailseiten brauchen passende JobPosting-Daten. Eingebetteter Code wird nicht ausgeführt.
 Greenhouse prüft `meta.total`; Änderungsdaten ersetzen keine Veröffentlichungsdaten.
-Lever/SmartRecruiters bleiben ohne vollständig freigegebene Quelle zurückgestellt.
+Weitere geprüfte Adapter: Recruitee über den dokumentierten öffentlichen XML-Feed,
+Softgarden mit vollständiger ID-Liste und passenden strukturierten Jobdetails,
+sowie das offizielle Havas-Media-Stellenwidget (nur gelistete Titel, Standorte und
+Bewerbungslinks). Recruitees angekündigte Tokenpflicht für die JSON Careers Site API
+betrifft den verwendeten XML-Feed laut Anbieter nicht.
+Lever bleibt ohne vollständig freigegebene Quelle zurückgestellt.
+SmartRecruiters ist wegen des expliziten Robots-Verbots am API-Host zurückgestellt.
 Ashbys `/robots.txt` antwortet 401, seine dokumentierte öffentliche Posting API 200.
 Nur für diesen dokumentierten öffentlichen API-Host gilt die Unavailable-Regel aus
 RFC 9309 §2.3.1.3; 401 am eigentlichen Job-Endpoint, 429, Serverfehler und explizite
@@ -78,6 +84,21 @@ eine zweite vollständige Bestätigung. Bloßes Fehlen schließt erst nach zwei
 vollständigen erfolgreichen Abrufen; 304 bestätigt nur zuletzt beobachtete IDs.
 Nach zehn Tagen unbestätigt: stale, außerhalb aktiver Zählung. Atlas/Suche/Karte
 teilen eine Unique-Job-Basis. Remote wird nicht am Firmensitz verortet.
+
+## Skills und Fähigkeiten
+
+Die Suche nutzt denselben schlanken JSON-Index und eine gemeinsame DE/EN-Taxonomie
+wie der Import. Belegte Werkzeuge und fachliche Fähigkeiten stehen gruppiert als
+Checkboxen mit Trefferzahlen bereit. Mehrere Skills gelten gemeinsam (UND);
+Rolle, Ort und die anderen Filter lassen sich damit kombinieren. Suchsynonyme
+wie AdWords, Google Analytics 4 oder Lead Generation werden erkannt. Die Auswahl
+bleibt in der URL erhalten, übersteht Neuladen und lässt sich einzeln entfernen
+oder ganz zurücksetzen. Skills auf Detailseiten verlinken direkt zur Suche.
+Titel, Aufgaben und Anforderungen liefern die Belege; Firmenwerbung und Benefits
+liefern keine Skills. Kreativrollen benötigen konkrete Performance-/Growth-Aufgaben
+mit Werbemitteln oder Kampagnen; reine Design-, Vertriebs- und Content-Rollen
+bleiben ausgeschlossen. Versionierte CSS-/JS-Module und ein Snapshot-Parameter
+am Suchindex verhindern unpassende alte Browser-Caches nach einem Deployment.
 
 ## Cloudflare und Actions
 
