@@ -41,3 +41,6 @@ test('Paid project and digital commerce analyst titles need actual marketing tas
 test('Source-specific commercial/process and membership mixed roles stay in review rather than increasing totals',()=>{
  const r=parseLidlPage(lidlPage(1,1,[lidlRow('42')]),s,1).jobs[0],j=normalizeJob(r,{...s,withheld_job_ids:['42'],withheld_job_reasons:{42:'Billing/system support, no own campaign work'}});assert.equal(j.classification.decision,'review');assert.equal(activeJobs([j]).length,0);assert.equal(inLocalRegion({...j,locations:[{city:'Bad Wimpfen',country:'DE'}]}),false);
 });
+test('Verified DYMATRIX Product Owner Loyalty software opening remains withheld despite lifecycle keyword matches',()=>{
+ const source={...s,withheld_job_ids:['2628189'],withheld_job_reasons:{2628189:'Product development and CRM system integration, no own marketing campaigns'}},j=normalizeJob({id:'2628189',title:'Product Owner Loyalty',url:'https://employer.example/jobs/2628189',locations:[{city:'Stuttgart',country:'DE'}],description:'Deine Aufgaben: Produktvision und Roadmap entwickeln, CRM-Systeme integrieren und personalisierte Customer Journeys im Softwaremodul konzipieren. Dein Profil: Product Owner und Scrum.'},source);assert.equal(j.classification.decision,'review');assert.equal(activeJobs([j]).length,0);
+});
