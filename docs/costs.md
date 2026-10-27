@@ -30,8 +30,11 @@ GitHub Pro 3.000. Dieses Kontingent wird mit anderen Repositories und Workflows
 geteilt. Ohne noch verfügbares Kontingent kostet ein Linux-2-Core-x64-Runner
 aktuell 0,006 USD pro Minute. Jeder Job wird einzeln auf volle Minuten aufgerundet.
 
-Der tägliche Import mit Build und Deployment benötigt zwei kurze Jobs. Die
-gemessenen Joblaufzeiten sind 97 Sekunden für Import/Prüfung und 21 Sekunden für
+Der tägliche Import mit Build und Deployment benötigt zwei kurze Jobs. Der verifizierte
+508-Job-Stand umfasst 844 statische Dateien mit zusammen rund 5,25 MB.
+Der gemessene Import benötigte 197 Requests in 88,314 Sekunden. Unveränderte Details
+und leere Quellen werden wöchentlich gestaffelt geprüft; Tageslaufzeiten variieren. Die
+gemessenen Joblaufzeiten sind 106 Sekunden für Import/Prüfung und 30 Sekunden für
 das erfolgreiche Deployment. Das ergibt aufgerundet 2 + 1 = 3 Minuten pro Lauf,
 also **93 Minuten für 31 tägliche Läufe**. Innerhalb des noch verfügbaren
 Kontingents: 0 USD zusätzlich. Bei vollständig aufgebrauchtem Freikontingent:

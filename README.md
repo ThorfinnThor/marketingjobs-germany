@@ -4,6 +4,13 @@ Statischer Deutschland-Atlas für Marketing-Stellen aus geprüften Arbeitgeberqu
 Node 24 LTS für Import/Tests/Build, Vanilla JS/CSS im Browser. Keine Datenbank und
 kein Produktionsserver. Ein privates Repository macht die Website nicht privat.
 
+Aktuell veröffentlicht und geprüft (27.10.2026): **508 eindeutige aktive Jobs bei
+214 Arbeitgebern**, davon 272 im bisherigen Fokus und 236 weitere Marketingrollen.
+116 freigegebene Quellen, täglicher Import um 03:17 UTC, separate Fokusfilter und
+50 belegte Skill-Tags. 100 Tests und der vollständige GitHub-Refresh/Deploy bestanden.
+[Live-Jobs](https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/) ·
+[Verifizierter Aktualisierungslauf](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40495455904).
+
 ## Installation und Vorschau
 
 Node aus `.node-version`, dann:
