@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-10-27T14:29:34.525Z",
+  "recorded_at": "2026-10-27T15:37:59.319Z",
   "repository": {
     "url": "https://github.com/ThorfinnThor/marketingjobs-germany",
     "visibility": "PRIVATE",
@@ -7,19 +7,19 @@
   },
   "deployment": {
     "url": "https://marketingjob-atlas-de.shuu9599.workers.dev",
-    "version_id": "e509128c-0954-4387-bd85-fd49c507a4dc",
-    "public_hash": "83818ea458b4623b5c5bcaf8ab4ea9683ff62bb32e4273c304984c707b29f6e1",
+    "version_id": "5eedba48-23fc-4553-b5ee-9326d88a0a06",
+    "public_hash": "cb50cb75fecaaad6ea971553fb9d77f3e97fc69cb6f26751f76589c8a53a1ed5",
     "live_checks": [
       {
         "path": "/",
         "status": 200,
-        "bytes": 18845,
+        "bytes": 18925,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/"
       },
       {
         "path": "/jobs/",
         "status": 200,
-        "bytes": 522860,
+        "bytes": 538604,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/"
       },
       {
@@ -37,7 +37,7 @@
       {
         "path": "/methodology/",
         "status": 200,
-        "bytes": 33818,
+        "bytes": 34971,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/methodology/"
       },
       {
@@ -74,25 +74,25 @@
         "path": "/build-hash.txt",
         "status": 200,
         "bytes": 65,
-        "hash": "83818ea458b4623b5c5bcaf8ab4ea9683ff62bb32e4273c304984c707b29f6e1"
+        "hash": "cb50cb75fecaaad6ea971553fb9d77f3e97fc69cb6f26751f76589c8a53a1ed5"
       },
       {
         "path": "/data/search-index.json",
         "status": 200,
-        "unique_jobs": 596,
+        "unique_jobs": 613,
         "skill_count": 50,
         "filter_results": [
           {
             "query": "q=AdWords+Berlin&skill=Google+Ads&skill=GA4",
-            "count": 6
+            "count": 7
           },
           {
             "query": "skill=Projektmanagement",
-            "count": 55
+            "count": 59
           },
           {
             "query": "q=Project+Management",
-            "count": 55
+            "count": 59
           },
           {
             "query": "skill=Google+Ads&skill=GA4&skill=Projektmanagement&q=Berlin",
@@ -100,11 +100,11 @@
           },
           {
             "query": "region=Süddeutschland",
-            "count": 195
+            "count": 205
           },
           {
             "query": "city=Ulm",
-            "count": 9
+            "count": 12
           },
           {
             "query": "city=Stuttgart",
@@ -120,15 +120,15 @@
           },
           {
             "query": "region=Süddeutschland&focus=specialist",
-            "count": 102
+            "count": 107
           },
           {
             "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung",
-            "count": 48
+            "count": 56
           },
           {
             "query": "city=Neu-Ulm",
-            "count": 3
+            "count": 5
           },
           {
             "query": "city=Nersingen",
@@ -149,6 +149,22 @@
           {
             "query": "city=Biberach+an+der+Ri%C3%9F",
             "count": 0
+          },
+          {
+            "query": "city=Laupheim",
+            "count": 1
+          },
+          {
+            "query": "city=Winnenden",
+            "count": 2
+          },
+          {
+            "query": "employer=manufacturing",
+            "count": 5
+          },
+          {
+            "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung&skill=SEO",
+            "count": 13
           }
         ]
       },
@@ -170,17 +186,17 @@
       {
         "path": "/assets/search.js",
         "status": 200,
-        "version": "fe8e1cc7c62d"
+        "version": "041be16d635c"
       },
       {
         "path": "/assets/filter.js",
         "status": 200,
-        "version": "fe8e1cc7c62d"
+        "version": "041be16d635c"
       },
       {
         "path": "/assets/skills.js",
         "status": 200,
-        "version": "fe8e1cc7c62d"
+        "version": "041be16d635c"
       },
       {
         "source_employer": "flip",
@@ -218,54 +234,88 @@
         "detail_status": 200
       },
       {
-        "mueller_observed": 895,
+        "source_employer": "uzin-utz",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "seeberger",
+        "jobs": 2,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "hammer-sport",
+        "jobs": 2,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "diehl",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "erwin-hymer-group",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "kaercher",
+        "jobs": 2,
+        "detail_status": 200
+      },
+      {
+        "mueller_observed": 891,
         "matching_jobs": 0
       },
       {
         "local_region": "Ulm, Stuttgart & Umgebung",
-        "jobs": 48,
+        "jobs": 56,
         "correct_unitex_city": true,
         "conservative_crm_alias": true
+      },
+      {
+        "verified_inline_positions": 2,
+        "held_translation_design_absent": true,
+        "industrial_employers_filter": true
       }
     ],
     "workflow_run": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40504139665"
   },
   "data": {
-    "researched_candidates": 215,
-    "configured_sources": 139,
-    "activated_sources": 138,
+    "researched_candidates": 235,
+    "configured_sources": 145,
+    "activated_sources": 144,
     "withheld_detail_sources": 1,
-    "active_unique_jobs": 596,
-    "specialist_jobs": 318,
-    "broader_marketing_jobs": 278,
-    "hiring_companies": 266,
-    "review_jobs": 332,
+    "active_unique_jobs": 613,
+    "specialist_jobs": 328,
+    "broader_marketing_jobs": 285,
+    "hiring_companies": 275,
+    "review_jobs": 329,
     "failed_enabled_sources": 0,
     "evidenced_skills_in_live_snapshot": 50
   },
   "ingest": {
     "environment": "GitHub Actions ubuntu-latest / Node 24",
-    "requests": 241,
-    "duration_ms": 116938,
+    "requests": 261,
+    "duration_ms": 126624,
     "max_requests": 300,
     "max_duration_ms": 480000,
-    "configured": 138,
+    "configured": 144,
     "skipped_empty": 26,
-    "skipped_fresh": 1,
-    "attempted": 111,
-    "successful": 111,
+    "attempted": 118,
+    "successful": 118,
     "failed": 0,
-    "active": 630,
-    "review": 332
+    "active": 647,
+    "review": 329
   },
   "offline_tests": {
-    "passed": 132,
+    "passed": 141,
     "failed": 0
   },
   "assets": {
     "environment": "GitHub Actions Node 24 gzip",
-    "initial_js_gzip_bytes": 4913,
-    "search_index_gzip_bytes": 42369,
+    "initial_js_gzip_bytes": 4921,
+    "search_index_gzip_bytes": 43945,
     "css_gzip_bytes": 5417,
     "js_limit_bytes": 80000,
     "index_limit_bytes": 500000
@@ -416,9 +466,9 @@
     }
   },
   "storage": {
-    "public_files": 1016,
-    "public_bytes": 6265547,
-    "private_data_json_bytes": 3260322
+    "public_files": 1050,
+    "public_bytes": 6462326,
+    "private_data_json_bytes": 3340243
   },
   "daily_expansion": {
     "status": "published; full refresh-and-publish run and 10 live checks passed",
@@ -741,6 +791,56 @@
       "Shared regional selection checked after actual index loading",
       "Precise Biberach an der Riß remains separate from ambiguous Biberach source label",
       "Bad Waldsee and Ehningen match real workplace evidence"
+    ]
+  },
+  "baseline_before_nonagency_expansion": {
+    "active_unique_jobs": 596,
+    "local_region_jobs": 48,
+    "specialist_jobs": 318,
+    "hiring_companies": 266
+  },
+  "nonagency_expansion": {
+    "status": "Published and verified",
+    "target": 1000,
+    "target_reached": false,
+    "net_new_unique_jobs": 17,
+    "new_employer_vacancies": 9,
+    "new_employer_jobs": {
+      "uzin-utz": 1,
+      "seeberger": 2,
+      "hammer-sport": 2,
+      "diehl": 1,
+      "erwin-hymer-group": 1,
+      "kaercher": 2
+    },
+    "code_commit": "681249b",
+    "snapshot_commit": "674ecc1",
+    "refresh_workflow": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40532056340",
+    "local_region_jobs": 56,
+    "local_specialist_jobs": 28,
+    "city_jobs": {
+      "Ulm": 12,
+      "Neu-Ulm": 5,
+      "Stuttgart": 27,
+      "Nersingen": 3,
+      "Ehningen": 1,
+      "Reutlingen": 1,
+      "Bad Waldsee": 2,
+      "Biberach an der Riß": 0,
+      "Biberach": 1,
+      "Weingarten": 1,
+      "Laupheim": 1,
+      "Winnenden": 2
+    },
+    "mueller_complete_raw_list_count": 891,
+    "mueller_matching_jobs": 0,
+    "source_policy": "Exact official ATS/widget provenance, robots and metadata-only terms reviewed; explicit copying/commercial/automation restrictions held.",
+    "architecture": "Static JSON/HTML, daily 03:17 UTC, no DB/KV/D1/R2, no paid service",
+    "browser_checks": [
+      "Regional selection checked after actual index loading",
+      "Industry / Produktion employer filter and SEO skill filter combined with local region",
+      "Seeberger and HAMMER job details and exact employer links checked",
+      "Precise Biberach an der Riß remains separate from ambiguous Biberach source label"
     ]
   }
 }
