@@ -1005,6 +1005,35 @@
     "public_api_documentation": "https://docs.greenhouse.io/job-board.html"
   },
   {
+    "id": "dymatrix-personio",
+    "company_id": "dymatrix",
+    "ats": "personio",
+    "board_identifier": "dymatrix",
+    "board_url": "https://dymatrix.jobs.personio.de/",
+    "endpoint": "https://dymatrix.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "dymatrix.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.dymatrix.de/de/unternehmen/stellenangebote/details/consultant-marketing-campaign-management-all-genders",
+      "target": "https://dymatrix.jobs.personio.de/job/673689?display=de&language=de",
+      "method": "Official native consultant detail has exact Personio application anchor. Social Media detail likewise links job/2604112."
+    },
+    "endpoint_verified_at": "2026-10-27T14:11:16.193Z",
+    "terms_reviewed_at": "2026-10-27T14:11:16.193Z",
+    "terms_urls": [
+      "https://www.dymatrix.de/de/impressum"
+    ],
+    "terms_review_method": "Operator imprint and linked relevant conditions reviewed; no specific public factual-metadata/automation prohibition observed. Metadata + own summaries only, original descriptions/graphics not republished; no open licence asserted.",
+    "robots_url": "https://dymatrix.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T14:11:16.193Z",
+    "verified_at": "2026-10-27T14:11:16.193Z"
+  },
+  {
     "id": "e-dialog-personio",
     "company_id": "e-dialog",
     "ats": "personio",
@@ -1246,6 +1275,65 @@
     "verified_at": "2026-10-26T22:46:22.877Z"
   },
   {
+    "id": "flip-ashby",
+    "company_id": "flip",
+    "ats": "ashby",
+    "board_identifier": "flip",
+    "board_url": "https://jobs.ashbyhq.com/flip",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/flip",
+    "allowed_hosts": [
+      "api.ashbyhq.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.getflip.com/careers/jobs/aa180079-d462-45ae-bc51-af5d4f8065e7/",
+      "target": "https://jobs.ashbyhq.com/flip/embed?version=2",
+      "method": "Official native role HTML has literal jobBoardUrl=https://jobs.ashbyhq.com/flip and script src=/flip/embed?version=2; exact public Ashby board confirmed."
+    },
+    "endpoint_verified_at": "2026-10-27T14:11:16.193Z",
+    "terms_reviewed_at": "2026-10-27T14:11:16.193Z",
+    "terms_urls": [
+      "https://www.getflip.com/legal/legal-notice/"
+    ],
+    "terms_review_method": "Operator imprint and linked relevant conditions reviewed; no specific public factual-metadata/automation prohibition observed. Metadata + own summaries only, original descriptions/graphics not republished; no open licence asserted.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T14:11:16.193Z",
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "position_aliases": {
+      "aa180079-d462-45ae-bc51-af5d4f8065e7": "director-vp-marketing",
+      "9b7d4e84-5cbb-41e4-a81d-43cfc94390da": "director-vp-marketing"
+    },
+    "position_alias_evidence": {
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "reason": "English and German versions of the same Director/VP Marketing mandate, same Stuttgart/Berlin workplaces, leadership scope and seven-figure budget; count once.",
+      "urls": [
+        "https://jobs.ashbyhq.com/flip/aa180079-d462-45ae-bc51-af5d4f8065e7",
+        "https://jobs.ashbyhq.com/flip/9b7d4e84-5cbb-41e4-a81d-43cfc94390da"
+      ]
+    },
+    "role_sections": {
+      "aa180079-d462-45ae-bc51-af5d4f8065e7": {
+        "tasks": "WHAT YOU CAN EXPECT",
+        "profile": "WHAT YOU BRING TO THE TABLE",
+        "end": "WHAT WE OFFER YOU",
+        "language": "en",
+        "remote_type": "Hybrid"
+      },
+      "9b7d4e84-5cbb-41e4-a81d-43cfc94390da": {
+        "tasks": "WAS DU ERWARTEN KANNST",
+        "profile": "WAS DU MITBRINGST",
+        "end": "WAS WIR DIR BIETEN",
+        "language": "de",
+        "remote_type": "Hybrid"
+      }
+    },
+    "detail_template": "flip-marketing-bilingual-v1"
+  },
+  {
     "id": "getpress-personio",
     "company_id": "getpress",
     "ats": "personio",
@@ -1453,6 +1541,36 @@
     "verified_at": "2026-10-26T22:01:45.914Z"
   },
   {
+    "id": "intersem-native",
+    "company_id": "intersem",
+    "ats": "regional-native",
+    "board_identifier": "intersem",
+    "board_url": "https://www.intersem.de/intersem/jobs-online-marketing/",
+    "endpoint": "https://www.intersem.de/intersem/jobs-online-marketing/",
+    "allowed_hosts": [
+      "www.intersem.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.intersem.de/intersem/jobs-online-marketing/",
+      "target": "https://www.intersem.de/intersem/jobs-online-marketing/",
+      "method": "Current first-party list and exact role-specific official links inspected on 2026-10-27; bounded metadata-only review, no guessed ATS tenant. Both current detail links verified, canonical identities and Bad Waldsee job-contact/workplace metadata confirmed. Invalid JSON-LD description is not repaired or trusted; bounded visible duties/profile used."
+    },
+    "endpoint_verified_at": "2026-10-27T14:11:16.193Z",
+    "terms_reviewed_at": "2026-10-27T14:11:16.193Z",
+    "terms_urls": [
+      "https://www.intersem.de/impressum/"
+    ],
+    "terms_review_method": "Operator imprint and linked relevant conditions reviewed; no specific public factual-metadata/automation prohibition observed. Metadata + own summaries only, original descriptions/graphics not republished; no open licence asserted.",
+    "robots_url": "https://www.intersem.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T14:11:16.193Z",
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "detail_template": "intersem-native"
+  },
+  {
     "id": "it-wings-personio",
     "company_id": "it-wings",
     "ats": "personio",
@@ -1480,6 +1598,36 @@
     "robots_url": "https://it-wings.jobs.personio.com/robots.txt",
     "robots_reviewed_at": "2026-10-27T13:11:11.760Z",
     "verified_at": "2026-10-27T13:11:11.760Z"
+  },
+  {
+    "id": "itlogware-native",
+    "company_id": "itlogware",
+    "ats": "regional-native",
+    "board_identifier": "itlogware",
+    "board_url": "https://www.itlogware.de/karriere/",
+    "endpoint": "https://www.itlogware.de/karriere/",
+    "allowed_hosts": [
+      "www.itlogware.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.itlogware.de/karriere/",
+      "target": "https://www.itlogware.de/karriere/",
+      "method": "Current first-party list and exact role-specific official links inspected on 2026-10-27; bounded metadata-only review, no guessed ATS tenant. Role description explicitly locates employer team in Ehningen. SEO landing-page title mentions Ulm; that title is NOT workplace evidence."
+    },
+    "endpoint_verified_at": "2026-10-27T14:11:16.193Z",
+    "terms_reviewed_at": "2026-10-27T14:11:16.193Z",
+    "terms_urls": [
+      "https://www.itlogware.de/impressum/"
+    ],
+    "terms_review_method": "Operator imprint and linked relevant conditions reviewed; no specific public factual-metadata/automation prohibition observed. Metadata + own summaries only, original descriptions/graphics not republished; no open licence asserted.",
+    "robots_url": "https://www.itlogware.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T14:11:16.193Z",
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "detail_template": "itlogware-native"
   },
   {
     "id": "iwoca-ashby",
@@ -2029,6 +2177,43 @@
     }
   },
   {
+    "id": "mihalca-native",
+    "company_id": "mihalca",
+    "ats": "regional-native",
+    "board_identifier": "mihalca",
+    "board_url": "https://mihalca.de/karriere/",
+    "endpoint": "https://mihalca.de/karriere/",
+    "allowed_hosts": [
+      "mihalca.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://mihalca.de/karriere/",
+      "target": "https://mihalca.de/karriere/",
+      "method": "Current first-party list and exact role-specific official links inspected on 2026-10-27; bounded metadata-only review, no guessed ATS tenant."
+    },
+    "endpoint_verified_at": "2026-10-27T14:11:16.193Z",
+    "terms_reviewed_at": "2026-10-27T14:11:16.193Z",
+    "terms_urls": [
+      "https://www.mihalca.de/impressum",
+      "https://www.mihalca.de/agb"
+    ],
+    "terms_review_method": "Operator imprint and linked relevant conditions reviewed; no specific public factual-metadata/automation prohibition observed. Metadata + own summaries only, original descriptions/graphics not republished; no open licence asserted. Copyright restriction concerns reproducing original texts/graphics. Only factual role metadata and an original summary are published.",
+    "robots_url": "https://mihalca.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T14:11:16.193Z",
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "detail_template": "mihalca-native",
+    "withheld_job_ids": [
+      "heading-2ba903d"
+    ],
+    "withheld_job_reasons": {
+      "heading-2ba903d": "Gemischte KI-/Prozessautomatisierung und Marketingaufgaben: primärer Marketing-Rollenbezug unklar, manuelle Prüfung erforderlich."
+    }
+  },
+  {
     "id": "mindgruve-germany-personio-html",
     "company_id": "mindgruve-germany",
     "ats": "personio-html",
@@ -2062,6 +2247,37 @@
       "verified_at": "2026-10-27T11:08:30.531Z",
       "method": "Observed native Personio detail without JSON-LD: exact canonical origin/path, matching title, own apply link, unique job-description container and header location. No footer, other jobs or source text republished."
     }
+  },
+  {
+    "id": "mueller-bite",
+    "company_id": "mueller",
+    "ats": "bite-public",
+    "board_identifier": "mueller",
+    "board_url": "https://www.mueller.de/unternehmen/karriere/stellenangebote/",
+    "endpoint": "https://cs-assets.b-ite.com/mueller/jobs-api/main-listing-2.min.js",
+    "allowed_hosts": [
+      "cs-assets.b-ite.com",
+      "jobs.b-ite.com",
+      "karriere.mueller.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.mueller.de/unternehmen/karriere/stellenangebote/",
+      "target": "https://cs-assets.b-ite.com/mueller/jobs-api/main-listing-2.min.js",
+      "method": "Official page embeds data-bite-jobs-api-listing=mueller:main-listing-2 and official BITE loader. Loader derives exact cs-assets config. Public SDK declares POST jobs.b-ite.com/api/v1/postings/search; config supplies publicly embedded client key at runtime. Full Germany list 897 current entries verified; 0 matching marketing jobs, no padding."
+    },
+    "endpoint_verified_at": "2026-10-27T14:11:16.193Z",
+    "terms_reviewed_at": "2026-10-27T14:11:16.193Z",
+    "terms_urls": [
+      "https://www.mueller.de/unternehmen/impressum/"
+    ],
+    "terms_review_method": "Operator imprint and linked relevant conditions reviewed; no specific public factual-metadata/automation prohibition observed. Metadata + own summaries only, original descriptions/graphics not republished; no open licence asserted.",
+    "robots_url": "https://cs-assets.b-ite.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T14:11:16.193Z",
+    "verified_at": "2026-10-27T14:11:16.193Z"
   },
   {
     "id": "n8n-ashby",
@@ -2667,6 +2883,37 @@
     "verified_at": "2026-10-26T22:16:55.466Z"
   },
   {
+    "id": "provitex-native",
+    "company_id": "provitex",
+    "ats": "regional-native",
+    "board_identifier": "provitex",
+    "board_url": "https://www.provitex.de/karriere",
+    "endpoint": "https://www.provitex.de/karriere",
+    "allowed_hosts": [
+      "www.provitex.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.provitex.de/karriere",
+      "target": "https://www.provitex.de/karriere",
+      "method": "Current first-party list and exact role-specific official links inspected on 2026-10-27; bounded metadata-only review, no guessed ATS tenant."
+    },
+    "endpoint_verified_at": "2026-10-27T14:11:16.193Z",
+    "terms_reviewed_at": "2026-10-27T14:11:16.193Z",
+    "terms_urls": [
+      "https://www.provitex.de/impressum/",
+      "https://www.provitex.de/fileadmin/user_upload/provitex/agb.pdf"
+    ],
+    "terms_review_method": "Operator imprint and linked relevant conditions reviewed; no specific public factual-metadata/automation prohibition observed. Metadata + own summaries only, original descriptions/graphics not republished; no open licence asserted. Linked 31-page AGB PDF read: B2B service/deliverable, hosting and software/customer contracts, not a public metadata/automation restriction.",
+    "robots_url": "https://www.provitex.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T14:11:16.193Z",
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "detail_template": "provitex-native"
+  },
+  {
     "id": "qonto-ashby",
     "company_id": "qonto",
     "ats": "ashby",
@@ -3061,6 +3308,36 @@
     "robots_url": "https://serviceplan.softgarden.io/robots.txt",
     "robots_reviewed_at": "2026-10-27T09:55:12.942Z",
     "verified_at": "2026-10-27T09:55:12.942Z"
+  },
+  {
+    "id": "sfxonline-native",
+    "company_id": "sfxonline",
+    "ats": "regional-native",
+    "board_identifier": "sfxonline",
+    "board_url": "https://www.sfxonline.de/jobs/",
+    "endpoint": "https://www.sfxonline.de/jobs/",
+    "allowed_hosts": [
+      "www.sfxonline.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.sfxonline.de/jobs/",
+      "target": "https://www.sfxonline.de/jobs/",
+      "method": "Current first-party list and exact role-specific official links inspected on 2026-10-27; bounded metadata-only review, no guessed ATS tenant. Current list links /jobs/SEA-Manager. Detail explicitly says Weingarten, part-time 16–32h. Old schema date/employment array conflict with current copy; no original posting date inferred, current visible part-time used."
+    },
+    "endpoint_verified_at": "2026-10-27T14:11:16.193Z",
+    "terms_reviewed_at": "2026-10-27T14:11:16.193Z",
+    "terms_urls": [
+      "https://www.sfxonline.de/impressum"
+    ],
+    "terms_review_method": "Operator imprint and linked relevant conditions reviewed; no specific public factual-metadata/automation prohibition observed. Metadata + own summaries only, original descriptions/graphics not republished; no open licence asserted.",
+    "robots_url": "https://www.sfxonline.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T14:11:16.193Z",
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "detail_template": "sfx-native"
   },
   {
     "id": "smarketer-group-smarketer-html",

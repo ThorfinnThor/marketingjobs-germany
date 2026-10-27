@@ -7962,5 +7962,385 @@
     "blockers": [
       "explicit_private_noncommercial_copy_restriction"
     ]
+  },
+  {
+    "company_id": "flip",
+    "name": "Flip GmbH",
+    "employer_type": "saas",
+    "official_website": "https://www.getflip.com/",
+    "careers_url": "https://www.getflip.com/careers/jobs/",
+    "ats": "ashby",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/flip",
+    "board_url": "https://jobs.ashbyhq.com/flip",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.getflip.com/careers/jobs/aa180079-d462-45ae-bc51-af5d4f8065e7/",
+      "target": "https://jobs.ashbyhq.com/flip/embed?version=2",
+      "method": "Official native role HTML has literal jobBoardUrl=https://jobs.ashbyhq.com/flip and script src=/flip/embed?version=2; exact public Ashby board confirmed."
+    },
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://www.getflip.com/legal/legal-notice/"
+      ],
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "note": "Operator imprint and linked relevant conditions reviewed; no specific public factual-metadata/automation prohibition observed. Metadata + own summaries only, original descriptions/graphics not republished; no open licence asserted."
+    }
+  },
+  {
+    "company_id": "dymatrix",
+    "name": "DYMATRIX",
+    "employer_type": "software",
+    "official_website": "https://www.dymatrix.de/",
+    "careers_url": "https://www.dymatrix.de/de/unternehmen/stellenangebote",
+    "ats": "personio",
+    "endpoint": "https://dymatrix.jobs.personio.de/xml",
+    "board_url": "https://dymatrix.jobs.personio.de/",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.dymatrix.de/de/unternehmen/stellenangebote/details/consultant-marketing-campaign-management-all-genders",
+      "target": "https://dymatrix.jobs.personio.de/job/673689?display=de&language=de",
+      "method": "Official native consultant detail has exact Personio application anchor. Social Media detail likewise links job/2604112."
+    },
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://www.dymatrix.de/de/impressum"
+      ],
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "note": "Operator imprint and linked relevant conditions reviewed; no specific public factual-metadata/automation prohibition observed. Metadata + own summaries only, original descriptions/graphics not republished; no open licence asserted."
+    }
+  },
+  {
+    "company_id": "provitex",
+    "name": "Provitex",
+    "employer_type": "agency",
+    "official_website": "https://www.provitex.de/",
+    "careers_url": "https://www.provitex.de/karriere",
+    "ats": "regional-native",
+    "endpoint": "https://www.provitex.de/karriere",
+    "board_url": "https://www.provitex.de/karriere",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.provitex.de/karriere",
+      "target": "https://www.provitex.de/karriere",
+      "method": "Current first-party list and exact role-specific official links inspected on 2026-10-27; bounded metadata-only review, no guessed ATS tenant."
+    },
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://www.provitex.de/impressum/",
+        "https://www.provitex.de/fileadmin/user_upload/provitex/agb.pdf"
+      ],
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "note": "Operator imprint and linked relevant conditions reviewed; no specific public factual-metadata/automation prohibition observed. Metadata + own summaries only, original descriptions/graphics not republished; no open licence asserted. Linked 31-page AGB PDF read: B2B service/deliverable, hosting and software/customer contracts, not a public metadata/automation restriction."
+    }
+  },
+  {
+    "company_id": "itlogware",
+    "name": "ITLOGWARE GmbH",
+    "employer_type": "digital_services",
+    "official_website": "https://www.itlogware.de/",
+    "careers_url": "https://www.itlogware.de/karriere/",
+    "ats": "regional-native",
+    "endpoint": "https://www.itlogware.de/karriere/",
+    "board_url": "https://www.itlogware.de/karriere/",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.itlogware.de/karriere/",
+      "target": "https://www.itlogware.de/karriere/",
+      "method": "Current first-party list and exact role-specific official links inspected on 2026-10-27; bounded metadata-only review, no guessed ATS tenant. Role description explicitly locates employer team in Ehningen. SEO landing-page title mentions Ulm; that title is NOT workplace evidence."
+    },
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://www.itlogware.de/impressum/"
+      ],
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "note": "Operator imprint and linked relevant conditions reviewed; no specific public factual-metadata/automation prohibition observed. Metadata + own summaries only, original descriptions/graphics not republished; no open licence asserted."
+    }
+  },
+  {
+    "company_id": "mihalca",
+    "name": "Mihalca Homes GmbH",
+    "employer_type": null,
+    "official_website": "https://mihalca.de/",
+    "careers_url": "https://mihalca.de/karriere/",
+    "ats": "regional-native",
+    "endpoint": "https://mihalca.de/karriere/",
+    "board_url": "https://mihalca.de/karriere/",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://mihalca.de/karriere/",
+      "target": "https://mihalca.de/karriere/",
+      "method": "Current first-party list and exact role-specific official links inspected on 2026-10-27; bounded metadata-only review, no guessed ATS tenant."
+    },
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://www.mihalca.de/impressum",
+        "https://www.mihalca.de/agb"
+      ],
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "note": "Operator imprint and linked relevant conditions reviewed; no specific public factual-metadata/automation prohibition observed. Metadata + own summaries only, original descriptions/graphics not republished; no open licence asserted. Copyright restriction concerns reproducing original texts/graphics. Only factual role metadata and an original summary are published."
+    }
+  },
+  {
+    "company_id": "sfxonline",
+    "name": "SFXonline",
+    "employer_type": "agency",
+    "official_website": "https://www.sfxonline.de/",
+    "careers_url": "https://www.sfxonline.de/jobs/",
+    "ats": "regional-native",
+    "endpoint": "https://www.sfxonline.de/jobs/",
+    "board_url": "https://www.sfxonline.de/jobs/",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.sfxonline.de/jobs/",
+      "target": "https://www.sfxonline.de/jobs/",
+      "method": "Current first-party list and exact role-specific official links inspected on 2026-10-27; bounded metadata-only review, no guessed ATS tenant. Current list links /jobs/SEA-Manager. Detail explicitly says Weingarten, part-time 16–32h. Old schema date/employment array conflict with current copy; no original posting date inferred, current visible part-time used."
+    },
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://www.sfxonline.de/impressum"
+      ],
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "note": "Operator imprint and linked relevant conditions reviewed; no specific public factual-metadata/automation prohibition observed. Metadata + own summaries only, original descriptions/graphics not republished; no open licence asserted."
+    }
+  },
+  {
+    "company_id": "intersem",
+    "name": "INTERSEM",
+    "employer_type": "agency",
+    "official_website": "https://www.intersem.de/",
+    "careers_url": "https://www.intersem.de/intersem/jobs-online-marketing/",
+    "ats": "regional-native",
+    "endpoint": "https://www.intersem.de/intersem/jobs-online-marketing/",
+    "board_url": "https://www.intersem.de/intersem/jobs-online-marketing/",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.intersem.de/intersem/jobs-online-marketing/",
+      "target": "https://www.intersem.de/intersem/jobs-online-marketing/",
+      "method": "Current first-party list and exact role-specific official links inspected on 2026-10-27; bounded metadata-only review, no guessed ATS tenant. Both current detail links verified, canonical identities and Bad Waldsee job-contact/workplace metadata confirmed. Invalid JSON-LD description is not repaired or trusted; bounded visible duties/profile used."
+    },
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://www.intersem.de/impressum/"
+      ],
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "note": "Operator imprint and linked relevant conditions reviewed; no specific public factual-metadata/automation prohibition observed. Metadata + own summaries only, original descriptions/graphics not republished; no open licence asserted."
+    }
+  },
+  {
+    "company_id": "mueller",
+    "name": "Müller Handels GmbH & Co. KG",
+    "employer_type": "ecommerce",
+    "official_website": "https://www.mueller.de/",
+    "careers_url": "https://www.mueller.de/unternehmen/karriere/stellenangebote/",
+    "ats": "bite-public",
+    "endpoint": "https://cs-assets.b-ite.com/mueller/jobs-api/main-listing-2.min.js",
+    "board_url": "https://www.mueller.de/unternehmen/karriere/stellenangebote/",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.mueller.de/unternehmen/karriere/stellenangebote/",
+      "target": "https://cs-assets.b-ite.com/mueller/jobs-api/main-listing-2.min.js",
+      "method": "Official page embeds data-bite-jobs-api-listing=mueller:main-listing-2 and official BITE loader. Loader derives exact cs-assets config. Public SDK declares POST jobs.b-ite.com/api/v1/postings/search; config supplies publicly embedded client key at runtime. Full Germany list 897 current entries verified; 0 matching marketing jobs, no padding."
+    },
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://www.mueller.de/unternehmen/impressum/"
+      ],
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "note": "Operator imprint and linked relevant conditions reviewed; no specific public factual-metadata/automation prohibition observed. Metadata + own summaries only, original descriptions/graphics not republished; no open licence asserted."
+    }
+  },
+  {
+    "company_id": "everlast-consulting",
+    "name": "Everlast Consulting",
+    "careers_url": "https://www.everlastconsulting.de/karriere",
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "status": "held-policy",
+    "reason": "Explicit private/noncommercial page-copy restriction; not automated.",
+    "blockers": [
+      "explicit_use_restriction"
+    ],
+    "terms": {
+      "urls": [
+        "https://www.everlastconsulting.de/impressum"
+      ],
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "note": "Explicit private/noncommercial page-copy restriction; not automated."
+    }
+  },
+  {
+    "company_id": "laserhub",
+    "name": "Laserhub",
+    "careers_url": "https://laserhub.com/career/",
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "status": "held-policy",
+    "reason": "Explicit private/noncommercial copy restriction; excellent Head of Growth role not imported under current policy.",
+    "blockers": [
+      "explicit_use_restriction"
+    ],
+    "terms": {
+      "urls": [
+        "https://laserhub.com/impressum/"
+      ],
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "note": "Explicit private/noncommercial copy restriction; excellent Head of Growth role not imported under current policy."
+    }
+  },
+  {
+    "company_id": "markt-pilot",
+    "name": "MARKT-PILOT",
+    "careers_url": "https://www.markt-pilot.com/en/career-and-jobs",
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "status": "held-policy",
+    "reason": "Express robots/automation and commercial-use prohibition.",
+    "blockers": [
+      "explicit_use_restriction"
+    ],
+    "terms": {
+      "urls": [
+        "https://www.markt-pilot.com/en/terms-of-use"
+      ],
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "note": "Express robots/automation and commercial-use prohibition."
+    }
+  },
+  {
+    "company_id": "sereact",
+    "name": "Sereact",
+    "careers_url": "https://sereact.ai/careers",
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "status": "held-policy",
+    "reason": "Express private/noncommercial copying restriction.",
+    "blockers": [
+      "explicit_use_restriction"
+    ],
+    "terms": {
+      "urls": [
+        "https://sereact.ai/legal"
+      ],
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "note": "Express private/noncommercial copying restriction."
+    }
+  },
+  {
+    "company_id": "bold-epic",
+    "name": "BOLD & EPIC",
+    "careers_url": "https://www.boldandepic.com/jobs",
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "status": "held-policy",
+    "reason": "Express private/noncommercial page-copy restriction; existing separately approved partner-feed record not counted as a new employer vacancy.",
+    "blockers": [
+      "explicit_use_restriction"
+    ],
+    "terms": {
+      "urls": [
+        "https://www.boldandepic.com/impressum"
+      ],
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "note": "Express private/noncommercial page-copy restriction; existing separately approved partner-feed record not counted as a new employer vacancy."
+    }
+  },
+  {
+    "company_id": "ostend-digital",
+    "name": "Ostend Digital",
+    "careers_url": "https://ostend.digital/karriere/",
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "status": "held-policy",
+    "reason": "Express private/noncommercial page-copy restriction; overlapping titles also require conservative family deduplication.",
+    "blockers": [
+      "explicit_use_restriction"
+    ],
+    "terms": {
+      "urls": [
+        "https://ostend.digital/impressum/"
+      ],
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "note": "Express private/noncommercial page-copy restriction; overlapping titles also require conservative family deduplication."
+    }
+  },
+  {
+    "company_id": "heimat-software",
+    "name": "Heimat Software",
+    "careers_url": "https://heimat-software.com/careers.html",
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "status": "held-policy",
+    "reason": "Express private/noncommercial page-copy restriction; footer JS path separately blocked by robots and not fetched.",
+    "blockers": [
+      "explicit_use_restriction"
+    ],
+    "terms": {
+      "urls": [
+        "https://heimat-software.com/impressum"
+      ],
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "note": "Express private/noncommercial page-copy restriction; footer JS path separately blocked by robots and not fetched."
+    }
+  },
+  {
+    "company_id": "lingner",
+    "name": "LINGNER.COM",
+    "careers_url": "https://lingner.com/de/karriere",
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "status": "held-policy",
+    "reason": "Explicit online-services/reproduction permission condition in imprint. Customer-contract AGB PDF reviewed; not an override.",
+    "blockers": [
+      "explicit_use_restriction"
+    ],
+    "terms": {
+      "urls": [
+        "https://lingner.com/de/impressum"
+      ],
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "note": "Explicit online-services/reproduction permission condition in imprint. Customer-contract AGB PDF reviewed; not an override."
+    }
+  },
+  {
+    "company_id": "kaessbohrer",
+    "name": "Kässbohrer Geländefahrzeug AG",
+    "careers_url": "https://www.kaessbohrerag.com/karriere/stellenangebote",
+    "verified_at": "2026-10-27T14:11:16.193Z",
+    "status": "held-policy",
+    "reason": "Express private/noncommercial use only and website-content reuse prohibition; no BITE bypass.",
+    "blockers": [
+      "explicit_use_restriction"
+    ],
+    "terms": {
+      "urls": [
+        "https://www.kaessbohrerag.com/impressum"
+      ],
+      "reviewed_at": "2026-10-27T14:11:16.193Z",
+      "note": "Express private/noncommercial use only and website-content reuse prohibition; no BITE bypass."
+    }
   }
 ]

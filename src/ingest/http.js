@@ -34,7 +34,11 @@ export class HttpClient {
   }
   remaining() { return this.maxMs-(performance.now()-this.started); }
   check() { if(this.requests>=this.maxRequests||this.remaining()<=0) throw new PartialError('Request-/Laufzeitbudget erreicht'); }
-  async get(value,{hosts,headers={},redirects=0,retry=0}={}) {
+  async post(value,payload,options={}) {
+    return this.get(value,{...options,method:'POST',body:JSON.stringify(payload),headers:{'content-type':'application/json;charset=utf-8',...options.headers}});
+  }
+  async get(value,{hosts,headers={},redirects=0,retry=0,method='GET',body=null}={}) {
+    if(!['GET','POST'].includes(method)||body!==null&&(typeof body!=='string'||Buffer.byteLength(body)>65536))throw new Error('Nicht unterstützte Anfrage');
     this.check();
     const u=allowedUrl(value,hosts);
     while(this.active>=3||this.hosts.has(u.hostname)) { this.check(); await this.sleep(20); }
@@ -49,7 +53,7 @@ export class HttpClient {
       if(!records.length||records.some(r=>!publicAddress(r.address))) throw new Error('Private/reservierte DNS-Adresse blockiert');
       const timeout=Math.min(this.timeout-(performance.now()-requestStarted),this.remaining());
       if(timeout<=0)throw new Error('Request timeout');
-      response=await this.transport(u,records,{...headers,'user-agent':'MarketingJobAtlas/1.0 (+source-linked metadata index)','accept':'application/json,application/xml,text/plain;q=0.8'},timeout);
+      response=await this.transport(u,records,{...headers,'user-agent':'MarketingJobAtlas/1.0 (+source-linked metadata index)','accept':'application/json,application/xml,text/plain;q=0.8'},timeout,{method,body});
     } catch(error) {
       if(error instanceof PartialError) throw error;
       if(retry<2&&/timeout|ECONNRESET|EAI_AGAIN|ENOTFOUND|socket hang up/i.test(error.message)) {
@@ -57,6 +61,7 @@ export class HttpClient {
       } else throw error;
     } finally { this.active--; this.hosts.delete(u.hostname); }
     if([301,302,303,307,308].includes(response.status)) {
+      if(method!=='GET')throw new Error('POST-Weiterleitung nicht freigegeben');
       if(redirects>=4) throw new Error('Zu viele Redirects');
       return this.get(new URL(response.headers.location,u).href,{hosts,headers,redirects:redirects+1,retry});
     }
@@ -65,7 +70,7 @@ export class HttpClient {
       const ms=after ? (/^\d+$/.test(after)?Number(after)*1000:Math.max(0,Date.parse(after)-Date.now())) : (retry+1)*1000;
       if(!Number.isFinite(ms)||ms>this.remaining()) throw new PartialError('Retry-After überschreitet Laufzeitbudget');
       await this.sleep(Math.max(ms,1000));
-      return this.get(value,{hosts,headers,redirects,retry:retry+1});
+      return this.get(value,{hosts,headers,redirects,retry:retry+1,method,body});
     }
     if(response.status!==304&&(response.status<200||response.status>=300)) throw new Error(`HTTP ${response.status}`);
     return response;
@@ -82,11 +87,11 @@ export function decodeResponseBody(buffer,encoding='identity'){
   try{return (decoder?decoder(buffer,{maxOutputLength:limit}):buffer).toString('utf8');}
   catch{throw new PartialError('Ungültige oder zu große komprimierte Antwort');}
 }
-function networkRequest(url,records,headers,timeout) {
+function networkRequest(url,records,headers,timeout,{method='GET',body=null}={}) {
   return new Promise((resolve,reject)=>{
     // Pin the validated DNS results to this connection to prevent DNS rebinding.
     const lookup=(_hostname,options,callback)=> options?.all ? callback(null,records) : callback(null,records[0].address,records[0].family);
-    const request=https.get(url,{headers,lookup,agent:false,timeout},response=>{
+    const request=https.request(url,{method,headers,lookup,agent:false,timeout},response=>{
       const chunks=[]; let size=0;
       response.on('data',chunk=>{size+=chunk.length;if(size>8*1024*1024) response.destroy(new PartialError('Antwort größer als 8 MiB'));else chunks.push(chunk);});
       response.on('end',()=>{try{resolve({status:response.statusCode,headers:response.headers,body:decodeResponseBody(Buffer.concat(chunks),response.headers['content-encoding'])});}catch(error){reject(error);}});
@@ -95,6 +100,7 @@ function networkRequest(url,records,headers,timeout) {
     const deadline=setTimeout(()=>request.destroy(new Error('Request timeout')),Math.max(1,timeout));
     request.on('timeout',()=>request.destroy(new Error('Request timeout')));
     request.on('error',reject); request.on('close',()=>clearTimeout(deadline));
+    request.end(body);
   });
 }
 

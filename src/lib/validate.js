@@ -13,9 +13,9 @@ export function validateData({jobs,sources,companies,state={},review=[]}) {
   assert(new Set(sources.filter(s=>s.enabled).map(s=>s.endpoint)).size===sources.filter(s=>s.enabled).length,'Doppelter aktivierter Quellenendpoint');
   for(const s of sources) {
     assert(companyIds.has(s.company_id),'Quelle ohne Firma');
-    assert(['personio','personio-html','ashby','greenhouse','smarketer-html','recruitee','softgarden','havas-html','arbeitnow-api','vodafone-public','united-internet-html','hirschen-public','native-approved','jobicy-api','regional-native'].includes(s.ats),'Nicht unterstützter aktiver Adapter');
+    assert(['personio','personio-html','ashby','greenhouse','smarketer-html','recruitee','softgarden','havas-html','arbeitnow-api','vodafone-public','united-internet-html','hirschen-public','native-approved','jobicy-api','regional-native','bite-public'].includes(s.ats),'Nicht unterstützter aktiver Adapter');
     if(s.allow_source_sections)assert(s.ats==='regional-native'&&s.detail_template==='unitex-accordion','Quellabschnitte nur für geprüftes Inline-Template');
-    if(s.position_aliases)assert(s.ats==='personio'&&s.position_alias_evidence?.reviewed_at&&s.position_alias_evidence?.reason&&s.position_alias_evidence?.urls?.every(httpUrl),'Positionsaliase ohne Prüfbeleg');
+    if(s.position_aliases)assert(['personio','ashby'].includes(s.ats)&&s.position_alias_evidence?.reviewed_at&&s.position_alias_evidence?.reason&&s.position_alias_evidence?.urls?.every(httpUrl),'Positionsaliase ohne Prüfbeleg');
     if(s.multi_employer)assert(s.partner_label&&httpUrl(s.partner_home),'Partnerquelle ohne Quellenangabe');
     assert(httpUrl(s.endpoint)&&s.allowed_hosts?.includes(new URL(s.endpoint).hostname),'Endpoint nicht freigegeben');
     if(s.enabled)assert(s.approval==='metadata-only-approved'&&s.official_link_verified&&s.endpoint_verified_at&&s.terms_reviewed_at,'Freigabe fehlt');

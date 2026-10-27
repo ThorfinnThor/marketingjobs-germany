@@ -1,4 +1,4 @@
-import {decode,plain,hash} from '../../lib/safe.js';
+import {decode,plain,hash,slugify} from '../../lib/safe.js';
 import {shouldFetchMarketingDetail} from '../../lib/taxonomy.js';
 import {reusableDetail} from '../detail-cache.js';
 import {PartialError} from '../http.js';
@@ -38,7 +38,52 @@ function bounded(text,start,end){
 }
 export function parseRegionalList(html,source){
   const template=source.detail_template;let jobs;
-  if(template==='lucent-schema'){
+  if(template==='sfx-native'){
+    if(!plain(html).includes('Marketing Jobs am Bodensee'))throw new PartialError('SFX: aktuelle Stellenliste fehlt');
+    jobs=[...html.matchAll(/<a\b[^>]*href=(?:"([^"]+)"|'([^']+)'|([^\s>]+))[^>]*>([\s\S]*?)<\/a>/gi)].flatMap(m=>{
+      const url=new URL(m[1]||m[2]||m[3],source.board_url);
+      if(!/^\/jobs\/[^/]+$/.test(url.pathname))return [];
+      return [row(plain(m[4]),url.href,source)];
+    });
+    jobs=[...new Map(jobs.map(j=>[j.id,j])).values()];
+  }else if(template==='intersem-native'){
+    if(!plain(html).includes('Jobs Online-Marketing'))throw new PartialError('INTERSEM: Stellenliste fehlt');
+    jobs=elements(html,'div',t=>/class="panel-grid-cell"/.test(t)).flatMap(block=>{
+      const a=[...block.matchAll(/href="([^"]+)"/g)].find(m=>/\/jobs-online-marketing\/[^/]+\/$/.test(m[1]));
+      if(!a)return [];
+      const title=block.match(/<h3[^>]*>([\s\S]*?)<\/h3>/)?.[1];
+      if(!title)throw new PartialError('INTERSEM: Titel fehlt');
+      return [row(title,a[1],source)];
+    });
+    if(!jobs.length)throw new PartialError('INTERSEM: geprüfte Stellenkarten fehlen');
+  }else if(template==='itlogware-native'){
+    jobs=elements(html,'article',t=>/class="[^"]*\belementor-post\b/.test(t)).flatMap(block=>{
+      const m=block.match(/<h3[^>]*>[\s\S]*?<a[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/);
+      return m?[row(m[2],m[1],source)]:[];
+    });
+    if(!jobs.length||!plain(html).includes('Unsere offenen Stellen'))throw new PartialError('ITLOGWARE: Stellenliste fehlt');
+  }else if(template==='provitex-native'){
+    jobs=elements(html,'article',()=>true).flatMap(block=>{
+      const href=block.match(/href="(\/karriere\/[^"#]+)"/)?.[1];
+      if(!href||href==='/karriere/bewerben')return [];
+      const title=block.match(/<h3[^>]*>([\s\S]*?)<\/h3>/)?.[1];
+      if(!title)throw new PartialError('Provitex: Titel fehlt');
+      return [row(title,href,source,{id:slugify(href)})];
+    });
+    if(!jobs.length||!plain(html).includes('Offene Stellenangebote'))throw new PartialError('Provitex: Stellenliste fehlt');
+  }else if(template==='mihalca-native'){
+    const headings=[...html.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/g)].filter(m=>/\(m\/w\/d\)/.test(plain(m[1])));
+    if(!headings.length||!plain(html).includes('Unsere Stellenanzeigen'))throw new PartialError('Mihalca: Stellenliste fehlt');
+    jobs=headings.map((m,i)=>{
+      const title=plain(m[1]).replace(/\.$/,''),id=[...html.slice(Math.max(0,m.index-450),m.index).matchAll(/data-id="([\da-f]+)"/g)].at(-1)?.[1];
+      if(!id)throw new PartialError('Mihalca: stabile CMS-Identität fehlt');
+      const text=plain(html.slice(m.index,headings[i+1]?.index||html.indexOf('Mihalca Homes GmbH',m.index)));
+      const raw=row(title,source.board_url,source,{id:'heading-'+id});
+      if(!shouldFetchMarketingDetail(title))return raw;
+      if(!/Büro in Ulm/.test(text))throw new PartialError('Mihalca: Arbeitsort nicht belegt');
+      return {...raw,description:'Deine Aufgaben:\n'+bounded(text,/Wir suchen zum nächstmöglichen Zeitpunkt/i,/Was wir bieten/i).replace(/Was wir suchen/i,'Dein Profil'),locations:[{city:'Ulm',country:'DE',label:'Ulm'}],employment_type:'Vollzeit'};
+    });
+  }else if(template==='lucent-schema'){
     const data=schema(html),list=data.find(j=>j['@type']==='ItemList');
     const count=plain(html).match(/Aktuell (\d+) offene Positionen/i)?.[1];
     if(!list||!Array.isArray(list.itemListElement)||Number(count)!==list.itemListElement.length||list.itemListElement.some((j,i)=>j.position!==i+1))throw new PartialError('Lucent: vollständige Stellenliste fehlt');
@@ -109,6 +154,30 @@ export function parseRegionalList(html,source){
 }
 export function parseRegionalDetail(html,raw,source){
   const template=source.detail_template,text=plain(html);
+  if(template==='sfx-native'){
+    const blocks=[...html.matchAll(/<script[^>]*type=(?:"application\/ld\+json"|'application\/ld\+json'|application\/ld\+json)[^>]*>([\s\S]*?)<\/script>/gi)];
+    const j=blocks.map(m=>JSON.parse(m[1])).find(j=>j['@type']==='JobPosting');
+    const description=plain(j?.description||'');
+    if(raw.id!=='SEA-Manager'||!j?.title||!description.includes('Weingarten')||!description.includes('16-32 Wochenstunden'))throw new PartialError('SFX: geprüfte Detailidentität/Teilzeit verändert');
+    return {...raw,title:plain(j.title),description:bounded(description,/Deine Aufgaben/i,/Wir bieten/i).replace(/Deine Qualifikationen/i,'Dein Profil'),locations:[{label:'Weingarten',city:'Weingarten',country:'DE',region:'Baden-Württemberg'}],employment_type:'Teilzeit',date_posted:null};
+  }
+  if(template==='intersem-native'){
+    const visible=html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,'');
+    const title=plain(visible.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]||''),canonical=html.match(/rel="canonical" href="([^"]+)"/)?.[1];
+    if(canonical!==raw.url||!title||!text.includes('Bad Waldsee')||!(raw.id==='werkstudent'?/^Werkstudent.*Online-Marketing/.test(title):raw.id==='online-marketing-manager'?/Online-Marketing/.test(title):title===raw.title))throw new PartialError('INTERSEM: Stellenidentität/Arbeitsort abweichend');
+    const description=bounded(text,/Deine Aufgaben|Ihre Aufgaben|Dein Aufgabenbereich/i,/Das ist unser Angebot|Unser Angebot|Ihre Vorteile|Deine Vorteile|Wir bieten/i).replace(/Das ist dein Profil/i,'Dein Profil');
+    return {...raw,title,description,locations:[{label:'Bad Waldsee',city:'Bad Waldsee',country:'DE'}],employment_type:/Werkstudent/.test(title)?'Werkstudent':/Vollzeit, Teilzeit/.test(text)?'Vollzeit / Teilzeit':null};
+  }
+  if(template==='provitex-native'){
+    const h1=plain(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]||'');
+    if(h1!==raw.title||!text.includes('Reutlingen (Innenstadt)')||!text.includes('min. 1 Tag/Woche in der Agentur'))throw new PartialError('Provitex: Stellenidentität/Arbeitsort fehlt');
+    return {...raw,description:bounded(text,/Deine Aufgaben/i,/Das bieten wir dir/i),locations:[{label:'Reutlingen',city:'Reutlingen',country:'DE'}],remote_type:'Hybrid',employment_type:/Teilzeit 60 - 80%/.test(text)?'Teilzeit':null};
+  }
+  if(template==='itlogware-native'){
+    const h1=plain(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]||'');
+    if(h1!==raw.title||!text.includes('Standort in Ehningen'))throw new PartialError('ITLOGWARE: Stellenidentität/Arbeitsort fehlt');
+    return {...raw,description:bounded(text,/Deine Aufgaben/i,/Das bieten wir Dir/i),locations:[{label:'Ehningen',city:'Ehningen',country:'DE'}],employment_type:'Werkstudent / Praktikum'};
+  }
   if(template==='pn21-sections'){
     if(!plain(html.match(/<meta[^>]*property="og:title"[^>]*content="([^"]+)"/)?.[1]||'').includes('Online-Marketing'))throw new PartialError('PN21: Detailidentität fehlt');
     const tasks=elements(html,'section',t=>/data-id="6adc6e9d-ab5b-42da-b630-4cf1369c6eb6"/.test(t))[0],profile=elements(html,'section',t=>/data-id="b58de23b-cf17-4d91-a6b9-ce16828fc3a9"/.test(t))[0];

@@ -63,7 +63,7 @@ export function classify(title, description = '') {
     const clear=/brand[ -]?marketing|content[ -]?marketing|social[ -]?media[ -]?(?:marketing|manager|management|director|strateg)|(?:director|head|lead) (?:of )?social media|influencer[ -]?(?:marketing|manager|expert)|community[ -]?marketing|chief marketing officer|\bCMO\b|marketing[ -]?(?:manager|lead|director|specialist|spezialist)|(?:head|director) of marketing/i.test(t);
     if(!clear&&!marketingTask)return {decision:'review',category:match.id,confidence:0.6,reasons:[...reasons,'Weitere Marketingrolle: konkrete Marketing-Aufgabe noch prüfen'],version:'marketing-de-en-v5'};
   }
-  if (general && !/kampagn|campaign|ads\b|funnel|conversion|lead gener|marketing strateg|go.to.market|positionierung|positioning|customer acquisition/i.test(tasks)) return {decision:'review', category:match.id, confidence:0.6, reasons:[...reasons,'Allgemeines Marketing: konkrete Aufgabe noch prüfen'],version:'marketing-de-en-v5'};
+  if (general && !/kampagn|campaign|ads\b|funnel|conversion|lead gener|marketing strateg|go.to.market|positionierung|positioning|customer acquisition|suchmaschinenmarketing|suchmaschinenoptimierung|\bSEO\b|\bSEM\b|keywordanalyse|webanalyse/i.test(tasks)) return {decision:'review', category:match.id, confidence:0.6, reasons:[...reasons,'Allgemeines Marketing: konkrete Aufgabe noch prüfen'],version:'marketing-de-en-v5'};
   if (/communications|kommunikation/i.test(t) && !match.broader && !strong.length && !taskHits.some(c=>c.core)) return {decision:'reject',category:null,confidence:0.95,reasons:['Kommunikationsrolle ohne belegte Marketing-Aufgabe'],version:'marketing-de-en-v5'};
   return {decision:'publish', category:match.id, confidence:strong.length ? 0.97 : titleHits.length ? 0.9 : 0.83, reasons, version:'marketing-de-en-v5'};
 }
@@ -73,7 +73,12 @@ export function extractSkills(title, description) {
   const rest=start?text.slice(start.index+start[0].length):'';
   const end=/(?:about us|über uns|was wir bieten|what we offer|benefits|about the company)/i.exec(rest);
   const evidenceText = `${plain(title)}\n${roleTasks(description)}\n${rest.slice(0,end?.index??4500)}`;
-  return skillCatalog.flatMap(({label:tag,pattern}) => { const hit = pattern.exec(evidenceText); return hit ? [{tag,evidence:hit[0]}] : []; });
+  return skillCatalog.flatMap(({label:tag,pattern}) => {
+    // GTM also means go-to-market. A GTM lead/strategy is not evidence of
+    // Google Tag Manager; explicit tool names elsewhere still qualify.
+    const scoped=tag==='GTM'?evidenceText.replace(/\bGTM(?:\s+|-)(?:lead|leader|strategy|strategies|team|motion|plan|function)\b/gi,'').replace(/\bgo[ -]to[ -]market\s*\(GTM\)/gi,''):evidenceText;
+    const hit = pattern.exec(scoped); return hit ? [{tag,evidence:hit[0]}] : [];
+  });
 }
 export function shouldFetchMarketingDetail(title) {
   const result=classify(title);
@@ -83,6 +88,7 @@ export function shouldFetchMarketingDetail(title) {
 }
 export function seniority(title) {
   const t = keyText(title);
+  if(/\bjunior\b/.test(t)&&/\bsenior\b/.test(t))return null;
   if (/werkstudent|working student|studentische/.test(t)) return 'Werkstudent';
   if (/praktik|internship|\bintern\b/.test(t)) return 'Praktikum';
   if (/trainee/.test(t)) return 'Trainee';
