@@ -31,9 +31,14 @@ geteilt. Ohne noch verfügbares Kontingent kostet ein Linux-2-Core-x64-Runner
 aktuell 0,006 USD pro Minute. Jeder Job wird einzeln auf volle Minuten aufgerundet.
 
 Der tägliche Import mit Build und Deployment benötigt zwei kurze Jobs. Die
-aktuelle Messung, die Projektion für 31 tägliche Läufe und der Betrag bei komplett
-aufgebrauchtem Freikontingent werden nach dem vollständigen Live-Test in
-`measurements.json` dokumentiert. Zusätzliche PR-Prüfungen, manuelle Refreshes und
+gemessenen Joblaufzeiten sind 93 Sekunden für Import/Prüfung und 24 Sekunden für
+das erfolgreiche Deployment. Das ergibt aufgerundet 2 + 1 = 3 Minuten pro Lauf,
+also **93 Minuten für 31 tägliche Läufe**. Innerhalb des noch verfügbaren
+Kontingents: 0 USD zusätzlich. Bei vollständig aufgebrauchtem Freikontingent:
+93 × 0,006 = **0,558 USD pro 31 Tage** für diese Runner-Läufe. Der letzte
+Cloudflare-Upload musste einmal wiederholt werden; dessen fehlgeschlagener Job
+verbrauchte zusätzlich eine gerundete Minute. Messungen und Projektionen stehen
+in `measurements.json`. Zusätzliche PR-Prüfungen, manuelle Refreshes und
 Code-Deployments kommen gesondert hinzu. Laufzeitprojektionen sind keine Abrechnung.
 
 Es werden keine dauerhaften Workflow-Artefakte hochgeladen. Die versionierten

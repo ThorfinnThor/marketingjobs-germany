@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-10-27T09:16:38.106Z",
+  "recorded_at": "2026-10-27T09:29:05.801Z",
   "repository": {
     "url": "https://github.com/ThorfinnThor/marketingjobs-germany",
     "visibility": "PRIVATE",
@@ -7,47 +7,47 @@
   },
   "deployment": {
     "url": "https://marketingjob-atlas-de.shuu9599.workers.dev",
-    "version_id": "12b25cc5-5ad3-44d1-a731-7f14d56f7324",
-    "public_hash": "1d920bb5966047d0bde144399a081b5a77c20b2031ed2770adfeefa068e0e170",
+    "version_id": "1d5253bf-069e-4d15-a14e-401dd8a328af",
+    "public_hash": "26d07be66468e28cba00581dc97b9b76754fb8fefa5aa979f24e2612d8ff1193",
     "live_checks": [
       {
         "path": "/",
         "status": 200,
-        "bytes": 14344,
+        "bytes": 15583,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/"
       },
       {
         "path": "/jobs/",
         "status": 200,
-        "bytes": 67894,
+        "bytes": 108248,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/"
       },
       {
-        "path": "/jobs/senior-google-ads-manager-m-w-d-66a78631b3/",
+        "path": "/jobs/senior-paid-social-consultant-w-m-d-cba3f8d4e9/",
         "status": 200,
-        "bytes": 4057,
-        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/senior-google-ads-manager-m-w-d-66a78631b3/"
+        "bytes": 4039,
+        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/senior-paid-social-consultant-w-m-d-cba3f8d4e9/"
       },
       {
-        "path": "/companies/jungluck/",
+        "path": "/companies/smarketer-group/",
         "status": 200,
-        "bytes": 3466,
-        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/companies/jungluck/"
+        "bytes": 6126,
+        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/companies/smarketer-group/"
       },
       {
         "path": "/methodology/",
         "status": 200,
-        "bytes": 15481,
+        "bytes": 22124,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/methodology/"
       },
       {
-        "path": "/missing-expansion-test-404/",
+        "path": "/this-cannot-be-real-daily-404/",
         "status": 404,
         "bytes": 1861,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/404.html"
       },
       {
-        "path": "/data/sources.json",
+        "path": "/data/source-state.json",
         "status": 404,
         "bytes": 1861,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/404.html"
@@ -62,26 +62,33 @@
         "path": "/build-hash.txt",
         "status": 200,
         "bytes": 65,
-        "hash": "1d920bb5966047d0bde144399a081b5a77c20b2031ed2770adfeefa068e0e170"
+        "hash": "26d07be66468e28cba00581dc97b9b76754fb8fefa5aa979f24e2612d8ff1193"
       },
       {
         "path": "/data/search-index.json",
         "status": 200,
-        "unique_jobs": 79,
-        "combined_filter_results": 1
+        "unique_jobs": 130,
+        "combined_filter_results": 3
       }
     ],
     "scheduled_deploy_secret_configured": true,
     "token_expiration": "2027-10-26",
     "github_workflow": {
-      "url": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40416334661",
+      "url": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40479940410",
       "conclusion": "success",
       "refresh": true,
       "force_deploy": true,
-      "snapshot_commit": "85ddcb4",
-      "snapshot_job_seconds": 46,
-      "deploy_job_seconds": 23,
-      "total_runner_wall_seconds": 69
+      "snapshot_commit": "75f4aee",
+      "attempt": 2,
+      "snapshot_job_seconds": 93,
+      "deploy_job_seconds": 24,
+      "total_runner_wall_seconds": 117,
+      "rounded_standard_linux_minutes": 3,
+      "recovered_upload_attempt": {
+        "error": "Cloudflare assets-upload-session API error 10013",
+        "failed_job_seconds": 36,
+        "action": "Reran only failed deploy job; succeeded, build and 404 verified on first readiness check."
+      }
     }
   },
   "data": {
@@ -96,15 +103,15 @@
   },
   "ingest": {
     "environment": "GitHub Actions ubuntu-latest / Node 24.22.1",
-    "requests": 116,
-    "duration_ms": 29116,
+    "requests": 193,
+    "duration_ms": 72841,
     "max_requests": 300,
     "max_duration_ms": 480000,
-    "attempted": 55,
-    "successful": 55,
+    "attempted": 95,
+    "successful": 95,
     "failed": 0,
-    "active_before_unique_deduplication": 80,
-    "review": 57
+    "active_before_unique_deduplication": 131,
+    "review": 70
   },
   "offline_tests": {
     "passed": 76,
@@ -113,16 +120,23 @@
   "assets": {
     "environment": "GitHub Actions Node 24.22.1 gzip",
     "initial_js_gzip_bytes": 1421,
-    "search_index_gzip_bytes": 5765,
+    "search_index_gzip_bytes": 9013,
     "css_gzip_bytes": 5068
   },
   "projection": {
-    "basis": "Projection from one measured successful refresh-and-publish run, not a billing measurement or free-tier guarantee.",
-    "planned_runs_per_year": 104,
-    "projected_import_requests_per_year": 12064,
-    "projected_import_minutes_per_year": 50.468,
-    "projected_total_runner_wall_minutes_per_year": 119.6,
-    "additional_ci_and_code_deploy_runs": "Excluded from recurring projection. One expansion code-push publication additionally completed; its measured job durations are recorded separately. Future PR/code deployments are additional."
+    "basis": "Projection from measured job durations; each job rounded separately to whole minutes. Not an account billing measurement.",
+    "planned_runs_per_year": 365,
+    "planned_runs_in_31_day_month": 31,
+    "projected_import_requests_per_year": 70445,
+    "projected_import_minutes_per_year": 443.116,
+    "projected_total_runner_wall_minutes_per_year": 711.75,
+    "projected_rounded_runner_minutes_in_31_day_month": 93,
+    "projected_rounded_runner_minutes_per_year": 1095,
+    "standard_linux_2_core_usd_per_minute": 0.006,
+    "projected_runner_cost_31_days_if_entirely_above_free_allowance_usd": 0.558,
+    "incremental_static_assets_storage_and_requests_usd": 0,
+    "free_allowance_qualification": "No additional Actions runner charge while sufficient shared plan minutes remain; account allowance usage was not queried.",
+    "additional_ci_and_code_deploy_runs": "Excluded from recurring projection: three code-push publications/skips, manual research/refresh tests, one failed Cloudflare upload attempt (36 seconds) and additional future diagnostics/PR builds. The failed attempt adds one rounded minute."
   },
   "blockers": [
     "Operator identity, address and contact not supplied. User explicitly requested early public deployment."
@@ -255,9 +269,11 @@
     "private_data_json_bytes": 861945
   },
   "daily_expansion": {
-    "status": "local verified; daily publication pending",
+    "status": "published; full refresh-and-publish run and 10 live checks passed",
     "cron": "17 3 * * *",
     "planned_runs_per_year": 365,
-    "new_activated_sources": 40
+    "new_activated_sources": 40,
+    "withheld_detail_source": "wenko-wenselaar-personio-html",
+    "additional_backend_storage_services": []
   }
 }

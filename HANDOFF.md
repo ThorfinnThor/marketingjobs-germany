@@ -9,7 +9,7 @@ configured source is disabled after missing detail data). Allright and
 Flightright share one board. Active: Personio XML, observed Personio HTML, public
 Ashby posting API and Greenhouse Job Board API. Smarketer Group uses its verified first-party
 complete list and matching structured details. Daily schedule: 03:17 UTC.
-Latest verified local snapshot: 130 unique active jobs / 60 hiring companies. Ashby robots-only 401 exception
+Latest verified published snapshot: 130 unique active jobs / 60 hiring companies. Ashby robots-only 401 exception
 is restricted to its documented public API host (RFC 9309); feed errors still fail.
 No universal crawler or automated Indeed/LinkedIn import. Known contradictory
 Mawave trainee listing 746630 is withheld in review with official evidence.
