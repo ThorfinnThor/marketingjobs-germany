@@ -7,27 +7,40 @@ import { shouldFetchMarketingDetail } from '../../lib/taxonomy.js';
 import { parseSoftgardenBoard,parseSoftgardenDetail } from './softgarden.js';
 import { parseRecruitee } from './recruitee.js';
 import { parseHavasBoard } from './havas.js';
+import { fetchArbeitnow } from './arbeitnow.js';
+import { fetchVodafone } from './vodafone.js';
+import {fetchHirschen} from './hirschen.js';
+import {parseUnitedBoard,parseUnitedDetail} from './united-internet.js';
+import {hash} from '../../lib/safe.js';
+import {reusableDetail} from '../detail-cache.js';
 
-export async function fetchBoard(source,client,previous={},checkRobots=async()=>{}) {
+export async function fetchBoard(source,client,previous={},checkRobots=async()=>{},now=new Date().toISOString()) {
   const headers={};
-  const detailBoard=['personio-html','smarketer-html','softgarden'].includes(source.ats);
+  const detailBoard=['personio-html','smarketer-html','softgarden','united-internet-html'].includes(source.ats);
   if(!detailBoard&&previous.complete_snapshot && previous.etag) headers['if-none-match']=previous.etag;
   else if(!detailBoard&&previous.complete_snapshot && previous.last_modified) headers['if-modified-since']=previous.last_modified;
   const response=await client.get(source.endpoint,{hosts:source.allowed_hosts,headers});
+  if(source.ats==='arbeitnow-api')return fetchArbeitnow(source,client,response,checkRobots);
+  if(source.ats==='vodafone-public')return fetchVodafone(source,client,response,checkRobots,previous,now);
+  if(source.ats==='hirschen-public')return fetchHirschen(source,client,response,checkRobots,previous,now);
   if(response.status===304) {
     if(!previous.complete_snapshot)throw new Error('304 ohne vollständigen Snapshot');
     return {status:'not_modified',jobs:[],etag:previous.etag,last_modified:previous.last_modified};
   }
   if(detailBoard) {
-    const jobs=({ 'personio-html':parsePersonioBoard,'smarketer-html':parseSmarketerBoard,softgarden:parseSoftgardenBoard }[source.ats])(response.body,source);
+    const jobs=({ 'personio-html':parsePersonioBoard,'smarketer-html':parseSmarketerBoard,softgarden:parseSoftgardenBoard,'united-internet-html':parseUnitedBoard }[source.ats])(response.body,source);
+    const reused_ids=[],detail_cache={},observed_ids=jobs.map(j=>String(j.id));
     for(let i=0;i<jobs.length;i++) {
       if(!shouldFetchMarketingDetail(jobs[i].title))continue;
+      const id=String(jobs[i].id),fingerprint=hash(jobs[i]);
+      if(reusableDetail(previous,jobs[i],source.id,now)){reused_ids.push(id);detail_cache[id]=previous.detail_cache[id];continue;}
       await checkRobots(source,jobs[i].url);
       let detail;
       try{detail=await client.get(jobs[i].url,{hosts:source.allowed_hosts});}catch(error){if(error.message==='HTTP 410'){jobs[i].closed=true;continue;}throw error;}
-      jobs[i]=({'personio-html':parsePersonioDetail,'smarketer-html':parseSmarketerDetail,softgarden:parseSoftgardenDetail}[source.ats])(detail.body,jobs[i]);
+      jobs[i]=({'personio-html':parsePersonioDetail,'smarketer-html':parseSmarketerDetail,softgarden:parseSoftgardenDetail,'united-internet-html':parseUnitedDetail}[source.ats])(detail.body,jobs[i],source);
+      detail_cache[id]={fingerprint,verified_at:now};
     }
-    return {status:'complete',jobs,etag:null,last_modified:null};
+    return {status:'complete',jobs:jobs.filter(j=>!reused_ids.includes(String(j.id))),observed_ids,reused_ids,detail_cache,raw_count:jobs.length,etag:null,last_modified:null};
   }
   const parser={personio:parsePersonio,ashby:parseAshby,greenhouse:parseGreenhouse,recruitee:parseRecruitee,'havas-html':parseHavasBoard}[source.ats];
   if(!parser) throw new Error(`Nicht aktivierter Adapter: ${source.ats}`);

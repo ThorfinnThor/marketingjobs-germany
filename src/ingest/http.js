@@ -27,8 +27,8 @@ export function allowedUrl(value,hosts) {
 }
 const pause=ms=>new Promise(resolve=>setTimeout(resolve,ms));
 export class HttpClient {
-  constructor({maxRequests=300,maxMs=480000,spacing=1000,timeout=15000,resolve=lookup,transport=networkRequest,sleep=pause}={}) {
-    Object.assign(this,{maxRequests,maxMs,spacing,timeout,resolve,transport,sleep});
+  constructor({maxRequests=300,maxMs=480000,spacing=1000,hostSpacing={},timeout=15000,resolve=lookup,transport=networkRequest,sleep=pause}={}) {
+    Object.assign(this,{maxRequests,maxMs,spacing,hostSpacing,timeout,resolve,transport,sleep});
     this.started=performance.now(); this.requests=0; this.active=0; this.hosts=new Set(); this.lastStart=new Map();
   }
   remaining() { return this.maxMs-(performance.now()-this.started); }
@@ -40,7 +40,7 @@ export class HttpClient {
     this.hosts.add(u.hostname); this.active++;
     let response;
     try {
-      const wait=this.spacing-(performance.now()-(this.lastStart.get(u.hostname)??-Infinity));
+      const wait=Math.max(this.spacing,this.hostSpacing[u.hostname]||0)-(performance.now()-(this.lastStart.get(u.hostname)??-Infinity));
       if(wait>0) await this.sleep(Math.min(wait,this.remaining()));
       this.check(); this.requests++; this.lastStart.set(u.hostname,performance.now());
       const requestStarted=performance.now();

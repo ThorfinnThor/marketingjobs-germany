@@ -1,4 +1,11 @@
 import { keyText } from './safe.js';
+import municipalData from './municipalities.json' with {type:'json'};
+
+const municipalities=new Map();
+for(const [name,region] of municipalData.municipalities){
+  const key=keyText(name),previous=municipalities.get(key);
+  municipalities.set(key,{name,region:previous&&previous.region!==region?null:region});
+}
 
 // Small local gazetteer; canonical aliases follow the reference atlas.
 export const cities = [
@@ -50,9 +57,11 @@ export function locations(raw) {
   for (const value of values) {
     const text = keyText([value.label,value.city].filter(Boolean).join(' ')).replace(/\(bei [^)]*\)/g,'');
     const country = value.country ? (/^(de|deu|germany|deutschland)$/i.test(value.country) ? 'DE' : value.country) : null;
-    if(!country && /\b(?:united states|usa|new hampshire|united kingdom|australia|canada)\b/.test(text) && !/\b(?:germany|deutschland)\b/.test(text))continue;
+    if(!country && /\b(?:united states|usa|new hampshire|united kingdom|australia|canada|switzerland|schweiz|france|frankreich|netherlands|nederland|niederlande|austria|osterreich)\b/.test(text) && !/\b(?:germany|deutschland)\b/.test(text))continue;
     const hits = cities.filter(c => c.aliases.some(a => new RegExp(`(?:^|[^a-z])${a}(?:$|[^a-z])`).test(text)));
     for (const c of hits) if (!country || country === 'DE') found.push({city:c.name,region:c.region,country:'DE',lon:c.lon,lat:c.lat});
+    const municipality=municipalities.get(keyText(value.city||value.label||'').trim());
+    if(!hits.length&&municipality&&(!country||country==='DE')){found.push({city:municipality.name,region:municipality.region,country:'DE',lon:null,lat:null});continue;}
     if (!hits.length && (country === 'DE' || /\b(germany|deutschland)\b/.test(text))) found.push({city:value.city || null,region:value.region || null,country:'DE',lon:null,lat:null});
     if (!hits.length && !country) for (const region of regions) if (text === keyText(region)) found.push({city:null,region,country:'DE',lon:null,lat:null});
   }

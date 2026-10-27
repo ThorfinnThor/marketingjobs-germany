@@ -13,7 +13,7 @@ export async function build({rootDir=root,siteUrl=process.env.SITE_URL,now=proce
   const started=performance.now();
   const [allJobs,companies,sources,state,review,operator,map]=await Promise.all(['jobs','companies','sources','source-state','review','operator'].map(n=>readJson(join(rootDir,`data/${n}.json`))).concat(readJson(join(rootDir,'public/assets/germany.json'))));
   validateData({jobs:allJobs,companies,sources,state,review});
-  const jobs=activeJobs(allJobs,now).sort((a,b)=>(b.date_posted||b.first_seen).localeCompare(a.date_posted||a.first_seen)||a.id.localeCompare(b.id));
+  const jobs=activeJobs(allJobs,now).sort((a,b)=>Number(a.focus==='broader')-Number(b.focus==='broader')||(b.date_posted||b.first_seen).localeCompare(a.date_posted||a.first_seen)||a.id.localeCompare(b.id));
   const origin=siteOrigin(siteUrl),local=new URL(origin).hostname==='localhost',s=stats(jobs);
   const assetVersion=hash(await Promise.all(['public/assets/search.js','public/assets/styles.css','src/lib/search.js','src/lib/skills.js'].map(p=>readFile(join(rootDir,p),'utf8')))).slice(0,12);
   const companyMap=new Map(companies.map(c=>[c.id,c]));
@@ -30,7 +30,7 @@ export async function build({rootDir=root,siteUrl=process.env.SITE_URL,now=proce
     await writeFile(dest,layout({title,description,body,path,origin,noindex:noindex||local,active,snapshot,assetVersion}));
     if(!noindex&&path!=='/404.html')routes.push(path);
   }
-  await page('/','Marketing-Jobs in Deutschland entdecken',`${s.total} offene Marketing-Stellen bei ${s.companies} Unternehmen. Performance, Growth, Paid Media und mehr aus offiziellen Firmenquellen.`,atlasBody({jobs,companies,sources,state,mapPath:map.path}));
+  await page('/','Marketing-Jobs in Deutschland entdecken',`${s.total} offene Marketing-Stellen bei ${s.companies} Unternehmen. Performance, Growth, Paid Media und mehr aus geprüften Arbeitgeberquellen und Jobfeeds.`,atlasBody({jobs,companies,sources,state,mapPath:map.path}));
   await page('/jobs/','Marketing-Jobs suchen und filtern',`${s.total} bestätigte Stellen mit kombinierbaren Filtern für Rolle, Stadt, Remote, Seniorität, Vertragsart, Sprache und Skills.`,searchBody(jobs,companies),{noindex:true,active:'jobs'});
   for(const job of allJobs.filter(j=>j.classification.decision==='publish')) {
     const status=effectiveStatus(job,now),company=companyMap.get(job.company_id);
@@ -39,7 +39,7 @@ export async function build({rootDir=root,siteUrl=process.env.SITE_URL,now=proce
   await page('/companies/','Unternehmen mit offenen Marketing-Stellen','Entdecke Arbeitgeber mit aktuell bestätigten Marketing-Jobs in Deutschland.',companiesBody(companies,jobs),{active:'companies'});
   for(const company of companies.filter(c=>jobs.some(j=>j.company_id===c.id))) {
     const list=jobs.filter(j=>j.company_id===company.id);
-    await page(`/companies/${company.slug}/`,`${company.name}: Marketing-Jobs`,`${list.length} offene Marketing-Stellen bei ${company.name}.`,collectionBody({eyebrow:'UNTERNEHMEN',title:company.name,description:`${list.length} bestätigte Stellen aus der offiziellen Karrierequelle. Aufgaben und Bewerbungsbedingungen stehen beim Arbeitgeber.`,jobs:list,companies}),{active:'companies',noindex:list.length<2});
+    await page(`/companies/${company.slug}/`,`${company.name}: Marketing-Jobs`,`${list.length} offene Marketing-Stellen bei ${company.name}.`,collectionBody({eyebrow:'UNTERNEHMEN',title:company.name,description:`${list.length} bestätigte Stellen aus den jeweils verlinkten Quellen. Aufgaben und Bewerbungsbedingungen stehen in der Originalanzeige.`,jobs:list,companies}),{active:'companies',noindex:list.length<2});
   }
   for(const [city] of s.cities) {
     const list=jobs.filter(j=>j.locations.some(l=>l.city===city));
@@ -65,7 +65,7 @@ export async function build({rootDir=root,siteUrl=process.env.SITE_URL,now=proce
   }
   await copyFile(join(rootDir,'public/_headers'),join(dist,'_headers'));
   await mkdir(join(dist,'data'),{recursive:true});
-  const index=jobs.map(j=>({id:j.id,title:j.title,slug:j.slug,company:companyMap.get(j.company_id).name,company_id:j.company_id,employer_type:companyMap.get(j.company_id).employer_type,category:j.category,tags:j.tags,seniority:j.seniority,employment_type:j.employment_type,locations:j.locations.map(({city,region,country})=>({city,region,country})),remote_type:j.remote_type,language:j.language}));
+  const index=jobs.map(j=>({id:j.id,title:j.title,slug:j.slug,company:companyMap.get(j.company_id).name,company_id:j.company_id,employer_type:companyMap.get(j.company_id).employer_type,category:j.category,focus:j.focus||'specialist',...(j.alternate_titles?.length?{alternate_titles:j.alternate_titles}:{}),tags:j.tags,seniority:j.seniority,employment_type:j.employment_type,locations:j.locations.map(({city,region,country})=>({city,region,country})),remote_type:j.remote_type,language:j.language}));
   await writeFile(join(dist,'data/search-index.json'),JSON.stringify(index));
   await writeFile(join(dist,'data/stats.json'),JSON.stringify({...s,snapshot,sources:publicState.map(({id,status,last_success})=>({id,status,last_success}))}));
   await writeFile(join(dist,'sitemap.xml'),`<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">${routes.sort().map(path=>`<url><loc>${e(origin+path)}</loc></url>`).join('')}</urlset>`);

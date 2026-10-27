@@ -355,6 +355,37 @@
     "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api"
   },
   {
+    "id": "arbeitnow-api",
+    "company_id": "arbeitnow",
+    "ats": "arbeitnow-api",
+    "board_identifier": "arbeitnow",
+    "board_url": "https://www.arbeitnow.com/",
+    "endpoint": "https://www.arbeitnow.com/api/job-board-api",
+    "allowed_hosts": [
+      "www.arbeitnow.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.arbeitnow.com/blog/job-board-api",
+      "target": "https://www.arbeitnow.com/api/job-board-api",
+      "method": "Official API documentation explicitly offers free aggregator use and links the public job API."
+    },
+    "endpoint_verified_at": "2026-10-27T10:45:53.634Z",
+    "terms_reviewed_at": "2026-10-27T10:45:53.634Z",
+    "terms_urls": [
+      "https://www.arbeitnow.com/terms",
+      "https://www.arbeitnow.com/blog/job-board-api"
+    ],
+    "terms_review_method": "API-specific section 11 permits API use with attribution/linkback; metadata and own summaries only. Complete 24-page traversal tested at 3 seconds spacing, overlapping slugs deduplicated. No original publication date inferred from provider creation timestamp.",
+    "robots_url": "https://www.arbeitnow.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T10:45:53.634Z",
+    "verified_at": "2026-10-27T10:45:53.634Z",
+    "max_pages": 40
+  },
+  {
     "id": "asellerate-gmbh-personio",
     "company_id": "asellerate-gmbh",
     "ats": "personio",
@@ -1199,6 +1230,36 @@
     "verified_at": "2026-10-27T09:04:57.758Z"
   },
   {
+    "id": "hirschen-public",
+    "company_id": "hirschen-group",
+    "ats": "hirschen-public",
+    "board_url": "https://hirschen-group.com/hirschen-group-karriere-kreativ-vernetzt-impactstark/",
+    "endpoint": "https://hirschen-group.com/wp-json/rest/api/jobs?s=",
+    "allowed_hosts": [
+      "hirschen-group.com"
+    ],
+    "terms_urls": [
+      "https://hirschen-group.com/impressum/",
+      "https://hirschen-group.com/datenschutz/"
+    ],
+    "board_identifier": "hirschen-group",
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://hirschen-group.com/hirschen-group-karriere-kreativ-vernetzt-impactstark/",
+      "target": "https://hirschen-group.com/wp-json/rest/api/jobs?s=",
+      "method": "Official job-search JavaScript uses this native WordPress endpoint; 43-post complete six-page feed verified. Native page URL, post ID, matching title and current application form checked per relevant detail. No ATS tenant inferred. Metadata only."
+    },
+    "endpoint_verified_at": "2026-10-27T10:55:31.504Z",
+    "terms_reviewed_at": "2026-10-27T10:55:31.504Z",
+    "terms_review_method": "Official job-search JavaScript uses this native WordPress endpoint; 43-post complete six-page feed verified. Native page URL, post ID, matching title and current application form checked per relevant detail. No ATS tenant inferred. Metadata only.",
+    "robots_url": "https://hirschen-group.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T10:55:31.504Z",
+    "verified_at": "2026-10-27T10:55:31.504Z"
+  },
+  {
     "id": "hr-pioneers-personio",
     "company_id": "hr-pioneers",
     "ats": "personio",
@@ -1710,7 +1771,13 @@
     "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
     "robots_url": "https://ameo-gmbh.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-10-27T09:02:58.680Z",
-    "verified_at": "2026-10-27T09:02:58.680Z"
+    "verified_at": "2026-10-27T09:02:58.680Z",
+    "detail_template": "verified-native-personio",
+    "detail_template_evidence": {
+      "url": "https://ameo-gmbh.jobs.personio.de/job/2805637",
+      "verified_at": "2026-10-27T11:08:30.531Z",
+      "method": "Observed native Personio detail without JSON-LD: exact canonical origin/path, matching title, own apply link, unique job-description container and header location. No footer, other jobs or source text republished."
+    }
   },
   {
     "id": "n8n-ashby",
@@ -3140,6 +3207,36 @@
     "verified_at": "2026-10-26T22:01:45.914Z"
   },
   {
+    "id": "united-internet-html",
+    "company_id": "united-internet-group",
+    "ats": "united-internet-html",
+    "board_url": "https://www.united-internet.de/jobs-karriere/stellenangebote/",
+    "endpoint": "https://www.united-internet.de/jobs-karriere/stellenangebote/",
+    "allowed_hosts": [
+      "www.united-internet.de"
+    ],
+    "terms_urls": [
+      "https://www.united-internet.de/impressum/",
+      "https://www.united-internet.de/datenschutz/"
+    ],
+    "board_identifier": "united-internet-group",
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.united-internet.de/jobs-karriere/stellenangebote/",
+      "target": "https://www.united-internet.de/jobs-karriere/stellenangebote/",
+      "method": "First-party complete 131-result SSR list, stable requisition IDs and matching JobPosting on native detail. Metadata only; no full descriptions or logos reused."
+    },
+    "endpoint_verified_at": "2026-10-27T10:55:31.504Z",
+    "terms_reviewed_at": "2026-10-27T10:55:31.504Z",
+    "terms_review_method": "First-party complete 131-result SSR list, stable requisition IDs and matching JobPosting on native detail. Metadata only; no full descriptions or logos reused.",
+    "robots_url": "https://www.united-internet.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T10:55:31.504Z",
+    "verified_at": "2026-10-27T10:55:31.504Z"
+  },
+  {
     "id": "verbi-software-personio",
     "company_id": "verbi-software",
     "ats": "personio",
@@ -3167,6 +3264,36 @@
     "robots_url": "https://verbi-software-gmbh.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-10-26T22:01:45.914Z",
     "verified_at": "2026-10-26T22:01:45.914Z"
+  },
+  {
+    "id": "vodafone-public",
+    "company_id": "vodafone",
+    "ats": "vodafone-public",
+    "board_url": "https://jobs.vodafone.com/",
+    "endpoint": "https://jobs.vodafone.com/api/pcsx/search?domain=vodafone.com&query=Marketing&location=Germany&start=0",
+    "allowed_hosts": [
+      "jobs.vodafone.com"
+    ],
+    "terms_urls": [
+      "https://www.vodafone.de/de/rechtliches/impressum"
+    ],
+    "board_identifier": "vodafone",
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://careers.vodafone.com/de/deine-moglichkeiten/berufserfahrene/marketing-kommunikation/",
+      "target": "https://jobs.vodafone.com/api/pcsx/search?domain=vodafone.com&query=Marketing&location=Germany&start=0",
+      "method": "Official Marketing career page links this public Eightfold job search; endpoint and position_details observed in its public pcsxPwa script. Full 107-position pagination verified; job descriptions and current allowed apply status checked before classification. Copyright reserved; facts and own summary only."
+    },
+    "endpoint_verified_at": "2026-10-27T10:55:31.504Z",
+    "terms_reviewed_at": "2026-10-27T10:55:31.504Z",
+    "terms_review_method": "Official Marketing career page links this public Eightfold job search; endpoint and position_details observed in its public pcsxPwa script. Full 107-position pagination verified; job descriptions and current allowed apply status checked before classification. Copyright reserved; facts and own summary only.",
+    "robots_url": "https://jobs.vodafone.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T10:55:31.504Z",
+    "verified_at": "2026-10-27T10:55:31.504Z",
+    "min_request_spacing_ms": 3000
   },
   {
     "id": "wecreate-germany-personio",

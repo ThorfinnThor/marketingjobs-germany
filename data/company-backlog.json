@@ -2494,6 +2494,37 @@
     "blockers": []
   },
   {
+    "company_id": "hirschen-group",
+    "name": "Hirschen Group",
+    "employer_type": "agency",
+    "official_website": "https://hirschen-group.com/",
+    "careers_url": "https://hirschen-group.com/hirschen-group-karriere-kreativ-vernetzt-impactstark/",
+    "ats": "hirschen-public",
+    "board_url": "https://hirschen-group.com/hirschen-group-karriere-kreativ-vernetzt-impactstark/",
+    "endpoint": "https://hirschen-group.com/wp-json/rest/api/jobs?s=",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://hirschen-group.com/hirschen-group-karriere-kreativ-vernetzt-impactstark/",
+      "target": "https://hirschen-group.com/wp-json/rest/api/jobs?s=",
+      "method": "Official job-search JavaScript uses this native WordPress endpoint; 43-post complete six-page feed verified. Native page URL, post ID, matching title and current application form checked per relevant detail. No ATS tenant inferred. Metadata only."
+    },
+    "verified_at": "2026-10-27T10:55:31.504Z",
+    "verification_scope": "Complete native listing and matching relevant details; metadata and own summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://hirschen-group.com/impressum/",
+        "https://hirschen-group.com/datenschutz/"
+      ],
+      "review_method": "Official job-search JavaScript uses this native WordPress endpoint; 43-post complete six-page feed verified. Native page URL, post ID, matching title and current application form checked per relevant detail. No ATS tenant inferred. Metadata only.",
+      "full_description_republication": false
+    },
+    "blockers": []
+  },
+  {
     "company_id": "holy",
     "name": "HOLY Softdrinks GmbH",
     "employer_type": "ecommerce",
@@ -6349,6 +6380,37 @@
     "blockers": []
   },
   {
+    "company_id": "united-internet-group",
+    "name": "United Internet Gruppe",
+    "employer_type": "software",
+    "official_website": "https://www.united-internet.de/",
+    "careers_url": "https://www.united-internet.de/jobs-karriere/stellenangebote/",
+    "ats": "united-internet-html",
+    "board_url": "https://www.united-internet.de/jobs-karriere/stellenangebote/",
+    "endpoint": "https://www.united-internet.de/jobs-karriere/stellenangebote/",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.united-internet.de/jobs-karriere/stellenangebote/",
+      "target": "https://www.united-internet.de/jobs-karriere/stellenangebote/",
+      "method": "First-party complete 131-result SSR list, stable requisition IDs and matching JobPosting on native detail. Metadata only; no full descriptions or logos reused."
+    },
+    "verified_at": "2026-10-27T10:55:31.504Z",
+    "verification_scope": "Complete native listing and matching relevant details; metadata and own summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://www.united-internet.de/impressum/",
+        "https://www.united-internet.de/datenschutz/"
+      ],
+      "review_method": "First-party complete 131-result SSR list, stable requisition IDs and matching JobPosting on native detail. Metadata only; no full descriptions or logos reused.",
+      "full_description_republication": false
+    },
+    "blockers": []
+  },
+  {
     "company_id": "verbi-software",
     "name": "VERBI Software GmbH / MAXQDA",
     "employer_type": "software",
@@ -6390,6 +6452,36 @@
       "urls": [
         "https://www.maxqda.com/terms"
       ]
+    },
+    "blockers": []
+  },
+  {
+    "company_id": "vodafone",
+    "name": "Vodafone Deutschland",
+    "employer_type": "digital_services",
+    "official_website": "https://www.vodafone.de/",
+    "careers_url": "https://careers.vodafone.com/de/deine-moglichkeiten/berufserfahrene/marketing-kommunikation/",
+    "ats": "vodafone-public",
+    "board_url": "https://jobs.vodafone.com/",
+    "endpoint": "https://jobs.vodafone.com/api/pcsx/search?domain=vodafone.com&query=Marketing&location=Germany&start=0",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://careers.vodafone.com/de/deine-moglichkeiten/berufserfahrene/marketing-kommunikation/",
+      "target": "https://jobs.vodafone.com/api/pcsx/search?domain=vodafone.com&query=Marketing&location=Germany&start=0",
+      "method": "Official Marketing career page links this public Eightfold job search; endpoint and position_details observed in its public pcsxPwa script. Full 107-position pagination verified; job descriptions and current allowed apply status checked before classification. Copyright reserved; facts and own summary only."
+    },
+    "verified_at": "2026-10-27T10:55:31.504Z",
+    "verification_scope": "Complete native listing and matching relevant details; metadata and own summary only",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "terms": {
+      "status": "reviewed-metadata-only",
+      "urls": [
+        "https://www.vodafone.de/de/rechtliches/impressum"
+      ],
+      "review_method": "Official Marketing career page links this public Eightfold job search; endpoint and position_details observed in its public pcsxPwa script. Full 107-position pagination verified; job descriptions and current allowed apply status checked before classification. Copyright reserved; facts and own summary only.",
+      "full_description_republication": false
     },
     "blockers": []
   },

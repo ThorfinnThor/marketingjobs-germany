@@ -10,11 +10,28 @@ export function parsePersonioBoard(html,source) {
   if(!counts.length||counts.reduce((a,b)=>a+b,0)!==jobs.length||new Set(jobs.map(j=>j.id)).size!==jobs.length)throw new Error('Personio-HTML unvollständig/Template oder Pagination geändert');
   return jobs;
 }
-export function parsePersonioDetail(html,raw) {
+function observedNativeDetail(html,raw){
+  const canonical=html.match(/<link rel="canonical" href="([^"]+)"/)?.[1],expected=new URL(raw.url),actual=canonical&&new URL(canonical);
+  const title=plain(html.match(/<h1\b[^>]*class="[^"]*job-position-title[^"]*"[^>]*>([\s\S]*?)<\/h1>/)?.[1]);
+  const section=pattern=>{
+    const openings=[...html.matchAll(pattern)];if(openings.length!==1)throw new Error('Personio-HTML Detailsektion geändert');
+    const opening=openings[0],start=opening.index+opening[0].length,scan=/<\/?div\b[^>]*>/gi;scan.lastIndex=start;let depth=1;
+    for(let m;(m=scan.exec(html));){depth+=m[0].startsWith('</')?-1:1;if(!depth)return html.slice(start,m.index);}
+    throw new Error('Personio-HTML Detailsektion unvollständig');
+  };
+  if(!actual||actual.origin!==expected.origin||actual.pathname!==expected.pathname||title!==raw.title||!html.includes(`href="/job/${raw.id}/apply"`))throw new Error('Personio-HTML Detailidentität nicht bestätigt');
+  const description=section(/<div\b[^>]*class="page_jobDescription__[^"]*"[^>]*>/g),place=plain(section(/<div\b[^>]*class="[^"]*JobAttributes_jobMetaItemLocation__[^"]*"[^>]*>/g));
+  if(!description.includes('Ihre Aufgaben')||!place)throw new Error('Personio-HTML Aufgaben/Standort fehlen');
+  return {...raw,description,locations:[place],date_posted:null,valid_through:null,remote_type:null};
+}
+export function parsePersonioDetail(html,raw,source={}) {
   const blocks=[...html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)];
   const records=blocks.flatMap(([,text])=>{const v=JSON.parse(text);return Array.isArray(v)?v:v['@graph']||[v];});
   const job=records.find(j=>j['@type']==='JobPosting');
-  if(!job?.title||!job.description)throw new Error('Personio-Detail ohne JobPosting-Inhalt');
+  if(!job?.title||!job.description){
+    if(source.detail_template==='verified-native-personio')return observedNativeDetail(html,raw);
+    throw new Error('Personio-Detail ohne JobPosting-Inhalt');
+  }
   if(plain(job.title)!==raw.title)throw new Error('Titelkonflikt Personio-Board/Detail');
   const locations=(Array.isArray(job.jobLocation)?job.jobLocation:[job.jobLocation]).filter(Boolean).map(l=>({label:l.address?.addressLocality,city:l.address?.addressLocality,region:l.address?.addressRegion,country:typeof l.address?.addressCountry==='string'?l.address.addressCountry:l.address?.addressCountry?.name}));
   const eligible=(Array.isArray(job.applicantLocationRequirements)?job.applicantLocationRequirements:[job.applicantLocationRequirements]).filter(Boolean).some(l=>/^(de|deu|germany|deutschland)$/i.test(l.name||''));

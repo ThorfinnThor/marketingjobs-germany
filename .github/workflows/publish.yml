@@ -65,7 +65,7 @@ jobs:
         run: |
           set -euo pipefail
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = "${{ github.sha }}"
-          git add data/jobs.json data/source-state.json data/review.json
+          git add data/jobs.json data/source-state.json data/review.json data/companies.json
           if ! git diff --cached --quiet; then
             git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh verified marketing snapshots'
             git push origin HEAD:main

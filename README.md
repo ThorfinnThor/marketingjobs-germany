@@ -1,6 +1,6 @@
 # MarketingJob Atlas
 
-Statischer Deutschland-Atlas für Marketing-Stellen aus offiziellen Firmenquellen.
+Statischer Deutschland-Atlas für Marketing-Stellen aus geprüften Arbeitgeberquellen und freigegebenen Jobfeeds.
 Node 24 LTS für Import/Tests/Build, Vanilla JS/CSS im Browser. Keine Datenbank und
 kein Produktionsserver. Ein privates Repository macht die Website nicht privat.
 
@@ -33,7 +33,7 @@ npm run check:budget
 ```
 
 Registry und letzter guter Stand liegen unter `data/`; unsichere Treffer in
-`review.json`, 158 dokumentierte Kandidaten in `company-backlog.json`. Keine
+`review.json`, 161 dokumentierte Kandidaten in `company-backlog.json`. Keine
 Roh-HTML-Archive. Vollbeschreibungen werden nur vorübergehend verarbeitet;
 veröffentlicht werden Fakten und eigene Kurzfassungen. Unbekanntes bleibt null.
 
@@ -45,7 +45,7 @@ erfordert `approval: "metadata-only-approved"`, offizielle Verlinkung sowie
 Endpoint- und Bedingungs-Prüfdatum. Bei Unsicherheit zurückstellen. Öffentliche
 Erreichbarkeit ist keine Volltextlizenz und keine pauschale Rechtsfreigabe.
 
-Aktiv: 112 aktivierte Quellen über Personio XML, das beobachtete Personio-HTML-
+Aktiv: 116 aktivierte Quellen über Personio XML, das beobachtete Personio-HTML-
 Template, die öffentliche Ashby Posting API und die Greenhouse Job Board API.
 Dazu kommt die geprüfte eigene Stellenliste der Smarketer Group: vollständiges
 eingebettetes JSON wird gegen die sichtbare Stellenanzahl geprüft; relevante
@@ -56,6 +56,22 @@ Softgarden mit vollständiger ID-Liste und passenden strukturierten Jobdetails,
 sowie das offizielle Havas-Media-Stellenwidget (nur gelistete Titel, Standorte und
 Bewerbungslinks). Recruitees angekündigte Tokenpflicht für die JSON Careers Site API
 betrifft den verwendeten XML-Feed laut Anbieter nicht.
+Zusätzlich aktiv: der öffentliche Arbeitnow-API-Feed mit sichtbarer Attribution,
+die vollständige öffentliche Vodafone-Jobsuche mit geprüften Detail-/Bewerbungsdaten,
+die native Hirschen-Liste und das eigene United-Internet-Portal. Beim Feed stammen
+Arbeitgebernamen direkt aus der freigegebenen API; Branchen und Websites werden
+nicht erfunden. Der Provider-Zeitstempel ist kein ursprüngliches Veröffentlichungsdatum.
+
+Offene Stellenlisten werden täglich geprüft. Unveränderte HTML-/Vodafone-/Hirschen-
+Details werden anhand eines Fingerprints aus den aktuellen Listendaten zwischengespeichert;
+neue/geänderte Einträge sofort, unveränderte Details gestaffelt wöchentlich geprüft.
+Die private Cache-Datei enthält Fingerprints/Zeitpunkte, keine fremden Volltexte.
+Quellen ohne offene/passende Stellen werden zur Neuentdeckung wöchentlich über
+Wochentage verteilt abgerufen. So bleibt das Limit von 300 Requests/8 Minuten erhalten.
+Klassifikations-/Parseränderungen verwerfen betroffene Caches. Ein großer kalter
+Erstimport kann mehrere gezielte, jeweils begrenzte Läufe benötigen; bei Budgetende
+bleibt jeder unvollständige Quell-Snapshot unverändert.
+
 Lever bleibt ohne vollständig freigegebene Quelle zurückgestellt.
 SmartRecruiters ist wegen des expliziten Robots-Verbots am API-Host zurückgestellt.
 Ashbys `/robots.txt` antwortet 401, seine dokumentierte öffentliche Posting API 200.
@@ -72,7 +88,7 @@ Touchpoint, Remazing, deepset, iwoca, Raisin, OMR, SNOCKS, NATURTREU, mammaly
 und Bikeleasing. Eine aktiv überwachte Quelle ohne passenden offenen Job zählt
 nicht als einstellende Firma. Sperren und ungeklärte Quellen bleiben im Backlog. Die WENKO-Detailquelle bleibt
 nach fehlenden strukturierten Stellendaten deaktiviert. Quellen ohne passende
-Jobs werden überwacht und nicht als einstellende Firma gezählt.
+Jobs werden wöchentlich überwacht und nicht als einstellende Firma gezählt.
 
 Einzelne unklare ATS-Office-Labels werden nur mit exaktem geprüftem Stellenbeleg
 aufgelöst (`location_evidence`), nie durch den allgemeinen Firmensitz. Änderungen
@@ -158,12 +174,12 @@ Normalerweise braucht ein Quellenausfall keinen Rollback. Bei Bedarf einen in
 
 ```sh
 git switch -c restore-reviewed-snapshot
-git restore --source=GEPRUEFTER_COMMIT -- data/jobs.json data/source-state.json data/review.json
+git restore --source=GEPRUEFTER_COMMIT -- data/jobs.json data/source-state.json data/review.json data/companies.json
 npm run validate:data
 npm test
 npm run build
 npm run check:budget
-git add data/jobs.json data/source-state.json data/review.json
+git add data/jobs.json data/source-state.json data/review.json data/companies.json
 git commit -m 'Restore reviewed last good snapshot'
 git push -u origin restore-reviewed-snapshot
 ```

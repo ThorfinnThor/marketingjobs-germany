@@ -1,5 +1,5 @@
 import { hash, plain, canonicalJobUrl, httpUrl, slugify, isoDate, keyText } from './safe.js';
-import { classify, extractSkills, seniority } from './taxonomy.js';
+import { classify, extractSkills, seniority, categories } from './taxonomy.js';
 import { locations, germanyEligible, explicitGermanRemote } from './geo.js';
 
 export function normalizeJob(raw, source, now = new Date().toISOString()) {
@@ -21,7 +21,9 @@ export function normalizeJob(raw, source, now = new Date().toISOString()) {
   const id = `${source.id}:${raw.id}`;
   const job = {
     id, source_job_id:String(raw.id), company_id:source.company_id, source_id:source.id,
-    title, slug:`${slugify(title)}-${hash(id).slice(0,10)}`, category:classification.category,
+    ...(source.ats==='arbeitnow-api'?{source_type:'partner-feed',source_label:'Arbeitnow',source_home:'https://www.arbeitnow.com/'}:{}),
+    ...(raw.position_id?{source_position_id:String(raw.position_id)}:{}),
+    title, slug:`${slugify(title)}-${hash(id).slice(0,10)}`, category:classification.category,focus:categories.find(c=>c.id===classification.category)?.broader?'broader':'specialist',
     tags:skillEvidence.map(s=>s.tag).sort(), skill_evidence:skillEvidence,
     seniority:seniority(title), employment_type:raw.employment_type || null,
     experience:raw.experience || null, salary:raw.salary || null,
@@ -35,7 +37,7 @@ export function normalizeJob(raw, source, now = new Date().toISOString()) {
   };
   const label = locationRows.map(l=>l.city||l.region||'Deutschland').join(', ');
   // Original, factual summary; source descriptions are processed transiently, never republished by default.
-  job.description_or_summary = `${title}. ${label ? `Angegebener Standort: ${label}. ` : ''}${remote ? `Arbeitsmodell laut Quelle: ${remote}. ` : ''}Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.`;
+  job.description_or_summary = `${title}. ${label ? `Angegebener Standort: ${label}. ` : ''}${remote ? `Arbeitsmodell laut Quelle: ${remote}. ` : ''}Aufgaben, Anforderungen und Bewerbungsbedingungen stehen ${source.ats==='arbeitnow-api'?'in der verlinkten Anzeige bei Arbeitnow':'in der Originalanzeige des Arbeitgebers'}.`;
   if (raw.description_reuse_allowed === true && source.reuse === 'full-description') {
     job.description_or_summary = description; job.description_kind='authorized_description'; job.description_reuse_allowed=true;
   }
@@ -55,14 +57,26 @@ export function publicContent(job) {
   return content;
 }
 export function dedupeJobs(jobs) {
-  const accepted=[], ids=new Map(), urls=new Map(), signatures=new Map();
-  for (const job of [...jobs].sort((a,b)=>a.id.localeCompare(b.id))) {
+  const accepted=[], ids=new Map(), urls=new Map(), signatures=new Map(),positions=new Map();
+  for (const job of [...jobs].sort((a,b)=>Number(a.source_type==='partner-feed')-Number(b.source_type==='partner-feed')||a.id.localeCompare(b.id))) {
     const url = canonicalJobUrl(job.source_url);
     const title=keyText(job.title).replace(/\((?:[mfwad]\s*[/|]\s*){1,2}[mfwad]\)|\(all genders\)/g,'');
-    const signature = [job.company_id,title.replace(/[^a-z0-9]/g,''),JSON.stringify(job.locations),job.remote_type,JSON.stringify(job.eligible_countries)].join('|');
+    const signature = [job.company_id,title.replace(/[^a-z0-9]/g,''),JSON.stringify(job.locations),job.locations.length?'':JSON.stringify(job.eligible_countries)].join('|');
+    const position=job.source_position_id?`${job.source_id}:${job.source_position_id}`:null;
+    const samePosition=position&&positions.get(position);
+    if(samePosition){
+      // An ATS job can have several current location/language postings. Count
+      // the verified underlying opening once and preserve its listed locations.
+      samePosition.locations=[...new Map([...samePosition.locations,...job.locations].map(l=>[`${l.country}|${l.city}|${l.region}`,l])).values()].sort((a,b)=>(a.city||a.region||'').localeCompare(b.city||b.region||''));
+      samePosition.alternate_titles=[...new Set([...(samePosition.alternate_titles||[]),job.title])].filter(t=>t!==samePosition.title);
+      if(samePosition.remote_type!==job.remote_type)samePosition.remote_type=null;
+      urls.set(url,samePosition);signatures.set(signature,samePosition);
+      continue;
+    }
     const existing = ids.get(job.id)||urls.get(url)||signatures.get(signature);
-    if (existing) continue;
-    accepted.push(job); ids.set(job.id,job); urls.set(url,job); signatures.set(signature,job);
+    if (existing) {if(position)positions.set(position,existing);continue;}
+    const copy={...job,locations:[...job.locations]};
+    accepted.push(copy); ids.set(job.id,copy); urls.set(url,copy); signatures.set(signature,copy);if(position)positions.set(position,copy);
   }
   return accepted;
 }
@@ -70,4 +84,4 @@ export function effectiveStatus(job, now = new Date().toISOString()) {
   if (job.status === 'closed' || (job.valid_through && job.valid_through < now)) return 'closed';
   return Date.parse(now)-Date.parse(job.last_seen) > 10*86400000 ? 'stale' : job.status;
 }
-export const activeJobs = (jobs,now) => dedupeJobs(jobs).filter(j=>effectiveStatus(j,now)==='active' && j.classification.decision==='publish');
+export const activeJobs = (jobs,now) => dedupeJobs(jobs.filter(j=>effectiveStatus(j,now)==='active' && j.classification.decision==='publish'));
