@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-10-27T17:30:39.452Z",
+  "recorded_at": "2026-10-27T18:45:22.718Z",
   "repository": {
     "url": "https://github.com/ThorfinnThor/marketingjobs-germany",
     "visibility": "PRIVATE",
@@ -7,19 +7,19 @@
   },
   "deployment": {
     "url": "https://marketingjob-atlas-de.shuu9599.workers.dev",
-    "version_id": "f73235dc-b30e-4a28-aec7-807021fd0632",
-    "public_hash": "17e77ebfcb446e2c4d3630b3764a43642e379f8491f8322873fdeb7f339ed1b8",
+    "version_id": "64a183e9-c67b-4562-b2ef-acd3c37b67d6",
+    "public_hash": "15125addbeafcdb0c9a645dc55ad097a01ea4b98c07ba906a0e475510b37b427",
     "live_checks": [
       {
         "path": "/",
         "status": 200,
-        "bytes": 18895,
+        "bytes": 18885,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/"
       },
       {
         "path": "/jobs/",
         "status": 200,
-        "bytes": 552249,
+        "bytes": 570142,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/"
       },
       {
@@ -37,7 +37,7 @@
       {
         "path": "/methodology/",
         "status": 200,
-        "bytes": 35939,
+        "bytes": 36788,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/methodology/"
       },
       {
@@ -74,12 +74,12 @@
         "path": "/build-hash.txt",
         "status": 200,
         "bytes": 65,
-        "hash": "17e77ebfcb446e2c4d3630b3764a43642e379f8491f8322873fdeb7f339ed1b8"
+        "hash": "15125addbeafcdb0c9a645dc55ad097a01ea4b98c07ba906a0e475510b37b427"
       },
       {
         "path": "/data/search-index.json",
         "status": 200,
-        "unique_jobs": 628,
+        "unique_jobs": 652,
         "skill_count": 50,
         "filter_results": [
           {
@@ -88,11 +88,11 @@
           },
           {
             "query": "skill=Projektmanagement",
-            "count": 65
+            "count": 70
           },
           {
             "query": "q=Project+Management",
-            "count": 65
+            "count": 70
           },
           {
             "query": "skill=Google+Ads&skill=GA4&skill=Projektmanagement&q=Berlin",
@@ -100,7 +100,7 @@
           },
           {
             "query": "region=Süddeutschland",
-            "count": 213
+            "count": 237
           },
           {
             "query": "city=Ulm",
@@ -108,11 +108,11 @@
           },
           {
             "query": "city=Stuttgart",
-            "count": 27
+            "count": 30
           },
           {
             "query": "city=München",
-            "count": 110
+            "count": 108
           },
           {
             "query": "city=Biberach",
@@ -120,11 +120,11 @@
           },
           {
             "query": "region=Süddeutschland&focus=specialist",
-            "count": 111
+            "count": 118
           },
           {
             "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung",
-            "count": 60
+            "count": 67
           },
           {
             "query": "city=Neu-Ulm",
@@ -136,7 +136,7 @@
           },
           {
             "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung&skill=Google+Ads&skill=GA4",
-            "count": 0
+            "count": 1
           },
           {
             "query": "city=Bad+Waldsee",
@@ -183,8 +183,28 @@
             "count": 1
           },
           {
+            "query": "city=Plochingen",
+            "count": 3
+          },
+          {
+            "query": "city=Plochingen&skill=CRM",
+            "count": 1
+          },
+          {
+            "query": "city=Stuttgart&employer=publishing",
+            "count": 3
+          },
+          {
+            "query": "city=Reutlingen&employer=ecommerce",
+            "count": 1
+          },
+          {
+            "query": "city=Neckarsulm&skill=CRM",
+            "count": 1
+          },
+          {
             "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung&skill=SEO",
-            "count": 13
+            "count": 14
           }
         ]
       },
@@ -206,17 +226,17 @@
       {
         "path": "/assets/search.js",
         "status": 200,
-        "version": "041be16d635c"
+        "version": "03d05c4ab0ba"
       },
       {
         "path": "/assets/filter.js",
         "status": 200,
-        "version": "041be16d635c"
+        "version": "03d05c4ab0ba"
       },
       {
         "path": "/assets/skills.js",
         "status": 200,
-        "version": "041be16d635c"
+        "version": "03d05c4ab0ba"
       },
       {
         "source_employer": "flip",
@@ -309,12 +329,32 @@
         "detail_status": 200
       },
       {
-        "mueller_observed": 891,
+        "source_employer": "decathlon",
+        "jobs": 3,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "lidl",
+        "jobs": 18,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "motor-presse",
+        "jobs": 3,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "metzler",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
+        "mueller_observed": 890,
         "matching_jobs": 0
       },
       {
         "local_region": "Ulm, Stuttgart & Umgebung",
-        "jobs": 60,
+        "jobs": 67,
         "correct_unitex_city": true,
         "conservative_crm_alias": true
       },
@@ -328,45 +368,51 @@
         "excluded_stihl_it_crm": true,
         "expired_walz_absent": true,
         "actual_towns_preserved": true
+      },
+      {
+        "decathlon_unique_jobs": 3,
+        "address_postings_merged": true,
+        "source_specific_mixed_roles_held": true,
+        "neckarsulm_outside_local_preset": true
       }
     ],
     "workflow_run": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40504139665"
   },
   "data": {
-    "researched_candidates": 244,
-    "configured_sources": 150,
-    "activated_sources": 149,
+    "researched_candidates": 267,
+    "configured_sources": 154,
+    "activated_sources": 153,
     "withheld_detail_sources": 1,
-    "active_unique_jobs": 628,
-    "specialist_jobs": 338,
-    "broader_marketing_jobs": 290,
-    "hiring_companies": 283,
-    "review_jobs": 329,
+    "active_unique_jobs": 652,
+    "specialist_jobs": 345,
+    "broader_marketing_jobs": 307,
+    "hiring_companies": 285,
+    "review_jobs": 339,
     "failed_enabled_sources": 0,
     "evidenced_skills_in_live_snapshot": 50
   },
   "ingest": {
     "environment": "GitHub Actions ubuntu-latest / Node 24",
-    "requests": 275,
-    "duration_ms": 130484,
+    "requests": 289,
+    "duration_ms": 136902,
     "max_requests": 300,
     "max_duration_ms": 480000,
-    "configured": 149,
+    "configured": 153,
     "skipped_empty": 26,
-    "attempted": 123,
-    "successful": 123,
+    "attempted": 127,
+    "successful": 127,
     "failed": 0,
-    "active": 660,
-    "review": 329
+    "active": 687,
+    "review": 338
   },
   "offline_tests": {
-    "passed": 151,
+    "passed": 160,
     "failed": 0
   },
   "assets": {
     "environment": "GitHub Actions Node 24 gzip",
-    "initial_js_gzip_bytes": 4921,
-    "search_index_gzip_bytes": 45101,
+    "initial_js_gzip_bytes": 4922,
+    "search_index_gzip_bytes": 46463,
     "css_gzip_bytes": 5417,
     "js_limit_bytes": 80000,
     "index_limit_bytes": 500000
@@ -517,9 +563,9 @@
     }
   },
   "storage": {
-    "public_files": 1077,
-    "public_bytes": 6621735,
-    "private_data_json_bytes": 3412302
+    "public_files": 1114,
+    "public_bytes": 6854604,
+    "private_data_json_bytes": 3566106
   },
   "daily_expansion": {
     "status": "published; full refresh-and-publish run and 10 live checks passed",
@@ -945,5 +991,79 @@
       "Waiblingen with Marketing Automation skill; STIHL original URL",
       "Precise Monheim/Bayern and Hohenstein-Oberstetten remain outside local region"
     ]
+  },
+  "baseline_before_regional_commerce_expansion": {
+    "active_unique_jobs": 628,
+    "local_region_jobs": 60,
+    "specialist_jobs": 338,
+    "hiring_companies": 283
+  },
+  "regional_commerce_expansion": {
+    "status": "Published and verified",
+    "target": 1000,
+    "target_reached": false,
+    "net_new_unique_jobs": 24,
+    "new_employer_vacancies": 25,
+    "new_employer_jobs": {
+      "decathlon": 3,
+      "lidl": 18,
+      "motor-presse": 3,
+      "metzler": 1
+    },
+    "code_commit": "effef73",
+    "snapshot_commit": "effef73",
+    "refresh_workflow": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40561831280",
+    "local_region_jobs": 67,
+    "local_specialist_jobs": 34,
+    "city_jobs": {
+      "Ulm": 12,
+      "Neu-Ulm": 6,
+      "Stuttgart": 30,
+      "Nersingen": 3,
+      "Ehningen": 1,
+      "Reutlingen": 2,
+      "Bad Waldsee": 4,
+      "Biberach an der Riß": 0,
+      "Biberach": 1,
+      "Weingarten": 1,
+      "Laupheim": 1,
+      "Winnenden": 2,
+      "Waiblingen": 1,
+      "Hohenstein-Oberstetten": 1,
+      "Monheim": 1,
+      "Plochingen": 3,
+      "Neckarsulm": 18,
+      "Bad Wimpfen": 0
+    },
+    "mueller_complete_raw_list_count": 890,
+    "mueller_matching_jobs": 0,
+    "source_policy": "Exact official ATS/widget provenance, robots and metadata-only terms reviewed; explicit data/automation restrictions held; protected original copy never republished.",
+    "architecture": "Static JSON/HTML, daily 03:17 UTC, no DB/KV/D1/R2, no paid service",
+    "browser_checks": [
+      "Plochingen + CRM filter finds one App role with three real locations counted once",
+      "Stuttgart + Medien/Verlag and Paid Media filters",
+      "Metzler Reutlingen remains German workplace despite Swiss shop content",
+      "Lidl Neckarsulm stays outside local preset"
+    ],
+    "refresh_snapshot_commit": "a63a124",
+    "initial_code_commit": "9110198",
+    "final_deployment_workflow": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40562575786",
+    "post_refresh_scope_correction": {
+      "source_id": "dymatrix-personio",
+      "held_job_id": "2628189",
+      "reason": "Current original duties show software product roadmap/integration, not own lifecycle campaigns",
+      "requests": 2,
+      "duration_ms": 1217,
+      "max_requests": 300,
+      "max_duration_ms": 480000,
+      "configured": 1,
+      "skipped_empty": 0,
+      "attempted": 1,
+      "successful": 1,
+      "failed": 0,
+      "active": 686,
+      "review": 339,
+      "commit": "effef73"
+    }
   }
 }

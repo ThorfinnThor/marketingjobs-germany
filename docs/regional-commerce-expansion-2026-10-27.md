@@ -4,6 +4,21 @@ Ausgangspunkt: 628 eindeutige aktive Stellen bei 283 Arbeitgebern, darunter60 in
 Ulm, Neu-Ulm, Stuttgart und Umgebung. Endstand, tatsächlicher GitHub-Import,
 Live-Prüfungen und öffentliche Build-Identität werden in `measurements.json` erfasst.
 
+Endgültig veröffentlicht: **652 aktive eindeutige Stellen bei285 Arbeitgebern**,
+darunter **67 in der Schwerpunktregion** (vorher60). Die vier neuen Quellen liefern
+25 Stellen: Lidl18, Decathlon3, Motor Presse3, Metzler1. Nach Aktualisierung und
+Bereinigung der bisherigen Quellen beträgt das Gesamtwachstum netto24. Davon sind
+345 Stellen Performance/Growth und verwandte Rollen,307 weitere Marketingrollen.
+153 Quellen aktiviert;127/127 im vollständigen Tageslauf erfolgreich,26 derzeit
+leere Boards im bestehenden Wochenplan. 289Anfragen/136902ms,160 Tests und45 finale
+Live-Prüfungen bestanden.
+
+[Vollständiger täglicher Refresh](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40561831280)
+mit Snapshot `a63a124`; zusätzliche DYMATRIX-Prüfung und Veröffentlichung mit
+`effef73` über den [abschließenden Deploy](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40562575786).
+Cloudflare-Version `64a183e9-c67b-4562-b2ef-acd3c37b67d6`, öffentlicher Build-Hash
+`15125addbeafcdb0c9a645dc55ad097a01ea4b98c07ba906a0e475510b37b427`.
+
 | Arbeitgeber | Verifizierte Herkunft | Aktuelle passende Rollen / Abgrenzung |
 |---|---|---|
 | DECATHLON Deutschland | Shop-Filiale Plochingen → decathlon-karriere.de → joinus.decathlon-karriere.de; dessen tatsächlich verlinkter Client deklariert öffentliche Leseschnittstellen | App Product Marketing mit Growth/UA/CRM-Aufgaben, SEO/GEO Content Writer und Digital Analyst E-Commerce; alle mit tatsächlich angebotenem Arbeitsplatz Plochingen |
@@ -66,6 +81,9 @@ Nicht mitgezählt: Lidls überwiegend kaufmännische Retail-Media-Administration
 und systemorientiertes Marketingprozess-Praktikum749768; Decathlons gemischte
 Membership-Operations-Stelle4656881; Motor Presse Media Specialist446 mit
 Pre-/After-Sales-Schwerpunkt. Sie bleiben nachvollziehbar in privatem Review.
+Auch DYMATRIX2628189 „Product Owner Loyalty“ bleibt nach Prüfung der aktuellen
+Originalaufgaben in Review: Die Stelle entwickelt ein Softwaremodul mit Roadmap
+und CRM-Systemintegration und ist keine eigene CRM-/Lifecycle-Kampagnenrolle.
 
 ## Weitere Recherche und offene Quellen
 
