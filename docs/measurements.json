@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-10-27T15:37:59.319Z",
+  "recorded_at": "2026-10-27T17:30:39.452Z",
   "repository": {
     "url": "https://github.com/ThorfinnThor/marketingjobs-germany",
     "visibility": "PRIVATE",
@@ -7,19 +7,19 @@
   },
   "deployment": {
     "url": "https://marketingjob-atlas-de.shuu9599.workers.dev",
-    "version_id": "5eedba48-23fc-4553-b5ee-9326d88a0a06",
-    "public_hash": "cb50cb75fecaaad6ea971553fb9d77f3e97fc69cb6f26751f76589c8a53a1ed5",
+    "version_id": "f73235dc-b30e-4a28-aec7-807021fd0632",
+    "public_hash": "17e77ebfcb446e2c4d3630b3764a43642e379f8491f8322873fdeb7f339ed1b8",
     "live_checks": [
       {
         "path": "/",
         "status": 200,
-        "bytes": 18925,
+        "bytes": 18895,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/"
       },
       {
         "path": "/jobs/",
         "status": 200,
-        "bytes": 538604,
+        "bytes": 552249,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/"
       },
       {
@@ -37,7 +37,7 @@
       {
         "path": "/methodology/",
         "status": 200,
-        "bytes": 34971,
+        "bytes": 35939,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/methodology/"
       },
       {
@@ -74,12 +74,12 @@
         "path": "/build-hash.txt",
         "status": 200,
         "bytes": 65,
-        "hash": "cb50cb75fecaaad6ea971553fb9d77f3e97fc69cb6f26751f76589c8a53a1ed5"
+        "hash": "17e77ebfcb446e2c4d3630b3764a43642e379f8491f8322873fdeb7f339ed1b8"
       },
       {
         "path": "/data/search-index.json",
         "status": 200,
-        "unique_jobs": 613,
+        "unique_jobs": 628,
         "skill_count": 50,
         "filter_results": [
           {
@@ -88,11 +88,11 @@
           },
           {
             "query": "skill=Projektmanagement",
-            "count": 59
+            "count": 65
           },
           {
             "query": "q=Project+Management",
-            "count": 59
+            "count": 65
           },
           {
             "query": "skill=Google+Ads&skill=GA4&skill=Projektmanagement&q=Berlin",
@@ -100,7 +100,7 @@
           },
           {
             "query": "region=Süddeutschland",
-            "count": 205
+            "count": 213
           },
           {
             "query": "city=Ulm",
@@ -120,15 +120,15 @@
           },
           {
             "query": "region=Süddeutschland&focus=specialist",
-            "count": 107
+            "count": 111
           },
           {
             "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung",
-            "count": 56
+            "count": 60
           },
           {
             "query": "city=Neu-Ulm",
-            "count": 5
+            "count": 6
           },
           {
             "query": "city=Nersingen",
@@ -140,7 +140,7 @@
           },
           {
             "query": "city=Bad+Waldsee",
-            "count": 2
+            "count": 4
           },
           {
             "query": "city=Ehningen",
@@ -160,7 +160,27 @@
           },
           {
             "query": "employer=manufacturing",
-            "count": 5
+            "count": 7
+          },
+          {
+            "query": "city=Waiblingen&skill=Marketing+Automation",
+            "count": 1
+          },
+          {
+            "query": "city=Neu-Ulm&employer=retail",
+            "count": 1
+          },
+          {
+            "query": "city=Bad+Waldsee&skill=Google+Ads",
+            "count": 2
+          },
+          {
+            "query": "city=Monheim&region=Bayern",
+            "count": 1
+          },
+          {
+            "query": "city=Hohenstein-Oberstetten",
+            "count": 1
           },
           {
             "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung&skill=SEO",
@@ -264,12 +284,37 @@
         "detail_status": 200
       },
       {
+        "source_employer": "versandhaus-walz",
+        "jobs": 2,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "emil-frey",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "stihl",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "hama",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "schwoererhaus",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
         "mueller_observed": 891,
         "matching_jobs": 0
       },
       {
         "local_region": "Ulm, Stuttgart & Umgebung",
-        "jobs": 56,
+        "jobs": 60,
         "correct_unitex_city": true,
         "conservative_crm_alias": true
       },
@@ -277,45 +322,51 @@
         "verified_inline_positions": 2,
         "held_translation_design_absent": true,
         "industrial_employers_filter": true
+      },
+      {
+        "new_trade_jobs": 6,
+        "excluded_stihl_it_crm": true,
+        "expired_walz_absent": true,
+        "actual_towns_preserved": true
       }
     ],
     "workflow_run": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40504139665"
   },
   "data": {
-    "researched_candidates": 235,
-    "configured_sources": 145,
-    "activated_sources": 144,
+    "researched_candidates": 244,
+    "configured_sources": 150,
+    "activated_sources": 149,
     "withheld_detail_sources": 1,
-    "active_unique_jobs": 613,
-    "specialist_jobs": 328,
-    "broader_marketing_jobs": 285,
-    "hiring_companies": 275,
+    "active_unique_jobs": 628,
+    "specialist_jobs": 338,
+    "broader_marketing_jobs": 290,
+    "hiring_companies": 283,
     "review_jobs": 329,
     "failed_enabled_sources": 0,
     "evidenced_skills_in_live_snapshot": 50
   },
   "ingest": {
     "environment": "GitHub Actions ubuntu-latest / Node 24",
-    "requests": 261,
-    "duration_ms": 126624,
+    "requests": 275,
+    "duration_ms": 130484,
     "max_requests": 300,
     "max_duration_ms": 480000,
-    "configured": 144,
+    "configured": 149,
     "skipped_empty": 26,
-    "attempted": 118,
-    "successful": 118,
+    "attempted": 123,
+    "successful": 123,
     "failed": 0,
-    "active": 647,
+    "active": 660,
     "review": 329
   },
   "offline_tests": {
-    "passed": 141,
+    "passed": 151,
     "failed": 0
   },
   "assets": {
     "environment": "GitHub Actions Node 24 gzip",
     "initial_js_gzip_bytes": 4921,
-    "search_index_gzip_bytes": 43945,
+    "search_index_gzip_bytes": 45101,
     "css_gzip_bytes": 5417,
     "js_limit_bytes": 80000,
     "index_limit_bytes": 500000
@@ -466,9 +517,9 @@
     }
   },
   "storage": {
-    "public_files": 1050,
-    "public_bytes": 6462326,
-    "private_data_json_bytes": 3340243
+    "public_files": 1077,
+    "public_bytes": 6621735,
+    "private_data_json_bytes": 3412302
   },
   "daily_expansion": {
     "status": "published; full refresh-and-publish run and 10 live checks passed",
@@ -841,6 +892,58 @@
       "Industry / Produktion employer filter and SEO skill filter combined with local region",
       "Seeberger and HAMMER job details and exact employer links checked",
       "Precise Biberach an der Riß remains separate from ambiguous Biberach source label"
+    ]
+  },
+  "baseline_before_trade_industry_expansion": {
+    "active_unique_jobs": 613,
+    "local_region_jobs": 56,
+    "specialist_jobs": 328,
+    "hiring_companies": 275
+  },
+  "trade_industry_expansion": {
+    "status": "Published and verified",
+    "target": 1000,
+    "target_reached": false,
+    "net_new_unique_jobs": 15,
+    "new_employer_vacancies": 6,
+    "new_employer_jobs": {
+      "versandhaus-walz": 2,
+      "emil-frey": 1,
+      "stihl": 1,
+      "hama": 1,
+      "schwoererhaus": 1
+    },
+    "code_commit": "f80e343",
+    "snapshot_commit": "6e3e066",
+    "refresh_workflow": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40550415992",
+    "local_region_jobs": 60,
+    "local_specialist_jobs": 30,
+    "city_jobs": {
+      "Ulm": 12,
+      "Neu-Ulm": 6,
+      "Stuttgart": 27,
+      "Nersingen": 3,
+      "Ehningen": 1,
+      "Reutlingen": 1,
+      "Bad Waldsee": 4,
+      "Biberach an der Riß": 0,
+      "Biberach": 1,
+      "Weingarten": 1,
+      "Laupheim": 1,
+      "Winnenden": 2,
+      "Waiblingen": 1,
+      "Hohenstein-Oberstetten": 1,
+      "Monheim": 1
+    },
+    "mueller_complete_raw_list_count": 891,
+    "mueller_matching_jobs": 0,
+    "source_policy": "Exact official ATS/widget provenance, robots and metadata-only terms reviewed; explicit data/automation restrictions held; protected original copy never republished.",
+    "architecture": "Static JSON/HTML, daily 03:17 UTC, no DB/KV/D1/R2, no paid service",
+    "browser_checks": [
+      "Neu-Ulm with Handel employer filter",
+      "Bad Waldsee with Google Ads skill; Walz detail and exact original URL",
+      "Waiblingen with Marketing Automation skill; STIHL original URL",
+      "Precise Monheim/Bayern and Hohenstein-Oberstetten remain outside local region"
     ]
   }
 }

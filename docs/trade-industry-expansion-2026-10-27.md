@@ -4,6 +4,19 @@ Erweiterung auf Basis von 613 eindeutigen aktiven Stellen (56 in der gemeinsamen
 Region Ulm, Neu-Ulm, Stuttgart und Umgebung). Endgültige Zahlen, Live-Prüfung,
 Build-Hash und tatsächliche Importkosten stehen in `measurements.json`.
 
+Veröffentlicht und live geprüft: **628 aktive eindeutige Jobs bei 283 Arbeitgebern**,
+darunter **60 in der Schwerpunktregion** (vorher56). Die fünf neuen Quellen liefern
+sechs Stellen; der anschließende vollständige Refresh der bisherigen Quellen erhöht
+den Gesamtbestand netto um weitere neun. Insgesamt also15 mehr als zuvor613.
+338 Stellen gehören zum Schwerpunkt Performance/Growth und verwandten Rollen.
+149 Quellen sind aktiviert; 123 wurden in diesem täglichen Lauf abgerufen und alle
+123 waren erfolgreich. 26 aktuell leere Boards folgen dem bestehenden Wochenplan.
+275Anfragen/130484ms, 151 Tests und40 Live-Prüfungen bestanden.
+[Erfolgreicher Refresh und Deploy](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40550415992).
+Code `f80e343`, Snapshot `6e3e066`, Cloudflare-Version
+`f73235dc-b30e-4a28-aec7-807021fd0632`; öffentlicher Build-Hash
+`17e77ebfcb446e2c4d3630b3764a43642e379f8491f8322873fdeb7f339ed1b8`.
+
 | Arbeitgeber | Nachgewiesene Quelle | Aktuell passende Stellen | Tatsächlicher Arbeitsort |
 |---|---|---|---|
 | Versandhaus Walz | Arbeitgeberliste plus ausdrücklich angebotener Atom-Feed; 38 vollständige Einträge | Performance Marketing Manager; Werkstudent Social Media Marketing mit Paid-Social-Aufgaben | Bad Waldsee |
