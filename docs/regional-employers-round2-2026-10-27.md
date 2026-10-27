@@ -102,4 +102,24 @@ bleiben geprüft. Die Limits bleiben 300 Requests und acht Minuten.
 
 175 Offline-Tests bestanden, darunter neun neue Prüfungen für Identitäten,
 Standorte, vollständige Listen, echte Ablaufdaten, Schema-Platzhalter und den
-begrenzten POST-Import. Finale CI- und Live-Daten folgen nach Veröffentlichung.
+begrenzten POST-Import. 53 Live-Prüfungen bestanden; Messwerte stehen in
+`measurements.json`.
+
+## Veröffentlichter Stand
+
+661 eindeutige aktive Stellen bei 289 Arbeitgebern, davon 349
+Performance/Growth und verwandte Rollen. 75 Stellen in der gemeinsamen
+Region; 2 tatsächlich Biberach an der Riß,
+14 Ulm und 7 Neu-Ulm. Das Ziel von 1.000 bleibt unerreicht.
+
+[Erfolgreicher vollständiger Aktualisierungslauf](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40590887385):
+297 Requests, 147022ms,
+132/132 versuchte Quellen erfolgreich,
+0 fehlgeschlagen. 53 Live-Prüfungen bestanden.
+Cloudflare-Version: 083c6861-4704-4450-a1f6-d8349944734f.
+
+Die sechs neuen direkten Arbeitgeberstellen bleiben bestätigt. Gleichzeitig
+wurden vier ältere Arbeitnow-Stellen nach zwei vollständigen Abwesenheitsprüfungen
+geschlossen (`missing_count: 2`). Dadurch steigt der Gesamtbestand netto um zwei
+von 659 auf 661, während der gemeinsame regionale Bestand von 70 auf 75 steigt.
+Die Gesamtzahl wird nicht durch Wiederaufnahme verschwundener Anzeigen erhöht.
