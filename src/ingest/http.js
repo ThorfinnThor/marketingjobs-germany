@@ -2,6 +2,7 @@ import https from 'node:https';
 import { lookup } from 'node:dns/promises';
 import { isIP } from 'node:net';
 import { performance } from 'node:perf_hooks';
+import {gunzipSync,brotliDecompressSync,inflateSync} from 'node:zlib';
 
 export class PartialError extends Error { constructor(message) { super(message); this.name='PartialError'; } }
 export function unavailableRobots(error,source) {
@@ -71,6 +72,16 @@ export class HttpClient {
   }
   metrics() { return {requests:this.requests,duration_ms:Math.round(performance.now()-this.started),max_requests:this.maxRequests,max_duration_ms:this.maxMs}; }
 }
+export function decodeResponseBody(buffer,encoding='identity'){
+  const limit=8*1024*1024;
+  if(buffer.length>limit)throw new PartialError('Antwort größer als 8 MiB');
+  encoding=String(encoding).trim().toLowerCase();
+  const decoders={gzip:gunzipSync,br:brotliDecompressSync,deflate:inflateSync};
+  if(encoding&&encoding!=='identity'&&!Object.hasOwn(decoders,encoding))throw new PartialError('Nicht unterstützte Antwortkompression');
+  const decoder=Object.hasOwn(decoders,encoding)?decoders[encoding]:null;
+  try{return (decoder?decoder(buffer,{maxOutputLength:limit}):buffer).toString('utf8');}
+  catch{throw new PartialError('Ungültige oder zu große komprimierte Antwort');}
+}
 function networkRequest(url,records,headers,timeout) {
   return new Promise((resolve,reject)=>{
     // Pin the validated DNS results to this connection to prevent DNS rebinding.
@@ -78,7 +89,7 @@ function networkRequest(url,records,headers,timeout) {
     const request=https.get(url,{headers,lookup,agent:false,timeout},response=>{
       const chunks=[]; let size=0;
       response.on('data',chunk=>{size+=chunk.length;if(size>8*1024*1024) response.destroy(new PartialError('Antwort größer als 8 MiB'));else chunks.push(chunk);});
-      response.on('end',()=>resolve({status:response.statusCode,headers:response.headers,body:Buffer.concat(chunks).toString('utf8')}));
+      response.on('end',()=>{try{resolve({status:response.statusCode,headers:response.headers,body:decodeResponseBody(Buffer.concat(chunks),response.headers['content-encoding'])});}catch(error){reject(error);}});
       response.on('error',reject);
     });
     const deadline=setTimeout(()=>request.destroy(new Error('Request timeout')),Math.max(1,timeout));

@@ -69,3 +69,31 @@ are not assigned a city from the employer's headquarters.
   requirements; do not assume permission for unattended snapshot redistribution.
 
 No provider was contacted and no user account or agreement was created.
+
+## Ulm / Stuttgart priority expansion
+
+Eight additional employer sources and one existing source were reviewed on 27 October: Lucent Studio
+(Nersingen), userwerk (Ulm), PN21 (Ulm), ATTACKE (Ulm), unitex (Neu-Ulm),
+IT-WINGS (Stuttgart), baetter (Stuttgart/Berlin), asellerate (Stuttgart), and
+Bergfreunde (Kirchentellinsfurt). Seven explicit native templates supplement the
+existing Personio XML parser. asellerate was already registered and was rechecked, not added again. Each preserves complete observed list identities;
+only role-specific tasks/profile text feeds classification and skills. PN21's
+compressed response is decoded with bounded decompression, never TLS bypasses.
+
+The dedicated `Ulm, Stuttgart & Umgebung` selection uses the documented list of
+actual German workplace municipalities in the public methodology. It combines
+with role, focus, keyword and AND-skill filters. Regional openings come first in
+the default result order, specialist roles before broader roles within each group.
+Nersingen stays Nersingen, not an invented Ulm workplace. Munich does not match
+this local selection. The separate BW/Bavaria selection remains available.
+
+unitex's real DOM accordion IDs distinguish separate inline openings on one page;
+arbitrary fragments in other sources still deduplicate to the canonical URL.
+The page explicitly identifies its openings as Neu-Ulm and the relevant roles as
+on-site. Two asellerate Content/CRM titles have substantially overlapping duties
+and are conservatively counted as one opening, with both titles searchable.
+
+Rossi Group, Wolter E-Marketing and VI-ARISE were also inspected but remain held:
+their imprints expressly restrict page downloads/copies to private noncommercial
+use. No alternative ATS was used to bypass those conditions. TriCAT remains held
+on the same basis. Research estimates and unavailable legacy ads are not jobs.

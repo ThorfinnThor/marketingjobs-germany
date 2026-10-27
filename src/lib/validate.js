@@ -10,9 +10,12 @@ export function validateData({jobs,sources,companies,state={},review=[]}) {
   }
   const sourceIds=new Set(sources.map(s=>s.id)),companyIds=new Set(companies.map(s=>s.id));
   const cats=new Set(categories.map(c=>c.id));
+  assert(new Set(sources.filter(s=>s.enabled).map(s=>s.endpoint)).size===sources.filter(s=>s.enabled).length,'Doppelter aktivierter Quellenendpoint');
   for(const s of sources) {
     assert(companyIds.has(s.company_id),'Quelle ohne Firma');
-    assert(['personio','personio-html','ashby','greenhouse','smarketer-html','recruitee','softgarden','havas-html','arbeitnow-api','vodafone-public','united-internet-html','hirschen-public','native-approved','jobicy-api'].includes(s.ats),'Nicht unterstützter aktiver Adapter');
+    assert(['personio','personio-html','ashby','greenhouse','smarketer-html','recruitee','softgarden','havas-html','arbeitnow-api','vodafone-public','united-internet-html','hirschen-public','native-approved','jobicy-api','regional-native'].includes(s.ats),'Nicht unterstützter aktiver Adapter');
+    if(s.allow_source_sections)assert(s.ats==='regional-native'&&s.detail_template==='unitex-accordion','Quellabschnitte nur für geprüftes Inline-Template');
+    if(s.position_aliases)assert(s.ats==='personio'&&s.position_alias_evidence?.reviewed_at&&s.position_alias_evidence?.reason&&s.position_alias_evidence?.urls?.every(httpUrl),'Positionsaliase ohne Prüfbeleg');
     if(s.multi_employer)assert(s.partner_label&&httpUrl(s.partner_home),'Partnerquelle ohne Quellenangabe');
     assert(httpUrl(s.endpoint)&&s.allowed_hosts?.includes(new URL(s.endpoint).hostname),'Endpoint nicht freigegeben');
     if(s.enabled)assert(s.approval==='metadata-only-approved'&&s.official_link_verified&&s.endpoint_verified_at&&s.terms_reviewed_at,'Freigabe fehlt');
@@ -22,6 +25,7 @@ export function validateData({jobs,sources,companies,state={},review=[]}) {
     assert(sourceIds.has(j.source_id)&&companyIds.has(j.company_id),'Job ohne Registry-Bezug');
     assert(j.id&&j.title&&j.source_job_id&&/^[a-z0-9-]+-[a-f0-9]{10}$/.test(j.slug),'Job-Identität ungültig');
     assert(httpUrl(j.source_url)&&httpUrl(j.apply_url),'Bewerbungs-URL ungültig');
+    if(j.source_section)assert(sources.find(s=>s.id===j.source_id)?.allow_source_sections&&/^[a-zA-Z][\w-]{0,100}$/.test(j.source_section)&&new URL(j.source_url).hash==='#'+j.source_section,'Ungeprüfter Quellabschnitt');
     assert(Array.isArray(j.locations)&&Array.isArray(j.tags),'Job-Arrays fehlen');
     assert(j.first_seen&&j.last_seen&&Number.isFinite(Date.parse(j.last_seen)),'Frische fehlt');
     assert(['active','closed','stale','review'].includes(j.status),'Jobstatus ungültig');

@@ -14215,6 +14215,7 @@
     "source_job_id": "2623003",
     "company_id": "asellerate-gmbh",
     "source_id": "asellerate-gmbh-personio",
+    "source_position_id": "content-crm-stuttgart",
     "title": "Content Marketing and CRM Manager (m/w/d) – E-Commerce, Stuttgart",
     "slug": "content-marketing-and-crm-manager-m-w-d-e-commerce-stuttgart-fb93cc7bb7",
     "category": "crm-lifecycle",
@@ -14283,7 +14284,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T09:08:01.299Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -14295,13 +14296,14 @@
       ],
       "version": "marketing-de-en-v5"
     },
-    "content_hash": "a4be433b241a07459333fe2b05f503992e084e0f556e27b0743c6972834e6f95"
+    "content_hash": "6f0d133fab4e474b07ee4026a8257327c7051e4bed3a96ce5c5b4d445c5106f8"
   },
   {
     "id": "asellerate-gmbh-personio:2706924",
     "source_job_id": "2706924",
     "company_id": "asellerate-gmbh",
     "source_id": "asellerate-gmbh-personio",
+    "source_position_id": "content-crm-stuttgart",
     "title": "E-Commerce Manager (m/w/d) – Fokus Content und CRM, Stuttgart hybrid",
     "slug": "e-commerce-manager-m-w-d-fokus-content-und-crm-stuttgart-hybrid-ad50d890d2",
     "category": "crm-lifecycle",
@@ -14365,7 +14367,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T09:08:01.299Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -14377,7 +14379,7 @@
       ],
       "version": "marketing-de-en-v5"
     },
-    "content_hash": "2094790241d9bedcd879845588c4d9688abd0d337a2e351d6ba409001f83d70b"
+    "content_hash": "0d96207525e5d882c10829c08866015ea160ccad5e037c4b8bfbb3b91a2d9936"
   },
   {
     "id": "asellerate-gmbh-personio:2829632",
@@ -14414,7 +14416,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T09:08:01.299Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "review",
     "missing_count": 0,
     "classification": {
@@ -14427,6 +14429,63 @@
       "version": "marketing-de-en-v3"
     },
     "content_hash": "6972f20a698bd12b98c33d75062e75ecef149fd92bcd3d2353e0301c0562de8c"
+  },
+  {
+    "id": "attacke-native:jobs",
+    "source_job_id": "jobs",
+    "company_id": "attacke",
+    "source_id": "attacke-native",
+    "title": "Social Media Manager m/w/a-z",
+    "slug": "social-media-manager-m-w-a-z-4a6afbdb97",
+    "category": "social-media-marketing",
+    "focus": "broader",
+    "tags": [
+      "Reporting"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Reporting",
+        "evidence": "Reporting"
+      }
+    ],
+    "seniority": null,
+    "employment_type": null,
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Ulm",
+        "region": "Baden-Württemberg",
+        "country": "DE",
+        "lon": 9.988,
+        "lat": 48.401
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "Social Media Manager m/w/a-z. Angegebener Standort: Ulm. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://www.attacke-ulm.de/jobs/",
+    "apply_url": "https://www.attacke-ulm.de/jobs/",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-10-27T13:12:41.037Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "publish",
+      "category": "social-media-marketing",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: Social Media / Community Marketing"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "2598451075d71dd9b4f161970d387acb0fbe212fb3b88b9a2f51bad7c9462450"
   },
   {
     "id": "autoscout24-greenhouse:8035361003",
@@ -14505,6 +14564,70 @@
       "version": "marketing-de-en-v5"
     },
     "content_hash": "b77f91a75cab3200e008485bec61ae65c55ac2182f530a5cbf4b63b8c265b308"
+  },
+  {
+    "id": "baetter-native:performance-marketing-managerin",
+    "source_job_id": "performance-marketing-managerin",
+    "company_id": "baetter",
+    "source_id": "baetter-native",
+    "title": "Performance Marketing Managerin",
+    "slug": "performance-marketing-managerin-b7b70c5101",
+    "category": "performance-marketing",
+    "focus": "specialist",
+    "tags": [
+      "Paid Social"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Paid Social",
+        "evidence": "Social Ads"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      },
+      {
+        "city": "Stuttgart",
+        "region": "Baden-Württemberg",
+        "country": "DE",
+        "lon": 9.183,
+        "lat": 48.776
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "Performance Marketing Managerin. Angegebener Standort: Berlin, Stuttgart. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://www.baetter.io/jobs/performance-marketing-managerin",
+    "apply_url": "https://www.baetter.io/jobs/performance-marketing-managerin",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-10-27T13:12:41.037Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "publish",
+      "category": "performance-marketing",
+      "confidence": 0.97,
+      "reasons": [
+        "Titel: Performance Marketing"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "aa776b67d52ca84980afbb881a899b4851f5321880f604b5dc6594ac1998b3c2"
   },
   {
     "id": "bears-with-benefits-personio:2565537",
@@ -15275,6 +15398,93 @@
       "version": "marketing-de-en-v3"
     },
     "content_hash": "18a556b7a99ff6253dd6645bb4dba874c0266837a961176013ea65acf6d7205b"
+  },
+  {
+    "id": "bergfreunde-native:sea_manager_m_w_d",
+    "source_job_id": "sea_manager_m_w_d",
+    "company_id": "bergfreunde",
+    "source_id": "bergfreunde-native",
+    "title": "SEA Manager (m/w/d)",
+    "slug": "sea-manager-m-w-d-78c281bce2",
+    "category": "paid-search",
+    "focus": "specialist",
+    "tags": [
+      "Budgetsteuerung",
+      "Excel",
+      "Google Ads",
+      "Kampagnenmanagement",
+      "Microsoft Ads",
+      "SEA / Paid Search",
+      "Tracking"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Google Ads",
+        "evidence": "Google Ads"
+      },
+      {
+        "tag": "Microsoft Ads",
+        "evidence": "Microsoft Ads"
+      },
+      {
+        "tag": "SEA / Paid Search",
+        "evidence": "SEA"
+      },
+      {
+        "tag": "Excel",
+        "evidence": "Excel"
+      },
+      {
+        "tag": "Tracking",
+        "evidence": "Tracking"
+      },
+      {
+        "tag": "Budgetsteuerung",
+        "evidence": "Budgetplanung"
+      },
+      {
+        "tag": "Kampagnenmanagement",
+        "evidence": "Kampagnensteuerung"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Kirchentellinsfurt",
+        "region": "Baden-Württemberg",
+        "country": "DE",
+        "lon": null,
+        "lat": null
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "SEA Manager (m/w/d). Angegebener Standort: Kirchentellinsfurt. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://www.bergfreunde.de/jobs/sea_manager_m_w_d",
+    "apply_url": "https://www.bergfreunde.de/jobs/sea_manager_m_w_d",
+    "date_posted": "2026-10-15T07:33:00.000Z",
+    "valid_through": null,
+    "first_seen": "2026-10-27T13:12:41.037Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "publish",
+      "category": "paid-search",
+      "confidence": 0.97,
+      "reasons": [
+        "Titel: Paid Search / SEA / PPC"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "fb741519eb42e6fed5c3dcde8dcb6b9412c8193d0cf7fcf7381f3f0cbdb8ba6a"
   },
   {
     "id": "bikeleasing-personio:2740330",
@@ -16385,7 +16595,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T12:07:27.521Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -16462,7 +16672,7 @@
     "date_posted": "2026-01-30T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T09:59:59.086Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -16524,7 +16734,7 @@
     "date_posted": "2026-02-13T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:17:50.735Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -16611,7 +16821,7 @@
     "date_posted": "2025-11-19T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:17:50.735Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -16703,7 +16913,7 @@
     "date_posted": "2025-11-19T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:17:50.735Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -16928,7 +17138,7 @@
     "date_posted": "2026-10-14T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T12:09:09.631Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -17005,7 +17215,7 @@
     "date_posted": "2026-10-14T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T12:09:09.631Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -17097,7 +17307,7 @@
     "date_posted": "2026-09-30T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T12:09:09.631Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -17194,7 +17404,7 @@
     "date_posted": "2026-09-29T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T12:09:09.631Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -17296,7 +17506,7 @@
     "date_posted": "2026-10-15T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -18861,7 +19071,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:55:31.559Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -18912,7 +19122,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:55:31.559Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -18970,7 +19180,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:55:31.559Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -19028,7 +19238,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:55:31.559Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -19086,7 +19296,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:55:31.559Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -19144,7 +19354,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:55:31.559Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -19202,7 +19412,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:55:31.559Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -19253,7 +19463,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:55:31.559Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -19311,7 +19521,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:55:31.559Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -19369,7 +19579,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:55:31.559Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -19427,7 +19637,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:55:31.559Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -19485,7 +19695,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:55:31.559Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -19543,7 +19753,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:55:31.559Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -19606,7 +19816,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:55:31.559Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -19657,7 +19867,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:55:31.559Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -19708,7 +19918,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:55:31.559Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -19721,6 +19931,145 @@
       "version": "marketing-de-en-v5"
     },
     "content_hash": "e957df1474d3d3cf60af563b28247c969a0dfb3e381f328cac7f013634789459"
+  },
+  {
+    "id": "it-wings-personio:1863893",
+    "source_job_id": "1863893",
+    "company_id": "it-wings",
+    "source_id": "it-wings-personio",
+    "title": "Webanalyst (m/w/d)",
+    "slug": "webanalyst-m-w-d-6b4a9acfbc",
+    "category": "analytics-tracking",
+    "focus": "specialist",
+    "tags": [
+      "Google Analytics",
+      "Power BI",
+      "Tableau",
+      "Tracking"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Google Analytics",
+        "evidence": "Google Analytics"
+      },
+      {
+        "tag": "Power BI",
+        "evidence": "PowerBI"
+      },
+      {
+        "tag": "Tableau",
+        "evidence": "Tableau"
+      },
+      {
+        "tag": "Tracking",
+        "evidence": "Tracking"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Teilzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Stuttgart",
+        "region": "Baden-Württemberg",
+        "country": "DE",
+        "lon": 9.183,
+        "lat": 48.776
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "Webanalyst (m/w/d). Angegebener Standort: Stuttgart. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://it-wings.jobs.personio.com/job/1863893",
+    "apply_url": "https://it-wings.jobs.personio.com/job/1863893",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-10-27T13:12:41.037Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "publish",
+      "category": "analytics-tracking",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: Marketing Analytics / Tracking"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "ad52ac5801bb8e46c01ba25208d211f669a1776e014617f3b5efa57154e6f9ef"
+  },
+  {
+    "id": "it-wings-personio:2722838",
+    "source_job_id": "2722838",
+    "company_id": "it-wings",
+    "source_id": "it-wings-personio",
+    "title": "SEO & Content Creator (m/w/d)",
+    "slug": "seo-content-creator-m-w-d-5f824bb770",
+    "category": "seo-organic",
+    "focus": "specialist",
+    "tags": [
+      "SEO",
+      "SISTRIX",
+      "Semrush"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "SEO",
+        "evidence": "SEO"
+      },
+      {
+        "tag": "Semrush",
+        "evidence": "SEMrush"
+      },
+      {
+        "tag": "SISTRIX",
+        "evidence": "Sistrix"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Teilzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Stuttgart",
+        "region": "Baden-Württemberg",
+        "country": "DE",
+        "lon": 9.183,
+        "lat": 48.776
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "SEO & Content Creator (m/w/d). Angegebener Standort: Stuttgart. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://it-wings.jobs.personio.com/job/2722838",
+    "apply_url": "https://it-wings.jobs.personio.com/job/2722838",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-10-27T13:12:41.037Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "publish",
+      "category": "seo-organic",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: SEO / Organic Growth"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "d3cfdb0b11b5c47fb204e02bac582651d4db7660a257718a27ad9bcdaf8ddb7b"
   },
   {
     "id": "iwoca-ashby:3e1223d0-de38-465f-88a6-4880ee4f13e2",
@@ -20602,7 +20951,7 @@
     "date_posted": "2026-08-24T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:58:27.004Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -20652,7 +21001,7 @@
     "date_posted": "2026-09-01T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:17:50.735Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -20702,7 +21051,7 @@
     "date_posted": "2026-09-07T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:17:50.735Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -21753,6 +22102,180 @@
       "version": "marketing-de-en-v5"
     },
     "content_hash": "c9ca25e8602fbbc248a4459d4057ac3b4225da33e1410762518de7a5b76f5626"
+  },
+  {
+    "id": "lucent-studio-native:performance-marketing-manager-ulm",
+    "source_job_id": "performance-marketing-manager-ulm",
+    "company_id": "lucent-studio",
+    "source_id": "lucent-studio-native",
+    "title": "Performance Marketing Manager",
+    "slug": "performance-marketing-manager-9e3af981f4",
+    "category": "performance-marketing",
+    "focus": "specialist",
+    "tags": [
+      "Meta Ads",
+      "Reporting",
+      "Tracking"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Meta Ads",
+        "evidence": "Meta Ads"
+      },
+      {
+        "tag": "Reporting",
+        "evidence": "Reporting"
+      },
+      {
+        "tag": "Tracking",
+        "evidence": "Conversion-Tracking"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit / Teilzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Nersingen",
+        "region": "Bayern",
+        "country": "DE",
+        "lon": null,
+        "lat": null
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "Performance Marketing Manager. Angegebener Standort: Nersingen. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://lucent-studio.de/karriere/performance-marketing-manager-ulm/",
+    "apply_url": "https://lucent-studio.de/karriere/performance-marketing-manager-ulm/",
+    "date_posted": "2026-09-03T00:00:00.000Z",
+    "valid_through": "2026-12-02T00:00:00.000Z",
+    "first_seen": "2026-10-27T13:12:41.037Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "publish",
+      "category": "performance-marketing",
+      "confidence": 0.97,
+      "reasons": [
+        "Titel: Performance Marketing"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "d7bfb0f5a4781721b7590e52d65ea89905974d1f6e612e3f0e36aaa9338eb76c"
+  },
+  {
+    "id": "lucent-studio-native:social-media-manager-ulm",
+    "source_job_id": "social-media-manager-ulm",
+    "company_id": "lucent-studio",
+    "source_id": "lucent-studio-native",
+    "title": "Social Media Manager",
+    "slug": "social-media-manager-896f6d56e2",
+    "category": "social-media-marketing",
+    "focus": "broader",
+    "tags": [
+      "Reporting"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Reporting",
+        "evidence": "Reporting"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit / Teilzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Nersingen",
+        "region": "Bayern",
+        "country": "DE",
+        "lon": null,
+        "lat": null
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "Social Media Manager. Angegebener Standort: Nersingen. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://lucent-studio.de/karriere/social-media-manager-ulm/",
+    "apply_url": "https://lucent-studio.de/karriere/social-media-manager-ulm/",
+    "date_posted": "2026-09-03T00:00:00.000Z",
+    "valid_through": "2026-12-02T00:00:00.000Z",
+    "first_seen": "2026-10-27T13:12:41.037Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "publish",
+      "category": "social-media-marketing",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: Social Media / Community Marketing"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "9700dd7f8b4211a9d478f217e9f84376d0b69b5f4649ad082e4d415dbfb64036"
+  },
+  {
+    "id": "lucent-studio-native:werkstudent-social-media-content-ulm",
+    "source_job_id": "werkstudent-social-media-content-ulm",
+    "company_id": "lucent-studio",
+    "source_id": "lucent-studio-native",
+    "title": "Werkstudent Social Media & Content",
+    "slug": "werkstudent-social-media-content-9d4a3275ee",
+    "category": "social-media-marketing",
+    "focus": "broader",
+    "tags": [],
+    "skill_evidence": [],
+    "seniority": "Werkstudent",
+    "employment_type": "Teilzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Nersingen",
+        "region": "Bayern",
+        "country": "DE",
+        "lon": null,
+        "lat": null
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "Werkstudent Social Media & Content. Angegebener Standort: Nersingen. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://lucent-studio.de/karriere/werkstudent-social-media-content-ulm/",
+    "apply_url": "https://lucent-studio.de/karriere/werkstudent-social-media-content-ulm/",
+    "date_posted": "2026-09-03T00:00:00.000Z",
+    "valid_through": "2026-12-02T00:00:00.000Z",
+    "first_seen": "2026-10-27T13:12:41.037Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "publish",
+      "category": "social-media-marketing",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: Social Media / Community Marketing"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "79665d1d620a2ab007f07bde8ddcae6daa917863472c9e6819adc9e7bc442d1b"
   },
   {
     "id": "mai-group-personio:2798021",
@@ -23344,7 +23867,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T11:08:30.580Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -23407,7 +23930,7 @@
     "date_posted": "2026-10-23T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:54:14.469Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "review",
     "missing_count": 0,
     "classification": {
@@ -23476,7 +23999,7 @@
     "date_posted": "2026-10-22T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:54:14.469Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -23575,7 +24098,7 @@
     "date_posted": "2026-10-23T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:54:14.469Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -23638,7 +24161,7 @@
     "date_posted": "2026-10-22T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:54:14.469Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "review",
     "missing_count": 0,
     "classification": {
@@ -23742,7 +24265,7 @@
     "date_posted": "2026-10-22T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:54:14.469Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -27470,7 +27993,7 @@
     "date_posted": "2026-10-07T14:22:00.000Z",
     "valid_through": "2026-11-07T15:22:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -27565,7 +28088,7 @@
     "date_posted": "2026-08-28T10:51:00.000Z",
     "valid_through": "2026-10-28T11:51:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -27618,7 +28141,7 @@
     "date_posted": "2026-10-22T11:49:00.000Z",
     "valid_through": "2026-11-22T12:49:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -27671,7 +28194,7 @@
     "date_posted": "2026-10-08T09:44:00.000Z",
     "valid_through": "2026-11-08T10:44:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -27724,7 +28247,7 @@
     "date_posted": "2026-09-29T13:33:00.000Z",
     "valid_through": "2026-10-29T14:33:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -27794,7 +28317,7 @@
     "date_posted": "2026-10-21T07:34:00.000Z",
     "valid_through": "2026-11-21T08:34:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -27859,7 +28382,7 @@
     "date_posted": "2026-10-21T07:27:00.000Z",
     "valid_through": "2026-11-21T08:27:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -27959,7 +28482,7 @@
     "date_posted": "2026-09-29T11:36:00.000Z",
     "valid_through": "2026-10-29T12:36:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -28029,7 +28552,7 @@
     "date_posted": "2026-10-06T08:07:00.000Z",
     "valid_through": "2026-12-06T09:07:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -28094,7 +28617,7 @@
     "date_posted": "2026-10-07T14:36:00.000Z",
     "valid_through": "2026-12-07T15:36:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -28184,7 +28707,7 @@
     "date_posted": "2026-10-05T07:25:00.000Z",
     "valid_through": "2026-11-04T08:25:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -28284,7 +28807,7 @@
     "date_posted": "2026-10-05T14:09:20.000Z",
     "valid_through": "2026-11-04T15:09:20.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -28349,7 +28872,7 @@
     "date_posted": "2026-10-15T11:24:00.000Z",
     "valid_through": "2026-11-15T12:24:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -28436,7 +28959,7 @@
     "date_posted": "2026-10-22T14:17:00.000Z",
     "valid_through": "2026-11-21T15:17:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -28543,7 +29066,7 @@
     "date_posted": "2026-10-09T11:34:00.000Z",
     "valid_through": "2026-11-08T12:34:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -28596,7 +29119,7 @@
     "date_posted": "2026-10-26T16:24:00.000Z",
     "valid_through": "2026-11-26T16:24:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -28666,7 +29189,7 @@
     "date_posted": "2026-10-27T10:45:00.000Z",
     "valid_through": "2026-12-27T10:45:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -28751,7 +29274,7 @@
     "date_posted": "2026-09-29T12:19:00.000Z",
     "valid_through": "2026-10-29T13:19:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -28811,7 +29334,7 @@
     "date_posted": "2026-09-29T11:41:00.000Z",
     "valid_through": "2026-10-29T12:41:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -28871,7 +29394,7 @@
     "date_posted": "2026-10-07T14:12:00.000Z",
     "valid_through": "2026-11-07T15:12:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -28971,7 +29494,7 @@
     "date_posted": "2026-08-31T04:49:00.000Z",
     "valid_through": "2026-10-31T05:49:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -29046,7 +29569,7 @@
     "date_posted": "2026-09-28T06:49:00.000Z",
     "valid_through": "2026-10-28T07:49:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -29158,7 +29681,7 @@
     "date_posted": "2026-10-09T11:03:00.000Z",
     "valid_through": "2026-11-08T12:03:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -29228,7 +29751,7 @@
     "date_posted": "2026-10-16T13:44:00.000Z",
     "valid_through": "2026-11-15T14:44:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -29281,7 +29804,7 @@
     "date_posted": "2026-10-07T14:15:00.000Z",
     "valid_through": "2026-12-07T15:15:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -29346,7 +29869,7 @@
     "date_posted": "2026-10-02T09:55:00.000Z",
     "valid_through": "2026-11-02T10:55:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -29436,7 +29959,7 @@
     "date_posted": "2026-10-26T15:22:00.000Z",
     "valid_through": "2026-12-26T15:22:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -29546,7 +30069,7 @@
     "date_posted": "2026-10-05T06:24:00.000Z",
     "valid_through": "2026-11-05T07:24:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -29626,7 +30149,7 @@
     "date_posted": "2026-10-02T07:32:00.000Z",
     "valid_through": "2026-11-02T08:32:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -29686,7 +30209,7 @@
     "date_posted": "2026-10-24T10:09:00.000Z",
     "valid_through": "2026-11-24T11:09:00.000Z",
     "first_seen": "2026-10-27T12:04:47.979Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -31164,7 +31687,7 @@
     "date_posted": null,
     "valid_through": "2027-01-27T00:00:00.000Z",
     "first_seen": "2026-10-27T12:09:09.631Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -31249,7 +31772,7 @@
     "date_posted": null,
     "valid_through": "2027-01-27T00:00:00.000Z",
     "first_seen": "2026-10-27T12:09:09.631Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -31328,7 +31851,7 @@
     "date_posted": null,
     "valid_through": "2027-01-27T00:00:00.000Z",
     "first_seen": "2026-10-27T12:09:09.631Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -31420,7 +31943,7 @@
     "date_posted": null,
     "valid_through": "2027-01-27T00:00:00.000Z",
     "first_seen": "2026-10-27T12:09:09.631Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -31512,7 +32035,7 @@
     "date_posted": null,
     "valid_through": "2027-01-27T00:00:00.000Z",
     "first_seen": "2026-10-27T12:09:09.631Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -31597,7 +32120,7 @@
     "date_posted": null,
     "valid_through": "2027-01-27T00:00:00.000Z",
     "first_seen": "2026-10-27T12:09:09.631Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -31694,7 +32217,7 @@
     "date_posted": null,
     "valid_through": "2027-01-27T00:00:00.000Z",
     "first_seen": "2026-10-27T12:09:09.631Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -31994,6 +32517,68 @@
     "content_hash": "e16c878ef289dd8c2b7dbc12ccd21184909e136313ca5b475904293e35456765"
   },
   {
+    "id": "pn21-native:online-marketing-managerin-mwd",
+    "source_job_id": "online-marketing-managerin-mwd",
+    "company_id": "pn21",
+    "source_id": "pn21-native",
+    "title": "Online-Marketing-Manager/in (m/w/d)",
+    "slug": "online-marketing-manager-in-m-w-d-270d283f53",
+    "category": "digital-marketing",
+    "focus": "specialist",
+    "tags": [
+      "Google Ads",
+      "Kampagnenmanagement"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Google Ads",
+        "evidence": "Google Ads"
+      },
+      {
+        "tag": "Kampagnenmanagement",
+        "evidence": "Kampagnensteuerung"
+      }
+    ],
+    "seniority": null,
+    "employment_type": null,
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Ulm",
+        "region": "Baden-Württemberg",
+        "country": "DE",
+        "lon": 9.988,
+        "lat": 48.401
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "Online-Marketing-Manager/in (m/w/d). Angegebener Standort: Ulm. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://www.pn21-karriere.de/online-marketing-managerin-mwd",
+    "apply_url": "https://www.pn21-karriere.de/bewerbung-online-marketing-manager-mwd",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-10-27T13:12:41.037Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "publish",
+      "category": "digital-marketing",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: Digital / Product Marketing"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "722068fb72e53ef63c92e19134fe76071b0d595e06f13880025b862438a44d93"
+  },
+  {
     "id": "pomelo-co-personio:2709484",
     "source_job_id": "2709484",
     "company_id": "pomelo-co",
@@ -32190,7 +32775,7 @@
     "date_posted": "2026-06-04T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T09:08:01.299Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -32272,7 +32857,7 @@
     "date_posted": "2026-06-04T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:17:50.735Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -32359,7 +32944,7 @@
     "date_posted": "2026-08-31T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:17:50.735Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -32436,7 +33021,7 @@
     "date_posted": "2026-09-25T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:17:50.735Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -32518,7 +33103,7 @@
     "date_posted": "2026-09-30T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T09:08:01.299Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -32580,7 +33165,7 @@
     "date_posted": "2026-10-21T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T09:08:01.299Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -33612,7 +34197,7 @@
     "date_posted": "2026-10-19T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:17:50.735Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -33679,7 +34264,7 @@
     "date_posted": "2026-10-12T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:17:50.735Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -33736,7 +34321,7 @@
     "date_posted": "2026-07-22T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:17:50.735Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -33798,7 +34383,7 @@
     "date_posted": "2026-10-20T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:17:50.735Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -33848,7 +34433,7 @@
     "date_posted": "2026-09-14T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:36:36.633Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -33905,7 +34490,7 @@
     "date_posted": "2026-10-19T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:17:50.735Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -33955,7 +34540,7 @@
     "date_posted": "2026-10-23T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-26T22:17:50.735Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -34240,7 +34825,7 @@
     "date_posted": "2026-10-25T14:06:39.174Z",
     "valid_through": "2028-10-25T13:06:39.174Z",
     "first_seen": "2026-10-27T10:36:36.633Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -34290,7 +34875,7 @@
     "date_posted": "2026-10-25T14:06:35.638Z",
     "valid_through": "2028-10-25T13:06:35.638Z",
     "first_seen": "2026-10-27T10:36:36.633Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -34364,7 +34949,7 @@
     "date_posted": "2026-10-17T13:02:13.756Z",
     "valid_through": "2028-10-17T13:02:13.756Z",
     "first_seen": "2026-10-27T09:59:59.086Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -34467,7 +35052,7 @@
     "date_posted": "2026-10-04T13:04:11.910Z",
     "valid_through": "2028-10-04T13:04:11.910Z",
     "first_seen": "2026-10-27T09:59:59.086Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -34553,7 +35138,7 @@
     "date_posted": "2026-10-02T17:38:14.462Z",
     "valid_through": "2028-10-02T17:38:14.462Z",
     "first_seen": "2026-10-27T09:59:59.086Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -34620,7 +35205,7 @@
     "date_posted": "2026-10-01T13:12:59.561Z",
     "valid_through": "2028-10-01T13:12:59.561Z",
     "first_seen": "2026-10-27T09:59:59.086Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -34708,7 +35293,7 @@
     "date_posted": "2026-10-25T14:06:33.795Z",
     "valid_through": "2028-10-25T13:06:33.795Z",
     "first_seen": "2026-10-27T09:59:59.086Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -34791,7 +35376,7 @@
     "date_posted": "2026-10-25T14:06:30.574Z",
     "valid_through": "2028-10-25T13:06:30.574Z",
     "first_seen": "2026-10-27T09:59:59.086Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -34874,7 +35459,7 @@
     "date_posted": "2026-10-25T14:06:27.029Z",
     "valid_through": "2028-10-25T13:06:27.029Z",
     "first_seen": "2026-10-27T09:59:59.086Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -34924,7 +35509,7 @@
     "date_posted": "2026-10-07T13:06:22.159Z",
     "valid_through": "2028-10-07T13:06:22.159Z",
     "first_seen": "2026-10-27T10:58:27.004Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -35001,7 +35586,7 @@
     "date_posted": "2026-10-07T13:06:25.865Z",
     "valid_through": "2028-10-07T13:06:25.865Z",
     "first_seen": "2026-10-27T10:58:27.004Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -35058,7 +35643,7 @@
     "date_posted": "2026-10-21T13:03:54.659Z",
     "valid_through": "2028-10-21T13:03:54.659Z",
     "first_seen": "2026-10-27T10:58:27.004Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -35127,7 +35712,7 @@
     "date_posted": "2026-10-26T14:06:58.301Z",
     "valid_through": "2028-10-26T13:06:58.301Z",
     "first_seen": "2026-10-27T10:58:27.004Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -35189,7 +35774,7 @@
     "date_posted": "2026-10-26T14:51:05.199Z",
     "valid_through": "2028-10-26T13:51:05.199Z",
     "first_seen": "2026-10-27T10:58:27.004Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -35256,7 +35841,7 @@
     "date_posted": "2026-10-01T15:04:35.257Z",
     "valid_through": "2028-10-01T15:04:35.257Z",
     "first_seen": "2026-10-27T09:59:59.086Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -35313,7 +35898,7 @@
     "date_posted": "2026-10-15T13:02:30.051Z",
     "valid_through": "2028-10-15T13:02:30.051Z",
     "first_seen": "2026-10-27T09:59:59.086Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -35363,7 +35948,7 @@
     "date_posted": "2026-10-26T14:07:11.702Z",
     "valid_through": "2028-10-26T13:07:11.702Z",
     "first_seen": "2026-10-27T10:36:36.633Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -35446,7 +36031,7 @@
     "date_posted": "2026-10-19T13:06:34.710Z",
     "valid_through": "2028-10-19T13:06:34.710Z",
     "first_seen": "2026-10-27T10:01:18.536Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -35503,7 +36088,7 @@
     "date_posted": "2026-10-21T13:03:50.092Z",
     "valid_through": "2028-10-21T13:03:50.092Z",
     "first_seen": "2026-10-27T09:59:59.086Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -35580,7 +36165,7 @@
     "date_posted": "2026-10-23T13:05:06.097Z",
     "valid_through": "2028-10-23T13:05:06.097Z",
     "first_seen": "2026-10-27T10:58:27.004Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -35630,7 +36215,7 @@
     "date_posted": "2026-10-16T10:43:44.597Z",
     "valid_through": "2028-10-16T10:43:44.597Z",
     "first_seen": "2026-10-27T10:36:36.633Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -35687,7 +36272,7 @@
     "date_posted": "2026-10-16T10:44:38.474Z",
     "valid_through": "2028-10-16T10:44:38.474Z",
     "first_seen": "2026-10-27T10:36:36.633Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -35749,7 +36334,7 @@
     "date_posted": "2026-10-01T14:47:55.075Z",
     "valid_through": "2028-10-01T14:47:55.075Z",
     "first_seen": "2026-10-27T10:36:36.633Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -35838,7 +36423,7 @@
     "date_posted": "2026-10-06T15:06:33.322Z",
     "valid_through": "2028-10-06T15:06:33.322Z",
     "first_seen": "2026-10-27T09:59:59.086Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -35895,7 +36480,7 @@
     "date_posted": "2026-10-08T06:46:14.953Z",
     "valid_through": "2028-10-08T06:46:14.953Z",
     "first_seen": "2026-10-27T10:36:36.633Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "review",
     "missing_count": 0,
     "classification": {
@@ -35957,7 +36542,7 @@
     "date_posted": "2026-10-07T15:27:23.638Z",
     "valid_through": "2028-10-07T15:27:23.638Z",
     "first_seen": "2026-10-27T10:36:36.633Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -36050,7 +36635,7 @@
     "date_posted": "2026-10-09T15:48:11.008Z",
     "valid_through": "2028-10-09T15:48:11.008Z",
     "first_seen": "2026-10-27T09:59:59.086Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -36112,7 +36697,7 @@
     "date_posted": "2026-10-14T18:18:24.142Z",
     "valid_through": "2028-10-14T18:18:24.142Z",
     "first_seen": "2026-10-27T09:59:59.086Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -36184,7 +36769,7 @@
     "date_posted": "2026-10-27T07:49:22.414Z",
     "valid_through": "2028-10-27T06:49:22.414Z",
     "first_seen": "2026-10-27T09:59:59.086Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -36266,7 +36851,7 @@
     "date_posted": "2026-10-20T12:12:48.034Z",
     "valid_through": "2028-10-20T12:12:48.034Z",
     "first_seen": "2026-10-27T09:59:59.086Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -36338,7 +36923,7 @@
     "date_posted": "2026-10-23T19:02:30.943Z",
     "valid_through": "2028-10-23T19:02:30.943Z",
     "first_seen": "2026-10-27T10:01:18.536Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -36395,7 +36980,7 @@
     "date_posted": "2026-10-26T13:14:42.086Z",
     "valid_through": "2028-10-26T12:14:42.086Z",
     "first_seen": "2026-10-27T10:36:36.633Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "review",
     "missing_count": 0,
     "classification": {
@@ -36457,7 +37042,7 @@
     "date_posted": "2026-10-26T14:49:40.205Z",
     "valid_through": "2028-10-26T13:49:40.205Z",
     "first_seen": "2026-10-27T10:36:36.633Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -36514,7 +37099,7 @@
     "date_posted": "2026-09-09T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T09:08:01.299Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -36571,7 +37156,7 @@
     "date_posted": "2026-09-07T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T09:08:01.299Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -36628,7 +37213,7 @@
     "date_posted": "2026-09-07T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T09:08:01.299Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -36685,7 +37270,7 @@
     "date_posted": "2026-10-07T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T09:08:01.299Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -36742,7 +37327,7 @@
     "date_posted": "2026-10-07T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T09:08:01.299Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -36799,7 +37384,7 @@
     "date_posted": "2026-10-15T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T09:08:01.299Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -37667,7 +38252,7 @@
     "date_posted": "2026-09-10T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T09:08:01.299Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -38822,7 +39407,7 @@
     "date_posted": "2026-10-26T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -38879,7 +39464,7 @@
     "date_posted": "2026-10-22T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -38958,7 +39543,7 @@
     "date_posted": "2026-10-22T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -39015,7 +39600,7 @@
     "date_posted": "2026-10-26T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -39091,7 +39676,7 @@
     "date_posted": "2026-07-10T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -39160,7 +39745,7 @@
     "date_posted": "2026-06-10T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -39210,7 +39795,7 @@
     "date_posted": "2026-08-20T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -39267,7 +39852,7 @@
     "date_posted": "2026-09-14T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -39317,7 +39902,7 @@
     "date_posted": "2026-09-14T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -39367,7 +39952,7 @@
     "date_posted": "2026-09-14T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -39424,7 +40009,7 @@
     "date_posted": "2026-09-30T00:00:00.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -39437,6 +40022,260 @@
       "version": "marketing-de-en-v5"
     },
     "content_hash": "8e432c4dfbe5b3a11bcce8e01b50a7fa9033fa43daf38ec26684cb1600cbe51c"
+  },
+  {
+    "id": "unitex-native:elementor-tab-title-1253",
+    "source_job_id": "elementor-tab-title-1253",
+    "company_id": "unitex",
+    "source_id": "unitex-native",
+    "source_section": "elementor-tab-title-1253",
+    "title": "(Senior) Marketing Manager (m/w/d)",
+    "slug": "senior-marketing-manager-m-w-d-19cec5ce96",
+    "category": "marketing-management",
+    "focus": "broader",
+    "tags": [
+      "CRM",
+      "E-Mail-Marketing",
+      "HubSpot",
+      "Marketing Automation"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "E-Mail-Marketing",
+        "evidence": "E-Mail-Marketing"
+      },
+      {
+        "tag": "HubSpot",
+        "evidence": "HubSpot"
+      },
+      {
+        "tag": "CRM",
+        "evidence": "CRM"
+      },
+      {
+        "tag": "Marketing Automation",
+        "evidence": "Marketing-Automation"
+      }
+    ],
+    "seniority": "Senior",
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Neu-Ulm",
+        "region": "Bayern",
+        "country": "DE",
+        "lon": null,
+        "lat": null
+      }
+    ],
+    "remote_type": "Vor Ort",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "(Senior) Marketing Manager (m/w/d). Angegebener Standort: Neu-Ulm. Arbeitsmodell laut Quelle: Vor Ort. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://unitex.de/jobs/#elementor-tab-title-1253",
+    "apply_url": "https://unitex.de/jobs/#elementor-tab-title-1253",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-10-27T13:12:41.037Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "publish",
+      "category": "marketing-management",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: Marketing Management / Strategie"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "31feca237a54e8521dbcb5a72b3e00787b63dd019833c7473a0961b4d9217563"
+  },
+  {
+    "id": "unitex-native:elementor-tab-title-1254",
+    "source_job_id": "elementor-tab-title-1254",
+    "company_id": "unitex",
+    "source_id": "unitex-native",
+    "source_section": "elementor-tab-title-1254",
+    "title": "(Junior) Marketing ManagerIn (m/w/d)",
+    "slug": "junior-marketing-managerin-m-w-d-2372149b77",
+    "category": "marketing-management",
+    "focus": "broader",
+    "tags": [
+      "CRM",
+      "E-Mail-Marketing",
+      "HubSpot",
+      "Marketingstrategie"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "E-Mail-Marketing",
+        "evidence": "E-Mail-Marketing"
+      },
+      {
+        "tag": "HubSpot",
+        "evidence": "HubSpot"
+      },
+      {
+        "tag": "CRM",
+        "evidence": "CRM"
+      },
+      {
+        "tag": "Marketingstrategie",
+        "evidence": "Marketingstrategie"
+      }
+    ],
+    "seniority": "Junior",
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Neu-Ulm",
+        "region": "Bayern",
+        "country": "DE",
+        "lon": null,
+        "lat": null
+      }
+    ],
+    "remote_type": "Vor Ort",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "(Junior) Marketing ManagerIn (m/w/d). Angegebener Standort: Neu-Ulm. Arbeitsmodell laut Quelle: Vor Ort. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://unitex.de/jobs/#elementor-tab-title-1254",
+    "apply_url": "https://unitex.de/jobs/#elementor-tab-title-1254",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-10-27T13:12:41.037Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "publish",
+      "category": "marketing-management",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: Marketing Management / Strategie"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "597da05db22ee0c12c9bfd63f4a8165edd6f8e2a46ebb4b41068e0d4844a3de0"
+  },
+  {
+    "id": "unitex-native:elementor-tab-title-1256",
+    "source_job_id": "elementor-tab-title-1256",
+    "company_id": "unitex",
+    "source_id": "unitex-native",
+    "source_section": "elementor-tab-title-1256",
+    "title": "PraktikantIn (m/w/d) - Marketing & Kommunikation",
+    "slug": "praktikantin-m-w-d-marketing-kommunikation-12b30c501d",
+    "category": "marketing-management",
+    "focus": "broader",
+    "tags": [],
+    "skill_evidence": [],
+    "seniority": "Praktikum",
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Neu-Ulm",
+        "region": "Bayern",
+        "country": "DE",
+        "lon": null,
+        "lat": null
+      }
+    ],
+    "remote_type": "Vor Ort",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "PraktikantIn (m/w/d) - Marketing & Kommunikation. Angegebener Standort: Neu-Ulm. Arbeitsmodell laut Quelle: Vor Ort. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://unitex.de/jobs/#elementor-tab-title-1256",
+    "apply_url": "https://unitex.de/jobs/#elementor-tab-title-1256",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-10-27T13:12:41.037Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "publish",
+      "category": "marketing-management",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: Marketing Management / Strategie"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "ae86beaf3847c01055de19fca8734b6d99df65771033b6f1498205f2976f0fab"
+  },
+  {
+    "id": "userwerk-native:senior-marketing-manager",
+    "source_job_id": "senior-marketing-manager",
+    "company_id": "userwerk",
+    "source_id": "userwerk-native",
+    "title": "Senior Affiliate & Performance Marketing Manager (m/w/d)",
+    "slug": "senior-affiliate-performance-marketing-manager-m-w-d-7d27a618c8",
+    "category": "performance-marketing",
+    "focus": "specialist",
+    "tags": [
+      "A/B-Testing"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "A/B-Testing",
+        "evidence": "A/B-Test"
+      }
+    ],
+    "seniority": "Senior",
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Ulm",
+        "region": "Baden-Württemberg",
+        "country": "DE",
+        "lon": 9.988,
+        "lat": 48.401
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "Senior Affiliate & Performance Marketing Manager (m/w/d). Angegebener Standort: Ulm. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://www.userwerk.com/de/stellenanzeige/senior-marketing-manager/",
+    "apply_url": "https://www.userwerk.com/de/stellenanzeige/senior-marketing-manager/",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-10-27T13:12:41.037Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "publish",
+      "category": "performance-marketing",
+      "confidence": 0.97,
+      "reasons": [
+        "Titel: Performance Marketing"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "147efa5ede19ceea534fd43a7ec2824643848d323dc6a6eb99812a74a692098e"
   },
   {
     "id": "verbi-software-personio:2789844",
@@ -39582,7 +40421,7 @@
     "date_posted": "2026-03-10T13:07:28.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -39640,7 +40479,7 @@
     "date_posted": "2021-04-22T11:31:21.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -39698,7 +40537,7 @@
     "date_posted": "2026-04-22T12:26:07.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -39756,7 +40595,7 @@
     "date_posted": "2024-03-28T11:02:11.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -39819,7 +40658,7 @@
     "date_posted": "2025-09-08T10:31:15.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -39882,7 +40721,7 @@
     "date_posted": "2024-03-28T11:49:21.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -39940,7 +40779,7 @@
     "date_posted": "2026-07-20T07:54:28.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40008,7 +40847,7 @@
     "date_posted": "2022-05-25T08:12:46.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40066,7 +40905,7 @@
     "date_posted": "2023-11-02T10:43:16.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40129,7 +40968,7 @@
     "date_posted": "2020-04-03T09:54:57.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40187,7 +41026,7 @@
     "date_posted": "2026-09-25T11:56:02.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40250,7 +41089,7 @@
     "date_posted": "2022-05-25T07:39:06.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40301,7 +41140,7 @@
     "date_posted": "2023-09-21T11:16:44.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40364,7 +41203,7 @@
     "date_posted": "2022-02-23T11:43:59.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40422,7 +41261,7 @@
     "date_posted": "2020-01-22T09:17:51.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40480,7 +41319,7 @@
     "date_posted": "2026-07-20T08:27:34.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40531,7 +41370,7 @@
     "date_posted": "2025-10-30T10:16:13.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40589,7 +41428,7 @@
     "date_posted": "2026-09-30T14:08:12.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40652,7 +41491,7 @@
     "date_posted": "2025-04-16T08:17:02.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40703,7 +41542,7 @@
     "date_posted": "2026-08-25T14:34:18.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40761,7 +41600,7 @@
     "date_posted": "2026-07-16T10:56:37.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40812,7 +41651,7 @@
     "date_posted": "2026-03-17T10:37:27.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40863,7 +41702,7 @@
     "date_posted": "2026-04-23T12:23:16.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40931,7 +41770,7 @@
     "date_posted": "2026-09-22T07:12:25.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -40994,7 +41833,7 @@
     "date_posted": "2026-06-24T06:52:19.000Z",
     "valid_through": null,
     "first_seen": "2026-10-27T10:56:36.972Z",
-    "last_seen": "2026-10-27T12:29:38.640Z",
+    "last_seen": "2026-10-27T13:23:06.101Z",
     "status": "active",
     "missing_count": 0,
     "classification": {

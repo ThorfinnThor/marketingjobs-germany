@@ -6,6 +6,7 @@ import { validateData } from '../src/lib/validate.js';
 import { activeJobs,effectiveStatus } from '../src/lib/normalize.js';
 import { hash,slugify,escapeHtml as e } from '../src/lib/safe.js';
 import { stats } from '../src/lib/stats.js';
+import {regionalOrder} from '../src/lib/search.js';
 import { siteOrigin,layout,atlasBody,searchBody,detailBody,collectionBody,companiesBody,methodologyBody,legalBody,labelCategory } from '../src/lib/seo.js';
 
 const root=fileURLToPath(new URL('../',import.meta.url));
@@ -13,7 +14,7 @@ export async function build({rootDir=root,siteUrl=process.env.SITE_URL,now=proce
   const started=performance.now();
   const [allJobs,companies,sources,state,review,operator,map]=await Promise.all(['jobs','companies','sources','source-state','review','operator'].map(n=>readJson(join(rootDir,`data/${n}.json`))).concat(readJson(join(rootDir,'public/assets/germany.json'))));
   validateData({jobs:allJobs,companies,sources,state,review});
-  const jobs=activeJobs(allJobs,now).sort((a,b)=>Number(a.focus==='broader')-Number(b.focus==='broader')||(b.date_posted||b.first_seen).localeCompare(a.date_posted||a.first_seen)||a.id.localeCompare(b.id));
+  const jobs=activeJobs(allJobs,now).sort((a,b)=>regionalOrder(a)-regionalOrder(b)||(b.date_posted||b.first_seen).localeCompare(a.date_posted||a.first_seen)||a.id.localeCompare(b.id));
   const origin=siteOrigin(siteUrl),local=new URL(origin).hostname==='localhost',s=stats(jobs);
   const assetVersion=hash(await Promise.all(['public/assets/search.js','public/assets/styles.css','src/lib/search.js','src/lib/skills.js'].map(p=>readFile(join(rootDir,p),'utf8')))).slice(0,12);
   const companyMap=new Map(companies.map(c=>[c.id,c]));

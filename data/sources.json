@@ -405,14 +405,56 @@
       "method": "Official jobs page Initiativbewerbung link9 points to exact Personio tenant; board then read and Growth department has2 current CRM/content roles."
     },
     "endpoint_verified_at": "2026-10-27T09:04:57.758Z",
-    "terms_reviewed_at": "2026-10-27T09:08:01.159Z",
+    "terms_reviewed_at": "2026-10-27T13:11:11.760Z",
     "terms_urls": [
-      "https://asellerate.com/jobs"
+      "https://asellerate.com/impressum"
     ],
-    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "terms_review_method": "First-party imprint/linked terms reviewed. Factual metadata and original short summaries only; no original descriptions, graphics or full text republished. No explicit automated metadata prohibition observed. Runtime robots enforcement on every origin/path.",
     "robots_url": "https://asellerate-gmbh.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-10-27T09:04:57.758Z",
-    "verified_at": "2026-10-27T09:04:57.758Z"
+    "verified_at": "2026-10-27T09:04:57.758Z",
+    "position_aliases": {
+      "2623003": "content-crm-stuttgart",
+      "2706924": "content-crm-stuttgart"
+    },
+    "position_alias_evidence": {
+      "reviewed_at": "2026-10-27T13:11:11.760Z",
+      "reason": "Conservative single-opening count: same Stuttgart location and substantially overlapping HubSpot email campaigns, product/PIM content, bundles/CRO/AOV, SEO and automation duties. Different wording/titles do not establish separate vacancies.",
+      "urls": [
+        "https://asellerate-gmbh.jobs.personio.de/job/2623003",
+        "https://asellerate-gmbh.jobs.personio.de/job/2706924"
+      ]
+    }
+  },
+  {
+    "id": "attacke-native",
+    "company_id": "attacke",
+    "ats": "regional-native",
+    "board_identifier": "attacke",
+    "board_url": "https://www.attacke-ulm.de/jobs/",
+    "endpoint": "https://www.attacke-ulm.de/jobs/",
+    "allowed_hosts": [
+      "www.attacke-ulm.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.attacke-ulm.de/jobs/",
+      "target": "https://www.attacke-ulm.de/jobs/",
+      "method": "Current first-party complete careers listing and bounded role details inspected on 2026-10-27."
+    },
+    "endpoint_verified_at": "2026-10-27T13:11:11.760Z",
+    "terms_reviewed_at": "2026-10-27T13:11:11.760Z",
+    "terms_urls": [
+      "https://www.attacke-ulm.de/impressum"
+    ],
+    "terms_review_method": "First-party imprint/linked terms reviewed. Factual metadata and original short summaries only; no original descriptions, graphics or full text republished. No explicit automated metadata prohibition observed. Runtime robots enforcement on every origin/path.",
+    "robots_url": "https://www.attacke-ulm.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T13:11:11.760Z",
+    "verified_at": "2026-10-27T13:11:11.760Z",
+    "detail_template": "attacke-blocks"
   },
   {
     "id": "autoscout24-greenhouse",
@@ -444,6 +486,36 @@
     "robots_reviewed_at": "2026-10-27T10:00:00.151Z",
     "verified_at": "2026-10-27T10:00:00.151Z",
     "public_api_documentation": "https://docs.greenhouse.io/job-board.html"
+  },
+  {
+    "id": "baetter-native",
+    "company_id": "baetter",
+    "ats": "regional-native",
+    "board_identifier": "baetter",
+    "board_url": "https://www.baetter.io/jobs",
+    "endpoint": "https://www.baetter.io/jobs",
+    "allowed_hosts": [
+      "www.baetter.io"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.baetter.io/jobs",
+      "target": "https://www.baetter.io/jobs",
+      "method": "Current first-party complete careers listing and bounded role details inspected on 2026-10-27."
+    },
+    "endpoint_verified_at": "2026-10-27T13:11:11.760Z",
+    "terms_reviewed_at": "2026-10-27T13:11:11.760Z",
+    "terms_urls": [
+      "https://www.baetter.io/impressum"
+    ],
+    "terms_review_method": "First-party imprint/linked terms reviewed. Factual metadata and original short summaries only; no original descriptions, graphics or full text republished. No explicit automated metadata prohibition observed. Runtime robots enforcement on every origin/path.",
+    "robots_url": "https://www.baetter.io/robots.txt",
+    "robots_reviewed_at": "2026-10-27T13:11:11.760Z",
+    "verified_at": "2026-10-27T13:11:11.760Z",
+    "detail_template": "baetter-cards"
   },
   {
     "id": "bears-with-benefits-personio",
@@ -533,6 +605,36 @@
     "robots_url": "https://beilmann-marketing-gmbh.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-10-26T22:45:05.962Z",
     "verified_at": "2026-10-26T22:45:05.962Z"
+  },
+  {
+    "id": "bergfreunde-native",
+    "company_id": "bergfreunde",
+    "ats": "regional-native",
+    "board_identifier": "bergfreunde",
+    "board_url": "https://www.bergfreunde.de/jobs/",
+    "endpoint": "https://www.bergfreunde.de/jobs/",
+    "allowed_hosts": [
+      "www.bergfreunde.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.bergfreunde.de/jobs/",
+      "target": "https://www.bergfreunde.de/jobs/",
+      "method": "Current first-party complete careers listing and bounded role details inspected on 2026-10-27."
+    },
+    "endpoint_verified_at": "2026-10-27T13:11:11.760Z",
+    "terms_reviewed_at": "2026-10-27T13:11:11.760Z",
+    "terms_urls": [
+      "https://www.bergfreunde.de/impressum/"
+    ],
+    "terms_review_method": "First-party imprint/linked terms reviewed. Factual metadata and original short summaries only; no original descriptions, graphics or full text republished. No explicit automated metadata prohibition observed. Runtime robots enforcement on every origin/path.",
+    "robots_url": "https://www.bergfreunde.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T13:11:11.760Z",
+    "verified_at": "2026-10-27T13:11:11.760Z",
+    "detail_template": "bergfreunde-cards"
   },
   {
     "id": "bike-components-personio-html",
@@ -1351,6 +1453,35 @@
     "verified_at": "2026-10-26T22:01:45.914Z"
   },
   {
+    "id": "it-wings-personio",
+    "company_id": "it-wings",
+    "ats": "personio",
+    "board_identifier": "it-wings",
+    "board_url": "https://it-wings.jobs.personio.com/",
+    "endpoint": "https://it-wings.jobs.personio.com/xml",
+    "allowed_hosts": [
+      "it-wings.jobs.personio.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://it-wings.de/karriere/",
+      "target": "https://it-wings.jobs.personio.com/",
+      "method": "Exact Personio host embedded as iframe in official careers page; XML confirmed."
+    },
+    "endpoint_verified_at": "2026-10-27T13:11:11.760Z",
+    "terms_reviewed_at": "2026-10-27T13:11:11.760Z",
+    "terms_urls": [
+      "https://it-wings.de/impressum/"
+    ],
+    "terms_review_method": "First-party imprint/linked terms reviewed. Factual metadata and original short summaries only; no original descriptions, graphics or full text republished. No explicit automated metadata prohibition observed. Runtime robots enforcement on every origin/path.",
+    "robots_url": "https://it-wings.jobs.personio.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T13:11:11.760Z",
+    "verified_at": "2026-10-27T13:11:11.760Z"
+  },
+  {
     "id": "iwoca-ashby",
     "company_id": "iwoca",
     "ats": "ashby",
@@ -1709,6 +1840,36 @@
     "robots_url": "https://lobeco-gmbh.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-10-27T10:00:00.151Z",
     "verified_at": "2026-10-27T10:00:00.151Z"
+  },
+  {
+    "id": "lucent-studio-native",
+    "company_id": "lucent-studio",
+    "ats": "regional-native",
+    "board_identifier": "lucent-studio",
+    "board_url": "https://lucent-studio.de/karriere/",
+    "endpoint": "https://lucent-studio.de/karriere/",
+    "allowed_hosts": [
+      "lucent-studio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://lucent-studio.de/karriere/",
+      "target": "https://lucent-studio.de/karriere/",
+      "method": "Current first-party complete careers listing and bounded role details inspected on 2026-10-27."
+    },
+    "endpoint_verified_at": "2026-10-27T13:11:11.760Z",
+    "terms_reviewed_at": "2026-10-27T13:11:11.760Z",
+    "terms_urls": [
+      "https://lucent-studio.de/impressum/"
+    ],
+    "terms_review_method": "First-party imprint/linked terms reviewed. Factual metadata and original short summaries only; no original descriptions, graphics or full text republished. No explicit automated metadata prohibition observed. Runtime robots enforcement on every origin/path.",
+    "robots_url": "https://lucent-studio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T13:11:11.760Z",
+    "verified_at": "2026-10-27T13:11:11.760Z",
+    "detail_template": "lucent-schema"
   },
   {
     "id": "mai-group-personio",
@@ -2415,6 +2576,36 @@
     "robots_reviewed_at": "2026-10-26T22:46:22.877Z",
     "verified_at": "2026-10-26T22:46:22.877Z",
     "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api"
+  },
+  {
+    "id": "pn21-native",
+    "company_id": "pn21",
+    "ats": "regional-native",
+    "board_identifier": "pn21",
+    "board_url": "https://www.pn21-karriere.de/",
+    "endpoint": "https://www.pn21-karriere.de/",
+    "allowed_hosts": [
+      "www.pn21-karriere.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.pn21-karriere.de/",
+      "target": "https://www.pn21-karriere.de/",
+      "method": "Current first-party complete careers listing and bounded role details inspected on 2026-10-27."
+    },
+    "endpoint_verified_at": "2026-10-27T13:11:11.760Z",
+    "terms_reviewed_at": "2026-10-27T13:11:11.760Z",
+    "terms_urls": [
+      "https://pn21.de/agb/"
+    ],
+    "terms_review_method": "First-party imprint/linked terms reviewed. Factual metadata and original short summaries only; no original descriptions, graphics or full text republished. No explicit automated metadata prohibition observed. Runtime robots enforcement on every origin/path. PN21 AGB governs B2B customer contracts and campaign deliverables, not the public metadata index.",
+    "robots_url": "https://www.pn21-karriere.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T13:11:11.760Z",
+    "verified_at": "2026-10-27T13:11:11.760Z",
+    "detail_template": "pn21-sections"
   },
   {
     "id": "pomelo-co-personio",
@@ -3421,6 +3612,67 @@
     "robots_url": "https://www.united-internet.de/robots.txt",
     "robots_reviewed_at": "2026-10-27T10:55:31.504Z",
     "verified_at": "2026-10-27T10:55:31.504Z"
+  },
+  {
+    "id": "unitex-native",
+    "company_id": "unitex",
+    "ats": "regional-native",
+    "board_identifier": "unitex",
+    "board_url": "https://unitex.de/jobs/",
+    "endpoint": "https://unitex.de/jobs/",
+    "allowed_hosts": [
+      "unitex.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://unitex.de/jobs/",
+      "target": "https://unitex.de/jobs/",
+      "method": "Current first-party complete careers listing and bounded role details inspected on 2026-10-27. Actual DOM section IDs identify separate accordion openings. Careers heading explicitly says Aktuelle Stellen in Neu-Ulm; ads explicitly say Vor Ort; senior ad also names Neu-Ulm. No HQ inference for remote jobs."
+    },
+    "endpoint_verified_at": "2026-10-27T13:11:11.760Z",
+    "terms_reviewed_at": "2026-10-27T13:11:11.760Z",
+    "terms_urls": [
+      "https://unitex.de/impressum/"
+    ],
+    "terms_review_method": "First-party imprint/linked terms reviewed. Factual metadata and original short summaries only; no original descriptions, graphics or full text republished. No explicit automated metadata prohibition observed. Runtime robots enforcement on every origin/path.",
+    "robots_url": "https://unitex.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T13:11:11.760Z",
+    "verified_at": "2026-10-27T13:11:11.760Z",
+    "detail_template": "unitex-accordion",
+    "allow_source_sections": true
+  },
+  {
+    "id": "userwerk-native",
+    "company_id": "userwerk",
+    "ats": "regional-native",
+    "board_identifier": "userwerk",
+    "board_url": "https://www.userwerk.com/de/karriere/",
+    "endpoint": "https://www.userwerk.com/de/karriere/",
+    "allowed_hosts": [
+      "www.userwerk.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.userwerk.com/de/karriere/",
+      "target": "https://www.userwerk.com/de/karriere/",
+      "method": "Current first-party complete careers listing and bounded role details inspected on 2026-10-27."
+    },
+    "endpoint_verified_at": "2026-10-27T13:11:11.760Z",
+    "terms_reviewed_at": "2026-10-27T13:11:11.760Z",
+    "terms_urls": [
+      "https://www.userwerk.com/de/impressum/"
+    ],
+    "terms_review_method": "First-party imprint/linked terms reviewed. Factual metadata and original short summaries only; no original descriptions, graphics or full text republished. No explicit automated metadata prohibition observed. Runtime robots enforcement on every origin/path.",
+    "robots_url": "https://www.userwerk.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T13:11:11.760Z",
+    "verified_at": "2026-10-27T13:11:11.760Z",
+    "detail_template": "userwerk-headings"
   },
   {
     "id": "verbi-software-personio",

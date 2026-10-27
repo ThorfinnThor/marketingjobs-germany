@@ -17,6 +17,7 @@ export function parsePersonio(xml,source) {
     const employment=field(block,'employmentType'),schedule=field(block,'schedule');
     const employment_type=/intern/i.test(employment)?'Praktikum':/working.?student|werkstudent/i.test(employment)?'Werkstudent':/part.?time/i.test(schedule)?'Teilzeit':/full.?time/i.test(schedule)?'Vollzeit':/freelanc/i.test(employment)?'Freelance':null;
     return {id,title,locations:[office,...others].filter(Boolean).map(label=>({label})),description:descriptions,
+      ...(source.position_aliases?.[id]?{position_id:source.position_aliases[id]}:{}),
       employment_type,remote_type:/\bremote\b/i.test(office)||/remote in (?:DE\b|germany|deutschland)/i.test(title)?'Remote':/hybrid/i.test(office)?'Hybrid':null,
       eligible_countries:/remote[^\n]{0,25}(?:germany|deutschland|\bDE\b)|(?:germany|deutschland)[\s,(-]*remote/i.test(office+'\n'+title)?['DE']:[],
       // createdAt is an ATS creation date, not necessarily the publication date.

@@ -1,8 +1,14 @@
 // Shared by build-time tests and the browser. No Node dependencies.
 import { fold,queryUnits } from './skills.js';
+export const localRegion='Ulm, Stuttgart & Umgebung';
+// Explicit municipalities rather than an invented radius or employer HQ.
+export const localCities=['Ulm','Neu-Ulm','Nersingen','Leipheim','Langenau','Günzburg','Blaustein','Erbach','Vöhringen','Weißenhorn','Stuttgart','Esslingen am Neckar','Ludwigsburg','Böblingen','Sindelfingen','Waiblingen','Fellbach','Reutlingen','Tübingen','Kirchentellinsfurt','Weinstadt','Backnang','Leonberg','Filderstadt','Leinfelden-Echterdingen','Kornwestheim','Göppingen','Geislingen an der Steige','Winnenden','Ostfildern','Metzingen'];
+export const inLocalRegion=job=>job.locations.some(l=>l.country==='DE'&&localCities.includes(l.city)&&(l.city!=='Erbach'||l.region==='Baden-Württemberg')&&(l.city!=='Vöhringen'||l.region==='Bayern'));
+export const regionalOrder=job=>(inLocalRegion(job)?0:2)+(job.focus==='broader'?1:0);
 export function matches(job,params) {
   const fields={focus:[job.focus||'specialist'],role:[job.category],city:job.locations.map(l=>l.city),region:job.locations.map(l=>l.region),remote:[job.remote_type],seniority:[job.seniority],employment:[job.employment_type],language:[job.language],employer:[job.employer_type],skill:job.tags};
   if(job.locations.some(l=>l.country==='DE'&&['Baden-Württemberg','Bayern'].includes(l.region)))fields.region.push('Süddeutschland');
+  if(inLocalRegion(job))fields.region.push(localRegion);
   for(const [key,values] of Object.entries(fields)) {
     const selected=params.getAll(key).filter(Boolean);
     if(selected.length && !(key==='skill'?selected.every(v=>values.includes(v)):selected.some(v=>values.includes(v)))) return false;
