@@ -12,7 +12,7 @@ export function siteOrigin(value) {
   return url.origin;
 }
 export const labelCategory=id=>categories.find(c=>c.id===id)?.label||'Marketing';
-export const employerLabels={agency:'Agentur',manufacturing:'Industrie / Produktion',saas:'SaaS',software:'Software',ecommerce:'E-Commerce / D2C',digital_health:'Digital Health',consultancy:'Beratung',consumer_brand:'Konsumgüter',fintech:'FinTech',legaltech:'LegalTech',digital_services:'Digitale Dienstleistungen'};
+export const employerLabels={agency:'Agentur',retail:'Handel',manufacturing:'Industrie / Produktion',saas:'SaaS',software:'Software',ecommerce:'E-Commerce / D2C',digital_health:'Digital Health',consultancy:'Beratung',consumer_brand:'Konsumgüter',fintech:'FinTech',legaltech:'LegalTech',digital_services:'Digitale Dienstleistungen'};
 export const formatDate=value=>value?new Intl.DateTimeFormat('de-DE',{day:'2-digit',month:'2-digit',year:'numeric',timeZone:'Europe/Berlin'}).format(new Date(value)):'Nicht angegeben';
 export const jobPlaces=j=>j.locations.map(l=>l.city||l.region||'Deutschland').join(' · ')||'Deutschland (Remote)';
 

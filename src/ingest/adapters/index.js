@@ -18,15 +18,17 @@ import {fetchJobicy} from './jobicy.js';
 import {fetchBite} from './bite.js';
 import {fetchRegional} from './regional-native.js';
 import {fetchEmployer} from './employer-native.js';
+import {fetchTrade} from './trade-industry.js';
 
 export async function fetchBoard(source,client,previous={},checkRobots=async()=>{},now=new Date().toISOString()) {
   const headers={};
-  const detailBoard=['personio-html','smarketer-html','softgarden','united-internet-html','native-approved','regional-native','bite-public','employer-native'].includes(source.ats);
+  const detailBoard=['personio-html','smarketer-html','softgarden','united-internet-html','native-approved','regional-native','bite-public','employer-native','trade-industry'].includes(source.ats);
   if(!detailBoard&&previous.complete_snapshot && previous.etag) headers['if-none-match']=previous.etag;
   else if(!detailBoard&&previous.complete_snapshot && previous.last_modified) headers['if-modified-since']=previous.last_modified;
   const response=await client.get(source.endpoint,{hosts:source.allowed_hosts,headers});
   if(source.ats==='bite-public')return fetchBite(source,client,response,checkRobots);
   if(source.ats==='employer-native')return fetchEmployer(source,client,response,checkRobots,previous,now);
+  if(source.ats==='trade-industry')return fetchTrade(source,client,response,checkRobots,previous,now);
   if(source.ats==='regional-native')return fetchRegional(source,client,response,checkRobots,previous,now);
   if(source.ats==='native-approved')return fetchNative(source,client,response,checkRobots,previous,now);
   if(source.ats==='jobicy-api')return fetchJobicy(source,client,response,checkRobots,previous);

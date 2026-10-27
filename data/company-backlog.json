@@ -8742,5 +8742,194 @@
       "reviewed_at": null
     },
     "reference_jobs": []
+  },
+  {
+    "company_id": "versandhaus-walz",
+    "name": "Versandhaus Walz GmbH",
+    "employer_type": "ecommerce",
+    "official_website": "https://www.walz.de/",
+    "careers_url": "https://karriere.walz.de/stellenangebote.html",
+    "ats": "trade-industry",
+    "endpoint": "https://karriere.walz.de/stellenangebote.html",
+    "board_url": "https://karriere.walz.de/stellenangebote.html",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://karriere.walz.de/stellenangebote.html",
+      "target": "https://karriere.walz.de/stellenangebote.html",
+      "method": "Current complete38-card first-party list explicitly advertises Atom rss_generator-rss0.php?unit=versandhauswalz&lang=de; runtime crosschecks exact title/URL set. Original summaries/updated timestamps discarded. Actual current detail2954 replaces closed2946 (410)."
+    },
+    "verified_at": "2026-10-27T17:18:30.770Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://karriere.walz.de/impressum.html"
+      ],
+      "reviewed_at": "2026-10-27T17:18:30.770Z",
+      "note": "Imprint prohibits commercial copying, distribution and modification of website content and protects original texts/photos/layout. Current list explicitly advertises Atom syndication. Publish only factual structured job metadata and own summary; discard original Atom summaries, use no original description/images/layout, assert no text licence. Original task/profile text processed transiently only for classification and evidenced skills."
+    }
+  },
+  {
+    "company_id": "emil-frey",
+    "name": "Emil Frey Deutschland (Unternehmensgruppe)",
+    "employer_type": "retail",
+    "official_website": "https://www.emilfrey.de/",
+    "careers_url": "https://jobs.emilfrey.de/",
+    "ats": "trade-industry",
+    "endpoint": "https://jobs.emilfrey.de/jobs.feed.json",
+    "board_url": "https://jobs.emilfrey.de/",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.emilfrey.de/",
+      "target": "https://jobs.emilfrey.de/jobs.feed.json",
+      "method": "Employer-owned list explicitly links Machine-readable job feed (JSON). DataFeed numberOfItems219 equals all219 DataFeedItem/JobPosting rows. Actual Schwabengarage Neu-Ulm67964552 included at group level; no alleged Stuttgart Performance opening absent from current feed."
+    },
+    "verified_at": "2026-10-27T17:18:30.770Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://emilfrey.softgarden.io/de/imprint"
+      ],
+      "reviewed_at": "2026-10-27T17:18:30.770Z",
+      "note": "Full linked imprint and relevant conditions read; factual metadata and original short summaries only. Original tasks/profile processed transiently for classification/skills, never republished; no images, original descriptions, layout or licence asserted. No explicit public-metadata/automation ban observed."
+    }
+  },
+  {
+    "company_id": "stihl",
+    "name": "STIHL",
+    "employer_type": "manufacturing",
+    "official_website": "https://corporate.stihl.de/",
+    "careers_url": "https://corporate.stihl.de/de/karriere/stellenangebote",
+    "ats": "trade-industry",
+    "endpoint": "https://corporate.stihl.de/content/corporate/de/de/career/job-offers.corporatejoblisting.json?limit=30",
+    "board_url": "https://corporate.stihl.de/de/karriere/stellenangebote",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://corporate.stihl.de/de/karriere/stellenangebote",
+      "target": "https://corporate.stihl.de/content/corporate/de/de/career/job-offers.corporatejoblisting.json?limit=30",
+      "method": "German employer list declares data-page-path=/content/corporate/de/de/career/job-offers. Exact linked joblisting JS prod.lc-e2a4e0efe4ae40a7f37e143aff270927-lc.js declares .corporatejoblisting.json with limit30 and offset; five observed pages total144. Runtime stable total/count/unique IDs. Use literal jobApplyUrl, never request application forms. creationDate administrative, not posting date.",
+      "script_url": "https://corporate.stihl.de/etc.clientlibs/stihl-frontend/clientlibs/components/content/joblisting/clientlibs/prod.lc-e2a4e0efe4ae40a7f37e143aff270927-lc.js"
+    },
+    "verified_at": "2026-10-27T17:18:30.770Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://corporate.stihl.de/de/footer/imprint",
+        "https://corporate.stihl.de/de/footer/agb"
+      ],
+      "reviewed_at": "2026-10-27T17:18:30.770Z",
+      "note": "Full linked imprint and relevant conditions read; factual metadata and original short summaries only. Original tasks/profile processed transiently for classification/skills, never republished; no images, original descriptions, layout or licence asserted. No explicit public-metadata/automation ban observed."
+    }
+  },
+  {
+    "company_id": "hama",
+    "name": "Hama GmbH & Co KG",
+    "employer_type": "consumer_brand",
+    "official_website": "https://www.hama.com/de/de/unternehmen",
+    "careers_url": "https://www.hama-karriere.de/jobs",
+    "ats": "trade-industry",
+    "endpoint": "https://www.hama-karriere.de/jobs",
+    "board_url": "https://www.hama-karriere.de/jobs",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.hama-karriere.de/jobs",
+      "target": "https://www.hama-karriere.de/jobs",
+      "method": "Official hama.com corporate site links exact www.hama-karriere.de. Literal /jobs returns initialized public jobListViewModel JSON with ordinary Accept header, all23 current items. Canonical/apply URLs supplied in each item. Monheim86653 explicit officeCountry.value=Bayern (BY is a state code, not Belarus). demandDate administrative."
+    },
+    "verified_at": "2026-10-27T17:18:30.770Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://www.hama-karriere.de/rechtliches/impressum"
+      ],
+      "reviewed_at": "2026-10-27T17:18:30.770Z",
+      "note": "Full linked imprint and relevant conditions read; factual metadata and original short summaries only. Original tasks/profile processed transiently for classification/skills, never republished; no images, original descriptions, layout or licence asserted. No explicit public-metadata/automation ban observed."
+    }
+  },
+  {
+    "company_id": "schwoererhaus",
+    "name": "SchwörerHaus KG",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.schwoererhaus.de/",
+    "careers_url": "https://www.schwoererhaus.de/arbeiten-bei-schwoererhaus/jobs/",
+    "ats": "trade-industry",
+    "endpoint": "https://www.schwoererhaus.de/arbeiten-bei-schwoererhaus/jobs/",
+    "board_url": "https://www.schwoererhaus.de/arbeiten-bei-schwoererhaus/jobs/",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.schwoererhaus.de/arbeiten-bei-schwoererhaus/jobs/",
+      "target": "https://www.schwoererhaus.de/arbeiten-bei-schwoererhaus/jobs/",
+      "method": "Complete first-party SSR list,46 actual heading/title job anchors across its three published path spellings; no pagination control observed. Matching current title, canonical JobPosting, actual tasks/profile and card workplace Hohenstein-Oberstetten72531. No Biberach-city claim. Exact empty ACF epoch deadline1970-01-01 earlier than 2026 posting treated unknown; actual deadlines remain binding."
+    },
+    "verified_at": "2026-10-27T17:18:30.770Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "terms": {
+      "urls": [
+        "https://www.schwoererhaus.de/rechtliche-hinweise/"
+      ],
+      "reviewed_at": "2026-10-27T17:18:30.770Z",
+      "note": "Legal notice requires consent for reuse of original texts/images/media in other publications. Publish only factual structured job metadata and own summary; no original description/images/layout, no text licence asserted. Original tasks/profile processed transiently only for classification and evidenced skills. No information/data collection or automation prohibition observed."
+    }
+  },
+  {
+    "company_id": "wuerth",
+    "name": "Würth",
+    "careers_url": "https://www.wuerth.de/web/de/awkg/karriere/jobs/stellensuche/job-finden.php",
+    "status": "blocked-technical",
+    "verified_at": "2026-10-27T17:18:30.770Z",
+    "reason": "Official current list returns403 with ordinary safe client; no proxy, user-agent change, guessed endpoint or bypass. Indexed Künzelsau roles not a Stuttgart workplace proof.",
+    "blockers": [
+      "unavailable_current_endpoint"
+    ]
+  },
+  {
+    "company_id": "inhofer",
+    "name": "Möbel Inhofer",
+    "careers_url": "https://www.inhofer.de/jobs/",
+    "status": "held-policy",
+    "verified_at": "2026-10-27T17:18:30.770Z",
+    "reason": "Imprint explicitly restricts information/data reuse and deep links; no ATS bypass.",
+    "blockers": [
+      "explicit_use_restriction"
+    ]
+  },
+  {
+    "company_id": "al-ko",
+    "name": "AL-KO",
+    "careers_url": "https://www.alko-tech.com/de_de/unternehmen/karriere",
+    "status": "held-policy",
+    "verified_at": "2026-10-27T17:18:30.770Z",
+    "reason": "Current Kötz marketing student role observed, but site content commercial copy restriction; no d.vinci bypass.",
+    "blockers": [
+      "explicit_use_restriction"
+    ]
+  },
+  {
+    "company_id": "backdorf",
+    "name": "Häussler / Backdorf",
+    "careers_url": "https://www.backdorf.de/Kompetenzzentrum/Karriere-bei-Haeussler/",
+    "status": "blocked-technical",
+    "verified_at": "2026-10-27T17:18:30.770Z",
+    "reason": "Actual current-list Social Media internship href /landingPage/019c291c41b47f709ab667ef20b60750 returns404; no guessed replacement URL, no job counted.",
+    "blockers": [
+      "unavailable_current_endpoint"
+    ],
+    "terms": {
+      "urls": [
+        "https://www.backdorf.de/Impressum/",
+        "https://www.backdorf.de/AGB/"
+      ],
+      "reviewed_at": "2026-10-27T17:18:30.770Z",
+      "note": "Read current linked imprint and AGB; actual current-list detail404, no import."
+    }
   }
 ]
