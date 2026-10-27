@@ -1,49 +1,49 @@
 # Current handoff
 
 Published: https://marketingjob-atlas-de.shuu9599.workers.dev/
-Cloudflare version: 5c3f66b1-21d6-41f7-a59d-5a58e564f93d
-Code commit: 5a6faba; snapshot commit: 50128da.
-Refresh workflow: https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40504139665
+Cloudflare version: 4db57790-51ec-4c66-bb6b-b7401df63615
+Code commit: 5c6b7b7; snapshot commit: 26dd170.
+Refresh workflow: https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40512194571
 
-Verified snapshot: 558 unique active jobs / 243 hiring employers.
-301 Performance/Growth and related specialist roles; 257 broader marketing.
-170 source-confirmed BW/Bavaria locations. Ulm 5, Stuttgart 22, Munich 108, Biberach 1.
-Biberach is the feed's city label; do not invent a more specific address.
+Verified: 578 unique active jobs / 253 hiring employers.
+311 Performance/Growth and related specialist roles; 267 broader marketing.
+User priority: Ulm, Stuttgart and surroundings. Dedicated preset: 40 unique
+local jobs (21 specialist), up from 28.
+Cities: {"Ulm":8,"Neu-Ulm":3,"Stuttgart":24,"Nersingen":3,"Kirchentellinsfurt":1,"München":109,"Biberach":1}. Nersingen and Neu-Ulm keep their own names;
+unknown coordinates stay null. Biberach is the feed label, not a verified address.
 
-IMPORTANT: The requested target of 1000 genuine jobs remains unmet. No licensed
-job-API access was supplied. Never pad with duplicates, courses, test ads, foreign
-locations or estimated source counts. docs/source-expansion-1000.md documents
-reviewed sources, concrete restrictions and remaining options.
+The target of 1000 genuine jobs remains unmet. No licensed API access supplied.
+Never pad with duplicate titles, courses, test ads, foreign jobs or estimates.
+Eight new employer sources add 13 openings; asellerate's two overlapping CRM
+titles now conservatively count once. Same actual position preserves alternate
+searchable titles. 198 candidates, 130 enabled / 131 configured sources; WENKO disabled.
+See docs/source-expansion-1000.md and docs/measurements.json for evidence.
 
-Registry: 189 documented candidates, 122 enabled sources (123 configured;
-WENKO disabled). New sources: Deitron native ItemList + details, matchandmake
-embedded Recruitee, OMR Nuxt complete pagination/details, Burda native, pilot own
-complete widget, Jobicy public API. Original summaries and factual metadata only;
-no logos/full-text republishing. Multi-employer sources carry their own credit and
-unchanged listing/application destinations. Unknown companies keep null sectors/websites.
+Seven explicit regional-native templates plus existing Personio XML. No arbitrary
+crawler. Native sections only allowed for unitex's actual DOM accordion IDs; other
+URL fragments still collapse. Exact municipality matching precedes city substrings
+(Neu-Ulm != Ulm). Administrative GKSt/St/Kreisstadt suffixes are normalized.
+Erbach/Vöhringen need the correct regional evidence in the local preset.
+PN21 compressed responses have bounded decoding (8 MiB expanded), never TLS bypass.
 
-Daily workflow: 03:17 UTC (04:17 MEZ / 05:17 MESZ). Latest real run: 211 requests,
-97968 ms; 96/96 attempted sources successful, 0 failed. 25 empty
-boards deferred weekly, 1 provider under hourly minimum retained unchanged.
-Open lists daily; new/changed details immediately, unchanged details weekly by
-private fingerprints. Jobicy seven-day discovery is NOT a closure signal: batch
-active/closed/unknown status checks include old/unknown jobs. Unknown hides but
-can recover; confirmed closure removes. At most one automated Jobicy pass/hour.
+Daily workflow 03:17 UTC (04:17 MEZ / 05:17 MESZ). Latest CI import: 230 requests,
+118884 ms; 105/105 successful, 0 failed.
+Open lists daily; empty boards staggered weekly. Changed/new details immediately,
+unchanged details staggered weekly. Jobicy discovery window is not a closure signal:
+batch active/closed/unknown checks include old/unknown jobs. Unknown hides and can
+recover; confirmed closed removes. At most one automated Jobicy traversal/hour.
 
-Source/position/URL/conservative title-location dedup remains. matchandmake exact
-duty aliases count once and retain searchable alternate titles. CMO Contract
-Manufacturing is explicitly rejected. Expiry deadlines, two complete missing
-confirmations, ten-day stale exclusion and last-good snapshots on failure remain.
-Known Mawave trainee 746630 remains withheld. Respect robots, verified origins and
-300 requests/eight minutes. Cold parser/classifier changes can require bounded
-targeted cache warm-up; never silently raise caps. No full descriptions in caches.
+Source/position/URL/title-location dedup; deadlines, repeated complete absence,
+ten-day stale exclusion and last-good snapshots on failure remain. Known Mawave
+trainee 746630 withheld. Respect robots, exact hosts and 300 requests/eight minutes.
+Cold parser/classifier changes require bounded targeted warm-up; never raise caps.
+No descriptions in private detail caches; no raw HTML committed.
 
-111 offline tests and 16 final live checks passed. Browser verified South 170, Ulm 5,
-combined South+specialist+Google Ads + GA4 = 7. Skill filters use AND and DE/EN aliases.
-Architecture remains static JSON/HTML + browser JS, no DB/KV/D1/R2 or paid service.
-Publish only dist; backlog/review/source-state/secrets stay private. No arbitrary
-crawler or automated Indeed/LinkedIn imports. Independent Worker/DNS unchanged.
+122 offline tests and 27 live checks passed. Skill selection uses AND
+and DE/EN aliases. Regional results sort first, specialists before broader within
+each regional group. JSON/static HTML/browser JS; no DB/KV/D1/R2 or paid service.
+Publish only dist. Backlog/review/source-state/secrets private. Independent Worker
+and DNS unchanged. No automated Indeed/LinkedIn/SERP imports.
 
-Operator details remain missing. User explicitly authorized early public deployment;
-do not invent identity or ask again as an unsolicited deployment gate.
-See README.md and docs/measurements.json for measurements and recovery.
+Operator details still missing; user explicitly authorized early public deployment.
+Do not invent identity or ask again as an unsolicited deployment gate.

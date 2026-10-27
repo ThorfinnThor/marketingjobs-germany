@@ -4,13 +4,13 @@ Statischer Deutschland-Atlas für Marketing-Stellen aus geprüften Arbeitgeberqu
 Node 24 LTS für Import/Tests/Build, Vanilla JS/CSS im Browser. Keine Datenbank und
 kein Produktionsserver. Ein privates Repository macht die Website nicht privat.
 
-Aktuell veröffentlicht und geprüft (27.10.2026): **558 eindeutige aktive Jobs bei
-243 Arbeitgebern**, davon 301 Performance/Growth und verwandte Rollen.
-122 aktivierte Quellen, täglich 03:17 UTC, Süddeutschland- und Skillfilter.
-111 Tests und der vollständige GitHub-Refresh/Deploy bestanden.
+Aktuell veröffentlicht und geprüft (27.10.2026): **578 eindeutige aktive Jobs bei
+253 Arbeitgebern**, davon 311 Performance/Growth und verwandte Rollen.
+130 aktivierte Quellen, täglich 03:17 UTC, Ulm/Stuttgart-, Süddeutschland- und Skillfilter.
+122 Tests und der vollständige GitHub-Refresh/Deploy bestanden.
 **Das neue Ziel von 1.000 echten Jobs ist noch nicht erreicht.**
 [Live-Jobs](https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/) ·
-[Verifizierter Aktualisierungslauf](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40504139665) ·
+[Verifizierter Aktualisierungslauf](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40512194571) ·
 [Quellenprüfung und offene Zugänge](docs/source-expansion-1000.md).
 
 ## Installation und Vorschau
@@ -42,7 +42,7 @@ npm run check:budget
 ```
 
 Registry und letzter guter Stand liegen unter `data/`; unsichere Treffer in
-`review.json`, 189 dokumentierte Kandidaten in `company-backlog.json`. Keine
+`review.json`, 198 dokumentierte Kandidaten in `company-backlog.json`. Keine
 Roh-HTML-Archive. Vollbeschreibungen werden nur vorübergehend verarbeitet;
 veröffentlicht werden Fakten und eigene Kurzfassungen. Unbekanntes bleibt null.
 
@@ -54,7 +54,7 @@ erfordert `approval: "metadata-only-approved"`, offizielle Verlinkung sowie
 Endpoint- und Bedingungs-Prüfdatum. Bei Unsicherheit zurückstellen. Öffentliche
 Erreichbarkeit ist keine Volltextlizenz und keine pauschale Rechtsfreigabe.
 
-Aktiv: 122 aktivierte Quellen über Personio XML, das beobachtete Personio-HTML-
+Aktiv: 130 aktivierte Quellen über Personio XML, das beobachtete Personio-HTML-
 Template, die öffentliche Ashby Posting API und die Greenhouse Job Board API.
 Dazu kommt die geprüfte eigene Stellenliste der Smarketer Group: vollständiges
 eingebettetes JSON wird gegen die sichtbare Stellenanzahl geprüft; relevante

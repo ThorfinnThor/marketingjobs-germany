@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-10-27T12:33:49.412Z",
+  "recorded_at": "2026-10-27T13:32:43.478Z",
   "repository": {
     "url": "https://github.com/ThorfinnThor/marketingjobs-germany",
     "visibility": "PRIVATE",
@@ -7,19 +7,19 @@
   },
   "deployment": {
     "url": "https://marketingjob-atlas-de.shuu9599.workers.dev",
-    "version_id": "5c3f66b1-21d6-41f7-a59d-5a58e564f93d",
-    "public_hash": "2e8794bb115fcd506bfe315f91084167b247190de1cc07490b080d4d13a6f55d",
+    "version_id": "4db57790-51ec-4c66-bb6b-b7401df63615",
+    "public_hash": "f5a6e418916e41a223a0679d42e0a560fa22e65bd47c335c25a9bb071cfdd568",
     "live_checks": [
       {
         "path": "/",
         "status": 200,
-        "bytes": 19030,
+        "bytes": 18350,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/"
       },
       {
         "path": "/jobs/",
         "status": 200,
-        "bytes": 490665,
+        "bytes": 506527,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/"
       },
       {
@@ -37,7 +37,7 @@
       {
         "path": "/methodology/",
         "status": 200,
-        "bytes": 30798,
+        "bytes": 32038,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/methodology/"
       },
       {
@@ -53,6 +53,18 @@
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/404.html"
       },
       {
+        "path": "/data/company-backlog.json",
+        "status": 404,
+        "bytes": 1891,
+        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/404.html"
+      },
+      {
+        "path": "/data/review.json",
+        "status": 404,
+        "bytes": 1891,
+        "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/404.html"
+      },
+      {
         "path": "/.env",
         "status": 404,
         "bytes": 1891,
@@ -62,12 +74,12 @@
         "path": "/build-hash.txt",
         "status": 200,
         "bytes": 65,
-        "hash": "2e8794bb115fcd506bfe315f91084167b247190de1cc07490b080d4d13a6f55d"
+        "hash": "f5a6e418916e41a223a0679d42e0a560fa22e65bd47c335c25a9bb071cfdd568"
       },
       {
         "path": "/data/search-index.json",
         "status": 200,
-        "unique_jobs": 558,
+        "unique_jobs": 578,
         "skill_count": 50,
         "filter_results": [
           {
@@ -76,11 +88,11 @@
           },
           {
             "query": "skill=Projektmanagement",
-            "count": 51
+            "count": 53
           },
           {
             "query": "q=Project+Management",
-            "count": 51
+            "count": 53
           },
           {
             "query": "skill=Google+Ads&skill=GA4&skill=Projektmanagement&q=Berlin",
@@ -88,19 +100,19 @@
           },
           {
             "query": "region=Süddeutschland",
-            "count": 170
+            "count": 184
           },
           {
             "query": "city=Ulm",
-            "count": 5
+            "count": 8
           },
           {
             "query": "city=Stuttgart",
-            "count": 22
+            "count": 24
           },
           {
             "query": "city=München",
-            "count": 108
+            "count": 109
           },
           {
             "query": "city=Biberach",
@@ -108,7 +120,23 @@
           },
           {
             "query": "region=Süddeutschland&focus=specialist",
-            "count": 90
+            "count": 97
+          },
+          {
+            "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung",
+            "count": 40
+          },
+          {
+            "query": "city=Neu-Ulm",
+            "count": 3
+          },
+          {
+            "query": "city=Nersingen",
+            "count": 3
+          },
+          {
+            "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung&skill=Google+Ads&skill=GA4",
+            "count": 0
           }
         ]
       },
@@ -130,58 +158,102 @@
       {
         "path": "/assets/search.js",
         "status": 200,
-        "version": "a49eb0e62f98"
+        "version": "364411c8346c"
       },
       {
         "path": "/assets/filter.js",
         "status": 200,
-        "version": "a49eb0e62f98"
+        "version": "364411c8346c"
       },
       {
         "path": "/assets/skills.js",
         "status": 200,
-        "version": "a49eb0e62f98"
+        "version": "364411c8346c"
+      },
+      {
+        "source_employer": "lucent-studio",
+        "jobs": 3,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "pn21",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "userwerk",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "baetter",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "unitex",
+        "jobs": 3,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "attacke",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "bergfreunde",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "it-wings",
+        "jobs": 2,
+        "detail_status": 200
+      },
+      {
+        "local_region": "Ulm, Stuttgart & Umgebung",
+        "jobs": 40,
+        "correct_unitex_city": true,
+        "conservative_crm_alias": true
       }
     ],
     "workflow_run": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40504139665"
   },
   "data": {
-    "researched_candidates": 189,
-    "configured_sources": 123,
-    "activated_sources": 122,
+    "researched_candidates": 198,
+    "configured_sources": 131,
+    "activated_sources": 130,
     "withheld_detail_sources": 1,
-    "active_unique_jobs": 558,
-    "specialist_jobs": 301,
-    "broader_marketing_jobs": 257,
-    "hiring_companies": 243,
-    "review_jobs": 327,
+    "active_unique_jobs": 578,
+    "specialist_jobs": 311,
+    "broader_marketing_jobs": 267,
+    "hiring_companies": 253,
+    "review_jobs": 301,
     "failed_enabled_sources": 0,
     "evidenced_skills_in_live_snapshot": 50
   },
   "ingest": {
     "environment": "GitHub Actions ubuntu-latest / Node 24",
-    "requests": 211,
-    "duration_ms": 97968,
+    "requests": 230,
+    "duration_ms": 118884,
     "max_requests": 300,
     "max_duration_ms": 480000,
-    "configured": 122,
+    "configured": 130,
     "skipped_empty": 25,
-    "skipped_fresh": 1,
-    "attempted": 96,
-    "successful": 96,
+    "attempted": 105,
+    "successful": 105,
     "failed": 0,
-    "active": 588,
-    "review": 327,
-    "active_before_unique_deduplication": 588
+    "active": 611,
+    "review": 301
   },
   "offline_tests": {
-    "passed": 111,
+    "passed": 122,
     "failed": 0
   },
   "assets": {
     "environment": "GitHub Actions Node 24 gzip",
-    "initial_js_gzip_bytes": 4412,
-    "search_index_gzip_bytes": 39678,
+    "initial_js_gzip_bytes": 4819,
+    "search_index_gzip_bytes": 40875,
     "css_gzip_bytes": 5417,
     "js_limit_bytes": 80000,
     "index_limit_bytes": 500000
@@ -332,9 +404,9 @@
     }
   },
   "storage": {
-    "public_files": 946,
-    "public_bytes": 5867165,
-    "private_data_json_bytes": 3043959
+    "public_files": 978,
+    "public_bytes": 6054735,
+    "private_data_json_bytes": 3028716
   },
   "daily_expansion": {
     "status": "published; full refresh-and-publish run and 10 live checks passed",
@@ -560,5 +632,54 @@
     ],
     "architecture": "Static JSON/HTML, no database or additional paid service",
     "additional_access": "No licensed job API access available; no account, agreement or paid service created. See docs/source-expansion-1000.md."
+  },
+  "baseline_before_regional_expansion": {
+    "active_unique_jobs": 558,
+    "hiring_companies": 243,
+    "local_region_jobs": 28,
+    "local_specialist_jobs": 15,
+    "city_jobs": {
+      "Ulm": 5,
+      "Stuttgart": 22
+    }
+  },
+  "regional_expansion": {
+    "status": "Published and verified",
+    "target": 1000,
+    "target_reached": false,
+    "net_new_unique_jobs": 20,
+    "new_employer_openings": 13,
+    "conservative_alias_reduction": 1,
+    "code_commit": "5c6b7b7",
+    "snapshot_commit": "26dd170",
+    "refresh_workflow": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40512194571",
+    "new_sources": [
+      "attacke-native",
+      "baetter-native",
+      "bergfreunde-native",
+      "it-wings-personio",
+      "lucent-studio-native",
+      "pn21-native",
+      "unitex-native",
+      "userwerk-native"
+    ],
+    "local_region_jobs": 40,
+    "local_specialist_jobs": 21,
+    "city_jobs": {
+      "Ulm": 8,
+      "Neu-Ulm": 3,
+      "Stuttgart": 24,
+      "Nersingen": 3,
+      "Kirchentellinsfurt": 1,
+      "München": 109,
+      "Biberach": 1
+    },
+    "browser_checks": [
+      "Local region:40 jobs; actual Neu-Ulm/Nersingen workplaces preserved",
+      "Local region + Google Ads:7; adding GA4:0, empty state shown",
+      "Live dedicated region checked against published JSON"
+    ],
+    "architecture": "Static JSON/HTML; daily 03:17 UTC; no DB/KV/D1/R2 or paid service",
+    "source_policy": "Reviewed metadata-only employer sources; explicit private/noncommercial page-copy restrictions held without alternate ATS bypass."
   }
 }
