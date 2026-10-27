@@ -22,6 +22,9 @@ import {fetchTrade} from './trade-industry.js';
 import {fetchCommerce} from './regional-commerce.js';
 
 export async function fetchBoard(source,client,previous={},checkRobots=async()=>{},now=new Date().toISOString()) {
+  // This exact employer search is a documented read-only POST. Its corporate
+  // provenance is checked on onboarding; don't fetch the home page every day.
+  if(source.ats==='regional-commerce'&&source.detail_template==='decathlon-public')return fetchCommerce(source,client,null,checkRobots,previous,now);
   const headers={};
   const detailBoard=['personio-html','smarketer-html','softgarden','united-internet-html','native-approved','regional-native','bite-public','employer-native','trade-industry','regional-commerce'].includes(source.ats);
   if(!detailBoard&&previous.complete_snapshot && previous.etag) headers['if-none-match']=previous.etag;

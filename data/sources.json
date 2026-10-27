@@ -893,6 +893,36 @@
     }
   },
   {
+    "id": "compassio-regional",
+    "company_id": "compassio",
+    "ats": "regional-commerce",
+    "detail_template": "compassio-native",
+    "board_identifier": "compassio",
+    "board_url": "https://karriere.compassio.de/stellen/",
+    "endpoint": "https://karriere.compassio.de/stellen/",
+    "allowed_hosts": [
+      "karriere.compassio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://karriere.compassio.de/stellen/",
+      "target": "https://karriere.compassio.de/stellen/",
+      "method": "Complete own current native table has800 unique compound position IDs and actual literal job links, no server pagination. Public linked compassio.js inspected; the served results table is already fully rendered. One matching role766-200-127 has native canonical/title agreement and actual JobPosting address Bahnhofplatz4,89073Ulm. Direct current own tasks are Social/Community/Corporate Influencer/new-site marketing; unverified third-party SEO/SEA text discarded. Common schema placeholder ID1234567 and render-date datePosted ignored. Job stays broader marketing."
+    },
+    "endpoint_verified_at": "2026-10-27T21:50:46.139Z",
+    "terms_reviewed_at": "2026-10-27T21:50:46.139Z",
+    "terms_urls": [
+      "https://karriere.compassio.de/impressum/"
+    ],
+    "terms_review_method": "Full current imprint identifies operating group and protects copyrighted pages/text/media. No original page/text/media republishing, only factual metadata and own summaries. No separately observed general data/automation/private-only restriction. Runtime robots allows public collection/detail; no applicant forms accessed.",
+    "robots_url": "https://karriere.compassio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T21:50:46.139Z",
+    "verified_at": "2026-10-27T21:50:46.139Z"
+  },
+  {
     "id": "customlytics-personio-html",
     "company_id": "customlytics",
     "ats": "personio-html",
@@ -927,7 +957,7 @@
     "detail_template": "decathlon-public",
     "board_identifier": "decathlon",
     "board_url": "https://joinus.decathlon-karriere.de/de/annonces?brands=2185%2C2201%2C3401%2C1953",
-    "endpoint": "https://joinus.decathlon-karriere.de/de/annonces?brands=2185%2C2201%2C3401%2C1953",
+    "endpoint": "https://api.digitalrecruiters.com/public/v1/careers-site/job-ads?domainName=joinus.decathlon-karriere.de&limit=20&page=1&locale=de_DE",
     "allowed_hosts": [
       "joinus.decathlon-karriere.de",
       "api.digitalrecruiters.com"
@@ -939,16 +969,16 @@
     "official_link_evidence": {
       "url": "https://decathlon-karriere.de/",
       "target": "https://joinus.decathlon-karriere.de/de/annonces?brands=2185%2C2201%2C3401%2C1953",
-      "method": "Official decathlon.de Plochingen store links decathlon-karriere.de; its home links exact joinus.decathlon-karriere.de/de/annonces. Linked client-DdrCed0a.js declares public/v1/careers-site/job-ads read-only POST, limit20/page/locale plus filters.brands; de locale maps de-DE→de_DE. Unfiltered408 rows expose employer marketing2185, ecommerce2201, students3401, group1953 facets, filtered35rows/2pages. Same linked client declares /de/annonce routes and read-only per-job endpoint with optional addressId and JSON-LD. Composite posting identity and job_ad_id underlying opening checked; three current App locations count once. No secrets/authentication or application submission used."
+      "method": "Official decathlon.de Plochingen store links decathlon-karriere.de; its home links exact joinus.decathlon-karriere.de/de/annonces. Linked client-DdrCed0a.js declares public/v1/careers-site/job-ads read-only POST, limit20/page/locale plus filters.brands; de locale maps de-DE→de_DE. Unfiltered408 rows expose employer marketing2185, ecommerce2201, students3401, group1953 facets, filtered35rows/2pages. Same linked client declares /de/annonce routes and read-only per-job endpoint with optional addressId and JSON-LD. Composite posting identity and job_ad_id underlying opening checked; three current App locations count once. No secrets/authentication or application submission used. Runtime now calls the exact already-approved public read-only POST search directly. No daily home-page GET or home-page robots request; API robots and all complete pagination/identity checks remain enforced."
     },
-    "endpoint_verified_at": "2026-10-27T18:30:43.581Z",
+    "endpoint_verified_at": "2026-10-27T21:50:46.139Z",
     "terms_reviewed_at": "2026-10-27T18:30:43.581Z",
     "terms_urls": [
       "https://decathlon-karriere.de/imprint.html",
       "https://joinus.decathlon-karriere.de/de/legal"
     ],
     "terms_review_method": "Full linked imprint and relevant use/privacy conditions read. No explicit public metadata/automation restriction observed. Factual metadata, own short summaries and evidenced skill tags only; original descriptions/images/layout not republished; no licence asserted. No authentication, forms or applicant data accessed.",
-    "robots_url": "https://joinus.decathlon-karriere.de/robots.txt",
+    "robots_url": "https://api.digitalrecruiters.com/robots.txt",
     "robots_reviewed_at": "2026-10-27T18:30:43.581Z",
     "verified_at": "2026-10-27T18:30:43.581Z",
     "withheld_job_ids": [
@@ -2237,6 +2267,38 @@
     "verified_at": "2026-10-27T09:02:58.680Z"
   },
   {
+    "id": "landig-regional",
+    "company_id": "landig",
+    "ats": "regional-commerce",
+    "detail_template": "landig-native",
+    "board_identifier": "landig",
+    "board_url": "https://jobs.landig.com/",
+    "endpoint": "https://jobs.landig.com/",
+    "allowed_hosts": [
+      "jobs.landig.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.gamecooling.com/gcshop/",
+      "target": "https://jobs.landig.com/",
+      "method": "Corporate gamecooling.com/gcshop navigation Karriere links literal jobs.landig.com. Complete current21-card native HTML contains exactly21 matching JobPosting blocks within the actual job anchors. Each title, employer, route ID and DE job address validated. Relevant317319 own Google/Social Ads+SEO+Affiliate+newsletter,329290 actual product-content SEO/promotions,329298 Trade Marketing. All actual Bad Saulgau88348 workplaces. Embedded full factual data means no redundant per-job requests; protected original text processed transiently. Separate WordPress WebPage2023 dates ignored; actual card JobPosting dates used."
+    },
+    "endpoint_verified_at": "2026-10-27T21:50:46.139Z",
+    "terms_reviewed_at": "2026-10-27T21:50:46.139Z",
+    "terms_urls": [
+      "https://www.gamecooling.com/gcshop/shop_content.php?coID=4",
+      "https://www.gamecooling.com/gcshop/shop_content.php?coID=3",
+      "https://jobs.landig.com/datenschutzerklaerung/"
+    ],
+    "terms_review_method": "Full linked corporate imprint protects original images/video; complete goods-sales AGB and job-portal privacy text reviewed. No general public factual metadata/automation/private-only restriction observed. Applicant forms not accessed, captcha not used. Facts/evidenced skills/own summaries only; no full description/image/layout republishing.",
+    "robots_url": "https://jobs.landig.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T21:50:46.139Z",
+    "verified_at": "2026-10-27T21:50:46.139Z"
+  },
+  {
     "id": "lemundo-personio",
     "company_id": "lemundo",
     "ats": "personio",
@@ -3262,6 +3324,75 @@
     "robots_url": "https://pomelo-co.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-10-27T09:56:02.180Z",
     "verified_at": "2026-10-27T09:56:02.180Z"
+  },
+  {
+    "id": "port-neo-regional",
+    "company_id": "port-neo",
+    "ats": "softgarden",
+    "detail_template": "softgarden-visible-location",
+    "board_identifier": "port-neo",
+    "board_url": "https://port-neo.softgarden.io/de/vacancies",
+    "endpoint": "https://port-neo.softgarden.io/de/vacancies",
+    "allowed_hosts": [
+      "port-neo.softgarden.io"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.port-neo.com/karriere/offene-stellen/",
+      "target": "https://port-neo.softgarden.io/job/67527312?l=de",
+      "method": "Own /karriere/offene-stellen/ lists three exact Softgarden job links including67527312. Complete ATS ID list contains3 matching current entries. Canonical short /job/ID validated without allowing prefix-ID confusion. SEO/GEO67527312 visible complete address block includes Edisonallee5,89231Neu-Ulm plus Stuttgart,Berlin,München,Köln and Germany-remote; one underlying opening. Student67453112 country Germany only, city unknown. UX67525167 no concrete marketing/CRO tasks and not published. Never derive Neu-Ulm from employer HQ or Berlin/Stuttgart alternatives alone."
+    },
+    "endpoint_verified_at": "2026-10-27T21:50:46.139Z",
+    "terms_reviewed_at": "2026-10-27T21:50:46.139Z",
+    "terms_urls": [
+      "https://www.port-neo.com/impressum/",
+      "https://www.port-neo.com/wp-content/uploads/2023/05/AGB-port-neo.pdf",
+      "https://port-neo.softgarden.io/de/imprint"
+    ],
+    "terms_review_method": "Full current corporate imprint, current two-page agency AGB PDF and full ATS-imprint read. B2B terms concern customer-service contracts/deliverables; copyright protects original media/texts, none republished. No observed general public metadata/automation/private-only restriction. Legacy avance-marketing AGB link has an expired certificate; not bypassed. Current official port-neo AGB governs the current agency offer; no full-text licence inferred.",
+    "robots_url": "https://port-neo.softgarden.io/robots.txt",
+    "robots_reviewed_at": "2026-10-27T21:50:46.139Z",
+    "verified_at": "2026-10-27T21:50:46.139Z",
+    "location_evidence": [
+      {
+        "label": "Neu-Ulm",
+        "city": "Neu-Ulm",
+        "country": "DE",
+        "verified_at": "2026-10-27T21:51:49.085052+00:00",
+        "evidence_url": "https://port-neo.softgarden.io/job/67527312?l=de"
+      },
+      {
+        "label": "Stuttgart",
+        "city": "Stuttgart",
+        "country": "DE",
+        "verified_at": "2026-10-27T21:51:49.085052+00:00",
+        "evidence_url": "https://port-neo.softgarden.io/job/67527312?l=de"
+      },
+      {
+        "label": "Berlin",
+        "city": "Berlin",
+        "country": "DE",
+        "verified_at": "2026-10-27T21:51:49.085052+00:00",
+        "evidence_url": "https://port-neo.softgarden.io/job/67527312?l=de"
+      },
+      {
+        "label": "Köln",
+        "city": "Köln",
+        "country": "DE",
+        "verified_at": "2026-10-27T21:51:49.085052+00:00",
+        "evidence_url": "https://port-neo.softgarden.io/job/67527312?l=de"
+      },
+      {
+        "label": "München",
+        "city": "München",
+        "country": "DE",
+        "verified_at": "2026-10-27T21:51:49.085052+00:00",
+        "evidence_url": "https://port-neo.softgarden.io/job/67527312?l=de"
+      }
+    ]
   },
   {
     "id": "projecter-personio-html",

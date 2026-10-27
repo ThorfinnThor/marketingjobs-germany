@@ -54,6 +54,33 @@ export function parseShopDirect(html,s){
   return{...r,description:'Deine Aufgaben:\n'+tasks+'\nDein Profil:\n'+profile,locations:[{label:'Deutschland',country:'DE'}],employment_type:/Werkstudent/i.test(r.title)?'Werkstudent':/Praxissemester/.test(r.title)?'Praktikum':null,remote_type:/Hybrides Arbeiten|Homeoffice/.test(body)?'Hybrid':null};
  }));
 }
+export function parseLandig(html,s){
+ if(!html.includes('</html>')||!plain(html).includes('Aktuelle Stellenangebote')||/class="[^"]*(?:page-numbers|pagination-next)/.test(html))fail('Landig: vollständige native Liste fehlt');
+ const cards=[...html.matchAll(/<a class="jobs-item"([^>]*)>([\s\S]*?)<\/a>/g)];
+ if(!cards.length||cards.length!==(html.match(/<a class="jobs-item"/g)||[]).length||cards.length!==(html.match(/"@type":"JobPosting"/g)||[]).length)fail('Landig: Karten/JobPosting-Anzahl widersprüchlich');
+ return unique(cards.map(m=>{const href=m[1].match(/href="([^"]+)"/)?.[1],id=href?.match(/\/job-detail\/(\d+)\/[^/]+\/$/)?.[1],title=m[1].match(/data-title="([^"]+)"/)?.[1],r=base(id,title,href,s),j=schema(m[2]);
+  if(!j||plain(j.title)!==r.title||plain(j.hiringOrganization?.name)!=='Landig + Lava GmbH & Co. KG')fail('Landig: strukturierte Kartenidentität fehlt');
+  if(!candidate(r.title))return r;
+  const body=plain(j.description),tasks=section(body,/Deine Aufgaben/i,/Dein Profil/i),profile=section(body,/Dein Profil/i,/Wer wir sind/i),a=j.jobLocation?.address;
+  if(!a?.addressLocality||a.addressCountry!=='DE')fail('Landig: tatsächlicher Arbeitsplatz fehlt');
+  return{...r,description:'Deine Aufgaben:\n'+tasks+'\nDein Profil:\n'+profile,locations:[{label:a.addressLocality,city:a.addressLocality,region:a.addressRegion,country:'DE'}],employment_type:arr(j.employmentType).includes('FULL_TIME')?'Vollzeit':null,remote_type:/Home-Office teilweise möglich/.test(body)?'Hybrid':null,date_posted:j.datePosted||null,valid_through:j.validThrough||null};
+ }));
+}
+export function parseCompassioList(html,s){
+ if(!html.includes('</html>')||!html.includes('<div class="results">')||!html.includes('row footer')||/<a[^>]*class="[^"]*(?:page-numbers|next page-numbers)|<div class="compassio-pagination"/.test(html))fail('compassio: vollständige native Liste fehlt');
+ const cards=[...html.matchAll(/<a class="srow"[^>]*data="([^"]+)"[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
+ if(!cards.length||cards.length!==(html.match(/<a class="srow"/g)||[]).length)fail('compassio: abgeschnittene Stellenliste');
+ return unique(cards.map(m=>{const id=m[1].match(/_(\d+-\d+-\d+)$/)?.[1],href=url(m[2],s);if(new URL(href).pathname.replace(/\/$/,'')!=='/stellen/'+m[1])fail('compassio: URL/Stellen-ID widersprüchlich');return base(id,m[3].match(/<h3[^>]*>([\s\S]*?)<\/h3>/)?.[1],href,s);}));
+}
+export function parseCompassioDetail(html,r,s){
+ const j=schema(html),title=plain(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]||''),canonical=html.match(/rel="canonical"[^>]*href="([^"]+)"/)?.[1];
+ if(!j||plain(j.title)!==r.title||title!==r.title||!canonical||url(canonical,s).replace(/\/$/,'')!==r.url.replace(/\/$/,'')||!plain(html).includes('JETZT ONLINE BEWERBEN'))fail('compassio: aktuelle Detailidentität fehlt');
+ const a=j.jobLocation?.address;if(!a?.addressLocality||a.addressCountry!=='DE')fail('compassio: konkreter deutscher Arbeitsplatz fehlt');
+ const body=plain(html),tasks=section(body,/Das erwartet dich bei uns\. Deine Aufgaben\./i,/Das bist du\. Deine Qualifikation\./i),profile=section(body,/Das bist du\. Deine Qualifikation\./i,/Klingt nach deinem nächsten Karriereschritt/i);
+ // The schema has a repeated placeholder ID (1234567) and a render date.
+ // Neither establishes an opening identity or its original publication date.
+ return{...r,url:url(canonical,s),description:'Deine Aufgaben:\n'+tasks+'\nDein Profil:\n'+profile,locations:[{label:a.addressLocality,city:a.addressLocality,country:'DE'}],employment_type:arr(j.employmentType).includes('FULL_TIME')?'Vollzeit':null,remote_type:/Hybrides Arbeiten/.test(body)?'Hybrid':null,date_posted:null,valid_through:j.validThrough||null};
+}
 
 export function parseLidlPage(d,s,page){
  const m=d.meta;if(!Array.isArray(d.jobs)||!m||m.page!==page||m.resultsPerPage!==10||m.count!==d.jobs.length||!Number.isInteger(m.totalCount)||m.totalCount<0||m.totalCount>120||d.jobs.length!==Math.min(10,Math.max(0,m.totalCount-(page-1)*10)))fail('Lidl: unvollständige/geänderte Pagination');
@@ -102,20 +129,22 @@ export async function fetchCommerce(s,client,first,robots,previous,now){
   const p=parseLidlPage(JSON.parse(first.body),s,1);jobs=p.jobs;total=p.total;
   for(let page=2;(page-1)*10<total;page++){const u=new URL(s.endpoint),g=JSON.parse(u.searchParams.get('general'));g.page=page;u.searchParams.set('general',JSON.stringify(g));await robots(s,u.href);const n=parseLidlPage(JSON.parse((await client.get(u.href,{hosts:s.allowed_hosts})).body),s,page);if(n.total!==total)fail('Lidl: Gesamtzahl verändert');jobs.push(...n.jobs);}
  }else if(type==='decathlon-public'){
-  if(!first.body.includes('joinus.decathlon-karriere.de')||!first.body.includes('jobAdsListing-'))fail('Decathlon: freigegebene Arbeitgeberseite verändert');
+  if(s.endpoint!==decathlonListUrl(1))fail('Decathlon: ungeprüfter Suchendpoint');
   for(let page=1;page===1||(page-1)*20<total;page++){const endpoint=decathlonListUrl(page);await robots(s,endpoint);const n=parseDecathlonPage(JSON.parse((await client.post(endpoint,{filters:{brands:decathlonBrands}},{hosts:s.allowed_hosts})).body),s);if(total!==undefined&&n.total!==total)fail('Decathlon: Gesamtzahl verändert');total=n.total;if(n.jobs.length!==Math.min(20,total-(page-1)*20))fail('Decathlon: abgeschnittene Seite');jobs.push(...n.jobs);}
  }else if(type==='motor-native')jobs=parseMotorList(first.body,s);
  else if(type==='metzler-native')jobs=parseMetzlerList(first.body,s);
  else if(type==='carnegiea-native')jobs=parseCarnegieaList(first.body,s);
  else if(type==='zwick-native')jobs=parseZwickList(first.body,s);
- else if(type==='shopdirect-inline')jobs=parseShopDirect(first.body,s);else fail('Ungeprüfte regionale Arbeitgeberquelle');
+ else if(type==='shopdirect-inline')jobs=parseShopDirect(first.body,s);
+ else if(type==='landig-native')jobs=parseLandig(first.body,s);
+ else if(type==='compassio-native')jobs=parseCompassioList(first.body,s);else fail('Ungeprüfte regionale Arbeitgeberquelle');
  unique(jobs);if(total!==undefined&&jobs.length!==total)fail('Regionale Arbeitgeber: unvollständige Gesamtzahl');
  const raw_count=jobs.length,observed_ids=jobs.map(j=>j.id),reused_ids=[],detail_cache={};
  for(let i=0;i<jobs.length;i++){const r=jobs[i];if(r.description||!candidate(r.title))continue;if(type==='lidl-public')continue;
   if(reusableDetail(previous,r,s.id,now)){reused_ids.push(r.id);detail_cache[r.id]=previous.detail_cache[r.id];continue;}
   let endpoint=r.url;if(type==='decathlon-public'){const u=new URL(decathlonApi+'/'+r.position_id);u.search=new URLSearchParams({domainName:'joinus.decathlon-karriere.de',locale:'de_DE',external:'0',withJsonld:'1',preview:'0',...(r.detail_address?{addressId:r.detail_address}:{})});endpoint=u.href;}
   await robots(s,endpoint);let response;try{response=await client.get(endpoint,{hosts:s.allowed_hosts});}catch(e){if(e.message==='HTTP 410'){r.closed=true;continue;}throw e;}
-  jobs[i]=type==='decathlon-public'?parseDecathlonDetail(JSON.parse(response.body),r,s):type==='motor-native'?parseMotorDetail(response.body,r,s):type==='carnegiea-native'?parseCarnegieaDetail(response.body,r,s):type==='zwick-native'?parseZwickDetail(response.body,r,s):parseMetzlerDetail(response.body,r,s);detail_cache[r.id]={fingerprint:hash(r),verified_at:now};
+  jobs[i]=type==='decathlon-public'?parseDecathlonDetail(JSON.parse(response.body),r,s):type==='motor-native'?parseMotorDetail(response.body,r,s):type==='carnegiea-native'?parseCarnegieaDetail(response.body,r,s):type==='zwick-native'?parseZwickDetail(response.body,r,s):type==='compassio-native'?parseCompassioDetail(response.body,r,s):parseMetzlerDetail(response.body,r,s);detail_cache[r.id]={fingerprint:hash(r),verified_at:now};
  }
  return{status:'complete',jobs:jobs.filter(j=>!training(j.title)&&!reused_ids.includes(j.id)),observed_ids,reused_ids,detail_cache,raw_count,etag:null,last_modified:null};
 }
