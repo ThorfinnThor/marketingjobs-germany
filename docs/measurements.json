@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-10-27T13:32:43.478Z",
+  "recorded_at": "2026-10-27T14:29:34.525Z",
   "repository": {
     "url": "https://github.com/ThorfinnThor/marketingjobs-germany",
     "visibility": "PRIVATE",
@@ -7,19 +7,19 @@
   },
   "deployment": {
     "url": "https://marketingjob-atlas-de.shuu9599.workers.dev",
-    "version_id": "4db57790-51ec-4c66-bb6b-b7401df63615",
-    "public_hash": "f5a6e418916e41a223a0679d42e0a560fa22e65bd47c335c25a9bb071cfdd568",
+    "version_id": "e509128c-0954-4387-bd85-fd49c507a4dc",
+    "public_hash": "83818ea458b4623b5c5bcaf8ab4ea9683ff62bb32e4273c304984c707b29f6e1",
     "live_checks": [
       {
         "path": "/",
         "status": 200,
-        "bytes": 18350,
+        "bytes": 18845,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/"
       },
       {
         "path": "/jobs/",
         "status": 200,
-        "bytes": 506527,
+        "bytes": 522860,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/"
       },
       {
@@ -37,7 +37,7 @@
       {
         "path": "/methodology/",
         "status": 200,
-        "bytes": 32038,
+        "bytes": 33818,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/methodology/"
       },
       {
@@ -74,12 +74,12 @@
         "path": "/build-hash.txt",
         "status": 200,
         "bytes": 65,
-        "hash": "f5a6e418916e41a223a0679d42e0a560fa22e65bd47c335c25a9bb071cfdd568"
+        "hash": "83818ea458b4623b5c5bcaf8ab4ea9683ff62bb32e4273c304984c707b29f6e1"
       },
       {
         "path": "/data/search-index.json",
         "status": 200,
-        "unique_jobs": 578,
+        "unique_jobs": 596,
         "skill_count": 50,
         "filter_results": [
           {
@@ -88,11 +88,11 @@
           },
           {
             "query": "skill=Projektmanagement",
-            "count": 53
+            "count": 55
           },
           {
             "query": "q=Project+Management",
-            "count": 53
+            "count": 55
           },
           {
             "query": "skill=Google+Ads&skill=GA4&skill=Projektmanagement&q=Berlin",
@@ -100,19 +100,19 @@
           },
           {
             "query": "region=Süddeutschland",
-            "count": 184
+            "count": 195
           },
           {
             "query": "city=Ulm",
-            "count": 8
+            "count": 9
           },
           {
             "query": "city=Stuttgart",
-            "count": 24
+            "count": 27
           },
           {
             "query": "city=München",
-            "count": 109
+            "count": 110
           },
           {
             "query": "city=Biberach",
@@ -120,11 +120,11 @@
           },
           {
             "query": "region=Süddeutschland&focus=specialist",
-            "count": 97
+            "count": 102
           },
           {
             "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung",
-            "count": 40
+            "count": 48
           },
           {
             "query": "city=Neu-Ulm",
@@ -136,6 +136,18 @@
           },
           {
             "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung&skill=Google+Ads&skill=GA4",
+            "count": 0
+          },
+          {
+            "query": "city=Bad+Waldsee",
+            "count": 2
+          },
+          {
+            "query": "city=Ehningen",
+            "count": 1
+          },
+          {
+            "query": "city=Biberach+an+der+Ri%C3%9F",
             "count": 0
           }
         ]
@@ -158,61 +170,60 @@
       {
         "path": "/assets/search.js",
         "status": 200,
-        "version": "364411c8346c"
+        "version": "fe8e1cc7c62d"
       },
       {
         "path": "/assets/filter.js",
         "status": 200,
-        "version": "364411c8346c"
+        "version": "fe8e1cc7c62d"
       },
       {
         "path": "/assets/skills.js",
         "status": 200,
-        "version": "364411c8346c"
+        "version": "fe8e1cc7c62d"
       },
       {
-        "source_employer": "lucent-studio",
-        "jobs": 3,
-        "detail_status": 200
-      },
-      {
-        "source_employer": "pn21",
+        "source_employer": "flip",
         "jobs": 1,
         "detail_status": 200
       },
       {
-        "source_employer": "userwerk",
-        "jobs": 1,
-        "detail_status": 200
-      },
-      {
-        "source_employer": "baetter",
-        "jobs": 1,
-        "detail_status": 200
-      },
-      {
-        "source_employer": "unitex",
-        "jobs": 3,
-        "detail_status": 200
-      },
-      {
-        "source_employer": "attacke",
-        "jobs": 1,
-        "detail_status": 200
-      },
-      {
-        "source_employer": "bergfreunde",
-        "jobs": 1,
-        "detail_status": 200
-      },
-      {
-        "source_employer": "it-wings",
+        "source_employer": "dymatrix",
         "jobs": 2,
         "detail_status": 200
       },
       {
+        "source_employer": "provitex",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "itlogware",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "mihalca",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "sfxonline",
+        "jobs": 1,
+        "detail_status": 200
+      },
+      {
+        "source_employer": "intersem",
+        "jobs": 2,
+        "detail_status": 200
+      },
+      {
+        "mueller_observed": 895,
+        "matching_jobs": 0
+      },
+      {
         "local_region": "Ulm, Stuttgart & Umgebung",
-        "jobs": 40,
+        "jobs": 48,
         "correct_unitex_city": true,
         "conservative_crm_alias": true
       }
@@ -220,40 +231,41 @@
     "workflow_run": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40504139665"
   },
   "data": {
-    "researched_candidates": 198,
-    "configured_sources": 131,
-    "activated_sources": 130,
+    "researched_candidates": 215,
+    "configured_sources": 139,
+    "activated_sources": 138,
     "withheld_detail_sources": 1,
-    "active_unique_jobs": 578,
-    "specialist_jobs": 311,
-    "broader_marketing_jobs": 267,
-    "hiring_companies": 253,
-    "review_jobs": 301,
+    "active_unique_jobs": 596,
+    "specialist_jobs": 318,
+    "broader_marketing_jobs": 278,
+    "hiring_companies": 266,
+    "review_jobs": 332,
     "failed_enabled_sources": 0,
     "evidenced_skills_in_live_snapshot": 50
   },
   "ingest": {
     "environment": "GitHub Actions ubuntu-latest / Node 24",
-    "requests": 230,
-    "duration_ms": 118884,
+    "requests": 241,
+    "duration_ms": 116938,
     "max_requests": 300,
     "max_duration_ms": 480000,
-    "configured": 130,
-    "skipped_empty": 25,
-    "attempted": 105,
-    "successful": 105,
+    "configured": 138,
+    "skipped_empty": 26,
+    "skipped_fresh": 1,
+    "attempted": 111,
+    "successful": 111,
     "failed": 0,
-    "active": 611,
-    "review": 301
+    "active": 630,
+    "review": 332
   },
   "offline_tests": {
-    "passed": 122,
+    "passed": 132,
     "failed": 0
   },
   "assets": {
     "environment": "GitHub Actions Node 24 gzip",
-    "initial_js_gzip_bytes": 4819,
-    "search_index_gzip_bytes": 40875,
+    "initial_js_gzip_bytes": 4913,
+    "search_index_gzip_bytes": 42369,
     "css_gzip_bytes": 5417,
     "js_limit_bytes": 80000,
     "index_limit_bytes": 500000
@@ -404,9 +416,9 @@
     }
   },
   "storage": {
-    "public_files": 978,
-    "public_bytes": 6054735,
-    "private_data_json_bytes": 3028716
+    "public_files": 1016,
+    "public_bytes": 6265547,
+    "private_data_json_bytes": 3260322
   },
   "daily_expansion": {
     "status": "published; full refresh-and-publish run and 10 live checks passed",
@@ -681,5 +693,54 @@
     ],
     "architecture": "Static JSON/HTML; daily 03:17 UTC; no DB/KV/D1/R2 or paid service",
     "source_policy": "Reviewed metadata-only employer sources; explicit private/noncommercial page-copy restrictions held without alternate ATS bypass."
+  },
+  "baseline_before_local_next_expansion": {
+    "active_unique_jobs": 578,
+    "local_region_jobs": 40,
+    "specialist_jobs": 311,
+    "hiring_companies": 253
+  },
+  "local_next_expansion": {
+    "status": "Published and verified",
+    "target": 1000,
+    "target_reached": false,
+    "net_new_unique_jobs": 18,
+    "new_employer_vacancies": 9,
+    "new_employer_jobs": {
+      "flip": 1,
+      "dymatrix": 2,
+      "provitex": 1,
+      "itlogware": 1,
+      "mihalca": 1,
+      "sfxonline": 1,
+      "intersem": 2,
+      "mueller": 0
+    },
+    "code_commit": "345373de74c256ebc618746b148e33c36379be5b",
+    "snapshot_commit": "7341547",
+    "refresh_workflow": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40520845957",
+    "local_region_jobs": 48,
+    "local_specialist_jobs": 24,
+    "city_jobs": {
+      "Ulm": 9,
+      "Neu-Ulm": 3,
+      "Stuttgart": 27,
+      "Nersingen": 3,
+      "Ehningen": 1,
+      "Reutlingen": 1,
+      "Bad Waldsee": 2,
+      "Biberach an der Riß": 0,
+      "Biberach": 1,
+      "Weingarten": 1
+    },
+    "mueller_complete_raw_list_count": 895,
+    "mueller_matching_jobs": 0,
+    "source_policy": "Exact official ATS/widget provenance, robots and metadata-only terms reviewed; explicit copying/commercial/automation restrictions held.",
+    "architecture": "Static JSON/HTML, daily 03:17 UTC, no DB/KV/D1/R2, no paid service",
+    "browser_checks": [
+      "Shared regional selection checked after actual index loading",
+      "Precise Biberach an der Riß remains separate from ambiguous Biberach source label",
+      "Bad Waldsee and Ehningen match real workplace evidence"
+    ]
   }
 }

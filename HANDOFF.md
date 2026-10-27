@@ -1,49 +1,56 @@
 # Current handoff
 
 Published: https://marketingjob-atlas-de.shuu9599.workers.dev/
-Cloudflare version: 4db57790-51ec-4c66-bb6b-b7401df63615
-Code commit: 5c6b7b7; snapshot commit: 26dd170.
-Refresh workflow: https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40512194571
+Cloudflare version: e509128c-0954-4387-bd85-fd49c507a4dc
+Code commit: 345373de74c256ebc618746b148e33c36379be5b; snapshot commit: 7341547.
+Refresh: https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40520845957
 
-Verified: 578 unique active jobs / 253 hiring employers.
-311 Performance/Growth and related specialist roles; 267 broader marketing.
-User priority: Ulm, Stuttgart and surroundings. Dedicated preset: 40 unique
-local jobs (21 specialist), up from 28.
-Cities: {"Ulm":8,"Neu-Ulm":3,"Stuttgart":24,"Nersingen":3,"Kirchentellinsfurt":1,"München":109,"Biberach":1}. Nersingen and Neu-Ulm keep their own names;
-unknown coordinates stay null. Biberach is the feed label, not a verified address.
+Verified: 596 unique active jobs / 266 hiring employers.
+318 specialist Performance/Growth and related; 278 broader marketing.
+Local region 48 unique jobs (24 specialist), previously 40.
+Cities: {"Ulm":9,"Neu-Ulm":3,"Stuttgart":27,"Nersingen":3,"Ehningen":1,"Reutlingen":1,"Bad Waldsee":2,"Biberach an der Riß":0,"Biberach":1,"Weingarten":1}. Bare Biberach does NOT establish Biberach an der
+Riß. No new Biberach-city opening was invented; Bad Waldsee stays Bad Waldsee.
 
-The target of 1000 genuine jobs remains unmet. No licensed API access supplied.
-Never pad with duplicate titles, courses, test ads, foreign jobs or estimates.
-Eight new employer sources add 13 openings; asellerate's two overlapping CRM
-titles now conservatively count once. Same actual position preserves alternate
-searchable titles. 198 candidates, 130 enabled / 131 configured sources; WENKO disabled.
-See docs/source-expansion-1000.md and docs/measurements.json for evidence.
+Target 1000 remains unmet; no licensed API access supplied. Never pad with duplicate
+titles/translations, foreign jobs, test ads, courses, estimated or stale indexed ads.
+215 candidates, 138 enabled / 139 configured sources; WENKO disabled.
+New sources: {"flip":1,"dymatrix":2,"provitex":1,"itlogware":1,"mihalca":1,"sfxonline":1,"intersem":2,"mueller":0} (unique active job counts). Müller contributes
+zero matching marketing jobs despite a complete 895-entry German employer list.
+See docs/local-source-expansion-2026-10-27.md and measurements.json for provenance.
 
-Seven explicit regional-native templates plus existing Personio XML. No arbitrary
-crawler. Native sections only allowed for unitex's actual DOM accordion IDs; other
-URL fragments still collapse. Exact municipality matching precedes city substrings
-(Neu-Ulm != Ulm). Administrative GKSt/St/Kreisstadt suffixes are normalized.
-Erbach/Vöhringen need the correct regional evidence in the local preset.
-PN21 compressed responses have bounded decoding (8 MiB expanded), never TLS bypass.
+Flip bilingual Director/VP ads count once; role-specific tasks/profile exclude
+company/benefit text. Regular Stuttgart office attendance makes it Hybrid.
+ITLOGWARE actual workplace Ehningen, not its Ulm SEO page title. SFX current role is
+part-time; old schema date/employment flags not presented as fresh publication.
+INTERSEM visible HTML/canonical identity used; malformed JSON-LD not repaired.
+Mihalca mixed AI/process role withheld with specific manual-review reason.
 
-Daily workflow 03:17 UTC (04:17 MEZ / 05:17 MESZ). Latest CI import: 230 requests,
-118884 ms; 105/105 successful, 0 failed.
-Open lists daily; empty boards staggered weekly. Changed/new details immediately,
-unchanged details staggered weekly. Jobicy discovery window is not a closure signal:
-batch active/closed/unknown checks include old/unknown jobs. Unknown hides and can
-recover; confirmed closed removes. At most one automated Jobicy traversal/hour.
+Müller exact official BITE widget/config/SDK chain reviewed. Public client key read
+at runtime, never stored in registry/state/logs. Read-only POST search supports full
+pagination with offset/total/unique-ID checks. Same SSRF, TLS, rate, timeout, retry,
+8 MiB response and 300-request/eight-minute budgets. POST redirects rejected,
+request bodies capped at64KiB. No universal BITE customer crawler.
 
-Source/position/URL/title-location dedup; deadlines, repeated complete absence,
-ten-day stale exclusion and last-good snapshots on failure remain. Known Mawave
-trainee 746630 withheld. Respect robots, exact hosts and 300 requests/eight minutes.
-Cold parser/classifier changes require bounded targeted warm-up; never raise caps.
-No descriptions in private detail caches; no raw HTML committed.
+Daily 03:17 UTC (04:17 MEZ / 05:17 MESZ). Latest CI: 241 requests,
+116938ms; 111/111 attempted sources successful, 0 failed.
+Open lists daily; empty boards staggered weekly. New/changed details immediately,
+unchanged details staggered weekly. Jobicy older IDs batch active/closed/unknown;
+unknown hides and can recover; closed removes. One Jobicy pass per hour maximum.
 
-122 offline tests and 27 live checks passed. Skill selection uses AND
-and DE/EN aliases. Regional results sort first, specialists before broader within
-each regional group. JSON/static HTML/browser JS; no DB/KV/D1/R2 or paid service.
-Publish only dist. Backlog/review/source-state/secrets private. Independent Worker
-and DNS unchanged. No automated Indeed/LinkedIn/SERP imports.
+Actual SEO/SEM tasks qualify general online-marketing titles. GTM lead/strategy
+is not Google Tag Manager evidence. Joint Junior/Senior stays unknown. Skills
+require evidence, AND filters and DE/EN aliases retained. Shared local region URL
+stays compatible and includes Ehningen and documented Biberach-area municipalities.
+Exact municipalities precede city substrings (Neu-Ulm != Ulm), unknown coordinates
+stay null. Unitex only uses verified actual DOM sections; arbitrary fragments dedup.
 
-Operator details still missing; user explicitly authorized early public deployment.
-Do not invent identity or ask again as an unsolicited deployment gate.
+132 offline tests and 27 final live checks passed. Static JSON/HTML/browser
+JS, no DB/KV/D1/R2 or paid service. Publish dist only; backlog/review/source-state
+and secrets private. Independent Worker/DNS unchanged. No Indeed/LinkedIn/SERP
+imports; no restricted-source ATS bypass. Raw HTML/PDFs/logs remain ignored work.
+
+Known Mawave trainee 746630 withheld. Preserve last-good snapshots on failures,
+explicit deadlines, repeated complete absence and ten-day stale exclusion. Cold
+parser changes require bounded warm-up, never higher caps. Operator details still
+missing; user authorized early public deployment; do not invent identity or ask
+again as an unsolicited publishing gate.
