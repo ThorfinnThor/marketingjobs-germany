@@ -5,6 +5,7 @@ import { locations, germanyEligible, explicitGermanRemote } from './geo.js';
 export function normalizeJob(raw, source, now = new Date().toISOString()) {
   if (!raw.id || !plain(raw.title) || !httpUrl(raw.url) || !httpUrl(raw.apply_url || raw.url)) throw new Error('Job-Pflichtfelder/URL ungültig');
   const title = plain(raw.title), description = plain(raw.description), classification = classify(title, description);
+  const partner=source.multi_employer||source.ats==='arbeitnow-api',partnerLabel=source.partner_label||'Arbeitnow',partnerHome=source.partner_home||'https://www.arbeitnow.com/';
   const located=(raw.locations||[]).map(value=>{
     const row=typeof value==='string'?{label:value}:value;
     const evidence=source.location_evidence?.find(e=>keyText(e.label)===keyText(row.label||'')&&e.country==='DE'&&e.verified_at&&httpUrl(e.evidence_url));
@@ -21,7 +22,7 @@ export function normalizeJob(raw, source, now = new Date().toISOString()) {
   const id = `${source.id}:${raw.id}`;
   const job = {
     id, source_job_id:String(raw.id), company_id:source.company_id, source_id:source.id,
-    ...(source.ats==='arbeitnow-api'?{source_type:'partner-feed',source_label:'Arbeitnow',source_home:'https://www.arbeitnow.com/'}:{}),
+    ...(partner?{source_type:'partner-feed',source_label:partnerLabel,source_home:partnerHome}:{}),
     ...(raw.position_id?{source_position_id:String(raw.position_id)}:{}),
     title, slug:`${slugify(title)}-${hash(id).slice(0,10)}`, category:classification.category,focus:categories.find(c=>c.id===classification.category)?.broader?'broader':'specialist',
     tags:skillEvidence.map(s=>s.tag).sort(), skill_evidence:skillEvidence,
@@ -37,7 +38,7 @@ export function normalizeJob(raw, source, now = new Date().toISOString()) {
   };
   const label = locationRows.map(l=>l.city||l.region||'Deutschland').join(', ');
   // Original, factual summary; source descriptions are processed transiently, never republished by default.
-  job.description_or_summary = `${title}. ${label ? `Angegebener Standort: ${label}. ` : ''}${remote ? `Arbeitsmodell laut Quelle: ${remote}. ` : ''}Aufgaben, Anforderungen und Bewerbungsbedingungen stehen ${source.ats==='arbeitnow-api'?'in der verlinkten Anzeige bei Arbeitnow':'in der Originalanzeige des Arbeitgebers'}.`;
+  job.description_or_summary = `${title}. ${label ? `Angegebener Standort: ${label}. ` : ''}${remote ? `Arbeitsmodell laut Quelle: ${remote}. ` : ''}Aufgaben, Anforderungen und Bewerbungsbedingungen stehen ${partner?`in der verlinkten Anzeige bei ${partnerLabel}`:'in der Originalanzeige des Arbeitgebers'}.`;
   if (raw.description_reuse_allowed === true && source.reuse === 'full-description') {
     job.description_or_summary = description; job.description_kind='authorized_description'; job.description_reuse_allowed=true;
   }

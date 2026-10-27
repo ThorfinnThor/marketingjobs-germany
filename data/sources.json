@@ -721,6 +721,36 @@
     ]
   },
   {
+    "id": "burda-native",
+    "company_id": "burda",
+    "ats": "native-approved",
+    "board_identifier": "burda",
+    "board_url": "https://www.burda.com/de/karriere/suche/",
+    "endpoint": "https://www.burda.com/de/karriere/suche/",
+    "allowed_hosts": [
+      "www.burda.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.burda.com/de/karriere/suche/",
+      "target": "https://www.burda.com/de/karriere/suche/",
+      "method": "Own complete native careers list; 52 jobs over 3 pages with explicit count and page position. Generic copyright, no observed factual-metadata/automation prohibition. No full-text or logo reuse; factual metadata and original summaries only."
+    },
+    "endpoint_verified_at": "2026-10-27T12:04:32.431Z",
+    "terms_reviewed_at": "2026-10-27T12:04:32.431Z",
+    "terms_urls": [
+      "https://www.burda.com/de/impressum/"
+    ],
+    "terms_review_method": "Own complete native careers list; 52 jobs over 3 pages with explicit count and page position. Generic copyright, no observed factual-metadata/automation prohibition. No full-text or logo reuse; factual metadata and original summaries only.",
+    "robots_url": "https://www.burda.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T12:04:32.431Z",
+    "verified_at": "2026-10-27T12:04:32.431Z",
+    "detail_template": "burda-html"
+  },
+  {
     "id": "customlytics-personio-html",
     "company_id": "customlytics",
     "ats": "personio-html",
@@ -809,6 +839,37 @@
     "robots_reviewed_at": "2026-10-26T22:45:05.962Z",
     "verified_at": "2026-10-26T22:45:05.962Z",
     "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api"
+  },
+  {
+    "id": "deitron-native",
+    "company_id": "deitron",
+    "ats": "native-approved",
+    "board_identifier": "deitron",
+    "board_url": "https://www.deitron.de/karriere",
+    "endpoint": "https://www.deitron.de/karriere",
+    "allowed_hosts": [
+      "www.deitron.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.deitron.de/karriere",
+      "target": "https://www.deitron.de/karriere",
+      "method": "Own complete ItemList of JobPosting metadata. Imprint and service-customer AGB reviewed; no metadata/automation prohibition observed. Only factual metadata and original summaries; no full-text or logo reuse."
+    },
+    "endpoint_verified_at": "2026-10-27T12:04:32.431Z",
+    "terms_reviewed_at": "2026-10-27T12:04:32.431Z",
+    "terms_urls": [
+      "https://www.deitron.de/impressum",
+      "https://www.deitron.de/agb"
+    ],
+    "terms_review_method": "Own complete ItemList of JobPosting metadata. Imprint and service-customer AGB reviewed; no metadata/automation prohibition observed. Only factual metadata and original summaries; no full-text or logo reuse.",
+    "robots_url": "https://www.deitron.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T12:04:32.431Z",
+    "verified_at": "2026-10-27T12:04:32.431Z",
+    "detail_template": "deitron-itemlist"
   },
   {
     "id": "dept-greenhouse",
@@ -1322,6 +1383,38 @@
     "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api"
   },
   {
+    "id": "jobicy-api",
+    "company_id": "jobicy",
+    "ats": "jobicy-api",
+    "board_identifier": "jobicy",
+    "board_url": "https://jobicy.com/",
+    "endpoint": "https://jobicy.com/api/jobs?count=200&geo=germany&industry=marketing",
+    "allowed_hosts": [
+      "jobicy.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobicy.com/api/jobs?count=200&geo=germany&industry=marketing",
+      "target": "https://jobicy.com/api/jobs?count=200&geo=germany&industry=marketing",
+      "method": "Official API fair-use and FAQ explicitly permit own job boards, storage and commercial use with attribution and unchanged Jobicy listing/apply URLs. Public API only, no paid key. Seven-day discovery plus batch active/closed/unknown checks for stored jobs. Only explicit Germany jobGeo qualifies; no Europe/EMEA/headquarters inference."
+    },
+    "endpoint_verified_at": "2026-10-27T12:04:32.431Z",
+    "terms_reviewed_at": "2026-10-27T12:04:32.431Z",
+    "terms_urls": [
+      "https://jobicy.com/jobs-rss-feed"
+    ],
+    "terms_review_method": "Official API fair-use and FAQ explicitly permit own job boards, storage and commercial use with attribution and unchanged Jobicy listing/apply URLs. Public API only, no paid key. Seven-day discovery plus batch active/closed/unknown checks for stored jobs. Only explicit Germany jobGeo qualifies; no Europe/EMEA/headquarters inference.",
+    "robots_url": "https://jobicy.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T12:04:32.431Z",
+    "verified_at": "2026-10-27T12:04:32.431Z",
+    "multi_employer": true,
+    "partner_label": "Jobicy",
+    "partner_home": "https://jobicy.com/"
+  },
+  {
     "id": "jung-von-matt-personio",
     "company_id": "jung-von-matt",
     "ats": "personio",
@@ -1707,6 +1800,36 @@
     "feed_access_note": "Documented public XML feed; does not use the Careers Site JSON API scheduled to require employer tokens in February 2027."
   },
   {
+    "id": "matchandmake-native",
+    "company_id": "matchandmake",
+    "ats": "native-approved",
+    "board_identifier": "matchandmake",
+    "board_url": "https://karriere.matchandmake.de/",
+    "endpoint": "https://karriere.matchandmake.de/",
+    "allowed_hosts": [
+      "karriere.matchandmake.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://matchandmake.de/",
+      "target": "https://karriere.matchandmake.de/",
+      "method": "Official website links exact own Recruitee custom-domain board. Whole offers array embedded in PublicApp; exact description/requirements/location aliases share position IDs. Imprint reviewed; metadata and original summaries only."
+    },
+    "endpoint_verified_at": "2026-10-27T12:04:32.431Z",
+    "terms_reviewed_at": "2026-10-27T12:04:32.431Z",
+    "terms_urls": [
+      "https://matchandmake.de/impressum/"
+    ],
+    "terms_review_method": "Official website links exact own Recruitee custom-domain board. Whole offers array embedded in PublicApp; exact description/requirements/location aliases share position IDs. Imprint reviewed; metadata and original summaries only.",
+    "robots_url": "https://karriere.matchandmake.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T12:04:32.431Z",
+    "verified_at": "2026-10-27T12:04:32.431Z",
+    "detail_template": "matchandmake-recruitee"
+  },
+  {
     "id": "mawave-personio",
     "company_id": "mawave",
     "ats": "personio",
@@ -1932,6 +2055,39 @@
     "public_api_documentation": "https://docs.greenhouse.io/job-board.html"
   },
   {
+    "id": "omr-jobs-native",
+    "company_id": "omr",
+    "ats": "native-approved",
+    "board_identifier": "omr",
+    "board_url": "https://omr.com/de/jobs-hr/jobs",
+    "endpoint": "https://omr.com/de/jobs-hr/jobs",
+    "allowed_hosts": [
+      "omr.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://omr.com/de/jobs-hr/jobs",
+      "target": "https://omr.com/de/jobs-hr/jobs",
+      "method": "Public native structured list/detail facts, 51 jobs across 3 complete pages. Linked AGB govern event tickets, no observed restriction on factual metadata. No feed/full-text license inferred: own summaries and source attribution only; original description processed transiently for scope and skills."
+    },
+    "endpoint_verified_at": "2026-10-27T12:04:32.431Z",
+    "terms_reviewed_at": "2026-10-27T12:04:32.431Z",
+    "terms_urls": [
+      "https://omr.com/de/agb"
+    ],
+    "terms_review_method": "Public native structured list/detail facts, 51 jobs across 3 complete pages. Linked AGB govern event tickets, no observed restriction on factual metadata. No feed/full-text license inferred: own summaries and source attribution only; original description processed transiently for scope and skills.",
+    "robots_url": "https://omr.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T12:04:32.431Z",
+    "verified_at": "2026-10-27T12:04:32.431Z",
+    "detail_template": "omr-nuxt",
+    "multi_employer": true,
+    "partner_label": "OMR Jobs",
+    "partner_home": "https://omr.com/de/jobs-hr/jobs"
+  },
+  {
     "id": "omr-personio",
     "company_id": "omr",
     "ats": "personio",
@@ -2109,6 +2265,36 @@
     "robots_url": "https://peter-park.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-10-26T22:01:45.914Z",
     "verified_at": "2026-10-26T22:01:45.914Z"
+  },
+  {
+    "id": "pilot-native",
+    "company_id": "pilot",
+    "ats": "native-approved",
+    "detail_template": "pilot-widget",
+    "board_identifier": "pilot",
+    "board_url": "https://www.pilot.de/karriere/",
+    "endpoint": "https://www.pilot.de/karriere/",
+    "allowed_hosts": [
+      "www.pilot.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.pilot.de/karriere/",
+      "target": "https://www.pilot.de/job/mediaplanerin-digital-m-w-d-x/",
+      "method": "Official own complete teamtailor widget contains19native job cards; client-side pagination only, whole list embedded. Native matching detail and JobPosting checked."
+    },
+    "endpoint_verified_at": "2026-10-27T12:09:09.576Z",
+    "terms_reviewed_at": "2026-10-27T12:09:09.576Z",
+    "terms_urls": [
+      "https://www.pilot.de/impressum/"
+    ],
+    "terms_review_method": "Imprint reviewed, no explicit metadata or automation restriction observed. Only factual metadata/own summary, no full-text/license or logo reuse inferred.",
+    "robots_url": "https://www.pilot.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T12:09:09.576Z",
+    "verified_at": "2026-10-27T12:09:09.576Z"
   },
   {
     "id": "plancraft-ashby",

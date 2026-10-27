@@ -20,6 +20,7 @@ export function mergeSource(previous,incoming,result,now) {
   });
   const current = new Map(incoming.map(j=>[j.id,j]));
   for (const old of previous) {
+    if(result.unconfirmed_ids?.includes(old.source_job_id)){current.set(old.id,{...old,status:'review'});continue;}
     if(result.closed_ids?.includes(old.source_job_id)){current.set(old.id,{...old,last_seen:now,status:'closed'});continue;}
     const next = current.get(old.id);
     if (next) {

@@ -13,13 +13,17 @@ import {fetchHirschen} from './hirschen.js';
 import {parseUnitedBoard,parseUnitedDetail} from './united-internet.js';
 import {hash} from '../../lib/safe.js';
 import {reusableDetail} from '../detail-cache.js';
+import {fetchNative} from './south-native.js';
+import {fetchJobicy} from './jobicy.js';
 
 export async function fetchBoard(source,client,previous={},checkRobots=async()=>{},now=new Date().toISOString()) {
   const headers={};
-  const detailBoard=['personio-html','smarketer-html','softgarden','united-internet-html'].includes(source.ats);
+  const detailBoard=['personio-html','smarketer-html','softgarden','united-internet-html','native-approved'].includes(source.ats);
   if(!detailBoard&&previous.complete_snapshot && previous.etag) headers['if-none-match']=previous.etag;
   else if(!detailBoard&&previous.complete_snapshot && previous.last_modified) headers['if-modified-since']=previous.last_modified;
   const response=await client.get(source.endpoint,{hosts:source.allowed_hosts,headers});
+  if(source.ats==='native-approved')return fetchNative(source,client,response,checkRobots,previous,now);
+  if(source.ats==='jobicy-api')return fetchJobicy(source,client,response,checkRobots,previous);
   if(source.ats==='arbeitnow-api')return fetchArbeitnow(source,client,response,checkRobots);
   if(source.ats==='vodafone-public')return fetchVodafone(source,client,response,checkRobots,previous,now);
   if(source.ats==='hirschen-public')return fetchHirschen(source,client,response,checkRobots,previous,now);

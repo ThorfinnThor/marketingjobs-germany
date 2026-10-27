@@ -4061,7 +4061,26 @@
       "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
       "full_description_republication": false
     },
-    "blockers": []
+    "blockers": [],
+    "additional_sources": [
+      {
+        "company_id": "omr",
+        "name": "OMR",
+        "official_website": "https://omr.com/de/jobs-hr/jobs",
+        "careers_url": "https://omr.com/de/jobs-hr/jobs",
+        "ats": "native-approved",
+        "status": "verified",
+        "verified_at": "2026-10-27T12:04:32.431Z",
+        "publication_mode": "metadata-only",
+        "terms": {
+          "urls": [
+            "https://omr.com/de/agb"
+          ],
+          "review_method": "Public native structured list/detail facts, 51 jobs across 3 complete pages. Linked AGB govern event tickets, no observed restriction on factual metadata. No feed/full-text license inferred: own summaries and source attribution only; original description processed transiently for scope and skills.",
+          "full_description_republication": false
+        }
+      }
+    ]
   },
   {
     "company_id": "oviva",
@@ -7124,5 +7143,570 @@
       "full_description_republication": false
     },
     "blockers": []
+  },
+  {
+    "company_id": "deitron",
+    "name": "Deitron Digitalagentur GmbH",
+    "official_website": "https://www.deitron.de/",
+    "careers_url": "https://www.deitron.de/karriere",
+    "ats": "native-approved",
+    "status": "verified",
+    "verified_at": "2026-10-27T12:04:32.431Z",
+    "publication_mode": "metadata-only",
+    "terms": {
+      "urls": [
+        "https://www.deitron.de/impressum",
+        "https://www.deitron.de/agb"
+      ],
+      "review_method": "Own complete ItemList of JobPosting metadata. Imprint and service-customer AGB reviewed; no metadata/automation prohibition observed. Only factual metadata and original summaries; no full-text or logo reuse.",
+      "full_description_republication": false
+    }
+  },
+  {
+    "company_id": "matchandmake",
+    "name": "matchandmake GmbH",
+    "official_website": "https://matchandmake.de/",
+    "careers_url": "https://matchandmake.de/",
+    "ats": "native-approved",
+    "status": "verified",
+    "verified_at": "2026-10-27T12:04:32.431Z",
+    "publication_mode": "metadata-only",
+    "terms": {
+      "urls": [
+        "https://matchandmake.de/impressum/"
+      ],
+      "review_method": "Official website links exact own Recruitee custom-domain board. Whole offers array embedded in PublicApp; exact description/requirements/location aliases share position IDs. Imprint reviewed; metadata and original summaries only.",
+      "full_description_republication": false
+    }
+  },
+  {
+    "company_id": "burda",
+    "name": "Hubert Burda Media",
+    "official_website": "https://www.burda.com/",
+    "careers_url": "https://www.burda.com/de/karriere/suche/",
+    "ats": "native-approved",
+    "status": "verified",
+    "verified_at": "2026-10-27T12:04:32.431Z",
+    "publication_mode": "metadata-only",
+    "terms": {
+      "urls": [
+        "https://www.burda.com/de/impressum/"
+      ],
+      "review_method": "Own complete native careers list; 52 jobs over 3 pages with explicit count and page position. Generic copyright, no observed factual-metadata/automation prohibition. No full-text or logo reuse; factual metadata and original summaries only.",
+      "full_description_republication": false
+    }
+  },
+  {
+    "company_id": "jobicy",
+    "name": "Jobicy (Stellenquelle)",
+    "official_website": "https://jobicy.com/",
+    "careers_url": "https://jobicy.com/api/jobs?count=200&geo=germany&industry=marketing",
+    "ats": "jobicy-api",
+    "status": "verified",
+    "verified_at": "2026-10-27T12:04:32.431Z",
+    "publication_mode": "metadata-only",
+    "terms": {
+      "urls": [
+        "https://jobicy.com/jobs-rss-feed"
+      ],
+      "review_method": "Official API fair-use and FAQ explicitly permit own job boards, storage and commercial use with attribution and unchanged Jobicy listing/apply URLs. Public API only, no paid key. Seven-day discovery plus batch active/closed/unknown checks for stored jobs. Only explicit Germany jobGeo qualifies; no Europe/EMEA/headquarters inference.",
+      "full_description_republication": false
+    }
+  },
+  {
+    "company_id": "klickpiloten",
+    "name": "KlickPiloten GmbH",
+    "official_website": "https://klickpiloten.de/",
+    "careers_url": "https://klickpiloten.de/agentur/online-marketing-stellenangebote",
+    "ats": "personio",
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": true,
+    "terms": {
+      "urls": [
+        "https://klickpiloten.de/impressum",
+        "https://klickpiloten.de/academy/faq-events-agb"
+      ],
+      "review_method": "Official imprint explicitly requires prior written consent for reproduction of information or data (https://klickpiloten.de/impressum, paragraph before general copyright). Concrete restriction, not only generic copyright notice. Hold automated import pending authorized metadata-use assessment; no bypass via alternative native page.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "hold_explicit_information_data_copying_restriction"
+    ]
+  },
+  {
+    "company_id": "nayoki",
+    "name": "Nayoki Performance GmbH",
+    "official_website": "https://nayoki.com/",
+    "careers_url": "https://nayoki.com/karriere/",
+    "ats": "native-nayoki-hrworks",
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": true,
+    "terms": {
+      "urls": [
+        "https://nayoki.com/impressum/",
+        "https://nayoki.com/agb/"
+      ],
+      "review_method": "Official imprint reserves website copyright including databases, permits intended browser retrieval, requires consent for reproduction/distribution outside statutory copyright limits. No explicit robot or factual-metadata prohibition observed, but parent must assess metadata-only use. Service AGB govern customers/deliverables. No full-text reuse.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "pending_website_copyright_metadata_policy_review"
+    ]
+  },
+  {
+    "company_id": "banauten",
+    "name": "Banauten GmbH",
+    "official_website": "https://www.banauten.com/",
+    "careers_url": "https://www.banauten.com/karriere",
+    "ats": "personio",
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": true,
+    "terms": {
+      "urls": [
+        "https://www.banauten.com/impressum"
+      ],
+      "review_method": "Imprint inspected; generic copyright reservation/permission requirement for protected content, private copying only. Metadata-only must be assessed by parent; no full-text reuse.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "pending_policy_or_runtime_verification"
+    ]
+  },
+  {
+    "company_id": "mohrstade",
+    "name": "Mohr & Stade GmbH",
+    "official_website": "https://mohrstade.com/",
+    "careers_url": "https://mohrstade.com/career/",
+    "ats": "native-mohrstade",
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": true,
+    "terms": {
+      "urls": [
+        "https://mohrstade.de/impressum/"
+      ],
+      "review_method": "Official imprint inspected; business identity and legal privacy link present. No full-text license inferred, parent metadata review pending.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "pending_policy_or_runtime_verification"
+    ]
+  },
+  {
+    "company_id": "seowerk",
+    "name": "seowerk GmbH",
+    "official_website": "https://www.seowerk.de/",
+    "careers_url": "https://www.seowerk.de/karriere/",
+    "ats": "native-seowerk",
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": true,
+    "terms": {
+      "urls": [
+        "https://www.seowerk.de/impressum/"
+      ],
+      "review_method": "Imprint inspected: generic copyright reservations and private/noncommercial copying notice; no full-text reuse. Parent assess metadata-only rights/robots.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "pending_policy_or_runtime_verification"
+    ]
+  },
+  {
+    "company_id": "adamicus",
+    "name": "adamicus GmbH",
+    "official_website": "https://www.adamicus.de/",
+    "careers_url": "https://www.adamicus.de/karriere",
+    "ats": "native-adamicus",
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": true,
+    "terms": {
+      "urls": [
+        "https://www.adamicus.de/rechtliche-hinweise"
+      ],
+      "review_method": "Legal notice restricts downloads/copying to private/noncommercial use and protected-content redistribution without permission. Parent policy review required; no full-text/public-content copying. Do not activate blindly.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "pending_policy_or_runtime_verification"
+    ]
+  },
+  {
+    "company_id": "ommax",
+    "name": "OMMAX GmbH",
+    "official_website": "https://www.ommax.com/",
+    "careers_url": "https://www.ommax.com/en_en/career/jobs-at-ommax",
+    "ats": "native-ommax",
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": true,
+    "terms": {
+      "urls": [
+        "https://www.ommax.com/en_en/terms-of-use"
+      ],
+      "review_method": "Official terms of use link opened; substantive restriction review by parent pending. No full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "pending_policy_or_runtime_verification"
+    ]
+  },
+  {
+    "company_id": "efly",
+    "name": "eFLY Marketplace Services GmbH",
+    "official_website": "https://efly-amz.com/",
+    "careers_url": "https://efly-amz.com/karriere",
+    "ats": "native-efly",
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": true,
+    "terms": {
+      "urls": [
+        "https://efly-amz.com/agb"
+      ],
+      "review_method": "Official AGB opened, service customer conditions; native metadata review by parent pending, no full-text license.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "pending_policy_or_runtime_verification"
+    ]
+  },
+  {
+    "company_id": "baetter",
+    "name": "BAETTER GmbH",
+    "official_website": "https://www.baetter.io/",
+    "careers_url": "https://www.baetter.io/jobs",
+    "ats": "native-baetter",
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": true,
+    "terms": {
+      "urls": [
+        "https://www.baetter.io/impressum"
+      ],
+      "review_method": "Official imprint inspected; generic copyright permission requirement outside statutory limits. No full-text reuse license, parent metadata-only review pending.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "pending_policy_or_runtime_verification"
+    ]
+  },
+  {
+    "company_id": "pn21",
+    "name": "PN21 GmbH",
+    "official_website": "https://www.pn21.de/",
+    "careers_url": "https://www.pn21-karriere.de/",
+    "ats": "native-pn21",
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": false,
+    "terms": {
+      "urls": [
+        "https://pn21.de/impressum/"
+      ],
+      "review_method": "Official imprint clicked, PN21 identity verified, no special copying restriction observed there. Parent must verify current robots/metadata terms and main-site outbound provenance.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "pending_outbound_official_link_and_policy_verification"
+    ]
+  },
+  {
+    "company_id": "hurra",
+    "name": "Hurra Communications GmbH",
+    "official_website": "https://www.hurra.com/",
+    "careers_url": "https://www.hurra.com/de/karriere",
+    "ats": "join",
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": true,
+    "terms": {
+      "urls": [
+        "https://www.hurra.com/de/agb",
+        "https://join.com/en/terms"
+      ],
+      "review_method": "Official agency AGB inspected: customer service contracts. JOIN company terms opened, no scraping restriction found by simple term search; parent must fully review applicable platform terms/robots before integration. No full-text license.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "pending_unsupported_ats_policy_and_de_eligibility"
+    ]
+  },
+  {
+    "company_id": "globalist",
+    "name": "Globalist GmbH",
+    "official_website": "https://www.globalists.de/",
+    "careers_url": "https://www.globalists.de/jobs",
+    "ats": "native-globalist-funnel",
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": true,
+    "terms": {
+      "urls": [
+        "https://www.globalists.de/jobs"
+      ],
+      "review_method": "Legal footer not visible in web careers extraction, parent must inspect raw official portal/footer.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "pending_portal_rendering_provenance_and_policy"
+    ]
+  },
+  {
+    "company_id": "pilot-agenturgruppe",
+    "name": "pilot Agenturgruppe",
+    "official_website": "https://www.pilot.de/",
+    "careers_url": "https://www.pilot.de/karriere/",
+    "ats": "native-pilot-or-teamtailor",
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": true,
+    "terms": {
+      "urls": [
+        "https://www.pilot.de/impressum/",
+        "https://www.pilot.de/datenschutz/"
+      ],
+      "review_method": "Fresh official imprint2026-10-27 inspected: operator identity and plain image/text copyright notice; no explicit metadata/crawling restriction observed. No full-text license inferred.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "pending_native_robots_runtime"
+    ]
+  },
+  {
+    "company_id": "dentsu",
+    "name": "dentsu Germany",
+    "official_website": "https://www.dentsu.com/de/de/",
+    "careers_url": "https://www.dentsu.com/de/de/karriere",
+    "ats": "workday",
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": true,
+    "terms": {
+      "urls": [
+        "https://www.dentsu.com/de/de/karriere"
+      ],
+      "review_method": "No full-text reuse rights established; metadata-only summaries required; review linked legal terms before activation.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "pending_workday_runtime_robots_terms_and_actual_de_count"
+    ]
+  },
+  {
+    "company_id": "wpp-media",
+    "name": "WPP Media / GroupM",
+    "official_website": "https://www.wppmedia.com/local/de",
+    "careers_url": "https://www.wppmedia.com/de/careers",
+    "ats": "greenhouse",
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": true,
+    "terms": {
+      "urls": [
+        "https://www.wppmedia.com/de/pages/terms-of-use"
+      ],
+      "review_method": "Current2026-10-27 terms still section3: copyingonly incidental/private; links beyondhomepage requireexpresswrittenpermission. Existingholdpreserved; no alternateGHroute to evade.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "hold_restrictive_copying_and_deeplinking_terms"
+    ]
+  },
+  {
+    "company_id": "crossmedia",
+    "name": "CROSSMEDIA",
+    "official_website": "https://www.xmedia.com/",
+    "careers_url": "https://www.xmedia.com/careers/",
+    "ats": null,
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": true,
+    "terms": {
+      "urls": [
+        "https://www.xmedia.com/termsofuse/"
+      ],
+      "review_method": "ExplicitUnauthorizedUseclauseprohibits spiders,robots,dataminingandautomatedcataloguing/download/storage/distribution. Alsootherthanpersonaluse requireswrittenconsent. Hold,noresearchalternateATSforevasion.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "hold_explicit_automated_cataloguing_prohibition"
+    ]
+  },
+  {
+    "company_id": "digitl",
+    "name": "Digitl GmbH",
+    "official_website": "https://www.digitl.com/",
+    "careers_url": "https://www.digitl.com/company/career",
+    "ats": "kenjo-native-empty",
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": false,
+    "terms": {
+      "urls": [
+        "https://www.digitl.com/terms-of-use"
+      ],
+      "review_method": "Raw official Terms of Use inspected: clause2 prohibits reproduction, distribution or use without prior written consent. Broad website-content restriction; hold, no alternate Kenjo endpoint to evade.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "hold_explicit_reproduction_distribution_use_restriction"
+    ]
+  },
+  {
+    "company_id": "fischerappelt",
+    "name": "fischerAppelt Gruppe",
+    "official_website": "https://www.fischerappelt.de/",
+    "careers_url": "https://www.fischerappelt.de/karriere/jobs",
+    "ats": "native-fischerappelt",
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": true,
+    "terms": {
+      "urls": [
+        "https://www.fischerappelt.de/impressum"
+      ],
+      "review_method": "Officialimprintcorporateidentity,noadditionalwebsitereuserestrictionobserved. No full-textlicense.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "pending_complete_board_native_parser_robots"
+    ]
+  },
+  {
+    "company_id": "zooplus-native",
+    "name": "zooplus",
+    "official_website": null,
+    "careers_url": null,
+    "ats": null,
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": false,
+    "terms": {
+      "urls": [],
+      "review_method": "See source-expansion-1000.md; runtime and rights verification still required.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Not approved for production import; estimates are not published jobs."
+    ]
+  },
+  {
+    "company_id": "haufe-native",
+    "name": "Haufe Group",
+    "official_website": null,
+    "careers_url": null,
+    "ats": null,
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": false,
+    "terms": {
+      "urls": [],
+      "review_method": "See source-expansion-1000.md; runtime and rights verification still required.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Not approved for production import; estimates are not published jobs."
+    ]
+  },
+  {
+    "company_id": "check24-native",
+    "name": "CHECK24",
+    "official_website": null,
+    "careers_url": null,
+    "ats": null,
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": false,
+    "terms": {
+      "urls": [],
+      "review_method": "See source-expansion-1000.md; runtime and rights verification still required.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Not approved for production import; estimates are not published jobs."
+    ]
+  },
+  {
+    "company_id": "burda-native",
+    "name": "Hubert Burda Media",
+    "official_website": null,
+    "careers_url": null,
+    "ats": null,
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": false,
+    "terms": {
+      "urls": [],
+      "review_method": "See source-expansion-1000.md; runtime and rights verification still required.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Not approved for production import; estimates are not published jobs."
+    ]
+  },
+  {
+    "company_id": "liebherr-native",
+    "name": "Liebherr Group",
+    "official_website": null,
+    "careers_url": "https://www.liebherr.com/de-int/karriere/karriere-5370600",
+    "ats": null,
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": false,
+    "terms": {
+      "urls": [],
+      "review_method": "See source-expansion-1000.md; runtime and rights verification still required.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Not approved for production import; estimates are not published jobs."
+    ]
+  },
+  {
+    "company_id": "bosch-native",
+    "name": "Bosch Group",
+    "official_website": null,
+    "careers_url": null,
+    "ats": null,
+    "status": "pending",
+    "verified_at": "2026-10-27T12:26:01.971038+00:00",
+    "publication_mode": "not-approved",
+    "official_link_verified": false,
+    "terms": {
+      "urls": [],
+      "review_method": "See source-expansion-1000.md; runtime and rights verification still required.",
+      "full_description_republication": false
+    },
+    "blockers": [
+      "Not approved for production import; estimates are not published jobs."
+    ]
   }
 ]
