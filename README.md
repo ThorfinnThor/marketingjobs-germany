@@ -114,6 +114,8 @@ importieren, testen, nur geänderte Daten committen und in derselben Pipeline
 deployen. Nur der Snapshot-Job hat `contents:write`; Publish ist serialisiert.
 Überholter main-Stand wird abgewiesen, kein Force-Push. Öffentliche Build-Hashes
 verhindern unveränderte Deployments; `force_deploy=true` erlaubt Wiederholung.
+Die Live-Prüfung bestätigt Build-Hash und echte 404 mit begrenzten Wiederholungen,
+falls die Assets nach dem Upload noch nicht am abgefragten Auslieferungspunkt anliegen.
 Keine Keep-alive-Commits oder dauerhaften Build-Artefakte. Fehlende Deploy-Secrets
 werden als Fehler gemeldet, während geprüfte Snapshots erhalten bleiben.
 

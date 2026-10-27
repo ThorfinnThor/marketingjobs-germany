@@ -120,5 +120,16 @@ jobs:
             exit 0
           fi
           npm run deploy
-          test "$(curl --fail --silent --show-error --max-time 20 "$SITE_URL/build-hash.txt")" = "$expected"
-          test "$(curl --silent --output /dev/null --write-out '%{http_code}' --max-time 15 "$SITE_URL/this-page-must-not-exist-404/")" = '404'
+          # Asset activation can reach the serving edge after Wrangler returns.
+          # Verify the published content with bounded retries before reporting failure.
+          for attempt in {1..8}; do
+            actual=$(curl --fail --silent --show-error --max-time 5 "$SITE_URL/build-hash.txt" || true)
+            missing=$(curl --silent --output /dev/null --write-out '%{http_code}' --max-time 5 "$SITE_URL/this-page-must-not-exist-404/" || true)
+            if [ "$actual" = "$expected" ] && [ "$missing" = '404' ]; then
+              echo "Live build and 404 verified (attempt $attempt)."
+              exit 0
+            fi
+            if [ "$attempt" -lt 8 ]; then sleep 3; fi
+          done
+          echo '::error::Cloudflare upload completed, but the expected live build and 404 could not be confirmed within bounded retries.'
+          exit 1
