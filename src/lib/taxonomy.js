@@ -40,7 +40,8 @@ export function classify(title, description = '') {
   if(/initiativbewerbung|speculative application|open application|talent\s*(?:pool|community)|future (?:talent|opportunities)/i.test(t))return {decision:'reject',category:null,confidence:0.99,reasons:['Talentpool/Initiativbewerbung ohne konkrete offene Stelle'],version:'marketing-de-en-v5'};
   const excluded = /\b(?:software|backend|frontend|full[ -]?stack|performance|growth)\s+(?:engineer|developer)|\b(?:sales|vertrieb|recruit(?:er|ing)|talent acquisition|public relations|event manager|people.{0,5}culture|HR.{0,5}office)\b/i;
   const strong = categories.filter(c => c.core && c.pattern.test(t));
-  if (excluded.test(t) || /\b(?:engineer|developer|entwickler|product manager|decision scientist|data scientist|business development|new business|account executive|customer success|finance|financial|accounting|procurement|sourcing|FP&A|commercial media|IT inhouse|ERP|system administrator)\b/i.test(t)) return { decision:'reject', category:null, confidence:0.99, reasons:['Ausgeschlossene Rollenfamilie im Titel'], version:'marketing-de-en-v5' };
+  const marketingSupportLead=/sales support\s*&\s*marketingkommunikation/i.test(t)&&/lead nurtur/i.test(tasks)&&/eigenverantwortlich/i.test(tasks)&&/CRM/i.test(tasks)&&/erfolgsmessung.*kampagnen/i.test(tasks);
+  if (excluded.test(t)&&!marketingSupportLead || /\b(?:engineer|developer|entwickler|product manager|decision scientist|data scientist|business development|new business|account executive|customer success|finance|financial|accounting|procurement|sourcing|FP&A|commercial media|IT inhouse|ERP|system administrator)\b/i.test(t)) return { decision:'reject', category:null, confidence:0.99, reasons:['Ausgeschlossene Rollenfamilie im Titel'], version:'marketing-de-en-v5' };
   const titleHits = categories.filter(c => c.pattern.test(t) && (c.id!=='crm-lifecycle'||/\bCRM\b|(?:customer|user|marketing|email) lifecycle|lifecycle marketing|retention marketing/i.test(t)));
   const taskHits = categories.filter(c => c.pattern.test(tasks) && (c.id!=='crm-lifecycle'||/\bCRM\b|(?:customer|user|marketing|email) lifecycle|lifecycle marketing|retention marketing/i.test(tasks)));
   const commerce=/\be[ -]?commerce\b/i.test(t)&&/\b(?:manager|specialist|lead|head)\b/i.test(t);
@@ -58,7 +59,7 @@ export function classify(title, description = '') {
   const taskProvenLoyalty=/\bloyalty\b/i.test(t)&&/aktivier|loyalisier|segmentier|customer journey|personalisier|\bCRM\b/i.test(tasks);
   if(taskProvenLoyalty&&!taskHits.some(c=>c.id==='crm-lifecycle'))taskHits.push(categories.find(c=>c.id==='crm-lifecycle'));
   const marketingTitle = creative&&coreTask||taskProvenConsulting||taskProvenPaidProject||taskProvenDigitalAnalyst||taskProvenLoyalty||marketingTask&&/social.*(?:project manager|strategy|planning)/i.test(t)||/marketing|marketer|\bSEA\b|\bSEO\b|\bPPC\b|paid (?:social|media|search)|media buy|(?:digital )?media (?:plann|consult|strateg|manager|investment)|mediaplan|user acquisition|demand gen|\bCRM\b|lifecycle|conversion rate|social media|(?:performance|growth) (?:manager|lead|director|strateg)|(?:head|director) (?:of )?(?:performance|growth)/i.test(t);
-  let match = titleHits.find(c => c.core) || titleHits[0];
+  let match = marketingSupportLead?categories.find(c=>c.id==='marketing-management'):titleHits.find(c => c.core) || titleHits[0];
   if (match) reasons.push(`Titel: ${match.label}`);
   if (!match && (marketingTitle||commerceMarketing) && taskHits.length) { match = taskHits[0]; reasons.push(`Aufgabenabschnitt: ${match.label}`); }
   if(!match&&marketingTitle&&/kampagn|campaign|funnel|budget|conversion/i.test(tasks)) {
@@ -89,6 +90,7 @@ export function extractSkills(title, description) {
   });
 }
 export function shouldFetchMarketingDetail(title) {
+  if(/sales support\s*&\s*marketingkommunikation/i.test(title))return true;
   const result=classify(title);
   if(result.decision!=='reject')return true;
   if(result.reasons.some(r=>/Ausgeschlossene|Talentpool/.test(r)))return false;

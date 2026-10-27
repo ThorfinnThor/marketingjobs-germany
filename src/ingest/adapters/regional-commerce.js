@@ -10,6 +10,51 @@ function section(body,start,end){const a=start.exec(body);if(!a)fail('Regionale 
 function base(id,title,link,s,more={}){if(!id||!plain(title))fail('Regionale Arbeitgeber: Identität fehlt');return{id:String(id),title:plain(title),url:url(link,s),description:'',date_posted:null,...more};}
 const schema=html=>[...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)].flatMap(m=>{const d=JSON.parse(m[1]);return d['@graph']||[d];}).find(j=>j['@type']==='JobPosting');
 
+export function parseCarnegieaList(html,s){
+ // The visible CMS list is authoritative; its unrelated Marketplace schema is stale.
+ if(!html.includes('</html>')||!html.includes('fs-list-element="list"')||!plain(html).includes('Aktuelle Positionen')||/class="[^"]*w-pagination-next/.test(html))fail('Carnegiea: vollständige sichtbare Liste fehlt');
+ const cards=[...html.matchAll(/<div role="listitem" class="w-dyn-item">([\s\S]*?)(?=<div role="listitem" class="w-dyn-item">|<\/section>)/g)];
+ const jobs=cards.map(m=>{const title=m[1].match(/<h3[^>]*>([\s\S]*?)<\/h3>/)?.[1],href=m[1].match(/href="(https:\/\/bewerbermanagement\.net\/jobposting\/([a-f0-9]{40})0)"/)?.[1],id=href?.match(/\/([a-f0-9]{40})0$/)?.[1],employment=plain(m[1].match(/fs-list-field="filter"[^>]*>([^<]+)/)?.[1]||'');return base(id,title,href,s,{employment_type:employment||null});});
+ if(!jobs.length||jobs.length!==[...html.matchAll(/href="https:\/\/bewerbermanagement\.net\/jobposting\//g)].length)fail('Carnegiea: unvollständige Stellenkarten');
+ return unique(jobs);
+}
+export function parseCarnegieaDetail(html,r,s){
+ const j=schema(html),title=plain(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]||''),canonical=html.match(/<link[^>]*href="([^"]+)"[^>]*rel="canonical"/)?.[1];
+ if(!j||j.identifier?.value!==r.id||j.hiringOrganization?.name!=='Carnegiea GmbH'||plain(j.title)!==title||!canonical||new URL(url(canonical,s)).pathname!=='/jobposting/'+r.id)fail('Carnegiea: abweichende kanonische Detailidentität');
+ // The student role has a shorter card title; no arbitrary title substitution.
+ if(title!==r.title&&!(r.employment_type==='Werkstudent'&&title==='Werkstudent '+r.title.replace('Manager','Management')))fail('Carnegiea: Kartentitel widersprüchlich');
+ const a=j.jobLocation?.address;if(!a?.addressLocality||a.addressCountry?.toUpperCase()!=='DE')fail('Carnegiea: konkreter deutscher Arbeitsplatz fehlt');
+ const body=plain(html),tasks=section(body,/Deine Aufgaben/i,/Das bringst Du mit/i),profile=section(body,/Das bringst Du mit/i,/Das bieten wir/i);
+ return{...r,title,url:url(canonical,s),description:'Deine Aufgaben:\n'+tasks+'\nDein Profil:\n'+profile,locations:[{label:a.addressLocality,city:a.addressLocality,region:a.addressRegion==='BW'?'Baden-Württemberg':a.addressRegion,country:'DE'}],date_posted:j.datePosted||null,valid_through:j.validThrough||null};
+}
+export function parseZwickList(html,s){
+ const count=(html.match(/class="joboffer_container"/g)||[]).length;
+ if(!html.includes('</html>')||!plain(html).includes('alle offenen Stellen der ZwickRoell Gruppe')||/class="[^"]*(?:pagination|page-numbers)|id="joblist_navigator"/.test(html))fail('ZwickRoell: vollständige ungefilterte Liste fehlt');
+ const cards=[...html.matchAll(/<div class="joboffer_container"[^>]*>([\s\S]*?)(?=<div class="joboffer_container"|<div id="rexx_footer")/g)];
+ const jobs=cards.map(m=>{const a=m[1].match(/<a[^>]*href="([^"]+-de-j(\d+)\.html)"[^>]*>([\s\S]*?)<\/a>/);if(!a)fail('ZwickRoell: Stellenlink fehlt');return base(a[2],a[3],a[1],s);});
+ if(!count||jobs.length!==count)fail('ZwickRoell: abgeschnittene Stellenliste');return unique(jobs);
+}
+export function parseZwickDetail(html,r,s){
+ const j=schema(html),title=plain(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]||'');
+ if(!j||plain(j.title)!==r.title||title!==r.title||!j.responsibilities||!j.qualifications||j.hiringOrganization?.name!=='ZwickRoell GmbH & Co. KG')fail('ZwickRoell: Detailidentität/Aufgaben fehlen');
+ const a=j.jobLocation?.address;if(!a?.addressLocality||a.addressCountry!=='DE')fail('ZwickRoell: deutscher Arbeitsplatz fehlt');
+ // Schema entities include German named entities, decoded by a transient HTML wrapper.
+ const clean=v=>plain(String(v).replace(/&(auml|ouml|uuml|Auml|Ouml|Uuml|szlig);/g,(_,n)=>({auml:'ä',ouml:'ö',uuml:'ü',Auml:'Ä',Ouml:'Ö',Uuml:'Ü',szlig:'ß'}[n])));
+ return{...r,description:'Deine Aufgaben:\n'+clean(j.responsibilities)+'\nDein Profil:\n'+clean(j.qualifications),locations:[{label:a.addressLocality,city:a.addressLocality,region:a.addressRegion,country:'DE'}],date_posted:j.datePosted||null,valid_through:j.validThrough||null,employment_type:j.employmentType==='FULL_TIME'?'Vollzeit':null,remote_type:/an einzelnen Tagen im Homeoffice/.test(plain(html))?'Hybrid':null};
+}
+export function parseShopDirect(html,s){
+ if(!html.includes('</html>')||!plain(html).includes('Offene Stellen:')||!html.includes('id="stellenAccordion"')||!plain(html).includes('Fragen rund um deine Bewerbung bei ShopDirect'))fail('ShopDirect: vollständige Inline-Liste fehlt');
+ const list=html.slice(html.indexOf('id="stellenAccordion"'),html.indexOf('Fragen rund um deine Bewerbung bei ShopDirect')),heads=[...list.matchAll(/<h3 class="accordion-header" id="(heading\d+)">([\s\S]*?)<\/h3>/g)];
+ if(!heads.length||heads.length!==(list.match(/class="accordion-item"/g)||[]).length)fail('ShopDirect: abgeschnittene Stellenbereiche');
+ return unique(heads.map((m,i)=>{const body=plain(list.slice(m.index,heads[i+1]?.index||list.length)),r=base(m[1],m[2],s.board_url+'#'+m[1],s,{section_id:m[1]});if(!candidate(r.title))return r;
+  const tasks=section(body,/Deine Hauptaufgaben\s*:/i,/Das bringst du mit\s*:|So bist du\s*:/i),profile=section(body,/Das bringst du mit\s*:|So bist du\s*:/i,/Das bieten wir(?: dir)?\s*:/i);
+  // Shared careers context establishes a German office; the HQ alone does not
+  // establish the individual job's city. Leave it unknown until stated per role.
+  if(!plain(html).includes('Headquarter in Blaubeuren')||!plain(html).includes('persönliche Präsenz'))fail('ShopDirect: deutscher Präsenz-/Standortkontext fehlt');
+  return{...r,description:'Deine Aufgaben:\n'+tasks+'\nDein Profil:\n'+profile,locations:[{label:'Deutschland',country:'DE'}],employment_type:/Werkstudent/i.test(r.title)?'Werkstudent':/Praxissemester/.test(r.title)?'Praktikum':null,remote_type:/Hybrides Arbeiten|Homeoffice/.test(body)?'Hybrid':null};
+ }));
+}
+
 export function parseLidlPage(d,s,page){
  const m=d.meta;if(!Array.isArray(d.jobs)||!m||m.page!==page||m.resultsPerPage!==10||m.count!==d.jobs.length||!Number.isInteger(m.totalCount)||m.totalCount<0||m.totalCount>120||d.jobs.length!==Math.min(10,Math.max(0,m.totalCount-(page-1)*10)))fail('Lidl: unvollständige/geänderte Pagination');
  const jobs=unique(d.jobs.map(j=>{const r=base(j.requisitionId,j.title,j.jobDetailUrl,s);if(!new URL(r.url).pathname.endsWith('-'+r.id))fail('Lidl: URL/Stellen-ID widersprüchlich');if(!candidate(r.title))return r;
@@ -60,14 +105,17 @@ export async function fetchCommerce(s,client,first,robots,previous,now){
   if(!first.body.includes('joinus.decathlon-karriere.de')||!first.body.includes('jobAdsListing-'))fail('Decathlon: freigegebene Arbeitgeberseite verändert');
   for(let page=1;page===1||(page-1)*20<total;page++){const endpoint=decathlonListUrl(page);await robots(s,endpoint);const n=parseDecathlonPage(JSON.parse((await client.post(endpoint,{filters:{brands:decathlonBrands}},{hosts:s.allowed_hosts})).body),s);if(total!==undefined&&n.total!==total)fail('Decathlon: Gesamtzahl verändert');total=n.total;if(n.jobs.length!==Math.min(20,total-(page-1)*20))fail('Decathlon: abgeschnittene Seite');jobs.push(...n.jobs);}
  }else if(type==='motor-native')jobs=parseMotorList(first.body,s);
- else if(type==='metzler-native')jobs=parseMetzlerList(first.body,s);else fail('Ungeprüfte regionale Arbeitgeberquelle');
+ else if(type==='metzler-native')jobs=parseMetzlerList(first.body,s);
+ else if(type==='carnegiea-native')jobs=parseCarnegieaList(first.body,s);
+ else if(type==='zwick-native')jobs=parseZwickList(first.body,s);
+ else if(type==='shopdirect-inline')jobs=parseShopDirect(first.body,s);else fail('Ungeprüfte regionale Arbeitgeberquelle');
  unique(jobs);if(total!==undefined&&jobs.length!==total)fail('Regionale Arbeitgeber: unvollständige Gesamtzahl');
  const raw_count=jobs.length,observed_ids=jobs.map(j=>j.id),reused_ids=[],detail_cache={};
  for(let i=0;i<jobs.length;i++){const r=jobs[i];if(r.description||!candidate(r.title))continue;if(type==='lidl-public')continue;
   if(reusableDetail(previous,r,s.id,now)){reused_ids.push(r.id);detail_cache[r.id]=previous.detail_cache[r.id];continue;}
   let endpoint=r.url;if(type==='decathlon-public'){const u=new URL(decathlonApi+'/'+r.position_id);u.search=new URLSearchParams({domainName:'joinus.decathlon-karriere.de',locale:'de_DE',external:'0',withJsonld:'1',preview:'0',...(r.detail_address?{addressId:r.detail_address}:{})});endpoint=u.href;}
   await robots(s,endpoint);let response;try{response=await client.get(endpoint,{hosts:s.allowed_hosts});}catch(e){if(e.message==='HTTP 410'){r.closed=true;continue;}throw e;}
-  jobs[i]=type==='decathlon-public'?parseDecathlonDetail(JSON.parse(response.body),r,s):type==='motor-native'?parseMotorDetail(response.body,r,s):parseMetzlerDetail(response.body,r,s);detail_cache[r.id]={fingerprint:hash(r),verified_at:now};
+  jobs[i]=type==='decathlon-public'?parseDecathlonDetail(JSON.parse(response.body),r,s):type==='motor-native'?parseMotorDetail(response.body,r,s):type==='carnegiea-native'?parseCarnegieaDetail(response.body,r,s):type==='zwick-native'?parseZwickDetail(response.body,r,s):parseMetzlerDetail(response.body,r,s);detail_cache[r.id]={fingerprint:hash(r),verified_at:now};
  }
  return{status:'complete',jobs:jobs.filter(j=>!training(j.title)&&!reused_ids.includes(j.id)),observed_ids,reused_ids,detail_cache,raw_count,etag:null,last_modified:null};
 }

@@ -7706,7 +7706,54 @@
     },
     "blockers": [
       "Not approved for production import; estimates are not published jobs."
-    ]
+    ],
+    "latest_local_research": {
+      "name": "Liebherr Group",
+      "official_website": "https://www.liebherr.com/",
+      "careers_url": "https://www.liebherr.com/de-de/karriere/offene-stellen-3364212",
+      "board_url": "https://www.liebherr.com/de-de/karriere/offene-stellen-3364212",
+      "official_link_verified": true,
+      "status": "hold_explicit_commercial_website_content_copy_distribution_restriction",
+      "current_board_evidence": "Own public SSR list shows Marketing / PR / Kommunikation count4, Germany overall574 in web reader; parent live raw copy overall575. Counts vary by observation; neither is a publishable marketing count. Native pagination ?p=2 observed by following page2 link.",
+      "shipped_data_evidence": {
+        "file": "outputs/marketingjobs-germany/work/nonagency-fresh-liebherr.html",
+        "path": "__NEXT_DATA__.props.pageProps.hydrationData.jlpData",
+        "totalJobs": 575,
+        "marketing_work_area_id": 1013841648,
+        "note": "Identifier read from shipped current filter data, not guessed. No filter request or alternate API proposed after rights hold."
+      },
+      "roles_reviewed": [
+        {
+          "id": "84585",
+          "title": "Praktikum im Bereich Videoproduktion und Digital Content (m/w/d)",
+          "workplace": "Ehingen/Donau",
+          "original_url": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/84585-de-3364214",
+          "start": "Sommersemester 2027",
+          "status": "scope_hold_training_video_production",
+          "own_summary": "Main work is producing training, explainer and software tutorials within Digital Continuing Education, with some event/social video support. Not a Performance/Growth position or clear own marketing-campaign role."
+        },
+        {
+          "id": "85107",
+          "title": "Werkstudent / Praktikant Corporate HR Marketing (m/w/d)",
+          "workplace": "Biberach an der Riß",
+          "original_url": "https://www.liebherr.com/de-de/j/karriere/offene-stellen/85107-de-3364214",
+          "start": "2027-03-01",
+          "status": "scope_excluded_recruiting_employer_marketing",
+          "own_summary": "Career-channel content, recruitment events and employer-brand campaigns; excluded from intended commercial marketing scope."
+        }
+      ],
+      "unresolved_current_roles": "Other two entries in the category were not enumerated after explicit rights hold. Prior old Ochsenhausen social/PR advertisements must not be assumed current.",
+      "terms": {
+        "url": "https://www.liebherr.com/de-de/firmengruppe/disclaimer/impressum-3705178",
+        "section": "Urheberrechte und Marken, web-reader lines708–709",
+        "finding": "Full lower copyright section expressly prohibits commercial copying, distribution, alteration or onward provision of website contents without written approval. Earlier reader find queries missed this lower section; open at line700 reveals it. Preserve hold and do not use SuccessFactors to bypass."
+      },
+      "robots": {
+        "status": "parent_safe_http_list_fetch_allowed",
+        "parent_evidence": "Parent supplied own robots-checked raw copy of current list. This lane safe HttpClient failed DNS, not a confirmed robots denial."
+      },
+      "pagination": "Native10perpage, observed p=2. Complete four-job filtered collection was not fetched because of rights hold; do not claim all4 eligible."
+    }
   },
   {
     "company_id": "bosch-native",
@@ -8649,7 +8696,21 @@
     "careers_url": "https://www.woelfle-gmbh.de/de/karriere/stellenangebote/",
     "status": "researched-no-current-match",
     "verified_at": "2026-10-27T15:20:42.725Z",
-    "reason": "Official Personio list currently zero matching marketing roles."
+    "reason": "Official Personio list currently zero matching marketing roles.",
+    "latest_local_research": {
+      "name": "Wölfle GmbH",
+      "official_website": "https://www.woelfle-gmbh.de/",
+      "careers_url": "https://www.woelfle-gmbh.de/de/karriere/stellenangebote/",
+      "board_url": "https://woelfle.jobs.personio.de/",
+      "board_identifier": "woelfle",
+      "official_link_verified": true,
+      "status": "existing_backlog_no_current_marketing_match_reconfirmed",
+      "evidence": "Official careers page links its own Personio tenant. Current complete Personio result lists20 Wölfle GmbH roles plus1 Service GmbH role, at Ochsenhausen. Technical, logistics and training/initiative entries only; zero explicit marketing openings.",
+      "pagination": "All21 current titles exposed together in public board result; no pagination needed.",
+      "verified_core_jobs": 0,
+      "verified_broader_jobs": 0,
+      "terms_robots": "No positive eligible role, so no further onboarding request. Preserve existing researched-no-current-match backlog."
+    }
   },
   {
     "company_id": "vaude",
@@ -8768,14 +8829,10 @@
     "official_website": "https://www.hartmann.info",
     "careers_url": "https://www.hartmann.info/de-de",
     "board_url": "https://careers.hartmann.info/",
-    "status": "researched-pending",
+    "status": "held-policy",
     "verified_at": "2026-10-27T18:32:16.733Z",
     "blockers": [
-      "robots_unverified",
-      "full_terms_review",
-      "pagination_incomplete",
-      "outside_exact_target_cities",
-      "core_role_not_confirmed"
+      "Corporate legal terms explicitly limit storage/copies to private, noncommercial purposes; no ATS bypass."
     ],
     "terms": {
       "urls": [
@@ -8851,6 +8908,57 @@
         "core_role_not_confirmed"
       ],
       "verified_at": "2026-10-27T17:57:15Z"
+    },
+    "latest_local_research": {
+      "id": "hartmann",
+      "name": "PAUL HARTMANN AG",
+      "status": "hold-explicit-private-noncommercial-website-copy-restriction",
+      "career_url": "https://careers.hartmann.info/",
+      "official_chain": [
+        "https://www.hartmann.info/de-de → Karriere → https://careers.hartmann.info/",
+        "https://corporate.hartmann.info/en → Footer Legal information → https://corporate.hartmann.info/en/legal"
+      ],
+      "native_list_url": "https://careers.hartmann.info/search/?createNewAlert=false&locale=en_US&locationsearch=&optionsFacetsDD_country=&optionsFacetsDD_customfield1=&optionsFacetsDD_department=&q=",
+      "pagination": {
+        "total_observed": 158,
+        "page_size": 20,
+        "pages": 8,
+        "observed_next": "https://careers.hartmann.info/search/?d=10&q=&searchby=location&sortColumn=referencedate&sortDirection=desc&startrow=20",
+        "complete": false,
+        "reason": "Stopped after explicit terms hold."
+      },
+      "roles": [
+        {
+          "id": "1451203333",
+          "title": "Werkstudent Marketing | OP & Desinfektion (m/w/d)",
+          "location": "Heidenheim, BW, DE, 89522",
+          "url": "https://careers.hartmann.info/HARTMANN/job/Heidenheim-Werkstudent-Marketing-OP-%26-Desinfektion-%28mwd%29-BW-89522/1451203333/",
+          "duties": "Sales-marketing assistance, content, newsletter concept and CRM sales-campaign support; not established core CRM-campaign ownership.",
+          "membership": "Current global first page."
+        },
+        {
+          "id": "1443182533",
+          "title": "Global Brand Specialist (w/m/d)",
+          "location": "Heidenheim",
+          "url": "https://careers.hartmann.info/HARTMANN/job/Heidenheim-Global-Brand-Specialist-BW-89522/1443182533/",
+          "scope": "Existing broader backlog candidate; not newly counted."
+        }
+      ],
+      "terms": {
+        "urls": [
+          "https://www.hartmann.info/de-de/impressum",
+          "https://corporate.hartmann.info/en/legal"
+        ],
+        "reviewed": "Both full legal bodies; corporate legal dated April 2 2026, lines 100-113.",
+        "decisive_short_quote": "Downloads and copies of this website are permitted only for private, not commercial use.",
+        "finding": "Corporate legal also reserves all published information and requires prior written agreement for storage or reproduction of whole or partial website. German product-site imprint only lists operator/gender disclaimer, but does not erase corporate restriction.",
+        "status": "hold; do not use alternate ATS path to evade corporate restriction"
+      },
+      "robots": {
+        "url": "https://careers.hartmann.info/robots.txt",
+        "status": "Parent safe HTTP collected, child web unavailable; no further crawl needed after terms hold."
+      },
+      "geo": "Heidenheim must remain Heidenheim; not Ulm or within claimed exact Ulm radius without distance proof."
     }
   },
   {
@@ -10043,6 +10151,756 @@
         "status": "unreviewed_no_activation"
       },
       "parserRecommendation": "No importwithoutofficialownershipandactualpositivejob."
+    }
+  },
+  {
+    "company_id": "carnegiea",
+    "name": "Carnegiea GmbH",
+    "official_website": "https://carnegiea.de/",
+    "careers_url": "https://carnegiea.de/career",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "official_link_verified": true,
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "terms": {
+      "urls": [
+        "https://carnegiea.de/imprint",
+        "https://carnegiea.de/agb"
+      ],
+      "reviewed_at": "2026-10-27T21:10:54.528Z",
+      "note": "Imprint identifies employer. AGB apply to B2B customer projects and confidential contractual deliverables, not the public factual vacancy index; no separate public data/automation prohibition found. Original copy never republished.",
+      "full_description_republication": false
+    },
+    "blockers": [],
+    "verification_scope": "Official current career page contains nine visible CMS cards with literal BITE detail anchors. List schema advertises stale Marketplace placeholders: ignored. Exact BITE detail canonical root hash and JobPosting identifier agree. JobPosting address explicitly says Biberach an der Riß,88400,DE,BW. Card student employment wins over generic schema FULL_TIME/PART_TIME array. Only live listed concrete jobs; own tasks/profile processed transiently."
+  },
+  {
+    "company_id": "zwickroell",
+    "name": "ZwickRoell GmbH & Co. KG",
+    "official_website": "https://www.zwickroell.com/",
+    "careers_url": "https://career.zwickroell.com/",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "official_link_verified": true,
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "terms": {
+      "urls": [
+        "https://career.zwickroell.com/impressum.html",
+        "https://www.zwickroell.com/de/impressum/"
+      ],
+      "reviewed_at": "2026-10-27T21:10:54.528Z",
+      "note": "Corporate Copyright clause protects text/images/sounds/animations/video and their arrangement as intellectual-property objects. No licence for original copy inferred; only title/location/URL/dates and own summary/evidenced tags published. No general data/automation or private-only access clause observed. Career imprint and corporate imprint both read.",
+      "full_description_republication": false
+    },
+    "blockers": [],
+    "verification_scope": "https://www.zwickroell.com/de/karriere/ visible Offene Stellen anchor links exact career.zwickroell.com. Complete unfiltered HTML has40 distinct cards, no pager; each concrete exact native -de-jID.html link inspected. Current991 visible title and JobPosting agree; actual DE workplace Ulm. Own campaigns, Lead Nurturing, CRM follow-up and KPI success measurement established; mixed support/team role remains broader marketing, never relabelled pure Performance.",
+    "latest_local_research": {
+      "id": "zwickroell",
+      "name": "ZwickRoell GmbH & Co. KG",
+      "registry_before": "not_active_or_held",
+      "official_url": "https://www.zwickroell.com/de/karriere/",
+      "board_url": "https://career.zwickroell.com/de",
+      "provenance": [
+        {
+          "from": "https://www.zwickroell.com/de/karriere/",
+          "anchor": "zu Offene Stellen",
+          "to": "https://career.zwickroell.com/de",
+          "status": "clicked_exact"
+        },
+        {
+          "from": "https://career.zwickroell.com/de",
+          "anchor": "Teamleiter Sales Support & Marketingkommunikation (m/w/d)",
+          "to": "https://career.zwickroell.com/Teamleiter-Sales-Support-Marketingkommunikation-mwd-de-j991.html",
+          "status": "clicked_exact"
+        }
+      ],
+      "format": "Native ATS HTML (rexx-style URLs; vendor not independently confirmed)",
+      "confirmed_feed_url": null,
+      "api_url": null,
+      "completeness": {
+        "visible_job_links": 40,
+        "visible_pagination": false,
+        "note": "A–T-Sortierung im unfiltrierten /de-HTML, Initiativbewerbung/Jobalarm separat; kein Pager und keine Mehr-anzeigen-Schaltfläche im Webtext. Nationale und internationale Anzeigen gemischt; Standort pro Anzeige beachten."
+      },
+      "robots": [
+        {
+          "url": "https://career.zwickroell.com/robots.txt",
+          "status": "web_unavailable_and_local_DNS_ENOTFOUND"
+        },
+        {
+          "url": "https://www.zwickroell.com/robots.txt",
+          "status": "web_unavailable"
+        }
+      ],
+      "terms": [
+        {
+          "url": "https://career.zwickroell.com/impressum.html",
+          "classification": "company_identity_only",
+          "context": "Nennt Arbeitgeber und verlinkt offizielle Unternehmenswebsite."
+        },
+        {
+          "url": "https://www.zwickroell.com/de/impressum/",
+          "classification": "generic_protected_text_media_copyright_with_commercial_reproduction_restriction",
+          "context": "Abschnitte Rechtsvorbehalt/Copyright schützen Texte, Bilder, Grafik, Medien und Arrangement; kommerzielle Vervielfältigung/Weiterverbreitung dieser Objekte sowie Weitergabe an andere Websites untersagt. Kein ausdrücklich auf Datenbank, automatisierte Erfassung oder private Nutzung begrenztes Gebot festgestellt. Metadatenfakten/eigene Kurzfassung separat parent bewerten lassen."
+        }
+      ],
+      "recommendation": "priority_metadata_only_review",
+      "blockers": [
+        "robots_to_fetch",
+        "complete_DOM_validation",
+        "metadata_rights_assessment"
+      ],
+      "verified_at": "2026-10-27T21:08:16Z"
+    }
+  },
+  {
+    "company_id": "shopdirect-bohnacker",
+    "name": "ShopDirect / Bohnacker Ladeneinrichtungen GmbH",
+    "official_website": "https://www.shopdirect-online.de/",
+    "careers_url": "https://www.shopdirect-online.de/ueber-uns/karriere/",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "official_link_verified": true,
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "terms": {
+      "urls": [
+        "https://www.shopdirect-online.de/rechtliche-informationen/impressum/",
+        "https://www.shopdirect-online.de/rechtliche-informationen/agb/"
+      ],
+      "reviewed_at": "2026-10-27T21:10:54.528Z",
+      "note": "Urheber- und Kennzeichenrecht protects original author-created texts/graphics/sound/video; those originals are not republished. AGB govern shop sales/delivery. No separate public factual metadata/automation/private-only prohibition observed. Metadata-only own summaries; no licence asserted.",
+      "full_description_republication": false
+    },
+    "blockers": [],
+    "verification_scope": "Own shop footer links exact career path. Complete current native stellenAccordion has7 real DOM heading/collapse pairs, ending before separate application FAQ. Existing heading9 and heading14 IDs distinguish actual inline openings without invented anchors. Shared German-office/physical-presence context establishes Germany; Headquarter Blaubeuren alone does NOT establish individual work city. City remains null and these jobs do not enter Ulm/Blaubeuren city/local filters. No alternate Bohnacker ATS queried.",
+    "latest_local_research": {
+      "id": "shopdirect-bohnacker",
+      "name": "Bohnacker Ladeneinrichtungen GmbH / ShopDirect",
+      "registry_before": "not_active_or_held",
+      "official_url": "https://www.shopdirect-online.de/",
+      "board_url": "https://www.shopdirect-online.de/ueber-uns/karriere/",
+      "provenance": [
+        {
+          "from": "https://www.shopdirect-online.de/",
+          "anchor": "Karriere (Footer Über Uns)",
+          "to": "https://www.shopdirect-online.de/ueber-uns/karriere/",
+          "status": "clicked_exact"
+        },
+        {
+          "from": "https://www.shopdirect-online.de/",
+          "evidence": "Homepage FAQ erklärt ShopDirect als Marke der Bohnacker Ladeneinrichtungen GmbH."
+        },
+        {
+          "from": "https://www.shopdirect-online.de/rechtliche-informationen/impressum/",
+          "evidence": "Verantwortlicher ist Bohnacker Ladeneinrichtungen GmbH, Karl-von-Ehmann-Straße31,89143Blaubeuren."
+        }
+      ],
+      "format": "Native HTML; komplette Anzeigenbeschreibungen inline als aufklappbare Rollenabschnitte",
+      "confirmed_feed_url": null,
+      "api_url": null,
+      "completeness": {
+        "visible_roles": 7,
+        "visible_pagination": false,
+        "description": "Alle sieben Rollen und Inhalte im Webtext derselben Seite vorhanden; keine separate Jobdetailroute oder verifizierte Hash-ID für einzelne Rollen. Frische/Tagesstatus mit parent-fetch bestätigen.",
+        "titles": [
+          "Praxissemester im E-Commerce (m/w/d)",
+          "Werkstudent: Content Marketing (m/w/d)",
+          "Werkstudent: Sortimentspflege (m/w/d)",
+          "Ausbildung: Kaufmann im E-Commerce (m/w/d) – ab August 2026",
+          "Customer Care Manager (m/w/d)",
+          "New Business Development (m/w/d)",
+          "Performance Marketing Manager (m/w/d)"
+        ]
+      },
+      "inline_identity": {
+        "url": "https://www.shopdirect-online.de/ueber-uns/karriere/",
+        "title_tag": "h3 laut Webdarstellung; echten DOM-Tag parent verifizieren",
+        "observed_ui": "Button mit exaktem Rollentitel, danach Aufgaben/Profil/Angebot",
+        "stable_key_recommendation": "Kanonische gemeinsame URL + normalisierter exakter Titel; keine erfundenen URL-Fragmente. SEO-Praxissemester und Werkstudent sind unterschiedliche Anzeigen."
+      },
+      "role_scope_exclusions": [
+        "Sortimentspflege ohne ausdrückliche Optimierungsaufgaben nicht automatisch Performance-Marketing",
+        "Ausbildung ist Handel-Ausbildung",
+        "Customer Care ist Support",
+        "Business Development ist ohne operative Marketingbelege keine Kernrolle"
+      ],
+      "robots": [
+        {
+          "url": "https://www.shopdirect-online.de/robots.txt",
+          "status": "web_unavailable",
+          "note": "Nicht als Erlaubnis bewerten; parent kann sicher abrufen."
+        }
+      ],
+      "terms": [
+        {
+          "url": "https://www.shopdirect-online.de/rechtliche-informationen/impressum/",
+          "classification": "generic_protected_text_media_copyright",
+          "context": "Autor beschreibt Beachtung fremder Bild-/Textrechte und Marken sowie das Copyright eigener Objekte; anschließend Zustimmungspflicht für Verwendung geschützter Medien/Texte in Publikationen. Kein spezifisches Datenbank-/Automations-/Privatnutzungsverbot gefunden.",
+          "decisive_sentence": "Eine Vervielfältigung oder Verwendung solcher Grafiken, Tondokumente, Videosequenzen und Texte in anderen elektronischen oder gedruckten Publikationen ist ohne ausdrückliche Zustimmung des Autors nicht gestattet."
+        },
+        {
+          "url": "https://www.shopdirect-online.de/rechtliche-informationen/agb/",
+          "classification": "sales_terms",
+          "context": "Regeln Lieferungen/Leistungen, Produktkataloge/Zeichnungen/Entwürfe, Bestellungen; keine ausdrückliche Jobs-Metadaten-/Automationsklausel im gelesenen Text gefunden. Keine Volltextrechte gewährt."
+        }
+      ],
+      "recommendation": "priority_metadata_only_review",
+      "blockers": [
+        "robots_to_fetch",
+        "fresh_complete_DOM_check",
+        "inline_identity_DOM_verification",
+        "job_workplace_not_proven_by_HQ_alone"
+      ],
+      "verified_at": "2026-10-27T21:08:16Z"
+    }
+  },
+  {
+    "company_id": "magirus",
+    "name": "Magirus GmbH",
+    "status": "researched-pending",
+    "publication_mode": "withheld",
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "latest_local_research": {
+      "id": "magirus",
+      "name": "Magirus GmbH",
+      "registry_before": "not_active_or_held",
+      "official_url": "https://www.magirusgroup.com/de/de/unternehmen/karriere/stellenangebote/",
+      "board_url": "https://magirus.jobs.personio.de/?language=de",
+      "provenance": [
+        {
+          "from": "https://www.magirusgroup.com/de/de/unternehmen/karriere/stellenangebote/",
+          "anchor": "Zum Magirus Jobportal",
+          "to": "https://magirus.jobs.personio.de/?language=de",
+          "status": "clicked_exact"
+        }
+      ],
+      "format": "Personio HTML",
+      "confirmed_feed_url": null,
+      "api_url": null,
+      "completeness": {
+        "visible_jobs": 27,
+        "groups": {
+          "Facharbeiter": 1,
+          "Festangestellte": 23,
+          "Werkstudenten": 2,
+          "Sonstige": 1
+        },
+        "visible_pagination": false,
+        "note": "Keine Feed-URL im sichtbaren Boardtext explizit verlinkt. Keine geratene XML-URL getestet."
+      },
+      "roles": [
+        {
+          "title": "Manager (m/w/d) Brand Partnerships & Merchandising",
+          "url": "https://magirus.jobs.personio.de/job/2749998?language=de",
+          "city": "Ulm",
+          "core_match": false,
+          "summary": "Shopaufbau und Partnerschaften mit Kampagnen-/KPI-Verantwortung, aber keine expliziten SEO/CRO/CRM/Ads-Aufgaben; breite Marketingrolle."
+        },
+        {
+          "title": "Redakteur / Content Manager Produktkommunikation (m/w/d)",
+          "url": "https://magirus.jobs.personio.de/job/2843076?language=de",
+          "city": "Ulm",
+          "core_match": false,
+          "summary": "Produkttexte und Websiteinhalte; SEO nur Grundverständnis im Profil, keine nachgewiesene SEO-Verantwortung. Breite Contentrolle."
+        }
+      ],
+      "robots": [
+        {
+          "url": "https://magirus.jobs.personio.de/robots.txt",
+          "status": "web_unavailable_and_local_DNS_ENOTFOUND"
+        },
+        {
+          "url": "https://www.magirusgroup.com/robots.txt",
+          "status": "web_unavailable"
+        }
+      ],
+      "terms": [
+        {
+          "url": "https://www.magirusgroup.com/de/de/special/impressum/",
+          "classification": "protected_text_media_storage_copy_consent",
+          "context": "ATS verlinkt dieses Impressum. Abschnitt3 verlangt schriftliche Zustimmung für Speicherung/Vervielfältigung von Website-Texten/Bildern/Grafiken auch teilweise; Journalistenausnahme für Pressebereich. Keine spezifische Automations-/Datenbankklausel festgestellt. Keine Originaltexte veröffentlichen; Metadatenbewertung durch parent."
+        }
+      ],
+      "recommendation": "secondary_broad_marketing_metadata_review",
+      "blockers": [
+        "robots_to_fetch",
+        "metadata_rights_assessment",
+        "no_strict_core_role"
+      ],
+      "verified_at": "2026-10-27T21:08:16Z"
+    },
+    "blockers": [
+      "Potential broader roles; full source and metadata-only terms verification not completed."
+    ]
+  },
+  {
+    "company_id": "bendl",
+    "name": "Dipl.-Ing. H. Bendl GmbH & Co. KG Bauunternehmen",
+    "status": "no-current-listed-match",
+    "publication_mode": "withheld",
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "latest_local_research": {
+      "id": "bendl",
+      "name": "Dipl.-Ing. H. Bendl GmbH & Co. KG Bauunternehmen",
+      "registry_before": "not_active_or_held",
+      "official_url": "https://www.bendl.de/karriere-bendl-bauunternehmen/",
+      "board_url": "https://www.bendl.de/karriere-bendl-bauunternehmen/fuer-berufserfahrene/",
+      "provenance": [
+        {
+          "from": "https://www.bendl.de/karriere-bendl-bauunternehmen/",
+          "anchor": "Stellenangebote / Passenden Job finden",
+          "to": "https://www.bendl.de/karriere-bendl-bauunternehmen/fuer-berufserfahrene/",
+          "status": "clicked_exact"
+        }
+      ],
+      "roles": [
+        {
+          "title": "Online Marketing & Kampagnen Specialist (m/w/d)",
+          "url": "https://www.bendl.de/karriere-bendl-bauunternehmen/fuer-berufserfahrene/online-marketing-und-kampagnen-specialist/",
+          "city": "Günzburg",
+          "core_match": true,
+          "status": "detail_read_but_absent_from_current_list",
+          "summary": "Aufgaben passen zu SEO/SEA/Ads/Funnels; Detail allein bestätigt aktuellen offenen Status nicht."
+        }
+      ],
+      "completeness": {
+        "visible_unique_professional_job_urls": 16,
+        "note": "Aktuelle Liste und Karriereroot enthalten keinen Link zur Marketingrolle. Kein Pager sichtbar. Abwesenheit zweimal geprüft; nicht importieren allein aufgrund noch lesbarer Detailseite."
+      },
+      "terms": [
+        {
+          "url": "https://www.bendl.de/impressum/",
+          "classification": "no_specific_reuse_or_automation_restriction_found"
+        }
+      ],
+      "robots": [
+        {
+          "url": "https://www.bendl.de/robots.txt",
+          "status": "web_unavailable"
+        }
+      ],
+      "recommendation": "withhold_current_status_unconfirmed",
+      "verified_at": "2026-10-27T21:08:16Z"
+    },
+    "blockers": [
+      "Readable marketing detail is absent from the complete current careers list; not counted."
+    ]
+  },
+  {
+    "company_id": "sailer-gmbh",
+    "name": "Sailer GmbH",
+    "status": "held-policy",
+    "publication_mode": "withheld",
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "latest_local_research": {
+      "name": "Sailer GmbH",
+      "official_website": "https://www.sailergmbh.de/",
+      "careers_url": "https://www.sailergmbh.de/de/unternehmen/karriere.html",
+      "board_url": "https://www.sailergmbh.de/de/unternehmen/karriere.html",
+      "official_link_verified": true,
+      "status": "hold_explicit_data_directory_and_software_automation_ban",
+      "current_roles": [
+        {
+          "id": null,
+          "title": "Mitarbeiter im Bereich Social Media & Marketing (m/w/d) Teilzeit/Minijob",
+          "workplace": "Ehingen",
+          "original_url": "https://www.sailergmbh.de/de/unternehmen/karriere.html",
+          "core_fit": false,
+          "category": "broader_social_marketing",
+          "current_list_evidence": "Embedded current own careers page labels Marketing, Ehingen, Festanstellung; not just a third-party listing."
+        }
+      ],
+      "pagination": "Complete native careers document with inline role descriptions, no pagination observed. Do not invent a standalone job URL/fragment.",
+      "terms": {
+        "url": "https://www.sailergmbh.de/de/impressum.html",
+        "finding": "Full legal document includes an express ban on commercial use of data to build systems, services or directories and an express ban on automatic software extraction.",
+        "short_quote": "Außerdem ist das automatische Auslesen von Daten durch Software untersagt."
+      },
+      "robots": {
+        "status": "not_fetched_after_explicit_automation_ban"
+      },
+      "no_bypass": "Known Personio applicant privacy result is not queried or used as an alternative source."
+    },
+    "blockers": [
+      "Explicit automated data extraction and commercial directory/data-use ban; no ATS bypass."
+    ]
+  },
+  {
+    "company_id": "rampf-formen-rampf-gmbh",
+    "name": "RAMPF Formen / RAMPF GmbH",
+    "status": "no-current-marketing-match",
+    "publication_mode": "withheld",
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "latest_local_research": {
+      "name": "RAMPF Formen / RAMPF GmbH",
+      "official_website": "https://www.rampf.de/",
+      "careers_url": "https://www.rampf.de/ueber-uns/karriere/",
+      "board_url": "https://www.rampf.de/ueber-uns/karriere/",
+      "official_link_verified": true,
+      "status": "no_current_marketing_role",
+      "evidence": "Current own careers list contains five vacancies: controlling/sales reporting, frame construction welding, maintenance, repairs and CNC machining. None has marketing tasks. Generic administration/initiative descriptions are not vacancies.",
+      "pagination": "Five native SSR detail links on one complete careers page; no pagination exposed.",
+      "terms_robots": "No eligible role; no ingestion request or rights clearance asserted.",
+      "identity_note": "Do not confuse local RAMPF Formen with separate RAMPF Group at Grafenberg/Zimmern; that group's current list has no local Biberach marketing role either."
+    },
+    "blockers": [
+      "Complete current list contains technical openings only."
+    ]
+  },
+  {
+    "company_id": "handtmann",
+    "name": "Handtmann",
+    "status": "researched-pending",
+    "publication_mode": "withheld",
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "latest_local_research": {
+      "name": "Handtmann",
+      "official_website": "https://www.handtmann.com/",
+      "careers_url": "https://www.handtmann.com/karriere",
+      "status": "no_new_verified_marketing_opening_primary_board_incomplete",
+      "evidence": "Old handtmann.de career URL now redirects official handtmann.com careers shell. Old Digital Marketing Manager PDF is dated approximately2024 and not confirmed in complete current listing. No count.",
+      "excluded_discovery": {
+        "title": "Referent Global Sales & Marketing (m/w/d)",
+        "workplace": "Biberach an der Riß",
+        "primary_current_listing_verified": false,
+        "reason": "Recent secondary details describe leadership presentations, management follow-up, international sales processes and organizational projects. No own campaign, lifecycle, acquisition or marketing-channel execution. Do not qualify from title alone."
+      },
+      "pagination": "Current complete primary list unavailable in reader; no estimated jobs or old26-row2025 list imported.",
+      "terms_robots": "Prior primary-access/rights status remains unresolved; no alternate ATS requested."
+    }
+  },
+  {
+    "company_id": "rentschler-biopharma",
+    "name": "Rentschler Biopharma",
+    "status": "researched-pending",
+    "publication_mode": "withheld",
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "latest_local_research": {
+      "name": "Rentschler Biopharma",
+      "official_website": "https://www.rentschler-biopharma.com/",
+      "status": "preserved_explicit_personal_noncommercial_hold",
+      "terms_url": "https://www.rentschler-biopharma.com/de-de/metaseiten/nutzungsbedingungen/",
+      "evidence": "Prior reviewed personal/noncommercial-copy restriction remains held. No new access or ATS workaround; no current job count asserted."
+    }
+  },
+  {
+    "company_id": "vetter-pharma",
+    "name": "Vetter Pharma",
+    "status": "researched-pending",
+    "publication_mode": "withheld",
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "latest_local_research": {
+      "name": "Vetter Pharma",
+      "official_website": "https://www.vetter-pharma.com/",
+      "careers_url": "https://www.vetter-pharma.com/de/karriere/jobsuche/",
+      "board_url": "https://careers.vetter-pharma.com/search/",
+      "board_identifier": "careers.vetter-pharma.com",
+      "official_link_verified": false,
+      "status": "conditional_broader_candidate_primary_list_confirmed_but_corporate_forward_link_and_robots_pending",
+      "evidence": "Fresh complete current board read across all five pages:115rows total,25perpage. Corporate careers page gives jobs-search CTA but reader does not expose its exact form action; raw corporate HTML unavailable in this lane. Do not promote official_link_verified until parent observes exact forward destination.",
+      "pagination_urls": [
+        "https://careers.vetter-pharma.com/search/",
+        "https://careers.vetter-pharma.com/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=25",
+        "https://careers.vetter-pharma.com/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=50",
+        "https://careers.vetter-pharma.com/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=75",
+        "https://careers.vetter-pharma.com/search/?q=&sortColumn=referencedate&sortDirection=desc&startrow=100"
+      ],
+      "roles": [
+        {
+          "id": "45536",
+          "native_page_id": "1435593633",
+          "title": "Praktikum Corporate Communications (m/w/d)",
+          "workplace": "Ravensburg",
+          "original_url": "https://careers.vetter-pharma.com/job/Ravensburg-Praktikum-Corporate-Communications-(mwd)-Bade-88212/1435593633/",
+          "current_list_page_startrow": 50,
+          "start": "März2027",
+          "duration_months": 6,
+          "core_fit": false,
+          "broader_fit": true,
+          "own_summary": "Supports internal and external campaigns for digital and print, coordinates creative suppliers and writes website/intranet content. Actual communications/marketing internship, not a course or a speculative initiative; Ravensburg only, not Biberach."
+        },
+        {
+          "id": "45537",
+          "native_page_id": "1435594333",
+          "title": "Praktikum Corporate Branding mit Schwerpunkt Grafikdesign (m/w/d)",
+          "workplace": "Ravensburg",
+          "original_url": "https://careers.vetter-pharma.com/job/Ravensburg-Praktikum-Corporate-Branding-mit-Schwerpunkt-Grafikdesign-(mwd)-Bade-88212/1435594333/",
+          "current_list_page_startrow": 50,
+          "status": "excluded_design_focus"
+        },
+        {
+          "id": "45428",
+          "native_page_id": "1424230933",
+          "title": "Produkt- und Servicemanager - befristet auf2Jahre (m/w/d)",
+          "workplace": "Ravensburg",
+          "original_url": "https://careers.vetter-pharma.com/job/Ravensburg-Produkt-und-Servicemanager-befristet-auf-2-Jahre-(mwd)-Bade-88212/1424230933/",
+          "current_list_page_startrow": 100,
+          "status": "manual_review_mixed_portfolio_product_service_management_not_counted_core"
+        }
+      ],
+      "terms": {
+        "url": "https://www.vetter-pharma.com/de/impressum/",
+        "finding": "Complete current71-line document reviewed: operator, register, contacts and footer; no explicit private-only page-copy, commercial-metadata or automation ban in this document. No original-text/image republication."
+      },
+      "robots": {
+        "url": "https://careers.vetter-pharma.com/robots.txt",
+        "status": "web_reader_unavailable_live_parent_http_required"
+      },
+      "regional_note": "Ravensburg is an extended regional candidate; none of the current reviewed marketing roles establishes Biberach/Laupheim/Ochsenhausen/Riedlingen employment."
+    }
+  },
+  {
+    "company_id": "ravensburger",
+    "name": "Ravensburger Gruppe",
+    "status": "researched-pending",
+    "publication_mode": "withheld",
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "latest_local_research": {
+      "id": "ravensburger",
+      "name": "Ravensburger Gruppe",
+      "status": "strong-core-candidate-parent-robots-and-endpoint-review",
+      "official_url": "https://www.ravensburger-gruppe.de/",
+      "career_url": "https://karriere.ravensburger.de/jobs/",
+      "scope_list_url": "https://karriere.ravensburger.de/unsere-arbeitsbereiche/marketing-und-sales/",
+      "provenance": [
+        {
+          "from": "https://www.ravensburger-gruppe.de/de/start/impressum/index.html",
+          "anchor": "Marketing und Sales Jobs",
+          "observed_target": "https://www.ravensburger-gruppe.de/de/karriere/unsere-arbeitsbereiche/marketing-und-sales/marketing-und-sales-jobs/index.html",
+          "redirect": "https://karriere.ravensburger.de/unsere-arbeitsbereiche/marketing-und-sales/"
+        },
+        {
+          "from": "https://karriere.ravensburger.de/unsere-arbeitsbereiche/marketing-und-sales/",
+          "element": "script.defer.src",
+          "to": "https://ravensburger.dvinci-easy.com/appo/public/jobWidgetLoader/7abfa41b-8dfe-4b8d-acff-3b8f7da9d9e0.js",
+          "raw_evidence": "outputs/marketingjobs-germany/work/nonagency-fresh-ravensburger.html:801"
+        },
+        {
+          "from": "https://karriere.ravensburger.de/jobs/",
+          "element": "script.defer.src",
+          "to": "https://ravensburger.dvinci-easy.com/appo/public/jobWidgetLoader/e321c55c-6dc9-4450-8098-e11ea91959ca.js",
+          "raw_evidence": "outputs/marketingjobs-germany/work/nonagency-fresh-ravensburger-list.html:660"
+        }
+      ],
+      "ats": "d.vinci",
+      "pagination": {
+        "observed_scope_total": 9,
+        "observed_scope_display": "9 / 9 Stellenangebote",
+        "evidence": "Primary category rendered search crawl; raw parent page confirms exact category widget. Fetch widget loader to resolve documented list request; do not guess API."
+      },
+      "roles": [
+        {
+          "id": "81825",
+          "title": "Performance Marketing Manager (m/w/d)",
+          "subtitle": "fixed-term until 30 November 2028",
+          "location": "Ravensburg",
+          "mode": "hybrid",
+          "hours": "full-time",
+          "scope": "core",
+          "url": "https://ravensburger.dvinci-easy.com/de/jobs/81825/performance-marketing-manager-mwd-fixed-term-until-30-november-2028",
+          "duties": "Own European Amazon Advertising strategy; sponsored ads and DSP; media agency campaign architecture; full-funnel execution and KPI/budget optimization.",
+          "verified": "Official current detail and category membership"
+        },
+        {
+          "id": "81349",
+          "title": "Praktikum Online Marketing (m/w/d)",
+          "location": "Ravensburg",
+          "mode": "onsite",
+          "hours": "full-time",
+          "start": "2027-02-22",
+          "scope": "broader-content-social, not core solely by title",
+          "url": "https://ravensburger.dvinci-easy.com/de/jobs/81349/praktikum-online-marketing-mwd-pflichtpraktikum-fur-die-dauer-von-6-monaten",
+          "duties": "Create social, website and newsletter content; editorial planning, video and community management."
+        },
+        {
+          "id": "81344",
+          "title": "Praktikum Internationales Trade Marketing (m/w/d)",
+          "location": "Ravensburg",
+          "mode": "onsite",
+          "hours": "full-time",
+          "start": "2027-02-15",
+          "scope": "broader-trade-marketing",
+          "url": "https://ravensburger.dvinci-easy.com/de/jobs/81344/praktikum-internationales-trade-marketing-mwd-pflichtpraktikum-fur-die-dauer-von-6-monaten",
+          "duties": "International advertising/sales materials, point-of-sale displays and target-group analysis."
+        },
+        {
+          "id": "81478",
+          "title": "Praktikum Marketing (m/w/d)",
+          "location": "Meckenbeuren-Liebenau",
+          "mode": "onsite",
+          "hours": "full-time",
+          "start": "2027-02-15",
+          "scope": "broader; Google Business Profile maintenance is not alone SEO-strategy evidence",
+          "url": "https://ravensburger.dvinci-easy.com/de/jobs/81478/praktikum-marketing-mwd-pflichtpraktikum-fur-die-dauer-von-6-monaten",
+          "duties": "Advertising materials, marketing promotions, promotion success analysis and Google Business Profile maintenance."
+        },
+        {
+          "id": "81868",
+          "title": "Praktikum Marketing & Events (m/w/d)",
+          "location": "Meckenbeuren-Liebenau",
+          "mode": "onsite",
+          "hours": "full-time",
+          "start": "2027-02-15",
+          "scope": "broader/mixed-events review",
+          "url": "https://ravensburger.dvinci-easy.com/de/jobs/81868/praktikum-marketing-events-mwd-pflichtpraktikum-fur-die-dauer-von-6-monaten",
+          "duties": "Communications and marketing activities alongside event planning and implementation."
+        },
+        {
+          "title": "Product PR Manager (m/w/d)",
+          "location": "Ravensburg",
+          "scope": "broader candidate; detail not yet resolved",
+          "list_subtitle": "Teilzeit 50%, vorerst befristet bis 30.09.2027"
+        },
+        {
+          "title": "Praktikum Internationales Produktmanagement & Marketing (m/w/d)",
+          "location": "Ravensburg",
+          "scope": "mixed-product-marketing review; detail not yet resolved",
+          "list_subtitle": "6 Monate, Category Construction, Arts & Crafts"
+        },
+        {
+          "title": "Praktikum Eventmanagement (m/w/d)",
+          "location": "Ravensburg",
+          "scope": "hold-out-of-scope: duties solely event planning, staffing and organization",
+          "list_subtitle": "7 Monate",
+          "id": "81362",
+          "url": "https://ravensburger.dvinci-easy.com/de/jobs/81362/praktikum-eventmanagement-mwd-pflichtpraktikum-fur-die-dauer-von-7-monaten",
+          "mode": "onsite",
+          "start": "2027-02-15"
+        },
+        {
+          "title": "Verkaufsleiter Außendienst Spielwarenmarkt (m/w/d)",
+          "location": "Ravensburg",
+          "scope": "exclude-sales: field/inside sales leadership and revenue responsibility; CRM skill does not establish marketing duties",
+          "id": "81897",
+          "url": "https://ravensburger.dvinci-easy.com/de/jobs/81897/verkaufsleiter-auendienst-spielwarenmarkt-mwd",
+          "mode": "remote according to ATS",
+          "start": "2027-01-01"
+        }
+      ],
+      "robots": {
+        "urls": [
+          "https://karriere.ravensburger.de/robots.txt",
+          "https://ravensburger.dvinci-easy.com/robots.txt"
+        ],
+        "status": "Web tool could not retrieve robots; parent safe HTTP must verify before activation."
+      },
+      "terms": {
+        "url": "https://www.ravensburger-gruppe.de/de/start/impressum/index.html",
+        "reviewed": "Complete legal body lines 129-154 plus footer reviewed in primary page",
+        "finding": "Copyright/materials clause defines protected names, logos, images, texts, illustrations, designs, symbols, photographs, characters, video clips, written/other materials as contents and prohibits their full/partial reuse, reproduction, publication, transmission, distribution, display, modification, derivatives, sale/exploitation. No explicit automated-data collection or private-only clause observed.",
+        "recommendation": "Parent determine whether factual title/location/link + own summary is compatible with this protected-materials clause under existing policy. No permission for full text or logos inferred.",
+        "canonical_verification": "Exact URL reached via Impressum anchor in official ATS detail footer; heading: Hinweis zum geistigen Eigentum an den Inhalten dieser Webseite. Parent requested factual metadata-only assessment and owns activation decision."
+      },
+      "dedup": "DE/EN pages share numeric job ID; count each once. Fixed-term employment end is not application deadline. Meckenbeuren-Liebenau remains actual city, not Ravensburg."
+    },
+    "blockers": [
+      "Concrete Performance role found; current shipped category loader returns an error placeholder, no complete runtime import proven."
+    ]
+  },
+  {
+    "company_id": "reischmann",
+    "name": "Reischmann",
+    "status": "researched-pending",
+    "publication_mode": "withheld",
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "latest_local_research": {
+      "id": "reischmann",
+      "name": "Reischmann",
+      "status": "no-current-core-matching-job",
+      "official_chain": [
+        "https://www.reischmann.de/unternehmen/karriere → zu den Stellenangeboten → https://www.reischmann.de/stellenangebote"
+      ],
+      "parser": "Native HTML h3 roles grouped under h3 city headings; exact Ansehen links. Full list rendered without observed pagination.",
+      "finding": "Complete visible native list reviewed: Ravensburg 7 entries, Ulm 5, Kempten 6, Memmingen 3. Only visual-merchandising apprenticeships mention marketing; no actual Performance/CRM/SEO job. Generic ecommerce-team description is not an opening.",
+      "count_note": "No total count claimed; exact current list reviewed manually. No import recommended.",
+      "robots": "Not needed for activation; no matching core role.",
+      "terms": "Not fully reviewed; no activation recommended."
+    }
+  },
+  {
+    "company_id": "feneberg",
+    "name": "Feneberg Lebensmittel",
+    "status": "researched-pending",
+    "publication_mode": "withheld",
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "latest_local_research": {
+      "id": "feneberg",
+      "name": "Feneberg Lebensmittel",
+      "status": "no-target-core-role-confirmed",
+      "career_url": "https://jobs.feneberg.de/",
+      "finding": "Official categories sales, administration, technical, logistics, training. Administration explicitly Kempten outside requested actual target region. No current local core-marketing detail verified.",
+      "terms": "Unreviewed; no activation recommended.",
+      "robots": "Unreviewed; no activation recommended."
+    }
+  },
+  {
+    "company_id": "reifen-feneberg",
+    "name": "Reifen Feneberg AG",
+    "status": "researched-pending",
+    "publication_mode": "withheld",
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "latest_local_research": {
+      "id": "reifen-feneberg",
+      "name": "Reifen Feneberg AG",
+      "status": "no-matching-marketing-job",
+      "career_url": "https://www.feneberg-premio-karriere.de/jobs/",
+      "finding": "Different employer from Feneberg Lebensmittel. Current primary list has 11 workshop, automotive, mechanic, accounting and inside-sales roles, including Ravensburg; no marketing role. Do not count sales or mechanics.",
+      "terms": "Unreviewed; no activation recommended.",
+      "robots": "Unreviewed; no activation recommended."
+    }
+  },
+  {
+    "company_id": "rsu",
+    "name": "RSU GmbH",
+    "status": "held-policy",
+    "publication_mode": "withheld",
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "latest_local_research": {
+      "id": "rsu",
+      "name": "RSU GmbH",
+      "status": "hold-parent-confirmed-explicit-commercial-copy-restriction",
+      "official_chain": [
+        "https://www.rsu-group.de/jobs → Zum Stellenportal → https://www.rsu-jobs.de/de"
+      ],
+      "ats": "HR WORKS, native SSR on employer custom domain",
+      "role": {
+        "id": "f594d3",
+        "url": "https://www.rsu-jobs.de/de?id=f594d3",
+        "title": "Head of Brand Marketing / Senior Conceptioner (m/w/d)",
+        "location": "Kronengasse 14, 89073 Ulm",
+        "mode": "hybrid",
+        "hours": "full-time",
+        "scope": "broader brand-marketing team leadership, not performance core",
+        "verified": "Current complete list membership and official detail"
+      },
+      "terms": {
+        "url": "https://www.rsu-group.de/kontakt",
+        "status": "Parent independently read explicit commercial-copy ban; stopped per parent instruction."
+      },
+      "excluded": "Old indexed SEA-Manager and Head of Online Marketing PDFs are absent from current list and cannot establish current openings."
+    },
+    "blockers": [
+      "Corporate imprint explicitly prohibits commercial copying/distribution of website contents; not onboarded."
+    ]
+  },
+  {
+    "company_id": "vomfass",
+    "name": "VOM FASS AG",
+    "status": "researched-pending",
+    "publication_mode": "withheld",
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "latest_local_research": {
+      "id": "vomfass",
+      "name": "VOM FASS AG",
+      "status": "pending-no-current-list-membership",
+      "official_chain": [
+        "https://www.vomfass.de/ → footer Karriere → https://www.vomfass.de/pages/hiring/careers"
+      ],
+      "observed": "Current Shopify careers page displays employer introduction and HR contact, no openings in parsed text. Older official CRM Marketing Manager PDF found by manual search but must not count without current list membership.",
+      "old_pdf": "https://www.vomfass.de/media/97/e3/b2/1737734525/vF_Stellenanzeige_CRM%20Marketing%20Manager%20red.pdf",
+      "workplace": "Waldburg according to employer legal/contact and separate older social PDF; CRM PDF itself says near Ravensburg, so exact CRM workplace still requires primary current detail proof.",
+      "terms_url": "https://www.vomfass.de/pages/allgemeine-geschaftsbedingungen-agb",
+      "robots": "Not reviewed; no activation pending actual current list."
     }
   }
 ]

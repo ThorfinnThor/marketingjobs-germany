@@ -853,6 +853,46 @@
     "detail_template": "burda-html"
   },
   {
+    "id": "carnegiea-local",
+    "company_id": "carnegiea",
+    "ats": "regional-commerce",
+    "detail_template": "carnegiea-native",
+    "board_identifier": "carnegiea",
+    "board_url": "https://carnegiea.de/career",
+    "endpoint": "https://carnegiea.de/career",
+    "allowed_hosts": [
+      "carnegiea.de",
+      "bewerbermanagement.net"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://carnegiea.de/career",
+      "target": "https://carnegiea.de/career",
+      "method": "Official current career page contains nine visible CMS cards with literal BITE detail anchors. List schema advertises stale Marketplace placeholders: ignored. Exact BITE detail canonical root hash and JobPosting identifier agree. JobPosting address explicitly says Biberach an der Riß,88400,DE,BW. Card student employment wins over generic schema FULL_TIME/PART_TIME array. Only live listed concrete jobs; own tasks/profile processed transiently."
+    },
+    "endpoint_verified_at": "2026-10-27T21:10:54.528Z",
+    "terms_reviewed_at": "2026-10-27T21:10:54.528Z",
+    "terms_urls": [
+      "https://carnegiea.de/imprint",
+      "https://carnegiea.de/agb"
+    ],
+    "terms_review_method": "Imprint identifies employer. AGB apply to B2B customer projects and confidential contractual deliverables, not the public factual vacancy index; no separate public data/automation prohibition found. Original copy never republished.",
+    "robots_url": "https://carnegiea.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T21:10:54.528Z",
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "withheld_job_ids": [
+      "522308dfa5fc73964f795031ccedbfd74c008ba6",
+      "c4855d0a917213487982b1c88a345e6641ed4650"
+    ],
+    "withheld_job_reasons": {
+      "522308dfa5fc73964f795031ccedbfd74c008ba6": "E-Commerce account/project consulting and collaboration with Performance Marketing, no own campaign/SEO/CRO responsibility established.",
+      "c4855d0a917213487982b1c88a345e6641ed4650": "Student E-Commerce account/project analysis; no concrete own marketing-channel responsibility established."
+    }
+  },
+  {
     "id": "customlytics-personio-html",
     "company_id": "customlytics",
     "ats": "personio-html",
@@ -3783,6 +3823,38 @@
     "detail_template": "sfx-native"
   },
   {
+    "id": "shopdirect-bohnacker-local",
+    "company_id": "shopdirect-bohnacker",
+    "ats": "regional-commerce",
+    "detail_template": "shopdirect-inline",
+    "board_identifier": "shopdirect-bohnacker",
+    "board_url": "https://www.shopdirect-online.de/ueber-uns/karriere/",
+    "endpoint": "https://www.shopdirect-online.de/ueber-uns/karriere/",
+    "allowed_hosts": [
+      "www.shopdirect-online.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.shopdirect-online.de/ueber-uns/karriere/",
+      "target": "https://www.shopdirect-online.de/ueber-uns/karriere/",
+      "method": "Own shop footer links exact career path. Complete current native stellenAccordion has7 real DOM heading/collapse pairs, ending before separate application FAQ. Existing heading9 and heading14 IDs distinguish actual inline openings without invented anchors. Shared German-office/physical-presence context establishes Germany; Headquarter Blaubeuren alone does NOT establish individual work city. City remains null and these jobs do not enter Ulm/Blaubeuren city/local filters. No alternate Bohnacker ATS queried."
+    },
+    "endpoint_verified_at": "2026-10-27T21:10:54.528Z",
+    "terms_reviewed_at": "2026-10-27T21:10:54.528Z",
+    "terms_urls": [
+      "https://www.shopdirect-online.de/rechtliche-informationen/impressum/",
+      "https://www.shopdirect-online.de/rechtliche-informationen/agb/"
+    ],
+    "terms_review_method": "Urheber- und Kennzeichenrecht protects original author-created texts/graphics/sound/video; those originals are not republished. AGB govern shop sales/delivery. No separate public factual metadata/automation/private-only prohibition observed. Metadata-only own summaries; no licence asserted.",
+    "robots_url": "https://www.shopdirect-online.de/robots.txt",
+    "robots_reviewed_at": "2026-10-27T21:10:54.528Z",
+    "verified_at": "2026-10-27T21:10:54.528Z",
+    "allow_source_sections": true
+  },
+  {
     "id": "smarketer-group-smarketer-html",
     "company_id": "smarketer-group",
     "ats": "smarketer-html",
@@ -4791,5 +4863,36 @@
     "robots_url": "https://zollsoft.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-10-27T09:04:57.758Z",
     "verified_at": "2026-10-27T09:04:57.758Z"
+  },
+  {
+    "id": "zwickroell-local",
+    "company_id": "zwickroell",
+    "ats": "regional-commerce",
+    "detail_template": "zwick-native",
+    "board_identifier": "zwickroell",
+    "board_url": "https://career.zwickroell.com/",
+    "endpoint": "https://career.zwickroell.com/",
+    "allowed_hosts": [
+      "career.zwickroell.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.zwickroell.com/de/karriere/",
+      "target": "https://career.zwickroell.com/",
+      "method": "https://www.zwickroell.com/de/karriere/ visible Offene Stellen anchor links exact career.zwickroell.com. Complete unfiltered HTML has40 distinct cards, no pager; each concrete exact native -de-jID.html link inspected. Current991 visible title and JobPosting agree; actual DE workplace Ulm. Own campaigns, Lead Nurturing, CRM follow-up and KPI success measurement established; mixed support/team role remains broader marketing, never relabelled pure Performance."
+    },
+    "endpoint_verified_at": "2026-10-27T21:10:54.528Z",
+    "terms_reviewed_at": "2026-10-27T21:10:54.528Z",
+    "terms_urls": [
+      "https://career.zwickroell.com/impressum.html",
+      "https://www.zwickroell.com/de/impressum/"
+    ],
+    "terms_review_method": "Corporate Copyright clause protects text/images/sounds/animations/video and their arrangement as intellectual-property objects. No licence for original copy inferred; only title/location/URL/dates and own summary/evidenced tags published. No general data/automation or private-only access clause observed. Career imprint and corporate imprint both read.",
+    "robots_url": "https://career.zwickroell.com/robots.txt",
+    "robots_reviewed_at": "2026-10-27T21:10:54.528Z",
+    "verified_at": "2026-10-27T21:10:54.528Z"
   }
 ]
