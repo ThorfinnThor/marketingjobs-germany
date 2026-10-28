@@ -1,0 +1,41 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {parseRomaPage,parseRomaDetail,fetchRoma,romaBoardUrl,romaConfigUrl} from '../src/ingest/adapters/roma.js';
+import {parseFalchList,parseFalchDetail} from '../src/ingest/adapters/falch.js';
+import {normalizeJob} from '../src/lib/normalize.js';
+import {inLocalRegion} from '../src/lib/search.js';
+const root='a'.repeat(40),url='https://karriere.roma.de/jobposting/'+root+'0',apply='https://karriere.roma.de/de/jobposting/'+root+'0/apply';
+const row={id:root,rootHash:root,title:'Senior Performance-Marketing-Manager (m/w/d)',url,applyUrl:apply,address:{city:'Burgau',country:'de'},employmentType:['full_time']};
+const page={page:{offset:0,total:1},jobPostings:[row]};
+const detail=(title=row.title,tasks='Steuerung von Google Ads Kampagnen und Conversion-Optimierung.')=>`<html><link href="https://karriere.roma.de/jobposting/${root}" rel="canonical"><script type="application/ld+json">${JSON.stringify({'@type':'JobPosting',title,identifier:{value:root},hiringOrganization:{name:'ROMA KG',url:romaBoardUrl},jobLocation:{address:{addressLocality:'Burgau',addressCountry:'DE'}}})}</script><h1>${title}</h1><div class="__bjp-cnt--block-80 intro">Unser Standort in Burgau</div><div bite-job-posting-identifier="tasks">${tasks}</div><div bite-job-posting-identifier="profile">Erfahrung mit den genannten Werkzeugen und strukturiertes Arbeiten.</div><div>Weiterbildung Performance-Marketing mit GA4 und HubSpot</div><a href="${apply}">Bewerben</a><a href="${romaBoardUrl}">Zurück</a></html>`;
+const source={id:'roma-regional',company_id:'roma',endpoint:romaConfigUrl,board_url:romaBoardUrl,allowed_hosts:['cs-assets.b-ite.com','jobs.b-ite.com','karriere.roma.de']};
+test('ROMA verifies official identity, actual city and task-only skills',()=>{
+ const r=parseRomaPage(page,0)[0],j=normalizeJob(parseRomaDetail(detail(row.title,'Kampagnen im Google-Ads-Manager und TikTok-Ads Manager steuern und optimieren.'),r),source);
+ assert.equal(j.classification.decision,'publish');assert.equal(j.focus,'specialist');assert.ok(j.tags.includes('Google Ads'));assert.ok(j.tags.includes('TikTok Ads'));assert.ok(!j.tags.includes('GA4'));assert.ok(!j.tags.includes('HubSpot'));assert.equal(j.locations[0].city,'Burgau');assert.ok(inLocalRegion(j));assert.equal(j.date_posted,null);
+ assert.throws(()=>parseRomaPage({...page,jobPostings:[{...row,url:'https://hire.roma.de/123'}]},0));
+ assert.throws(()=>parseRomaDetail(detail().replace(root+'"','b'.repeat(40)+'"'),r));
+ assert.throws(()=>parseRomaDetail(detail('Another title'),r));
+ assert.throws(()=>parseRomaDetail(detail().replace('addressCountry":"DE','addressCountry":"AT'),r));
+});
+test('ROMA complete pagination, offset, duplicate IDs and empty pages fail closed',async()=>{
+ const first={body:'createClient({key:"synthetic-test-value"}); custom.fachbereiche custom.standort'};
+ const other={...row,id:'b'.repeat(40),rootHash:'b'.repeat(40),url:url.replace(root,'b'.repeat(40)),applyUrl:apply.replace(root,'b'.repeat(40)),title:'Mechaniker'};
+ const offsets=[];const result=await fetchRoma(source,{post:async(_,p)=>{offsets.push(p.page.offset);return{body:JSON.stringify({page:{offset:p.page.offset,total:2},jobPostings:[p.page.offset?other:{...row,title:'Techniker'}]})};}},first,async()=>{});
+ assert.deepEqual(offsets,[0,1]);assert.equal(result.raw_count,2);
+ assert.throws(()=>parseRomaPage({page:{offset:0,total:1},jobPostings:[]},0));
+ assert.throws(()=>parseRomaPage(page,1));
+ await assert.rejects(fetchRoma(source,{post:async()=>({body:JSON.stringify({page:{offset:0,total:2},jobPostings:[row,row]})})},first,async()=>{}),/doppelt/);
+ await assert.rejects(fetchRoma({...source,company_id:'someone-else'},{},first));
+});
+const falch={id:'falch-regional',company_id:'falch',board_url:'https://www.falch-careers.com/de/wir-suchen.html',allowed_hosts:['www.falch-careers.com']};
+const href='/de/wir-suchen/detail/marketing-specialist-tnew123abc.html';
+const board=`<html>wir suchen<section class="open-jobs-list"><ul><li class="row openjobs-filter-country-5"><a href="${href}"><h4>marketing spezialist (m/w/d)</h4></a></li></ul></section></html>`;
+const falchDetail=`<html><meta property="og:url" content="https://www.falch-careers.com${href}"><h1>marketing spezialist (m/w/d)</h1><div class="open-jobs-location">merklingen / deutschland</div><div class="open-jobs-reference">job no.: fa-hrmd9-195</div><div class="job-description">deine mission Planung und Optimierung von digitalen Marketingkampagnen und Inhalten.</div><div class="job-requirements">dein talent Mehrjährige Erfahrung mit digitalen Medien und Content sowie Kommunikation.</div><div class="job-benefits">GA4 Google Ads Weiterbildung</div>jetzt bewerben</html>`;
+test('falch uses visible native identity and actual Merklingen, excludes benefit skills',()=>{
+ const r=parseFalchList(board,falch)[0],raw=parseFalchDetail(falchDetail,r,falch),j=normalizeJob(raw,falch);
+ assert.equal(j.focus,'broader');assert.equal(j.classification.decision,'publish');assert.ok(inLocalRegion(j));assert.equal(j.locations[0].city,'Merklingen');assert.equal(j.source_position_id,'fa-hrmd9-195');assert.equal(j.date_posted,null);assert.equal(j.employment_type,null);assert.ok(!j.tags.includes('Google Ads'));
+ assert.throws(()=>parseFalchDetail(falchDetail.replace('merklingen / deutschland','merklingen'),r,falch));
+ assert.throws(()=>parseFalchDetail(falchDetail.replace('content="https://www.falch-careers.com'+href,'content="https://example.com'+href),r,falch));
+ assert.throws(()=>parseFalchList(board.replace('</html>',''),falch));
+ assert.throws(()=>parseFalchList(board.replace('</ul>',board.match(/<li[\s\S]*<\/li>/)[0]+'</ul>'),falch));
+});

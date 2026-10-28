@@ -20,6 +20,8 @@ import {fetchRegional} from './regional-native.js';
 import {fetchEmployer} from './employer-native.js';
 import {fetchTrade} from './trade-industry.js';
 import {fetchCommerce} from './regional-commerce.js';
+import {fetchFalch} from './falch.js';
+import {fetchRoma} from './roma.js';
 
 export async function fetchBoard(source,client,previous={},checkRobots=async()=>{},now=new Date().toISOString()) {
   // This exact employer search is a documented read-only POST. Its corporate
@@ -30,9 +32,9 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   if(!detailBoard&&previous.complete_snapshot && previous.etag) headers['if-none-match']=previous.etag;
   else if(!detailBoard&&previous.complete_snapshot && previous.last_modified) headers['if-modified-since']=previous.last_modified;
   const response=await client.get(source.endpoint,{hosts:source.allowed_hosts,headers});
-  if(source.ats==='bite-public')return fetchBite(source,client,response,checkRobots);
+  if(source.ats==='bite-public')return source.company_id==='roma'?fetchRoma(source,client,response,checkRobots,previous,now):fetchBite(source,client,response,checkRobots);
   if(source.ats==='employer-native')return fetchEmployer(source,client,response,checkRobots,previous,now);
-  if(source.ats==='regional-commerce')return fetchCommerce(source,client,response,checkRobots,previous,now);
+  if(source.ats==='regional-commerce')return source.detail_template==='falch-native'?fetchFalch(source,client,response,checkRobots,previous,now):fetchCommerce(source,client,response,checkRobots,previous,now);
   if(source.ats==='trade-industry')return fetchTrade(source,client,response,checkRobots,previous,now);
   if(source.ats==='regional-native')return fetchRegional(source,client,response,checkRobots,previous,now);
   if(source.ats==='native-approved')return fetchNative(source,client,response,checkRobots,previous,now);

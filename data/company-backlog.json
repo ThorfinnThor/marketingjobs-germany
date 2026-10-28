@@ -11180,9 +11180,9 @@
   {
     "company_id": "roma",
     "name": "ROMA KG",
-    "status": "highest_priority_provenance_pending",
-    "publication_mode": "withheld",
-    "verified_at": "2026-10-27T21:50:46.139Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "verified_at": "2026-10-28T09:31:55.892Z",
     "latest_regional_research": {
       "id": "roma",
       "priority": 1,
@@ -11280,7 +11280,166 @@
       "next_action": "Offiziellen Jobwidget-Embed und sichtbaren current jobstatus von10670233 gegen employer-authoritative Quelle belegen; hire-Quelle nicht nur aus eigenem Subdomainnamen freigeben.",
       "recommendation": "highest_priority_provenance_pending",
       "verified_at": "2026-10-27T21:37:11Z"
-    }
+    },
+    "source_id": "roma-regional",
+    "official_link_verified": true,
+    "endpoint_verified": true,
+    "latest_regional_round3_research": {
+      "verified_at": "2026-10-28T09:29:38Z",
+      "employer": "ROMA KG",
+      "source_chain": [
+        {
+          "url": "https://www.roma.de/karriere/stellenangebote",
+          "local_evidence": "outputs/marketingjobs-germany/work/nonagency-w3-roma.html",
+          "evidence": "data-bite-jobs-api-listing='roma:main-listing'; no loader options override; no hire.roma.de occurrence."
+        },
+        {
+          "url": "https://static.b-ite.com/jobs-api/loader-v1/api-loader-v1.min.js",
+          "local_evidence": "outputs/marketingjobs-germany/work/nonagency-w3-roma-loader.html",
+          "evidence": "Loader parses customer:target, applies csListingServer='//cs-assets.b-ite.com', csListingPath='/{customer}/jobs-api/{file}', file=target+'.min.js' in non-debug mode."
+        },
+        {
+          "url": "https://cs-assets.b-ite.com/roma/jobs-api/main-listing.min.js",
+          "status": "parent_fetched_and_locally_analyzed",
+          "evidence": "customer roma + target main-listing directly from official HTML; no tenant guessing."
+        }
+      ],
+      "needed_fetches": [],
+      "sdk_url": "https://static.b-ite.com/jobs-api/v5/api-v5.min.js",
+      "sdk_evidence": "ROMA config loads loader options staticServer + /jobs-api/v5/api-v5.min.js; no HTML override. SDK saved nonagency-w3-roma-sdk.html and analyzed.",
+      "search_url": "https://jobs.b-ite.com/api/v1/postings/search",
+      "request_contract_verified": true,
+      "request_contract": {
+        "method": "POST",
+        "content_type": "application/json;charset=utf-8",
+        "client_header": "Bite-JobsApi-Client: v5-20230925-9df79de",
+        "origin": "https://www.roma.de/karriere/stellenangebote",
+        "channel": 0,
+        "locale": "de",
+        "sort": {
+          "by": "title",
+          "order": "asc"
+        },
+        "filter": {},
+        "initial_page": {
+          "offset": 0
+        },
+        "key_handling": "Extracted from published current ROMA config in memory only; never logged or persisted in research results.",
+        "filter_evidence": "ROMA query parameters fachbereiche, standort, karrierelevel, beschaeftigungsart map to custom fields of same name; createSearchConfig removes empty in-filters. Unfiltered full employer list preferred.",
+        "job_url_evidence": "All 43 actual listing rows have exact https://karriere.roma.de/jobposting/<rootHash>0 and applyUrl /de/jobposting/<rootHash>0/apply. Details declare canonical and og:url /jobposting/<rootHash> without final zero; JSON-LD identifier.value is exactly rootHash. No hire.roma.de dependency.",
+        "task_profile_fields": "No listing custom task/profile fields. Current native detail HTML exposes bite-job-posting-identifier=\"tasks\" and \"profile\" sections; benefits deliberately excluded."
+      },
+      "research_script": "work/roma-20261028-fetch.mjs",
+      "research_script_status": "Parent executed successfully: stable total43, one complete page, 43 unique IDs; robots checked by script before board/config/SDK/search. Child did not execute network after sandbox DNS failure.",
+      "terms_review": {
+        "url": "https://www.roma.de/impressum",
+        "evidence_file": "outputs/marketingjobs-germany/work/nonagency-w3-roma-terms.html",
+        "finding": "Current imprint permits links and requires permission for frames. A private/other-own-use restriction appears in a downloads paragraph concerning offered downloadable products and their copies; it is not an explicit automation/database ban in the examined text. Do not publish original descriptions/images. Factual metadata with own summary may be considered under parent source-specific assessment; this is not an express republication license.",
+        "recommendation": "metadata_and_own_summary_only_subject_to_parent_registry_review_and_current_robots"
+      },
+      "adapter_reuse": {
+        "existing": "src/ingest/adapters/bite.js",
+        "reusable": "HTTP controls, response-size/request/time budgets, robots, offset/total/unique-ID and stable-total checks.",
+        "must_not_reuse_blindly": [
+          "Müller-only company/config guard",
+          "Müller custom-field names siewollenmehr/siekoennenmehr/zeitmodell",
+          "Müller homepage-country filter custom.zuordnung_homepage",
+          "Müller jobposting/rootHash URL validation",
+          "Müller-specific locale/origin contract"
+        ]
+      },
+      "current_listing": {
+        "evidence_file": "work/roma-20261028-full.json",
+        "complete": true,
+        "total": 43,
+        "pages": 1,
+        "reported_offset": 0,
+        "unique_ids": 43,
+        "job_origin": "https://karriere.roma.de",
+        "apply_origin": "https://karriere.roma.de",
+        "all_job_paths": "/jobposting/<rootHash>0",
+        "all_apply_paths": "/de/jobposting/<rootHash>0/apply",
+        "task_profile_fields": "None in listing.custom; details required.",
+        "custom_mapping": {
+          "fachbereiche": "department filter",
+          "standort": "location filter, use address.city for actual workplace",
+          "karrierelevel": "mixed seniority values; do not override role-specific Senior title",
+          "beschaeftigungsart": "employment types"
+        },
+        "date_caution": "startsOn is2024 for current roles; not a fresh publication date. Both returned endsOn=2026-12-31T22:59:00+00:00. identification Muc Marketing does not override actual address Burgau."
+      },
+      "relevant_jobs": [
+        {
+          "id": "dae4f7327ad01ca251f5326a20341d4df8ea00a4",
+          "title": "Senior Performance-Marketing-Manager (m/w/d)",
+          "url": "https://karriere.roma.de/jobposting/dae4f7327ad01ca251f5326a20341d4df8ea00a40",
+          "city": "Burgau",
+          "postal_code": "89331",
+          "country": "de",
+          "employment_type": "full_time",
+          "status": "official_current_list_and_detail_verified",
+          "scope": "core_performance_marketing",
+          "evidence_summary": "Role controls, monitors and reports campaigns; optimizes landing pages, audiences and conversions; uses Meta, Google, Pinterest and TikTok advertising managers.",
+          "canonical_url": "https://karriere.roma.de/jobposting/dae4f7327ad01ca251f5326a20341d4df8ea00a4",
+          "date_posted_source": "2024-11-12; actual source age, never present as newly published"
+        },
+        {
+          "id": "c1c6263f07cbfdaa40fc801436697f681460bff4",
+          "title": "Videograf für Social Media Content (m/w/d)",
+          "url": "https://karriere.roma.de/jobposting/c1c6263f07cbfdaa40fc801436697f681460bff40",
+          "city": "Burgau",
+          "postal_code": "89331",
+          "country": "de",
+          "employment_type": "full_time",
+          "status": "official_current_list_and_detail_verified_scope_parent_review",
+          "scope": "creative_video_social_content_no_paid_campaign_duties_in_tasks",
+          "evidence_summary": "Role creates and edits videos/reels for Instagram, TikTok, Pinterest and YouTube. No paid campaign management, acquisition or conversion duties in actual tasks. Existing taxonomy at offline-check time rejected creative role; parent may assess broader category independently.",
+          "canonical_url": "https://karriere.roma.de/jobposting/c1c6263f07cbfdaa40fc801436697f681460bff4"
+        }
+      ],
+      "historical_leads": {
+        "closed_id": "9460752",
+        "successor_id": "10670233",
+        "external_successor_url": "https://hire.roma.de/10670233/burgau-senior-performance-marketing-manager",
+        "workplace": "Burgau",
+        "status": "Not imported; no official employer outbound link to hire.roma.de. Must match authoritative current BITE list/details."
+      },
+      "output_hygiene": "No keys, runtime credentials, tokens, or raw responses in report.",
+      "import_ready": false,
+      "robots_review": {
+        "status": "script_checks_passed_but_raw_robots_not_persisted_in_research_output",
+        "urls": [
+          "https://www.roma.de/robots.txt",
+          "https://static.b-ite.com/robots.txt",
+          "https://cs-assets.b-ite.com/robots.txt",
+          "https://jobs.b-ite.com/robots.txt",
+          "https://karriere.roma.de/robots.txt"
+        ],
+        "caution": "Initial full-list research script checks first four origins before requests; native detail robots must be covered by parent fetch/checkRobots. Do not claim exact text or HTTP status without retained parent evidence."
+      },
+      "detail_evidence": {
+        "performance_file": "outputs/marketingjobs-germany/work/nonagency-w3-roma-performance.html",
+        "video_file": "outputs/marketingjobs-germany/work/nonagency-w3-roma-video.html",
+        "identity_checks": [
+          "Exact H1 and JSON-LD title match current listing title",
+          "JSON-LD identifier.value equals rootHash",
+          "JSON-LD hiringOrganization.name ROMA KG; URL exact official employer list",
+          "Online application exact native applyUrl, list backlink exact official employer list",
+          "Native canonical rootHash without final zero, while list link and application use rootHash0",
+          "Both address.city and actual role intro state Burgau; country DE in structured address"
+        ],
+        "excluded_from_scope": "Company intro and benefits are not classified as role tasks. Both roles share a general performance-marketing training benefit."
+      },
+      "adapter_proposal": {
+        "file": "work/roma-adapter-proposal.mjs",
+        "offline_check": "work/roma-adapter-proposal-check.mjs",
+        "production_files_changed": false,
+        "checks": "PASS: 43 unique rows; split pagination20+23; native identities; location evidence; role-only scope; cache reuse; bad host/title and empty pre-end page failures. No network calls.",
+        "integration_notes": "Adjust outer-work import paths. Separate ROMA adapter; existing Müller guard is unchanged. Strict company_id roma and exact config/board origins. Key extracted only in RAM. Parent controls final source approval and integration."
+      },
+      "import_ready_note": "Research complete and adapter proposal ready. Parent final robots/terms source approval, production integration, and current taxonomy decision remain outside delegated research scope."
+    },
+    "current_raw_count": 43
   },
   {
     "company_id": "asys",
@@ -11340,9 +11499,9 @@
   {
     "company_id": "rehm",
     "name": "Rehm Thermal Systems GmbH",
-    "status": "pending_complete_list",
+    "status": "complete_native_search_no_matching_marketing",
     "publication_mode": "withheld",
-    "verified_at": "2026-10-27T21:50:46.139Z",
+    "verified_at": "2026-10-28T09:31:55.892Z",
     "latest_regional_research": {
       "id": "rehm",
       "priority": 3,
@@ -11383,6 +11542,84 @@
       "next_action": "Aktuellen offiziellen Roh-Embed und Gesamtbestand prüfen. Keine Kernrolle auf eigener Quelle bestätigt.",
       "recommendation": "pending_complete_list",
       "verified_at": "2026-10-27T21:37:11Z"
+    },
+    "latest_regional_round3_research": {
+      "id": "rehm",
+      "name": "Rehm Thermal Systems GmbH",
+      "status": "exact-BITE-listing-chain-resolved-parent-config-probe-pending",
+      "careers_url": "https://www.rehm-group.com/karriereportal/stellenangebote.html",
+      "source_chain": [
+        {
+          "from": "https://www.rehm-group.com/karriereportal/stellenangebote.html",
+          "element": "div[data-bite-jobs-api-listing]",
+          "value": "rehm-thermal-systems:alle-stellenangebote-rts-v5",
+          "raw": "outputs/marketingjobs-germany/work/nonagency-w3-rehm.html:742"
+        },
+        {
+          "from": "https://www.rehm-group.com/karriereportal/stellenangebote.html",
+          "element": "script src",
+          "to": "https://www.rehm-group.com/typo3temp/assets/compressed/merged-bf87483f0722528b67599c15fca93a94-bd5d86212bd57cc37db56fc484a84460.js?1747750548"
+        },
+        {
+          "from": "shipped merged client",
+          "element": "appended script.src",
+          "to": "https://static.b-ite.com/jobs-api/loader-v1/api-loader-v1.min.js",
+          "raw": "outputs/marketingjobs-germany/work/nonagency-w3-rehm-client2.html"
+        },
+        {
+          "from": "exact generic loader and employer DOM listing value",
+          "derivation": "customer:first colon field; target:second field; file target+.min.js; csListingServer and path from loader defaults",
+          "to": "https://cs-assets.b-ite.com/rehm-thermal-systems/jobs-api/alle-stellenangebote-rts-v5.min.js",
+          "raw_loader": "outputs/marketingjobs-germany/work/nonagency-w3-roma-loader.html (same exact loader URL)"
+        }
+      ],
+      "candidate_roles": [],
+      "actual_job_city": null,
+      "notes": "Root https://karriere.rehm-group.com/ is404; this is not no-jobs proof. Corporate direct apply link only unsolicited. Portrait videos technical editor/software tester are not openings. No matching role/count until complete actual listing returned. Do not print/store runtime public API key in registry/logs.",
+      "terms": {
+        "previous_review_url": "https://www.rehm-group.com/impressum.html",
+        "previous_finding": "Identity and link liability; no explicit data automation restriction identified. Full linked terms still pending if matching roles found."
+      },
+      "robots": "Parent safe HTTP list allowed; static/CS assets/API robots require exact-host checks before activation.",
+      "observed_config": {
+        "raw": "outputs/marketingjobs-germany/work/nonagency-w3-rehm-config.html",
+        "channel": 0,
+        "locale": "de",
+        "sort": {
+          "by": "title",
+          "order": "asc"
+        },
+        "filter": {
+          "custom.reiter": {
+            "in": [
+              "stellenangebote"
+            ]
+          },
+          "custom.unternehmen": {
+            "in": [
+              "rts"
+            ]
+          }
+        },
+        "public_runtime_key": "Read from exact config only at runtime; do not log/store/print value."
+      }
+    },
+    "current_raw_count": 6,
+    "latest_native_check": {
+      "endpoint": "https://jobs.b-ite.com/api/v1/postings/search",
+      "filters": {
+        "custom.reiter": [
+          "stellenangebote"
+        ],
+        "custom.unternehmen": [
+          "rts"
+        ]
+      },
+      "source_chain_verified": true,
+      "complete": true,
+      "unique_postings": 6,
+      "marketing_title_candidates": 0,
+      "verified_at": "2026-10-28T09:31:55.892Z"
     }
   },
   {
@@ -11615,7 +11852,7 @@
     "name": "Fahrradprofis Fahrradvertriebs GmbH",
     "status": "strong_broader_candidate_pending_parent_live_robots_and_inline_identity_review",
     "publication_mode": "withheld",
-    "verified_at": "2026-10-27T21:50:46.139Z",
+    "verified_at": "2026-10-28T09:31:55.892Z",
     "latest_regional_research": {
       "name": "Fahrradprofis Fahrradvertriebs GmbH",
       "official_website": "https://www.fahrradprofis.de/",
@@ -11665,14 +11902,67 @@
         "status": "web_reader_unavailable_parent_live_http_required"
       },
       "parser_notes": "Reviewed complete native collection with canonical page plus heading identity, as HAMMER/ShopDirect pattern if parent approves. No fabricated ATS or job URL; complete absence must close role."
+    },
+    "latest_regional_round3_research": {
+      "name": "Fahrradprofis Fahrradvertriebs GmbH",
+      "official_website": "https://www.fahrradprofis.de/",
+      "careers_url": "https://www.fahrradprofis.de/Karriere/",
+      "board_url": "https://www.fahrradprofis.de/Karriere/",
+      "board_identifier": "fahrradprofis-native",
+      "endpoint": "https://www.fahrradprofis.de/Karriere/",
+      "official_link_verified": true,
+      "official_link_evidence": {
+        "url": "https://www.fahrradprofis.de/Rechtliches/Impressum/",
+        "target": "https://www.fahrradprofis.de/Karriere/",
+        "method": "Own shop imprint/footer Karriere link points to same-domain native careers collection; legal operator matches actual bicycle retailer."
+      },
+      "status": "strong_broader_candidate_pending_parent_live_robots_and_inline_identity_review",
+      "pagination": "Complete single native careers page with separate role headings, duties, offer and repeated explicit location blocks. No pagination or external ATS. Do not invent fragment URLs.",
+      "roles": [
+        {
+          "id": null,
+          "title": "Marketing Allrounder (m/w/d)",
+          "original_url": "https://www.fahrradprofis.de/Karriere/",
+          "workplace": "Ravensburg",
+          "country": "DE",
+          "published_at": null,
+          "employment_type": "full_time_or_part_time",
+          "core_fit": false,
+          "broader_fit": true,
+          "evidence_summary": "Own marketing strategy, online/offline advertising materials, brand and events. Explicit employer text recruits for Ravensburg. Biberach shop presence is not this role's workplace.",
+          "extraction_warning": "Cards use preceding employment/location icons; parser must confirm which blocks belong to this heading, rather than assign following student's part-time field.",
+          "contract": "permanent",
+          "employment_evidence": "Reviewed original lines249-255: permanent, full/part-time and Ravensburg blocks precede Marketing Allrounder heading. Following part-time block belongs to student role."
+        }
+      ],
+      "excluded_roles": [
+        {
+          "title": "Werkstudent/Praktikant für Stammdatenpflege/E-Commerce",
+          "reason": "Product data/text/image upkeep and webshop entry only, no actual SEO/campaign/CRM task."
+        }
+      ],
+      "terms": {
+        "urls": [
+          "https://www.fahrradprofis.de/Rechtliches/Impressum/",
+          "https://www.fahrradprofis.de/Rechtliches/AGB/",
+          "https://www.fahrradprofis.de/Rechtliches/Datenschutz/"
+        ],
+        "review": "Complete current imprint and 15-section goods-sales AGB reviewed again on 2026-10-28; imprint dated23Oct2026, AGB dated23Oct2026. No explicit factual-metadata/automation or private-only page-copy restriction observed. No original protected text/media republication. Runtime robots still required."
+      },
+      "robots": {
+        "url": "https://www.fahrradprofis.de/robots.txt",
+        "status": "web_reader_unavailable_parent_live_http_required"
+      },
+      "parser_notes": "Reviewed complete native collection with canonical page plus heading identity, as HAMMER/ShopDirect pattern if parent approves. No fabricated ATS or job URL; complete absence must close role.",
+      "checked_at": "2026-10-28"
     }
   },
   {
     "company_id": "weishaupt",
     "name": "Max Weishaupt SE",
-    "status": "not_zero_current_native_collection_unresolved",
+    "status": "held_robots_search_service",
     "publication_mode": "withheld",
-    "verified_at": "2026-10-27T21:50:46.139Z",
+    "verified_at": "2026-10-28T09:31:55.892Z",
     "latest_regional_research": {
       "name": "Max Weishaupt SE",
       "official_website": "https://www.weishaupt.de/",
@@ -11711,7 +12001,16 @@
     },
     "blockers": [
       "Official search HTML only provides a shell; published RSS and SAP loader robots disallow their automated retrieval. No complete permitted current job collection verified. Not a zero-job claim."
-    ]
+    ],
+    "latest_regional_round3_research": {
+      "official_board": "https://karriere.weishaupt.de/search/",
+      "published_client": "https://karriere.weishaupt.de/platform/js/j2w/min/j2w.searchManager.min.js?h=275f70e9",
+      "exact_search_method": "POST",
+      "exact_search_endpoint": "https://karriere.weishaupt.de/services/recruiting/v1/jobs",
+      "robots_url": "https://karriere.weishaupt.de/robots.txt",
+      "robots_rule": "Disallow: /services/",
+      "result": "Published exact search discovered but robots forbids it. RSS same blocked namespace; SAP widget-loader separately robots-blocked. No bypass, no zero jobs asserted; potential roles remain uncounted."
+    }
   },
   {
     "company_id": "uhlmann-koch",
@@ -11928,9 +12227,9 @@
   {
     "company_id": "axians",
     "name": "Axians Deutschland",
-    "status": "new-public-feed-verified-no-local-core-confirmed",
+    "status": "complete-current-feed-zero-marketing-title-candidates",
     "publication_mode": "withheld",
-    "verified_at": "2026-10-27T21:50:46.139Z",
+    "verified_at": "2026-10-28T09:31:55.892Z",
     "latest_regional_research": {
       "id": "axians",
       "name": "Axians Deutschland",
@@ -11969,6 +12268,26 @@
         "url": "https://jobs.axians.de/robots.txt",
         "status": "Unreviewed; no activation requested without matching job."
       }
+    },
+    "latest_regional_round3_research": {
+      "id": "axians",
+      "name": "Axians Deutschland",
+      "status": "complete-current-feed-zero-marketing-title-candidates",
+      "source_chain": [
+        "https://www.axians.de/karriere/ → Zu den Stellenangeboten → https://jobs.axians.de/",
+        "https://jobs.axians.de/ → Machine-readable job feed (JSON) → https://jobs.axians.de/jobs.feed.json"
+      ],
+      "endpoint": "https://jobs.axians.de/jobs.feed.json",
+      "current_feed": {
+        "raw_file": "outputs/marketingjobs-germany/work/nonagency-w3-axians.html",
+        "numberOfItems": 243,
+        "actual_entries": 243,
+        "marketing_title_candidates": 0,
+        "filter_review": "All 243 titles checked for marketing/communication/growth/demand/CRM/SEO/SEA/content; none. No current local eligible job established; no need to onboard a zero board just for employer count.",
+        "pagination": "Complete single DataFeed snapshot. dataFeedElement[].item; descriptions public but not republished."
+      },
+      "rights": "Provenance verified; full terms not newly probed after zero role match. Parent fetched feed through safe HTTP/robots.",
+      "previous_result": "242 was previous observation; current243 is real current total, not marketing count."
     }
   },
   {
@@ -12063,5 +12382,377 @@
       "terms": "Not probed further after explicit expiry.",
       "robots": "Not probed further after explicit expiry."
     }
+  },
+  {
+    "company_id": "falch",
+    "name": "falch GmbH",
+    "publication_mode": "metadata-only-approved",
+    "latest_regional_round3_research": {
+      "name": "falch GmbH",
+      "official_website": "https://www.falch.com/de/",
+      "careers_url": "https://www.falch-careers.com/de/wir-suchen.html",
+      "board_url": "https://www.falch-careers.com/de/wir-suchen.html",
+      "board_identifier": "falch-native",
+      "endpoint": "https://www.falch-careers.com/de/wir-suchen.html",
+      "official_link_verified": true,
+      "official_link_evidence": {
+        "url": "https://www.falch.com/de/",
+        "target": "https://www.falch-careers.com/de/wir-suchen.html",
+        "method": "Corporate navigation Karriere > wir suchen links exact own branded career collection. Both corporate and career imprints identify falch GmbH, Blaubeuren-Seissen."
+      },
+      "status": "strong_candidate_pending_parent_live_robots_and_parser",
+      "pagination": "Single complete German SSR collection with22 literal role links, no pagination exposed. English translation exists; only DE collection needed and translated jobs must deduplicate using literal job number. Exclude initiative/training/sales/technical roles.",
+      "roles": [
+        {
+          "id": "fa-hrmd9-195",
+          "title": "marketing spezialist (m/w/d)",
+          "original_url": "https://www.falch-careers.com/de/wir-suchen/detail/marketing-specialist-tnew69e9ea438446c355331872.html",
+          "workplace": "Merklingen",
+          "country": "DE",
+          "published_at": null,
+          "core_fit": false,
+          "broader_fit": true,
+          "category_suggestion": "Digital Marketing",
+          "evidence_summary": "Plans and optimizes email/social/online campaigns and owns website development/performance, alongside content, photography/video and product promotion. Genuine digital campaigns, but no explicit Paid/SEA/SEO/CRM responsibility; do not inflate core specialist count.",
+          "workplace_evidence": "Original heading explicitly merklingen / deutschland and literal job no. Both match complete collection."
+        },
+        {
+          "id": "fa-hrmz7-241",
+          "title": "teamleiter marketing (m/w/d)",
+          "original_url": "https://www.falch-careers.com/de/wir-suchen/detail/teamlead-marketing-tnew69e9e68874c46440620555.html",
+          "workplace": "Merklingen",
+          "country": "DE",
+          "published_at": null,
+          "core_fit": false,
+          "broader_fit": true,
+          "category_suggestion": "Marketing Management",
+          "evidence_summary": "Leads marketing team with broad marketing remit and potential succession into marketing leadership; design/media training and Adobe skills required. No specific Paid/SEO/CRM ownership. Actual marketing leadership vacancy, not a pure design opening."
+        }
+      ],
+      "terms": {
+        "urls": [
+          "https://www.falch-careers.com/de/impressum.html",
+          "https://www.falch.com/de/impressum"
+        ],
+        "review": "Both complete5-section imprint/disclaimer documents reviewed. Protects original graphics/audio/video/text and trademarks; unsolicited contact use forbidden. No explicit page-private-only, metadata collection or automated-access prohibition observed. Use factual metadata and own short summaries only; original descriptions/media not republished. No licence claimed."
+      },
+      "robots": {
+        "urls": [
+          "https://www.falch-careers.com/robots.txt",
+          "https://www.falch.com/robots.txt"
+        ],
+        "status": "web_reader_unavailable_parent_safe_http_pending"
+      },
+      "parser_notes": "First-party native SSR. Discover detail hrefs only from current complete list. Stable native job no. is visible in original detail. Do not parse slug as identifier or synthesize URLs; preserve original. Actual work location Merklingen, not footer HQ Blaubeuren. Closure must follow complete current list, no stale search result use."
+    },
+    "verified_at": "2026-10-28T09:31:55.892Z",
+    "status": "active",
+    "endpoint_verified": true,
+    "official_link_verified": true,
+    "source_id": "falch-regional",
+    "current_raw_count": 23
+  },
+  {
+    "company_id": "unternehmensberatung-wenzel",
+    "name": "Unternehmensberatung Wenzel",
+    "publication_mode": "withheld",
+    "latest_regional_round3_research": {
+      "name": "Unternehmensberatung Wenzel",
+      "official_website": "https://www.din-14675.de/",
+      "careers_url": "https://www.din-14675.de/karriere2026/",
+      "board_url": "https://www.din-14675.de/karriere2026/",
+      "endpoint": "https://www.din-14675.de/karriere2026/",
+      "board_identifier": "wenzel-din14675-native",
+      "official_link_verified": true,
+      "official_link_evidence": "Global own-site Unternehmen > Karriere/Bewerbung links exact current native page. Own internal marketing team, direct technical-consultancy/training employer, not marketing agency; outside strict retail/industry subtype.",
+      "status": "pending_full_imprint_and_robots",
+      "pagination": "Single inline complete3-role current collection and application choices; header incorrectly says2, so parse actual heading sections rather than advertised count. No external ATS or guessed feed.",
+      "roles": [
+        {
+          "id": null,
+          "title": "Mitarbeiter Social Media & Marketing (m/w/d)",
+          "original_url": "https://www.din-14675.de/karriere2026/",
+          "workplace": "Buch bei Illertissen",
+          "country": "DE",
+          "employment_type": "full_time",
+          "contract": "permanent",
+          "published_at": null,
+          "core_fit": false,
+          "broader_fit": true,
+          "evidence_summary": "Own social channels, editorial plans, posts/reels, campaign and marketing-material support. Exact workplace in role heading and main page. No Paid/SEO/CRM task ownership."
+        }
+      ],
+      "terms": {
+        "url": "https://www.din-14675.de/impressum",
+        "status": "Web reader timed out twice; parent safeHTTP requested. No terms clearance asserted."
+      },
+      "robots": {
+        "url": "https://www.din-14675.de/robots.txt",
+        "status": "parent_safe_http_pending"
+      },
+      "parser_notes": "Reviewed canonical complete native collection plus heading identity only if parent approves. Do not fabricate anchor/jobID. Three actual roles incl customer support/team assistance excluded."
+    },
+    "verified_at": "2026-10-28T09:31:55.892Z",
+    "status": "pending_full_imprint_and_robots"
+  },
+  {
+    "company_id": "scheppach",
+    "name": "Scheppach",
+    "publication_mode": "withheld",
+    "latest_regional_round3_research": {
+      "name": "Scheppach",
+      "careers_url": "https://www.scheppach.com/de/karriere/stellenanzeigen",
+      "status": "verified_current_zero_marketing",
+      "marketing_jobs": 0,
+      "evidence": "Complete current7-role collection, Marketing0 and NeueMedien0 in own filters. Actual logistics/training/technical/treasury openings; generic ecommerce study information is not a vacancy."
+    },
+    "verified_at": "2026-10-28T09:31:55.892Z",
+    "status": "verified_current_zero_marketing"
+  },
+  {
+    "company_id": "rayher-hobby",
+    "name": "Rayher Hobby",
+    "publication_mode": "withheld",
+    "latest_regional_round3_research": {
+      "name": "Rayher Hobby",
+      "careers_url": "https://www.rayher.com/de/karriere",
+      "status": "verified_current_zero_marketing",
+      "marketing_jobs": 0,
+      "evidence": "Own current collection only online-warehouse,2027 apprenticeships and generic internships. Old indexed marketingPDF not in current collection, excluded. Do not confuse REYHER Hamburg with Rayher Laupheim."
+    },
+    "verified_at": "2026-10-28T09:31:55.892Z",
+    "status": "verified_current_zero_marketing"
+  },
+  {
+    "company_id": "linzmeier",
+    "name": "Linzmeier",
+    "publication_mode": "withheld",
+    "latest_regional_round3_research": {
+      "name": "Linzmeier",
+      "careers_url": "https://karriere.linzmeier.de/jobs/",
+      "status": "verified_current_zero_marketing",
+      "marketing_jobs": 0,
+      "evidence": "Complete18-role native list including actual Riedlingen/Ochsenhausen/Ehingen operations,IT and retail-internal-sales. No actual SEO/CRM/marketing opening."
+    },
+    "verified_at": "2026-10-28T09:31:55.892Z",
+    "status": "verified_current_zero_marketing"
+  },
+  {
+    "company_id": "noerpel",
+    "name": "Noerpel",
+    "publication_mode": "withheld",
+    "latest_regional_round3_research": {
+      "name": "Noerpel",
+      "careers_url": "https://noerpel.de/karriere/stellenangebote/",
+      "status": "verified_current_zero_marketing",
+      "marketing_jobs": 0,
+      "evidence": "Own complete current table reviewed, logistics/IT/sales/training. Older secondary Internal Communications Manager Ulm vacancy absent from original collection, excluded."
+    },
+    "verified_at": "2026-10-28T09:31:55.892Z",
+    "status": "verified_current_zero_marketing"
+  },
+  {
+    "company_id": "hermann-bantleon-gmbh",
+    "name": "Hermann Bantleon GmbH",
+    "publication_mode": "withheld",
+    "latest_regional_round3_research": {
+      "name": "Hermann Bantleon GmbH",
+      "careers_url": "https://bantleon.de/de/karriere/aktuelle-stellenangebote/",
+      "status": "current_dynamic_collection_unresolved_not_zero",
+      "evidence": "Reader reveals corporate/initiative text with no genuine current marketing detail. bantleon.softgarden.io belongs to unrelated investment employer, cannot infer local source ownership."
+    },
+    "verified_at": "2026-10-28T09:31:55.892Z",
+    "status": "current_dynamic_collection_unresolved_not_zero"
+  },
+  {
+    "company_id": "robatherm",
+    "name": "robatherm",
+    "publication_mode": "withheld",
+    "latest_regional_round3_research": {
+      "name": "robatherm",
+      "careers_url": "https://www.robatherm.com/de/unternehmen/karriere",
+      "board_urls": [
+        "https://www.robatherm.com/de/unternehmen/karriere/stellenangebote/stellenangebote-verwaltung",
+        "https://www.robatherm.com/de/unternehmen/karriere/stellenangebote-produktion"
+      ],
+      "status": "current_dynamic_collection_unresolved_not_zero",
+      "evidence": "Exact own navigation links visited. Reader exposes section shells but no actual job rows, so cannot assert0 or onboard without shipped source evidence. Actual HQ Jettingen-Scheppach, not Ulm."
+    },
+    "verified_at": "2026-10-28T09:31:55.892Z",
+    "status": "current_dynamic_collection_unresolved_not_zero"
+  },
+  {
+    "company_id": "nilfisk",
+    "name": "Nilfisk",
+    "publication_mode": "withheld",
+    "latest_regional_round3_research": {
+      "name": "Nilfisk",
+      "status": "unconfirmed_primary_current_role",
+      "evidence": "Secondary older Bellenberg marketing roles discovered but no current original list/detail confirmed. Not counted."
+    },
+    "verified_at": "2026-10-28T09:31:55.892Z",
+    "status": "unconfirmed_primary_current_role"
+  },
+  {
+    "company_id": "ksk-biberach",
+    "name": "Kreissparkasse Biberach",
+    "publication_mode": "withheld",
+    "latest_regional_round3_research": {
+      "id": "ksk-biberach",
+      "name": "Kreissparkasse Biberach",
+      "status": "hold-explicit-information-data-copy-personal-use-and-link-permission-restriction",
+      "industry": "Banking",
+      "official_url": "https://www.ksk-bc.de/",
+      "careers_url": "https://www.ksk-bc.de/de/home/ihre-sparkasse/karriere.html",
+      "source_chain": [
+        {
+          "from": "https://www.ksk-bc.de/de/home/ihre-sparkasse/karriere.html",
+          "anchor": "Zur Stellenbörse",
+          "observed_url": "https://www.ksk-bc.de/de/home/ihre-sparkasse/karriere/stellenportal.html?n=true&stref=textbox",
+          "redirect": "https://sparkasse.mein-check-in.de/ksk-bc/stellenangebote"
+        },
+        {
+          "from": "https://sparkasse.mein-check-in.de/ksk-bc/stellenangebote",
+          "anchor": "Mitarbeiter (m/w/d) Digitale Medien",
+          "to": "https://sparkasse.mein-check-in.de/ksk-bc/position-74389"
+        }
+      ],
+      "board_url": "https://sparkasse.mein-check-in.de/ksk-bc/stellenangebote",
+      "ats": "PERBILITY CHECK-IN",
+      "completeness": {
+        "observed_board_total": 11,
+        "actual_unique_ids": [
+          "127378",
+          "127379",
+          "132686",
+          "23053",
+          "2731",
+          "2735",
+          "3083",
+          "44362",
+          "55082",
+          "69385",
+          "74389"
+        ],
+        "groups": {
+          "Praktikum": 2,
+          "Ausbildung": 2,
+          "Stellenangebote": 7
+        },
+        "pagination": "Parent live raw shows11 total and11 exact unique position IDs, no pagination. Old web reader snapshots10/12 superseded. Exclude initiative3083."
+      },
+      "role": {
+        "id": "74389",
+        "url": "https://sparkasse.mein-check-in.de/ksk-bc/position-74389",
+        "title": "Mitarbeiter (m/w/d) Digitale Medien",
+        "actual_city": "Biberach an der Riß",
+        "postal_code": "88400",
+        "address": "Zeppelinring 27-29",
+        "location_evidence": "Primary detail embedded JobPosting data names exact Biberach an der Riß88400 and employer address; not inferred from company name.",
+        "scope": "broader online marketing; own marketing execution is concrete, no specific SEO/SEA/CRM task established",
+        "duties": "Develop and maintain online/mobile channels, design and execute online marketing measures, prepare analyses/reporting and train staff.",
+        "deadline": "2026-10-31",
+        "published_date_evidence": "Parent live HTML exact microdata span[itemprop=datePosted]2026-10-14T15:53:04+02:00; canonical og:url is exact position-74389. MicrodataURL uses?position=74389 but sameID, no duplicate.",
+        "employment_type": null,
+        "mode": null,
+        "salary": {
+          "currency": "EUR",
+          "unit": "YEAR",
+          "min": 50594,
+          "max": 68867,
+          "evidence": "Primary detail TVöD9a currently annual gross entry range; optional employer pension up to4407 separately, not salary addition."
+        }
+      },
+      "parser_hint": "List a.mainmenu_position_link or a.position_link_small[href starts /ksk-bc/position-], dedup numeric suffix. Title .position_title or normalized anchor. Detail div.detail.block[itemtype=http://schema.org/JobPosting], h2[itemprop=title], .description_content[itemprop=description]. Microdata identifier value must end#p74389; actual city from [itemprop=jobLocation] [itemprop=addressLocality], postal/country siblings. Tasks/profile from h4 matching Ihre Aufgabenschwerpunkte / Ihr Profil and following siblings until next h4. employmentType=stellenangebote is category, not contract/hours. Honor explicit visible deadline31.10.2026. Never submit enclosing application form.",
+      "terms": [
+        {
+          "url": "https://sparkasse.mein-check-in.de/ksk-bc/imprint",
+          "status": "complete body read",
+          "finding": "KSK operator and PERBILITY technical contractor only; no general data/automation/private-only restriction seen."
+        },
+        {
+          "url": "https://www.ksk-bc.de/de/home/toolbar/impressum.html?n=true&stref=footer",
+          "status": "complete legal and lower sections read",
+          "finding": "Operator, regulatory, arbitration and subsidiary information; no general factual-data restriction seen."
+        },
+        {
+          "url": "https://www.ksk-bc.de/de/home/toolbar/agb.html?n=true&stref=teaser",
+          "status": "Full page body reviewed from parent live raw",
+          "finding": "Directory of customer product contracts/AGB and bank-services terms. Page explicitly says terms operate with respective product agreements; not a universal scraping permission."
+        },
+        {
+          "url": "https://www.ksk-bc.de/de/home/toolbar/preise-und-hinweise.html?n=true&stref=teaser",
+          "status": "Full legal page body reviewed from parent live raw nonagency-w3-ksk-notes.txt",
+          "finding": "Urheberrechte section expressly requires prior permission to reproduce information or data, restricts contents to offered functionality for personal use, and requires prior permission for links. This is a factual-data/personal-use restriction, not only protected-original-text copyright. HOLD; no alternate ATS bypass."
+        }
+      ],
+      "robots": [
+        {
+          "url": "https://www.ksk-bc.de/robots.txt",
+          "status": "parent safe HTTP requested"
+        },
+        {
+          "url": "https://sparkasse.mein-check-in.de/robots.txt",
+          "status": "parent safe HTTP requested; ensure /ksk-bc/stellenangebote and /position-74389 allowed"
+        }
+      ],
+      "raw_files": [
+        "outputs/marketingjobs-germany/work/nonagency-w3-ksk-board.html",
+        "outputs/marketingjobs-germany/work/nonagency-w3-ksk-detail.html",
+        "outputs/marketingjobs-germany/work/nonagency-w3-ksk-terms.txt",
+        "outputs/marketingjobs-germany/work/nonagency-w3-ksk-ats-terms.txt"
+      ],
+      "activation_recommendation": "Do not activate. Save current job/provenance evidence for future explicit permission; no adapter implementation needed under present rights."
+    },
+    "verified_at": "2026-10-28T09:31:55.892Z",
+    "status": "hold-explicit-information-data-copy-personal-use-and-link-permission-restriction"
+  },
+  {
+    "company_id": "p-beauty",
+    "name": "p-Beauty",
+    "publication_mode": "withheld",
+    "latest_regional_round3_research": {
+      "id": "p-beauty",
+      "name": "p-Beauty",
+      "status": "hold-current-list-membership-and-official-forward-chain-unresolved",
+      "official_site": "https://p-beauty.shop/",
+      "discovered_role": {
+        "url": "https://join.com/companies/p-beauty/16846067-e-commerce-content-manager-und-amazon-und-marktplaetze",
+        "primary_title": "E-Commerce Content Manager und Amazon & Marktplätze",
+        "location": "Biberach an der Riß88400, hybrid",
+        "scope": "Concrete Amazon listing content/CRO optimization, possible eligible commerce role if current",
+        "warning": "Primary detail path16846067 displays internalJob-ID16737404. Company board currently returns only Grafikdesigner/Mediengestalter plus unsolicited, not matching content title. Placeholder [Vollzeit/Teilzeit] and [Remote/Hybrid/Arbeitsort] remain in original body. Do not infer these attributes or publish based on apparently fresh relative timestamp."
+      },
+      "board_url": "https://join.com/companies/p-beauty",
+      "observed_count": 2,
+      "provenance": "JOIN company points official shop, reverse employer→exactboard link not established (shop web timeout). No guessed ATS token/feed.",
+      "terms_robots": "Not reviewed further while source ownership/current status unresolved; no approved count."
+    },
+    "verified_at": "2026-10-28T09:31:55.892Z",
+    "status": "hold-current-list-membership-and-official-forward-chain-unresolved"
+  },
+  {
+    "company_id": "hensoldt-dex",
+    "name": "HENSOLDT",
+    "publication_mode": "withheld",
+    "latest_regional_round3_research": {
+      "id": "hensoldt-dex",
+      "name": "HENSOLDT",
+      "status": "exclude-current-IT-platform-role",
+      "url": "https://jobs.hensoldt.net/job/Ulm-Observability-Consultant-%28wmd%29-89077/1354663355/",
+      "title": "Digital Experience (DEX) & Observability Architect / Nexthink (w/m/d)",
+      "requisition": "4460",
+      "actual_locations": [
+        "Ulm",
+        "Fürstenfeldbruck",
+        "Immenstaad",
+        "Oberkochen",
+        "Taufkirchen"
+      ],
+      "scope_reason": "Current primary duties introduce/administer Nexthink, employee IT experience and observability; software performance is not marketing performance. Do not qualify on Digital Experience/Performance words.",
+      "full_board_terms": "Not pursued after clear scope exclusion."
+    },
+    "verified_at": "2026-10-28T09:31:55.892Z",
+    "status": "exclude-current-IT-platform-role"
   }
 ]

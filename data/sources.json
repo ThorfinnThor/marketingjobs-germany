@@ -5025,5 +5025,67 @@
     "robots_url": "https://career.zwickroell.com/robots.txt",
     "robots_reviewed_at": "2026-10-27T21:10:54.528Z",
     "verified_at": "2026-10-27T21:10:54.528Z"
+  },
+  {
+    "id": "roma-regional",
+    "company_id": "roma",
+    "ats": "bite-public",
+    "board_identifier": "roma:main-listing",
+    "board_url": "https://www.roma.de/karriere/stellenangebote",
+    "endpoint": "https://cs-assets.b-ite.com/roma/jobs-api/main-listing.min.js",
+    "allowed_hosts": [
+      "cs-assets.b-ite.com",
+      "jobs.b-ite.com",
+      "karriere.roma.de"
+    ],
+    "terms_urls": [
+      "https://www.roma.de/impressum"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.roma.de/karriere/stellenangebote",
+      "target": "https://cs-assets.b-ite.com/roma/jobs-api/main-listing.min.js",
+      "method": "Official DOM data-bite-jobs-api-listing=roma:main-listing and exact linked BITE loader derive config URL. Config links exact v5 SDK, which declares read-only POST search. Full unfiltered43 unique postings verified. All official job URLs use karriere.roma.de, rootHash and title/address/organization checked in details. Public widget key runtime only; no hire.roma.de dependency."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-10-28T09:29:07.971Z",
+    "terms_reviewed_at": "2026-10-28T09:29:07.971Z",
+    "terms_review_method": "Full linked imprint and relevant terms read. Factual metadata and own short summaries only; original descriptions, graphics/media/layout not reproduced. General copyright of original works and ROMA download-product own-use context distinguished from explicit factual data/automation restrictions; no such general restriction observed. No licence asserted, no forms/applicant data accessed.",
+    "robots_url": "https://cs-assets.b-ite.com/robots.txt",
+    "robots_reviewed_at": "2026-10-28T09:29:07.971Z",
+    "verified_at": "2026-10-28T09:29:07.971Z"
+  },
+  {
+    "id": "falch-regional",
+    "company_id": "falch",
+    "ats": "regional-commerce",
+    "detail_template": "falch-native",
+    "board_identifier": "falch-native",
+    "board_url": "https://www.falch-careers.com/de/wir-suchen.html",
+    "endpoint": "https://www.falch-careers.com/de/wir-suchen.html",
+    "allowed_hosts": [
+      "www.falch-careers.com"
+    ],
+    "terms_urls": [
+      "https://www.falch-careers.com/de/impressum.html",
+      "https://www.falch.com/de/impressum"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.falch.com/de/",
+      "target": "https://www.falch-careers.com/de/wir-suchen.html",
+      "method": "Corporate page directly links falch-careers.com/de/wir-suchen.html, redirects to exact www board. Full23 native unpaginated list cards; exact URL token, visible title, og:url, actual job reference and German workplace checked. English translations not imported."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-10-28T09:29:07.971Z",
+    "terms_reviewed_at": "2026-10-28T09:29:07.971Z",
+    "terms_review_method": "Full linked imprint and relevant terms read. Factual metadata and own short summaries only; original descriptions, graphics/media/layout not reproduced. General copyright of original works and ROMA download-product own-use context distinguished from explicit factual data/automation restrictions; no such general restriction observed. No licence asserted, no forms/applicant data accessed.",
+    "robots_url": "https://www.falch-careers.com/robots.txt",
+    "robots_reviewed_at": "2026-10-28T09:29:07.971Z",
+    "verified_at": "2026-10-28T09:29:07.971Z"
   }
 ]
