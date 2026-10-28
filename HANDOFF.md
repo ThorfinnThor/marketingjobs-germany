@@ -1,20 +1,20 @@
 # Current handoff
 
 Published: https://marketingjob-atlas-de.shuu9599.workers.dev/
-Cloudflare version: 083c6861-4704-4450-a1f6-d8349944734f
-Code commit: 4b6b058; snapshot commit: 8ce01ab.
-Refresh: https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40590887385
+Cloudflare version: 6567ac51-af65-4505-b14a-e48408e39919
+Code commit: 28614e1; snapshot commit: a837ada.
+Refresh: https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40670648041
 
 Verified: 661 unique active jobs / 289 hiring employers.
-349 specialist Performance/Growth and related; 312 broader marketing.
-Local region 75 unique jobs (37 specialist), previously 70.
-Latest city counts: {"Ulm":14,"Neu-Ulm":7,"Stuttgart":31,"Biberach an der Riß":2,"Biberach":1,"Blaubeuren":0,"Laupheim":1,"Bad Waldsee":4,"Bad Saulgau":3}. Bare Biberach does NOT establish Biberach an der Riß.
+350 specialist Performance/Growth and related; 311 broader marketing.
+Local region 77 unique jobs (38 specialist), previously75.
+Latest city counts: {"Ulm":14,"Neu-Ulm":7,"Stuttgart":30,"Biberach an der Riß":2,"Biberach":1,"Laupheim":1,"Bad Waldsee":4,"Bad Saulgau":3,"Merklingen":2,"Burgau":1}. Bare Biberach does NOT establish Biberach an der Riß.
 Carnegiea establishes two actual Biberach an der Riß jobs via JobPosting postal addresses.
 ShopDirect individual city remains null despite Blaubeuren HQ; not counted as local.
 
 Target 1000 remains unmet; no licensed API access supplied. Never pad with duplicate
 titles/translations, foreign jobs, test ads, courses, estimated or stale indexed ads.
-312 candidates, 159 enabled / 160 configured sources; WENKO disabled.
+324 candidates, 161 enabled / 162 configured sources; WENKO disabled.
 New regional commerce sources: {"decathlon":3,"lidl":18,"motor-presse":3,"metzler":1} (unique active job counts). Müller contributes
 zero matching marketing jobs despite a complete 890-entry German employer list.
 See docs/regional-commerce-expansion-2026-10-27.md and measurements.json for provenance.
@@ -32,8 +32,8 @@ pagination with offset/total/unique-ID checks. Same SSRF, TLS, rate, timeout, re
 8 MiB response and 300-request/eight-minute budgets. POST redirects rejected,
 request bodies capped at64KiB. No universal BITE customer crawler.
 
-Daily 03:17 UTC (04:17 MEZ / 05:17 MESZ). Latest CI: 297 requests,
-147022ms; 132/132 attempted sources successful, 0 failed.
+Daily 03:17 UTC (04:17 MEZ / 05:17 MESZ). Latest CI: 300 requests,
+127864ms; 134/135 attempted sources successful, 1 failed.
 Open lists daily; empty boards staggered weekly. New/changed details immediately,
 unchanged details staggered weekly. Jobicy older IDs batch active/closed/unknown;
 unknown hides and can recover; closed removes. One Jobicy pass per hour maximum.
@@ -45,7 +45,7 @@ stays compatible and includes Ehningen, Plochingen and documented Biberach-area 
 Exact municipalities precede city substrings (Neu-Ulm != Ulm), unknown coordinates
 stay null. Unitex only uses verified actual DOM sections; arbitrary fragments dedup.
 
-175 offline tests and 53 final live checks passed. Static JSON/HTML/browser
+179 offline tests and 56 final live checks passed. Static JSON/HTML/browser
 JS, no DB/KV/D1/R2 or paid service. Publish dist only; backlog/review/source-state
 and secrets private. Independent Worker/DNS unchanged. No Indeed/LinkedIn/SERP
 imports; no restricted-source ATS bypass. Raw HTML/PDFs/logs remain ignored work.
@@ -102,6 +102,25 @@ Compassio800 native rows:766-200-127 actualUlm broaderSocial role. Placeholder
 ID1234567 and generated date ignored. Healthcare employer label added.
 Decathlon directly uses exact previously-approved POST search; removes redundant
 home-page and home-page robots GETs, retaining API robots and all integrity checks.
-29 further employer candidates researched; region not exhausted. Weishaupt full
-permitted source unresolved (RSS/SAP-loader robots blocked), ROMA provenance
-pending despite real successor10670233;9460752 explicitlyclosed. Griffwerk held.
+Earlier regional round2 audit remains in its dated document.
+
+Latest round3: ROMA1 specialist actualBurgau; falch2 broader actualMerklingen.
+See docs/regional-employers-round3-2026-10-28.md / measurements.regional_employer_round3.
+ROMA corporate DOM->exactBITE loader->config->v5SDK->readonlyPOST chain verified;43 complete IDs.
+Runtime public key stays RAM-only. Official karriere.roma.de detail/canonical/rootHash/
+apply/organization/address checked; hire.roma.de not needed; old closed9460752 absent.
+Videographer pure creative excluded; general training benefit never Paid evidence.
+Falch complete23 cards, real token/og:url/job reference and German role workplace.
+Unknown publication/contract remain null. Google-Ads/TikTok-Ads spellings recognized
+from tasks/profile only. Both actual towns added to the common regional preset.
+17 further employer findings; region not exhausted. Weishaupt exactpublished POST
+/services/recruiting/v1/jobs found but robots disallows/services/. RSS+SAP-loader
+also blocked; no bypass, no zero claim. Rehm complete6, Axians complete243, both0
+marketing title candidates. KSK realBiberach job held due explicit personal-use/
+data/link restrictions; p-Beauty current membership contradictory. Wenzel/Buch bei
+Illertissen and Fahrradprofis/Ravensburg remain further source-review leads.
+Daily scheduled run40665764329 succeeded and snapshot802dd06 was merged by most
+recent successful source snapshot, preserving newer local detail verifications.
+Fullrefresh40670648041:134/135 completed at300req; Vodafone then confirmed
+separately with12req/33273ms; all enabled source states currently confirmed.
+Final snapshot publication verified; no forcepush, new DB or paidfeed.

@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-10-27T22:02:01.856Z",
+  "recorded_at": "2026-10-28T10:25:13.663Z",
   "repository": {
     "url": "https://github.com/ThorfinnThor/marketingjobs-germany",
     "visibility": "PRIVATE",
@@ -7,19 +7,19 @@
   },
   "deployment": {
     "url": "https://marketingjob-atlas-de.shuu9599.workers.dev",
-    "version_id": "083c6861-4704-4450-a1f6-d8349944734f",
-    "public_hash": "c2db0f5a1288c11ea89e6bc44f13f81490c2d82f7f4fa85f46a1e6dc3d56edf8",
+    "version_id": "6567ac51-af65-4505-b14a-e48408e39919",
+    "public_hash": "970f6296a8e2a528ef68ba1a1726dcca35f8b2edf64daf555d1b55a7112013e4",
     "live_checks": [
       {
         "path": "/",
         "status": 200,
-        "bytes": 18901,
+        "bytes": 19046,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/"
       },
       {
         "path": "/jobs/",
         "status": 200,
-        "bytes": 577800,
+        "bytes": 576985,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/"
       },
       {
@@ -37,7 +37,7 @@
       {
         "path": "/methodology/",
         "status": 200,
-        "bytes": 37967,
+        "bytes": 39091,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/methodology/"
       },
       {
@@ -74,7 +74,7 @@
         "path": "/build-hash.txt",
         "status": 200,
         "bytes": 65,
-        "hash": "c2db0f5a1288c11ea89e6bc44f13f81490c2d82f7f4fa85f46a1e6dc3d56edf8"
+        "hash": "970f6296a8e2a528ef68ba1a1726dcca35f8b2edf64daf555d1b55a7112013e4"
       },
       {
         "path": "/data/search-index.json",
@@ -88,11 +88,11 @@
           },
           {
             "query": "skill=Projektmanagement",
-            "count": 70
+            "count": 71
           },
           {
             "query": "q=Project+Management",
-            "count": 70
+            "count": 71
           },
           {
             "query": "skill=Google+Ads&skill=GA4&skill=Projektmanagement&q=Berlin",
@@ -100,7 +100,7 @@
           },
           {
             "query": "region=Süddeutschland",
-            "count": 243
+            "count": 244
           },
           {
             "query": "city=Ulm",
@@ -108,7 +108,7 @@
           },
           {
             "query": "city=Stuttgart",
-            "count": 31
+            "count": 30
           },
           {
             "query": "city=München",
@@ -124,7 +124,7 @@
           },
           {
             "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung",
-            "count": 75
+            "count": 77
           },
           {
             "query": "city=Neu-Ulm",
@@ -136,7 +136,7 @@
           },
           {
             "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung&skill=Google+Ads&skill=GA4",
-            "count": 1
+            "count": 2
           },
           {
             "query": "city=Bad+Waldsee",
@@ -160,7 +160,7 @@
           },
           {
             "query": "employer=manufacturing",
-            "count": 8
+            "count": 11
           },
           {
             "query": "city=Waiblingen&skill=Marketing+Automation",
@@ -226,17 +226,17 @@
       {
         "path": "/assets/search.js",
         "status": 200,
-        "version": "d445da373386"
+        "version": "9cf8a6005af2"
       },
       {
         "path": "/assets/filter.js",
         "status": 200,
-        "version": "d445da373386"
+        "version": "9cf8a6005af2"
       },
       {
         "path": "/assets/skills.js",
         "status": 200,
-        "version": "d445da373386"
+        "version": "9cf8a6005af2"
       },
       {
         "source_employer": "flip",
@@ -379,12 +379,12 @@
         "detail_status": 200
       },
       {
-        "mueller_observed": 890,
+        "mueller_observed": 889,
         "matching_jobs": 0
       },
       {
         "local_region": "Ulm, Stuttgart & Umgebung",
-        "jobs": 75,
+        "jobs": 77,
         "correct_unitex_city": true,
         "conservative_crm_alias": true
       },
@@ -421,46 +421,62 @@
         "neu_ulm_not_ulm": true,
         "landig_ads_seo_filter": true,
         "compassio_render_date_ignored": true
+      },
+      {
+        "employer": "roma",
+        "jobs": 1,
+        "all_new_details_live": true
+      },
+      {
+        "employer": "falch",
+        "jobs": 2,
+        "all_new_details_live": true
+      },
+      {
+        "new_direct_jobs": 3,
+        "actual_cities_preserved": true,
+        "roma_ads_skills_and_alias": true,
+        "held_sources_absent": true
       }
     ],
     "workflow_run": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40504139665"
   },
   "data": {
-    "researched_candidates": 312,
-    "configured_sources": 160,
-    "activated_sources": 159,
+    "researched_candidates": 324,
+    "configured_sources": 162,
+    "activated_sources": 161,
     "withheld_detail_sources": 1,
     "active_unique_jobs": 661,
-    "specialist_jobs": 349,
-    "broader_marketing_jobs": 312,
+    "specialist_jobs": 350,
+    "broader_marketing_jobs": 311,
     "hiring_companies": 289,
-    "review_jobs": 343,
+    "review_jobs": 338,
     "failed_enabled_sources": 0,
     "evidenced_skills_in_live_snapshot": 50
   },
   "ingest": {
-    "environment": "GitHub Actions ubuntu-latest / Node 24",
-    "requests": 297,
-    "duration_ms": 147022,
+    "environment": "GitHub Actions ubuntu-latest / Node24",
+    "requests": 300,
+    "duration_ms": 127864,
     "max_requests": 300,
     "max_duration_ms": 480000,
-    "configured": 159,
-    "skipped_empty": 26,
+    "configured": 161,
+    "skipped_empty": 25,
     "skipped_fresh": 1,
-    "attempted": 132,
-    "successful": 132,
-    "failed": 0,
+    "attempted": 135,
+    "successful": 134,
+    "failed": 1,
     "active": 694,
-    "review": 343
+    "review": 338
   },
   "offline_tests": {
-    "passed": 175,
+    "passed": 179,
     "failed": 0
   },
   "assets": {
-    "environment": "GitHub Actions Node 24 gzip",
-    "initial_js_gzip_bytes": 4936,
-    "search_index_gzip_bytes": 47434,
+    "environment": "GitHub Actions Node24 gzip",
+    "initial_js_gzip_bytes": 4947,
+    "search_index_gzip_bytes": 47355,
     "css_gzip_bytes": 5417,
     "js_limit_bytes": 80000,
     "index_limit_bytes": 500000
@@ -478,7 +494,9 @@
     "projected_runner_cost_31_days_if_entirely_above_free_allowance_usd": 0.744,
     "incremental_static_assets_storage_and_requests_usd": 0,
     "free_allowance_qualification": "No additional Actions runner charge while sufficient shared plan minutes remain; account allowance usage was not queried.",
-    "additional_ci_and_code_deploy_runs": "Excluded: bounded local research/imports, cache warm-up/diagnostics, code-push publication and future PR/diagnostic runs. Empty-source and per-detail weekly staggering changes daily request/duration totals; this is one measured scheduled-path run, not an account bill."
+    "additional_ci_and_code_deploy_runs": "Excluded: bounded local research/imports, cache warm-up/diagnostics, code-push publication and future PR/diagnostic runs. Empty-source and per-detail weekly staggering changes daily request/duration totals; this is one measured scheduled-path run, not an account bill.",
+    "historical_measurement_run": "40590887385",
+    "not_recalculated_for_latest_source_expansion": true
   },
   "blockers": [
     "Operator identity, address and contact not supplied. User explicitly requested early public deployment.",
@@ -1189,5 +1207,79 @@
     "database_services_added": [],
     "removed_existing_unique_jobs": 4,
     "removal_reason": "Two independently complete Arbeitnow absences; missing_count2, closed. Six new direct employer jobs remain confirmed."
+  },
+  "regional_employer_round3": {
+    "status": "Published and verified",
+    "baseline_last_reported": {
+      "jobs": 661,
+      "workflow": "40590887385"
+    },
+    "baseline_daily_snapshot": {
+      "jobs": 667,
+      "commit": "802dd06",
+      "workflow": "40665764329"
+    },
+    "target": 1000,
+    "target_reached": false,
+    "new_employer_jobs": {
+      "roma": 1,
+      "falch": 2
+    },
+    "new_verified_local_jobs": 3,
+    "local_region_jobs": 77,
+    "local_specialist_jobs": 38,
+    "city_jobs": {
+      "Ulm": 14,
+      "Neu-Ulm": 7,
+      "Stuttgart": 30,
+      "Biberach an der Riß": 2,
+      "Biberach": 1,
+      "Laupheim": 1,
+      "Bad Waldsee": 4,
+      "Bad Saulgau": 3,
+      "Merklingen": 2,
+      "Burgau": 1
+    },
+    "researched_employer_findings": 17,
+    "recovery": {
+      "first_full_run": "40669624501",
+      "first_full_requests": 300,
+      "deferred_sources": 44,
+      "targeted_recheck_requests": 202,
+      "targeted_recheck_ms": 86760,
+      "targeted_recheck_successful": 44,
+      "final_full_run_deferred": 1,
+      "final_targeted_check": {
+        "source": "vodafone-public",
+        "requests": 12,
+        "duration_ms": 33273,
+        "successful": 1,
+        "failed": 0
+      },
+      "retry_priority": "Oldest successful open snapshots first, covered by integration test"
+    },
+    "implementation_commit": "8f23e1e",
+    "code_commit": "28614e1",
+    "snapshot_commit": "a837ada",
+    "refresh_workflow": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40670648041",
+    "final_snapshot_publication": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40671694391",
+    "daily_schedule_utc": "03:17",
+    "database_services_added": [],
+    "weishaupt": "Exact published POST search service found, robots Disallow /services/; no bypass or zero claim.",
+    "roma": "Full43 official BITE postings;1 task-proven Performance role. Public runtime client value never persisted; no hire.roma.de dependency.",
+    "falch": "Full23 native cards;2 broader roles actualMerklingen; no inferred publication dates or contract.",
+    "additional_checks": {
+      "rehm": {
+        "complete_postings": 6,
+        "marketing_title_candidates": 0
+      },
+      "axians": {
+        "complete_postings": 243,
+        "marketing_title_candidates": 0
+      },
+      "ksk_biberach": "Explicit personal-use/data/link restrictions held",
+      "p_beauty": "Contradictory current membership held"
+    },
+    "source_policy": "Factual metadata, task/profile-evidenced skills and own summaries only. Originals not republished; explicit data/automation/private-use restrictions held."
   }
 }

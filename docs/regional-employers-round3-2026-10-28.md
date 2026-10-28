@@ -93,3 +93,24 @@ kostenpflichtigen Feed. Private Recherche, Review und Quellenzustand werden nich
 veröffentlicht. Offline-Tests prüfen neue Identitäten, vollständige Pagination,
 Fehlerfälle, deutsche Arbeitsorte und den Ausschluss von Vorteilstexten aus Skills.
 Veröffentlichte Messwerte werden nach dem finalen Live-Abgleich ergänzt.
+
+## Veröffentlicht und live geprüft
+
+661 eindeutige aktive Stellen bei 289 Arbeitgebern; davon 350
+Performance/Growth und verwandte Rollen. 77 im gemeinsamen Regionalfilter
+(38 spezialisiert), darunter 2 tatsächlich Merklingen und 1 Burgau.
+Das Ziel von 1.000 ist weiterhin nicht erreicht.
+
+179 Offline-Tests und 56 abschließende Live-Prüfungen bestanden.
+[Vollständiger Refresh und Deploy](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40670648041): 300 Requests,
+127864ms, 134/135 versuchte Quellen erfolgreich, 1 Fehler.
+Der abschließende Vodafone-Nachlauf bestätigte die eine noch zurückgestellte
+Quelle mit12Anfragen in33273ms. Aktueller Zustand:0 fehlgeschlagene aktivierte Quellen.
+Cloudflare-Version: 6567ac51-af65-4505-b14a-e48408e39919. Öffentlicher Build-Hash:
+`970f6296a8e2a528ef68ba1a1726dcca35f8b2edf64daf555d1b55a7112013e4`.
+
+Der reguläre tägliche Lauf war am 28.10. ebenfalls erfolgreich. Sein Snapshot
+802dd06 wurde vor Veröffentlichung mit den neueren lokalen Quellenständen
+zusammengeführt. Die drei neuen direkten Arbeitgeberstellen bleiben bestätigt;
+der Gesamtbestand berücksichtigt zusätzlich aktuelle Änderungen der bestehenden
+Feeds und Ablauf-/Dublettenregeln.
