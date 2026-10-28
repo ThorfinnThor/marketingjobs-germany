@@ -1,21 +1,21 @@
 # Current handoff
 
 Published: https://marketingjob-atlas-de.shuu9599.workers.dev/
-Cloudflare version: 1edcc012-33ac-4978-ac9b-dfb586d0ce7f
-Code and snapshot commit: 8030d74.
-Latest publication: https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40675390165
+Cloudflare version: 342bbcb5-bcf3-4a0a-9503-d5222b7d49af
+Code and snapshot commit: 6d6e75e.
+Latest publication: https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40703510500
 Refresh: https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40670648041
 
-Verified: 664 unique active jobs / 292 hiring employers.
-351 specialist Performance/Growth and related; 313 broader marketing.
-Local region 79 unique jobs (39 specialist), previously77.
-Latest city counts: {"Ulm": 15, "Neu-Ulm": 7, "Stuttgart": 30, "Biberach an der Riß": 2, "Biberach": 1, "Laupheim": 1, "Bad Waldsee": 4, "Bad Saulgau": 3, "Merklingen": 2, "Burgau": 1, "Geislingen an der Steige": 1, "Ravensburg": 1}. Bare Biberach does NOT establish Biberach an der Riß.
+Verified: 667 unique active jobs / 294 hiring employers.
+352 specialist Performance/Growth and related; 315 broader marketing.
+Local region 82 unique jobs (39 specialist), previously79.
+Latest city counts: {"Ulm": 17, "Neu-Ulm": 7, "Stuttgart": 30, "Biberach an der Riß": 2, "Biberach": 1, "Laupheim": 1, "Bad Waldsee": 4, "Bad Saulgau": 3, "Merklingen": 2, "Burgau": 1, "Geislingen an der Steige": 1, "Ravensburg": 1, "Weißenhorn": 1}. Bare Biberach does NOT establish Biberach an der Riß.
 Carnegiea establishes two actual Biberach an der Riß jobs via JobPosting postal addresses.
 ShopDirect individual city remains null despite Blaubeuren HQ; not counted as local.
 
 Target 1000 remains unmet; no licensed API access supplied. Never pad with duplicate
 titles/translations, foreign jobs, test ads, courses, estimated or stale indexed ads.
-336 candidates, 164 enabled / 165 configured sources; WENKO disabled.
+364 candidates, 166 enabled / 167 configured sources; WENKO disabled.
 New regional commerce sources: {"decathlon":3,"lidl":18,"motor-presse":3,"metzler":1} (unique active job counts). Müller contributes
 zero matching marketing jobs despite a complete 890-entry German employer list.
 See docs/regional-commerce-expansion-2026-10-27.md and measurements.json for provenance.
@@ -46,7 +46,7 @@ stays compatible and includes Ehningen, Plochingen and documented Biberach-area 
 Exact municipalities precede city substrings (Neu-Ulm != Ulm), unknown coordinates
 stay null. Unitex only uses verified actual DOM sections; arbitrary fragments dedup.
 
-186 offline tests and 60 final live checks passed. Static JSON/HTML/browser
+191 offline tests and 63 final live checks passed. Static JSON/HTML/browser
 JS, no DB/KV/D1/R2 or paid service. Publish dist only; backlog/review/source-state
 and secrets private. Independent Worker/DNS unchanged. No Indeed/LinkedIn/SERP
 imports; no restricted-source ATS bypass. Raw HTML/PDFs/logs remain ignored work.
@@ -147,3 +147,32 @@ Winkler/tuulzone and Volksbank held by explicit private/personal-use restriction
 p-Beauty old Content/CRO absent from current two roles; Fine Dine complete three has no matching role.
 Region remains unexhausted; no source bypass or count padding.
 Public hash: ad73b900fb942ca8c00dc219dc697ff4befe368a079906ccd45fba264dbe7e82
+
+
+Latest round 5: Magirus has two broader Brand Partnerships/Content roles in Ulm;
+bisonaire has one broader Marketing Allrounder role with actual LinkedIn/Facebook
+advertising and ABM/mailings in Weißenhorn, part time 20–30h. Three new direct local jobs.
+Exact official Personio chains, complete XML lists 30/1 and all three details verified.
+See docs/regional-employers-round5-2026-10-28.md / measurements.regional_employer_round5.
+Only reviewed exact jobDescription task/profile names are scoped; missing/duplicate
+sections fail. Bisonaire uses its actual technical-profile heading. Original texts,
+media, benefits and company boilerplate are not republished or skill evidence.
+Brand Partnerships needs actual brand/campaign tasks; generic sales/merchandising
+are not admitted. German LinkedIn-/Facebook-Werbeanzeigen is real platform evidence;
+ordinary social posting is not. No specialist label invented for these mixed roles.
+Hybrid requires a physical office and the actual reviewed mobile-work phrase in
+each current XML response. Missing phrase makes it unknown. Remote placeholder
+additional office does not make bisonaire remote-only. createdAt is not publication.
+30 employer findings, 28 new candidates. Wanzl18, Academia35, Inway10, Ingenics68
+and NPG21 current collections checked with their exact geographic/scope limits.
+Academia stale corporate role2537297 is404, not current. KÖGL/artiso/Acaluna/MUNK/SCS
+remain held by explicit restrictions. pegro has expired TLS, Elbit unverified TLS
+chain; no bypass. e-vita secondary lead lacks own current membership. Region not exhausted.
+Final bounded warmup A:109 requests/32503ms,27/28 success; B:221 requests/99219ms,
+26/28 success; recovery24 requests/24224ms confirmed Kärcher. pilot task/profile
+partial and Vodafone duplicate/incomplete-position partial retain last good states;
+both retry daily. All new sources fully successful; no higher caps or new backend.
+The last published664 also contained a CMO ad expiring28Oct11:51UTC. It is now
+excluded. Existing approved OMR source added one fresh Rastatt Digital Marketing role.
+Net current667 = previous664 -1 expired +3 new direct +1 current partner role.
+Public hash: d1eb71fe8af852399e0e1811776e2c5c0dbb481ab7480d8cf6aca7994b3d42a4

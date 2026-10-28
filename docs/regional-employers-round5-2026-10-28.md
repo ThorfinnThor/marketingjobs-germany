@@ -104,3 +104,16 @@ breiteres Marketing. Regional 82 Stellen, davon 39 spezialisiert. 1.000 bleiben 
 
 191 Offline-Tests und 63 lokale HTTP-/Datenprüfungen bestanden. Der tatsächliche
 Live-Abgleich wird nach der Veröffentlichung ergänzt.
+
+
+## Veröffentlicht und live geprüft
+
+[Veröffentlichung](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40703510500) erfolgreich. Alle drei neuen Detailseiten sowie die
+Filter Weißenhorn + Meta Ads + LinkedIn Ads + WordPress und Ulm + Magirus wurden
+am tatsächlichen Live-System bestätigt. 191 Tests und 63 abschließende Live-Prüfungen
+bestanden; private Dateien bleiben öffentlich unerreichbar, unbekannte Pfade liefern404.
+
+Cloudflare-Version: 342bbcb5-bcf3-4a0a-9503-d5222b7d49af. Öffentlicher Build-Hash:
+`d1eb71fe8af852399e0e1811776e2c5c0dbb481ab7480d8cf6aca7994b3d42a4`. Veröffentlicht: 667 eindeutige aktive Stellen bei 294 Arbeitgebern,
+regional82. Die zwei bestehenden vorübergehend unvollständigen Quellen behalten
+ihren letzten bestätigten Stand und werden weiterhin automatisch erneut geprüft.

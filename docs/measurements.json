@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-10-28T10:53:39.669117+00:00",
+  "recorded_at": "2026-10-28T14:14:03.860014+00:00",
   "repository": {
     "url": "https://github.com/ThorfinnThor/marketingjobs-germany",
     "visibility": "PRIVATE",
@@ -7,8 +7,8 @@
   },
   "deployment": {
     "url": "https://marketingjob-atlas-de.shuu9599.workers.dev",
-    "version_id": "1edcc012-33ac-4978-ac9b-dfb586d0ce7f",
-    "public_hash": "ad73b900fb942ca8c00dc219dc697ff4befe368a079906ccd45fba264dbe7e82",
+    "version_id": "342bbcb5-bcf3-4a0a-9503-d5222b7d49af",
+    "public_hash": "d1eb71fe8af852399e0e1811776e2c5c0dbb481ab7480d8cf6aca7994b3d42a4",
     "live_checks": [
       {
         "path": "/",
@@ -19,7 +19,7 @@
       {
         "path": "/jobs/",
         "status": 200,
-        "bytes": 579550,
+        "bytes": 582383,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/"
       },
       {
@@ -37,7 +37,7 @@
       {
         "path": "/methodology/",
         "status": 200,
-        "bytes": 39638,
+        "bytes": 40013,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/methodology/"
       },
       {
@@ -74,12 +74,12 @@
         "path": "/build-hash.txt",
         "status": 200,
         "bytes": 65,
-        "hash": "ad73b900fb942ca8c00dc219dc697ff4befe368a079906ccd45fba264dbe7e82"
+        "hash": "d1eb71fe8af852399e0e1811776e2c5c0dbb481ab7480d8cf6aca7994b3d42a4"
       },
       {
         "path": "/data/search-index.json",
         "status": 200,
-        "unique_jobs": 664,
+        "unique_jobs": 667,
         "skill_count": 50,
         "filter_results": [
           {
@@ -88,11 +88,11 @@
           },
           {
             "query": "skill=Projektmanagement",
-            "count": 72
+            "count": 75
           },
           {
             "query": "q=Project+Management",
-            "count": 72
+            "count": 75
           },
           {
             "query": "skill=Google+Ads&skill=GA4&skill=Projektmanagement&q=Berlin",
@@ -100,11 +100,11 @@
           },
           {
             "query": "region=Süddeutschland",
-            "count": 247
+            "count": 251
           },
           {
             "query": "city=Ulm",
-            "count": 15
+            "count": 17
           },
           {
             "query": "city=Stuttgart",
@@ -120,11 +120,11 @@
           },
           {
             "query": "region=Süddeutschland&focus=specialist",
-            "count": 122
+            "count": 123
           },
           {
             "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung",
-            "count": 79
+            "count": 82
           },
           {
             "query": "city=Neu-Ulm",
@@ -160,7 +160,7 @@
           },
           {
             "query": "employer=manufacturing",
-            "count": 11
+            "count": 13
           },
           {
             "query": "city=Waiblingen&skill=Marketing+Automation",
@@ -204,7 +204,7 @@
           },
           {
             "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung&skill=SEO",
-            "count": 18
+            "count": 19
           }
         ]
       },
@@ -226,17 +226,17 @@
       {
         "path": "/assets/search.js",
         "status": 200,
-        "version": "9cf8a6005af2"
+        "version": "4531865de474"
       },
       {
         "path": "/assets/filter.js",
         "status": 200,
-        "version": "9cf8a6005af2"
+        "version": "4531865de474"
       },
       {
         "path": "/assets/skills.js",
         "status": 200,
-        "version": "9cf8a6005af2"
+        "version": "4531865de474"
       },
       {
         "source_employer": "flip",
@@ -384,7 +384,7 @@
       },
       {
         "local_region": "Ulm, Stuttgart & Umgebung",
-        "jobs": 79,
+        "jobs": 82,
         "correct_unitex_city": true,
         "conservative_crm_alias": true
       },
@@ -464,21 +464,38 @@
         "exact_reviewed_inverted_dates_unknown": true,
         "student_data_entry_absent": true,
         "held_and_404_sources_absent": true
+      },
+      {
+        "source_employer": "magirus",
+        "jobs": 2,
+        "all_new_details_live": true
+      },
+      {
+        "source_employer": "bisonaire",
+        "jobs": 1,
+        "all_new_details_live": true
+      },
+      {
+        "new_direct_jobs": 3,
+        "new_verified_local_jobs": 3,
+        "bisonaire_actual_hybrid_office": true,
+        "actual_german_ads_skills": true,
+        "magirus_broader_roles": true
       }
     ],
-    "workflow_run": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40675390165"
+    "workflow_run": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40703510500"
   },
   "data": {
-    "researched_candidates": 336,
-    "configured_sources": 165,
-    "activated_sources": 164,
+    "researched_candidates": 364,
+    "configured_sources": 167,
+    "activated_sources": 166,
     "withheld_detail_sources": 1,
-    "active_unique_jobs": 664,
-    "specialist_jobs": 351,
-    "broader_marketing_jobs": 313,
-    "hiring_companies": 292,
+    "active_unique_jobs": 667,
+    "specialist_jobs": 352,
+    "broader_marketing_jobs": 315,
+    "hiring_companies": 294,
     "review_jobs": 338,
-    "failed_enabled_sources": 0,
+    "failed_enabled_sources": 2,
     "evidenced_skills_in_live_snapshot": 50
   },
   "ingest": {
@@ -498,13 +515,13 @@
     "basis": "Previous full refresh40670648041; subsequent targeted Vodafone recovery confirmed remaining source. Historical metrics, not a new round4 full run."
   },
   "offline_tests": {
-    "passed": 186,
+    "passed": 191,
     "failed": 0
   },
   "assets": {
     "environment": "GitHub Actions Node24 gzip",
-    "initial_js_gzip_bytes": 4947,
-    "search_index_gzip_bytes": 47628,
+    "initial_js_gzip_bytes": 4979,
+    "search_index_gzip_bytes": 47888,
     "css_gzip_bytes": 5417,
     "js_limit_bytes": 80000,
     "index_limit_bytes": 500000
@@ -531,23 +548,22 @@
     "Requested 1000-job target not reached. Several larger sources require reuse permission or licensed API access; none was supplied."
   ],
   "ingest_local": {
-    "environment": "macOS / Node 24, bounded final full import",
-    "requests": 211,
-    "duration_ms": 87717,
+    "requests": 24,
+    "duration_ms": 24224,
     "max_requests": 300,
     "max_duration_ms": 480000,
-    "configured": 122,
-    "skipped_empty": 25,
-    "skipped_fresh": 1,
-    "attempted": 96,
-    "successful": 96,
-    "failed": 0,
-    "active": 589,
-    "review": 327
+    "configured": 3,
+    "skipped_empty": 0,
+    "attempted": 3,
+    "successful": 1,
+    "failed": 2,
+    "active": 700,
+    "review": 338,
+    "environment": "Local Node24 targeted retry after round5; not full-source run"
   },
   "assets_local": {
-    "initial_js_gzip_bytes": 4919,
-    "search_index_gzip_bytes": 48316,
+    "initial_js_gzip_bytes": 4954,
+    "search_index_gzip_bytes": 48583,
     "css_gzip_bytes": 5424
   },
   "baseline_before_source_expansion": {
@@ -657,9 +673,9 @@
     }
   },
   "storage": {
-    "public_files": 1172,
-    "public_bytes": 7124486,
-    "private_data_json_bytes": 3886627
+    "public_files": 1180,
+    "public_bytes": 7164443,
+    "private_data_json_bytes": 3944298
   },
   "daily_expansion": {
     "status": "published; full refresh-and-publish run and 10 live checks passed",
@@ -1396,5 +1412,110 @@
       "volksbank_ulm_biberach": "Held explicit personal-use restriction."
     },
     "source_policy": "Exact official chains, robots and full terms reviewed; metadata, own summaries and task/profile skills only. No ATS bypass."
+  },
+  "regional_employer_round5": {
+    "status": "published-live-verified",
+    "baseline_last_reported": {
+      "active_unique_jobs": 664,
+      "specialist_jobs": 351,
+      "broader_marketing_jobs": 313,
+      "hiring_companies": 292,
+      "local_region_jobs": 79,
+      "local_specialist_jobs": 39
+    },
+    "baseline_eligible_at_start": 663,
+    "target": 1000,
+    "target_reached": false,
+    "net_new_unique_jobs_since_last_report": 3,
+    "new_direct_employer_jobs": {
+      "magirus": 2,
+      "bisonaire": 1
+    },
+    "new_direct_broader_jobs": 3,
+    "new_verified_local_jobs": 3,
+    "existing_partner_new_jobs": 1,
+    "expired_since_last_report": 1,
+    "expired_job_id": "omr-jobs-native:chief-marketing-officer-m-w-d-bodyfokus-gmbh-koeln",
+    "expired_at": "2026-10-28T11:51:00.000Z",
+    "local_region_jobs": 82,
+    "local_specialist_jobs": 39,
+    "city_jobs": {
+      "Ulm": 17,
+      "Neu-Ulm": 7,
+      "Stuttgart": 30,
+      "Biberach an der Riß": 2,
+      "Biberach": 1,
+      "Laupheim": 1,
+      "Bad Waldsee": 4,
+      "Bad Saulgau": 3,
+      "Merklingen": 2,
+      "Burgau": 1,
+      "Geislingen an der Steige": 1,
+      "Ravensburg": 1,
+      "Weißenhorn": 1
+    },
+    "researched_employer_findings": 30,
+    "new_candidates": 28,
+    "code_commit": "6d6e75e05cd6062241a6cc3429ab30a710c3b1d7",
+    "snapshot_commit": "6d6e75e05cd6062241a6cc3429ab30a710c3b1d7",
+    "publication_workflow": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40703510500",
+    "bounded_imports": [
+      {
+        "requests": 109,
+        "duration_ms": 32503,
+        "max_requests": 300,
+        "max_duration_ms": 480000,
+        "configured": 28,
+        "skipped_empty": 0,
+        "attempted": 28,
+        "successful": 27,
+        "failed": 1,
+        "active": 700,
+        "review": 338
+      },
+      {
+        "requests": 221,
+        "duration_ms": 99219,
+        "max_requests": 300,
+        "max_duration_ms": 480000,
+        "configured": 28,
+        "skipped_empty": 0,
+        "attempted": 28,
+        "successful": 26,
+        "failed": 2,
+        "active": 700,
+        "review": 338
+      },
+      {
+        "requests": 24,
+        "duration_ms": 24224,
+        "max_requests": 300,
+        "max_duration_ms": 480000,
+        "configured": 3,
+        "skipped_empty": 0,
+        "attempted": 3,
+        "successful": 1,
+        "failed": 2,
+        "active": 700,
+        "review": 338
+      }
+    ],
+    "source_failures_retaining_last_good": {
+      "pilot-native": "Tasks/profile missing on current detail; daily retry.",
+      "vodafone-public": "Duplicate/incomplete current position; daily retry."
+    },
+    "complete_new_collections": {
+      "magirus": 30,
+      "bisonaire": 1
+    },
+    "daily_schedule_utc": "03:17",
+    "database_services_added": 0,
+    "browser_checks": {
+      "local_search": true,
+      "live_search": true,
+      "proof": "work/region-round5-live.png"
+    },
+    "source_policy": "Exact official Personio chains, full terms and robots reviewed. No originals/media republished; actual task/profile skills only. Explicit restriction sources remain held. No TLS bypass.",
+    "hybrid_policy": "Current physical office plus exact actual mobile-work phrase required each XML import; absent phrase yields unknown, not old override."
   }
 }
