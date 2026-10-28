@@ -1,6 +1,9 @@
 // Shared by build-time tests and the browser. No Node dependencies.
 import { fold,queryUnits } from './skills.js';
 export const localRegion='Ulm, Stuttgart & Umgebung';
+export const munichRegion='München & Umgebung';
+export const munichCities=['München','Otterfing','Gräfelfing','Grünwald','Gilching'];
+export const inMunichRegion=job=>job.locations.some(l=>l.country==='DE'&&l.region==='Bayern'&&munichCities.includes(l.city));
 // Explicit municipalities rather than an invented radius or employer HQ.
 export const localCities=['Ulm','Neu-Ulm','Nersingen','Leipheim','Langenau','Günzburg','Burgau','Merklingen','Blaustein','Erbach','Vöhringen','Weißenhorn','Stuttgart','Esslingen am Neckar','Plochingen','Ludwigsburg','Böblingen','Sindelfingen','Waiblingen','Fellbach','Reutlingen','Tübingen','Kirchentellinsfurt','Weinstadt','Backnang','Leonberg','Filderstadt','Leinfelden-Echterdingen','Kornwestheim','Göppingen','Geislingen an der Steige','Winnenden','Ostfildern','Metzingen','Ehningen','Biberach an der Riß','Laupheim','Ochsenhausen','Warthausen','Schemmerhofen','Ummendorf','Ehingen (Donau)','Riedlingen','Bad Schussenried','Bad Waldsee','Bad Saulgau','Ertingen','Munderkingen'];
 export const inLocalRegion=job=>job.locations.some(l=>l.country==='DE'&&localCities.includes(l.city)&&(!['Erbach','Ummendorf'].includes(l.city)||l.region==='Baden-Württemberg')&&(l.city!=='Vöhringen'||l.region==='Bayern'));
@@ -9,6 +12,7 @@ export function matches(job,params) {
   const fields={focus:[job.focus||'specialist'],role:[job.category],city:job.locations.map(l=>l.city),region:job.locations.map(l=>l.region),remote:[job.remote_type],seniority:[job.seniority],employment:[job.employment_type],language:[job.language],employer:[job.employer_type],skill:job.tags};
   if(job.locations.some(l=>l.country==='DE'&&['Baden-Württemberg','Bayern'].includes(l.region)))fields.region.push('Süddeutschland');
   if(inLocalRegion(job))fields.region.push(localRegion);
+  if(inMunichRegion(job))fields.region.push(munichRegion);
   for(const [key,values] of Object.entries(fields)) {
     const selected=params.getAll(key).filter(Boolean);
     if(selected.length && !(key==='skill'?selected.every(v=>values.includes(v)):selected.some(v=>values.includes(v)))) return false;

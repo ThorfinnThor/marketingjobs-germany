@@ -17,6 +17,7 @@ import {fetchNative} from './south-native.js';
 import {fetchJobicy} from './jobicy.js';
 import {fetchBite} from './bite.js';
 import {fetchRegional} from './regional-native.js';
+import {fetchSouthern} from './southern-expansion.js';
 import {fetchEmployer} from './employer-native.js';
 import {fetchTrade} from './trade-industry.js';
 import {fetchCommerce} from './regional-commerce.js';
@@ -38,7 +39,7 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   if(source.ats==='regional-commerce')return ['scheel-native','fahrrad-inline','unimess-native'].includes(source.detail_template)?fetchLocalRetail(source,client,response,checkRobots,previous,now):source.detail_template==='falch-native'?fetchFalch(source,client,response,checkRobots,previous,now):fetchCommerce(source,client,response,checkRobots,previous,now);
   if(source.ats==='trade-industry')return fetchTrade(source,client,response,checkRobots,previous,now);
   if(source.ats==='regional-native')return fetchRegional(source,client,response,checkRobots,previous,now);
-  if(source.ats==='native-approved')return fetchNative(source,client,response,checkRobots,previous,now);
+  if(source.ats==='native-approved')return ['bergzeit-feed','lodenfrey-native','teamviewer-native'].includes(source.detail_template)?fetchSouthern(source,client,response,checkRobots,previous,now):fetchNative(source,client,response,checkRobots,previous,now);
   if(source.ats==='jobicy-api')return fetchJobicy(source,client,response,checkRobots,previous);
   if(source.ats==='arbeitnow-api')return fetchArbeitnow(source,client,response,checkRobots);
   if(source.ats==='vodafone-public')return fetchVodafone(source,client,response,checkRobots,previous,now);

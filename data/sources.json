@@ -5285,5 +5285,251 @@
       ],
       "reason": "Actual tasks plus explicit technical-qualification heading, excluding benefits/company. Physical Weißenhorn office plus up to50% mobile work establish Hybrid, not remote-only; Remote additional-office placeholder removed."
     }
+  },
+  {
+    "id": "bergzeit-r6",
+    "company_id": "bergzeit",
+    "ats": "native-approved",
+    "detail_template": "bergzeit-feed",
+    "board_identifier": "bergzeit",
+    "board_url": "https://jobs.bergzeit.de/",
+    "endpoint": "https://jobs.bergzeit.de/jobs.feed.json",
+    "allowed_hosts": [
+      "jobs.bergzeit.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.bergzeit.de/llms.txt",
+      "target": "https://jobs.bergzeit.de/jobs.feed.json",
+      "method": "Own employer career footer literally publishes machine-readable JSON feed; own llms.txt explicitly states complete active JobPosting feed and actual /jobs/{id}/{slug}/ routes. Primary complete feed selected rather than conflicting old board/cache counts."
+    },
+    "endpoint_verified_at": "2026-10-28T16:39:22.658Z",
+    "terms_reviewed_at": "2026-10-28T16:39:22.658Z",
+    "terms_urls": [
+      "https://www.bergzeit.de/impressum/",
+      "https://bergzeit.softgarden.io/imprint"
+    ],
+    "terms_review_method": "Full own shop imprint and ATS imprint reviewed. Copyright clause covers protected original text, graphics, logo and layout; no general private-only page-copy, factual-data or automation prohibition found. Own career site explicitly offers machine-readable all-active-posts feed. Metadata, actual skills and own summaries only; no full original descriptions/media republished.",
+    "robots_url": "https://jobs.bergzeit.de/robots.txt",
+    "robots_reviewed_at": "2026-10-28T16:39:22.658Z",
+    "verified_at": "2026-10-28T16:39:22.658Z",
+    "language": "de"
+  },
+  {
+    "id": "lodenfrey-r6",
+    "company_id": "lodenfrey",
+    "ats": "native-approved",
+    "detail_template": "lodenfrey-native",
+    "board_identifier": "lodenfrey",
+    "board_url": "https://www.lodenfrey.com/Karriere-l-aktuelle-Jobboerse/",
+    "endpoint": "https://www.lodenfrey.com/Karriere-l-aktuelle-Jobboerse/",
+    "allowed_hosts": [
+      "www.lodenfrey.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.lodenfrey.com/Karriere-l-aktuelle-Jobboerse/",
+      "target": "https://www.lodenfrey.com/karriere/e-commerce-marketing-manager-muenchen/",
+      "method": "Complete current native desktop/mobile ZUM JOB collection, 31 cards/16 unique own URLs. Exact actual role link, h1 and canonical identity verified; no guessed URL. Nonmarketing responsive MITTARBEITER typo does not create extra opening."
+    },
+    "endpoint_verified_at": "2026-10-28T16:39:22.658Z",
+    "terms_reviewed_at": "2026-10-28T16:39:22.658Z",
+    "terms_urls": [
+      "https://www.lodenfrey.com/Impressum/",
+      "https://www.lodenfrey.com/AGB/"
+    ],
+    "terms_review_method": "Complete own imprint and all linked substantive sales AGB read; contractual purchase/shipping/warranty rules, no observed general page-copy/private-only/data/automation restriction. Metadata and own summaries only. Swiss shop market does not replace explicit Munich workplace.",
+    "robots_url": "https://www.lodenfrey.com/robots.txt",
+    "robots_reviewed_at": "2026-10-28T16:39:22.658Z",
+    "verified_at": "2026-10-28T16:39:22.658Z",
+    "language": "de"
+  },
+  {
+    "id": "teamviewer-r6",
+    "company_id": "teamviewer",
+    "ats": "native-approved",
+    "detail_template": "teamviewer-native",
+    "board_identifier": "teamviewer",
+    "board_url": "https://careers.teamviewer.com/jobs?department=Marketing",
+    "endpoint": "https://careers.teamviewer.com/jobs?department=Marketing",
+    "allowed_hosts": [
+      "careers.teamviewer.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.teamviewer.com/en/global/company/careers/",
+      "target": "https://teamviewer.teamtailor.com/jobs?department=Marketing",
+      "redirect_target": "https://careers.teamviewer.com/jobs?department=Marketing",
+      "method": "Exact own Marketing careers anchor and canonical redirect verified. Current selected Marketing filter, result count1 and native one-row collection; actual own detail/schema ID8126360 and matching German addresses. Older Teamtailor reader snapshot ignored."
+    },
+    "endpoint_verified_at": "2026-10-28T16:39:22.658Z",
+    "terms_reviewed_at": "2026-10-28T16:39:22.658Z",
+    "terms_urls": [
+      "https://www.teamviewer.com/en/legal/imprint/",
+      "https://careers.teamviewer.com/privacy-policy",
+      "https://www.teamviewer.com/en/legal/eula/"
+    ],
+    "terms_review_method": "Full linked career privacy/imprint and complete modular EULA/DPA reviewed. A.1 concerns software orders/quotes/download; B.1.1.2 private-use restriction is free software, B.1.6/IP concerns software/service/work results. No separate observed career-job-metadata or general automated-collection prohibition. Metadata/skills/own summaries only; no original copy/media licence asserted.",
+    "robots_url": "https://careers.teamviewer.com/robots.txt",
+    "robots_reviewed_at": "2026-10-28T16:39:22.658Z",
+    "verified_at": "2026-10-28T16:39:22.658Z",
+    "language": "en"
+  },
+  {
+    "id": "vitafy-r6",
+    "company_id": "vitafy",
+    "ats": "personio",
+    "board_identifier": "vitafy",
+    "board_url": "https://vitafy.jobs.personio.de/",
+    "endpoint": "https://vitafy.jobs.personio.de/xml?language=de",
+    "allowed_hosts": [
+      "vitafy.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://vitafybrands.de/",
+      "target": "https://vitafy.jobs.personio.de/",
+      "method": "Official vitafy.de footer Jobs points to vitafybrands.de; Join Our Team embeds exact Personio iframe. Full current XML8 and matching Senior PPC2636582 detail verified."
+    },
+    "endpoint_verified_at": "2026-10-28T16:39:22.658Z",
+    "terms_reviewed_at": "2026-10-28T16:39:22.658Z",
+    "terms_urls": [
+      "https://vitafybrands.de/imprint.html",
+      "https://www.vitafy.de/policies/legal-notice",
+      "https://www.vitafy.de/policies/terms-of-service"
+    ],
+    "terms_review_method": "Full brand imprint and shop legal/sales AGB reviewed. Identity and sales/supplier contract scope, no observed general private-only page-copy/data/automation restriction. Metadata and own summaries only.",
+    "robots_url": "https://vitafy.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-28T16:39:22.658Z",
+    "verified_at": "2026-10-28T16:39:22.658Z",
+    "language": "de",
+    "role_sections": {
+      "2636582": {
+        "tasks": "Diese Aufgaben erwarten dich:",
+        "profile": "Wir suchen Dich!"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-10-28T16:39:22.658Z",
+      "urls": [
+        "https://vitafy.jobs.personio.de/job/2636582?language=de"
+      ],
+      "reason": "Exact current XML jobDescription task/profile headings reviewed; benefits/company text excluded. No unverified work model override."
+    }
+  },
+  {
+    "id": "scompler-r6",
+    "company_id": "scompler",
+    "ats": "personio",
+    "board_identifier": "scompler",
+    "board_url": "https://scompler-technologies-gmbh.jobs.personio.de/",
+    "endpoint": "https://scompler-technologies-gmbh.jobs.personio.de/xml?language=de",
+    "allowed_hosts": [
+      "scompler-technologies-gmbh.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://scompler.com/karriere/",
+      "target": "https://scompler-technologies-gmbh.jobs.personio.de/",
+      "method": "Exact official iframe and current complete one-job XML2801714; detail tasks/profile reviewed. createdAt not publication, GTM strategy/decisions not Google Tag Manager."
+    },
+    "endpoint_verified_at": "2026-10-28T16:39:22.658Z",
+    "terms_reviewed_at": "2026-10-28T16:39:22.658Z",
+    "terms_urls": [
+      "https://scompler.com/impressum/",
+      "https://scompler.com/nutzungsbedingungen/",
+      "https://scompler.com/wp-content/uploads/20240711-Scompler-AGB-DEU.pdf"
+    ],
+    "terms_review_method": "Full imprint, Nutzungsbedingungen1-13 and nine-page current AGB read. Contractual paid-SaaS scope; browser/internal-use restrictions apply to licensed software service. No observed career-website-data/metadata/automation prohibition. Metadata/own summaries only.",
+    "robots_url": "https://scompler-technologies-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-28T16:39:22.658Z",
+    "verified_at": "2026-10-28T16:39:22.658Z",
+    "language": "de",
+    "role_sections": {
+      "2801714": {
+        "tasks": "Deine Aufgaben",
+        "profile": "Dein Profil"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-10-28T16:39:22.658Z",
+      "urls": [
+        "https://scompler-technologies-gmbh.jobs.personio.de/job/2801714?language=de"
+      ],
+      "reason": "Exact current XML jobDescription task/profile headings reviewed; benefits/company text excluded. No unverified work model override."
+    }
+  },
+  {
+    "id": "newflag-r6",
+    "company_id": "feed-e72e1ebf86977498",
+    "ats": "personio",
+    "board_identifier": "newflag",
+    "board_url": "https://newflag.jobs.personio.de/",
+    "endpoint": "https://newflag.jobs.personio.de/xml?language=de",
+    "allowed_hosts": [
+      "newflag.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.new-flag.com/de/karriere",
+      "target": "https://newflag.jobs.personio.de/job/2769725",
+      "method": "Own current HOT JOBS entries link exact Personio job URLs; complete XML16 and four actual German Brand/Social positions. Existing Arbeitnow-discovered employer identity reused, not duplicated."
+    },
+    "endpoint_verified_at": "2026-10-28T16:39:22.658Z",
+    "terms_reviewed_at": "2026-10-28T16:39:22.658Z",
+    "terms_urls": [
+      "https://www.new-flag.com/de/impressum"
+    ],
+    "terms_review_method": "Complete currently linked imprint page read: responsibility/contact and full social-media privacy notice. No general factual-data/private-only-copy/automation restriction or separate website-use conditions found; no licence inferred. Exact company identity retained. Facts/skills/own summaries only.",
+    "robots_url": "https://newflag.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-28T16:39:22.658Z",
+    "verified_at": "2026-10-28T16:39:22.658Z",
+    "language": "de",
+    "role_sections": {
+      "2769725": {
+        "tasks": "Das erwartet Dich bei uns",
+        "profile": "Das bringst Du mit"
+      },
+      "2781074": {
+        "tasks": "Das erwartet Dich bei uns",
+        "profile": "Das bringst Du mit"
+      },
+      "2816809": {
+        "tasks": "Das erwartet Dich bei uns",
+        "profile": "Das bringst Du mit"
+      },
+      "2823596": {
+        "tasks": "Das erwartet Dich bei uns",
+        "profile": "Das bringst Du mit"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-10-28T16:39:22.658Z",
+      "urls": [
+        "https://newflag.jobs.personio.de/job/2769725?language=de",
+        "https://newflag.jobs.personio.de/job/2781074?language=de",
+        "https://newflag.jobs.personio.de/job/2816809?language=de",
+        "https://newflag.jobs.personio.de/job/2823596?language=de"
+      ],
+      "reason": "Exact current XML jobDescription task/profile headings reviewed; benefits/company text excluded. No unverified work model override."
+    }
   }
 ]

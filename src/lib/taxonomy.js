@@ -2,7 +2,7 @@ import { plain, keyText } from './safe.js';
 import { skillCatalog } from './skills.js';
 
 export const categories = [
-  ['performance-marketing','Performance Marketing', /performance[ -]?marketing/i, true],
+  ['performance-marketing','Performance Marketing', /performance[ -]?marketing|customer acquisition\s*(?:&|and)\s*performance/i, true],
   ['growth-marketing','Growth Marketing', /growth[ -]?(marketing|marketer)|wachstumsmarketing/i, true],
   ['paid-search','Paid Search / SEA / PPC', /paid search|\bSEA\b|\bPPC\b|google ads|microsoft (?:ads|advertising)|bing ads|search engine advertising|suchmaschinenwerbung/i, true],
   ['paid-social','Paid Social', /paid social|social media ads|meta ads|facebook ads|tiktok ads/i, true],
@@ -15,12 +15,12 @@ export const categories = [
   ['analytics-tracking','Marketing Analytics / Tracking', /marketing (?:data )?analy(?:tics|st)|marketing[ -]?tracking|marketing.{0,18}data\s*[&/]\s*analytics|web[ -]?analy(?:tics|st)/i, false],
   ['seo-organic','SEO / Organic Growth', /\bSEO\b|organic growth|suchmaschinenoptimierung/i, false],
   ['affiliate-partnerships','Affiliate / Partnership Marketing', /affiliate|partnerships? marketing|partnerships?\s*[&/]\s*influencer marketing/i, false],
-  ['digital-marketing','Digital / Product Marketing', /(?:online|digital|product|produkt)[ -]?(?:marketing|marketer)/i, false],
+  ['digital-marketing','Digital / Product Marketing', /(?:online|digital|product|produkt)[ -]?(?:marketing|marketer)|e[ -]?commerce[ -]marketing/i, false],
   ['brand-marketing','Brand / Markenmarketing', /brand[ -]?(?:marketing|manager|management|strateg|communication|partnerships?)|marken(?:marketing|manager|management|strategie)/i, false, true],
   ['content-marketing','Content Marketing', /content[ -]?(?:marketing|manager|management|strateg|creator|erstellung|optimierung)|content writer/i, false, true],
   ['social-media-marketing','Social Media / Community Marketing', /social[ -]?media|social[ -]?strategy|social[ -]?marketing|social[ -]?commerce|community[ -]?marketing/i, false, true],
   ['influencer-marketing','Influencer / Creator Marketing', /influencer[ -]?(?:marketing|manager|management|expert)|creator[ -]?marketing/i, false, true],
-  ['media-campaign-strategy','Mediaplanung / Kampagnenstrategie', /media(?:[ -]| & client )?(?:plann|consult|strateg|management|manager|investment)|mediaplan|mediastrateg|kampagnenmanage|campaign manage/i, false, true],
+  ['media-campaign-strategy','Mediaplanung / Kampagnenstrategie', /media(?:[ -]| & client )?(?:plann|consult|strateg|management|manager|investment)|mediaplan|mediastrateg|kampagnenmanage|campaign (?:manage|operations)/i, false, true],
   ['marketing-management','Marketing Management / Strategie', /\bmarketing\b|\bCMO\b|chief marketing officer/i, false, true]
 ].map(([id,label,pattern,core,broader=false]) => ({id,label,pattern,core,broader}));
 
@@ -86,7 +86,7 @@ export function extractSkills(title, description) {
   return skillCatalog.flatMap(({label:tag,pattern}) => {
     // GTM also means go-to-market. A GTM lead/strategy is not evidence of
     // Google Tag Manager; explicit tool names elsewhere still qualify.
-    const scoped=tag==='GTM'?evidenceText.replace(/\bGTM(?:\s+|-)(?:lead|leader|strategy|strategies|team|motion|plan|function)\b/gi,'').replace(/\bgo[ -]to[ -]market\s*\(GTM\)/gi,''):evidenceText;
+    const scoped=tag==='GTM'?evidenceText.replace(/\bGTM(?:\s+|-)(?:lead|leader|strategy|strategies|strategie|strategien|entscheidungen|decisions|team|motion|plan|function)\b/gi,'').replace(/\bgo[ -]to[ -]market\s*\(GTM\)/gi,''):evidenceText;
     const hit = pattern.exec(scoped); return hit ? [{tag,evidence:hit[0]}] : [];
   });
 }

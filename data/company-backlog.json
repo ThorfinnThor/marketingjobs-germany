@@ -14064,5 +14064,2099 @@
       "status": "current_collection_pending_no_jobs_inferred",
       "id": "bite-gmbh"
     }
+  },
+  {
+    "company_id": "bergzeit",
+    "name": "Bergzeit GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "latest_southern_round6_research": {
+      "name": "Bergzeit GmbH",
+      "official_website": "https://www.bergzeit.de/",
+      "careers_url": "https://jobs.bergzeit.de/",
+      "status": "active_metadata_only",
+      "board_url": "https://jobs.bergzeit.de/",
+      "board_identifier": "bergzeit",
+      "adapter": "native Softgarden published JSON DataFeed; custom plural /jobs/ paths differ from existing adapter",
+      "endpoint": "https://jobs.bergzeit.de/jobs.feed.json",
+      "official_link_verified": true,
+      "evidence": [
+        {
+          "url": "https://jobs.bergzeit.de/",
+          "note": "Own branded employer subdomain footer explicitly publishes Machine-readable job feed (JSON), and Softgarden imprint/data-security links."
+        },
+        {
+          "url": "https://jobs.bergzeit.de/jobs.feed.json",
+          "note": "Observed complete DataFeed with JobPosting items, identifiers, descriptions, workplace, dates and canonical URLs. Current dateModified2026-10-28; own raw board has jobAds.count17 but seo.jobCount16. Use actual feed item count."
+        }
+      ],
+      "ownership_limit": "Shop reader omitted footer; literal shop-to-board outbound link not yet captured. Shared own bergzeit.de subdomain and matching legal entity/industry establish strong ownership, but parent should capture shop footer if registry requires literal chain.",
+      "pagination": "Official offered JSON feed is complete; do not derive completeness from paginated cached search results. HTML observed page1-3, stale15 vs fresh17.",
+      "observed_eligible_core": 2,
+      "observed_eligible_broader": 1,
+      "jobs": [
+        {
+          "id": "65414636",
+          "title": "Teamlead Customer Acquisition & Performance (m/w/d)",
+          "url": "https://jobs.bergzeit.de/jobs/65414636/Teamlead-Customer-Acquisition-Performance-m-w-d-/",
+          "workplace": "83624 Otterfing, Bayern, Deutschland",
+          "work_mode": "Hybrid",
+          "date_posted": "2026-09-21",
+          "classification": "core",
+          "duties": "Own performance team and acquisition budgets across paid search/shopping, social, display and affiliate; optimizes measurement and efficiency."
+        },
+        {
+          "id": "64709269",
+          "title": "Teamlead CRM (m/w/d)",
+          "url": "https://jobs.bergzeit.de/jobs/64709269/Teamlead-CRM-m-w-d-/",
+          "workplace": "83624 Otterfing, Bayern, Deutschland",
+          "date_posted": "2026-10-16",
+          "classification": "core",
+          "duties": "Owns lifecycle campaigns, customer segmentation, automation, loyalty programme and customer-cohort analysis."
+        },
+        {
+          "id": "67316610",
+          "title": "Teamlead Campaign Operations (m/w/d)",
+          "url": "https://jobs.bergzeit.de/jobs/67316610/Teamlead-Campaign-Operations-m-w-d-/",
+          "workplace": "83624 Otterfing, Bayern, Deutschland",
+          "date_posted": "2026-09-30",
+          "classification": "broader_review",
+          "duties": "Leads multichannel campaign operations and content/asset production automation; broader campaign marketing rather than direct acquisition ownership."
+        }
+      ],
+      "excluded": [
+        {
+          "id": "67290310",
+          "title": "Product Manager/Owner CRM & Loyalty Platforms (m/w/d)",
+          "reason": "Technical platform product owner: roadmap, APIs, integrations, software budgets. Not own marketing campaigns."
+        }
+      ],
+      "terms": {
+        "urls": [
+          "https://www.bergzeit.de/impressum/",
+          "https://bergzeit.softgarden.io/imprint"
+        ],
+        "review": "Full shop imprint read. Protects original texts, logos, layout, images and their copyright exploitation; no explicit private/noncommercial page-copy clause, data-collection or automation ban found. Restrict ingestion to factual metadata and original short summaries. Softgarden imprint reader only5lines, parent raw check advisable.",
+        "robots": "Parent reports board robots200 allowed; exact feed/details must use existing robots-aware client."
+      },
+      "parser_notes": "Read each dataFeedElement.item as JobPosting; stable identifier.value as ID; canonical item.url; addressLocality/country directly. Do not include every CRM-labelled IT role. Feed full text used only for eligibility/own summary; no original description republication.",
+      "id": "bergzeit",
+      "parent_verification": {
+        "verified_at": "2026-10-28T16:42:57.003Z",
+        "robots": "Passed exact source endpoint/detail checks in runtime safeHTTP import",
+        "source_id": "bergzeit-r6",
+        "raw_count": 15,
+        "jobs": 3,
+        "note": "Current explicitly published all-active JobPosting feed authoritative; old board/reader counters17/16 not copied as counts."
+      }
+    }
+  },
+  {
+    "company_id": "lodenfrey",
+    "name": "LODEN-FREY Verkaufshaus GmbH & Co. KG",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "latest_southern_round6_research": {
+      "name": "LODEN-FREY Verkaufshaus GmbH & Co. KG",
+      "official_website": "https://www.lodenfrey.com/",
+      "careers_url": "https://www.lodenfrey.com/Karriere-l-aktuelle-Jobboerse/",
+      "status": "active_metadata_only",
+      "board_url": "https://www.lodenfrey.com/Karriere-l-aktuelle-Jobboerse/",
+      "board_identifier": "lodenfrey",
+      "adapter": "native HTML current list + details",
+      "official_link_verified": true,
+      "evidence": [
+        {
+          "url": "https://www.lodenfrey.com/Karriere-l-aktuelle-Jobboerse/",
+          "note": "Own shop current career collection links both eligible original details. Fourteen unique vacancy detail links repeated in desktop/mobile layout; no pagination observed."
+        },
+        {
+          "url": "https://www.lodenfrey.com/Impressum/",
+          "note": "Own legal entity and Munich address verified."
+        }
+      ],
+      "observed_eligible_core": 1,
+      "observed_eligible_broader": 1,
+      "jobs": [
+        {
+          "id": "e-commerce-marketing-manager-muenchen",
+          "title": "E-Commerce Marketing Manager (m/w/d)",
+          "url": "https://www.lodenfrey.com/karriere/e-commerce-marketing-manager-muenchen/",
+          "workplace": "München; original explicitly says workplace near Marienplatz and Odeonsplatz",
+          "employment_type": "Vollzeit, ab sofort",
+          "classification": "core",
+          "duties": "Own paid/owned campaigns and KPI tracking for new online outlets; CRO tests; CRM segmentation, automated newsletter journeys and lifecycle funnels."
+        },
+        {
+          "id": "eventmanager-muenchen",
+          "title": "Eventmanager (m/w/d)",
+          "url": "https://www.lodenfrey.com/karriere/eventmanager-muenchen/",
+          "workplace": "München; own original explicitly lists central Munich workplace",
+          "employment_type": "Vollzeit",
+          "classification": "broader_events",
+          "duties": "Plans customer and press events, collaborations and popups, coordinates agencies and budgets. Real customer-facing event marketing despite Visual Merchandising department label."
+        }
+      ],
+      "terms": {
+        "urls": [
+          "https://www.lodenfrey.com/Impressum/",
+          "https://www.lodenfrey.com/AGB/"
+        ],
+        "review": "Full imprint and AGB read. Imprint identifies employer; AGB last updated10.08.2026 governs sales contracts, warranties, shipping and checkout; no page-copy/private-only, data-collection or automation restriction found. No separate website terms linked in footer.",
+        "robots": "Web reader inaccessible; parent must check safe HTTP before ingest."
+      },
+      "parser_notes": "Deduplicate repeated desktop/mobile anchors by canonical /karriere/ detail URL. Exclude store sales, logistics, tailoring and initiative. Native HTML list is source of current membership; details alone are insufficient for continued listing.",
+      "id": "lodenfrey",
+      "parent_verification": {
+        "verified_at": "2026-10-28T16:42:57.003Z",
+        "robots": "Passed exact source endpoint/detail checks in runtime safeHTTP import",
+        "source_id": "lodenfrey-r6",
+        "raw_count": 16,
+        "jobs": 1,
+        "note": "31 actual desktop/mobile ZUM JOB cards,16 unique URL identities. One own explicit Munich eCommerce Marketing role; Eventmanager/design/sales outside current taxonomy. Two responsive copies count once, no inferred Swiss workplace."
+      }
+    }
+  },
+  {
+    "company_id": "vitafy",
+    "name": "Vitafy Brands / ADDVANCE Consumer Health Group GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "latest_southern_round6_research": {
+      "name": "Vitafy Brands / ADDVANCE Consumer Health Group GmbH",
+      "official_website": "https://www.vitafy.de/",
+      "careers_url": "https://vitafybrands.de/",
+      "status": "active_metadata_only",
+      "board_url": "https://vitafy.jobs.personio.de/",
+      "board_identifier": "vitafy",
+      "adapter": "Personio XML existing adapter",
+      "official_link_verified": true,
+      "evidence": [
+        {
+          "url": "https://www.vitafy.de/",
+          "note": "Footer Jobs links exactly to https://vitafybrands.de/."
+        },
+        {
+          "url": "https://vitafybrands.de/",
+          "note": "Join Our Team embeds exact https://vitafy.jobs.personio.de/ iframe. Contact legal entity ADDVANCE, Munich."
+        },
+        {
+          "url": "https://vitafy.jobs.personio.de/",
+          "note": "Current complete board8 positions. Only Senior PPC Amazon is marketing core; category product-data student, sales/account and finance/production excluded."
+        }
+      ],
+      "endpoint": "https://vitafy.jobs.personio.de/xml",
+      "endpoint_status": "Standard Personio adapter endpoint proposed after tenant provenance; parent must verify actual response before import.",
+      "observed_total_board_positions": 8,
+      "observed_eligible_core": 1,
+      "observed_eligible_broader": 0,
+      "jobs": [
+        {
+          "id": "2636582",
+          "title": "Senior PPC Manager (m/w/d) Amazon",
+          "url": "https://vitafy.jobs.personio.de/job/2636582?language=de",
+          "workplace": "München",
+          "employment_type": "Vollzeit, Festanstellung",
+          "classification": "core",
+          "duties": "Own Amazon advertising strategies, Sponsored Ads/display campaign optimization, ROAS/ACoS/TACoS/CPC and budgets."
+        }
+      ],
+      "terms": {
+        "urls": [
+          "https://vitafybrands.de/imprint.html",
+          "https://www.vitafy.de/policies/legal-notice",
+          "https://www.vitafy.de/policies/terms-of-service"
+        ],
+        "review": "Full32line brand imprint read: company identity, disclaimer, generic copyright footer only. Full shop legal notice and substantive sales AGB read; no private/noncommercial page-copy or automation/data restriction found. Footer supplier purchase conditions govern supplier contracts, not career-page access.",
+        "robots": "Webreader inaccessible; parent safe HTTP required for brand site/Personio XML."
+      },
+      "id": "vitafy",
+      "parent_verification": {
+        "verified_at": "2026-10-28T16:42:57.003Z",
+        "robots": "Passed exact source endpoint/detail checks in runtime safeHTTP import",
+        "source_id": "vitafy-r6",
+        "raw_count": 8,
+        "jobs": 1
+      }
+    }
+  },
+  {
+    "company_id": "wellster",
+    "name": "Wellster Healthtech Group GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "HOLD_explicit_private_noncommercial_copy_restriction",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "name": "Wellster Healthtech Group GmbH",
+      "official_website": "https://www.wellsterhealth.com/",
+      "careers_url": "https://www.wellsterhealth.com/de/career",
+      "status": "HOLD_explicit_private_noncommercial_copy_restriction",
+      "board_url": "https://wellsterhealthtechgroup.recruitee.com/",
+      "board_identifier": "wellsterhealthtechgroup",
+      "official_link_verified": true,
+      "evidence": [
+        {
+          "url": "https://www.wellsterhealth.com/de/career",
+          "note": "Own list15 job paths; links medical SEO listing directly to exact Recruitee tenant. Webflow last published20.10.26."
+        },
+        {
+          "url": "https://wellsterhealthtechgroup.recruitee.com/",
+          "note": "Current board5 jobs; only SEO listing marketing. Own CMS also lists Performance, CRM and international marketing/growth, absent ATS board. Do not merge as verified vacancies."
+        }
+      ],
+      "observed_eligible_core": 0,
+      "held_observed_marketing": 1,
+      "jobs": [
+        {
+          "title": "Medizinischer SEO-Content-Schreiber(m/f/d)",
+          "url": "https://wellsterhealthtechgroup.recruitee.com/o/medizinischer-seo-content-schreibermfd",
+          "workplace": "München, Bayern, Germany, hybrid",
+          "classification": "held_SEO"
+        }
+      ],
+      "cms_unconfirmed_urls": [
+        "https://www.wellsterhealth.com/de/jobs/performance-marketing-manager-m-f-d-0wrmb",
+        "https://www.wellsterhealth.com/de/jobs/crm-manager-m-w-d-3",
+        "https://www.wellsterhealth.com/de/jobs/senior-international-marketing-manager-m-f-d--southern-europe",
+        "https://www.wellsterhealth.com/de/jobs/international-growth-manager---nordics"
+      ],
+      "terms": {
+        "url": "https://www.wellsterhealth.com/de/impressum",
+        "review": "Full34line imprint read. Explicit downloads/page copies restricted to private, noncommercial use. Hold applies to employer source; do not access alternate ATS to bypass.",
+        "exact_short_clause": "Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet."
+      },
+      "parser_notes": "No onboarding. Distinguish CMS from authoritative ATS membership; current CMS details have native application forms but no explicit workplace on Performance/CRM details.",
+      "id": "wellster"
+    }
+  },
+  {
+    "company_id": "air-up",
+    "name": "air up GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "observed_zero_marketing_official_chain_incomplete",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "name": "air up GmbH",
+      "official_website": "https://air-up.com/",
+      "careers_url": "https://job-boards.greenhouse.io/airup",
+      "status": "observed_zero_marketing_official_chain_incomplete",
+      "board_url": "https://job-boards.greenhouse.io/airup",
+      "board_identifier": "airup",
+      "official_link_verified": false,
+      "observed_total_board_positions": 3,
+      "observed_eligible_core": 0,
+      "observed_eligible_broader": 0,
+      "evidence": [
+        {
+          "url": "https://job-boards.greenhouse.io/airup?error=true",
+          "note": "Current board3 roles: retail France/UK plus workplace/people intern. No marketing. Secondary intern marketing claim absent current board, excluded."
+        }
+      ],
+      "terms": {
+        "review": "Not approved; own official outbound provenance and full legal/robots not reviewed after zero observed vacancies."
+      },
+      "id": "air-up"
+    }
+  },
+  {
+    "company_id": "mybacs",
+    "name": "mybacs / mybacs Vertriebs GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "observed_zero_marketing",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "name": "mybacs / mybacs Vertriebs GmbH",
+      "official_website": "https://mybacs.com/",
+      "careers_url": "https://mybacs.com/pages/karriere",
+      "status": "observed_zero_marketing",
+      "board_url": "https://mybacs-vertriebs-gmbh.jobs.personio.com/?language=en",
+      "board_identifier": "mybacs-vertriebs-gmbh",
+      "official_link_verified": false,
+      "observed_total_board_positions": 1,
+      "observed_eligible_core": 0,
+      "observed_eligible_broader": 0,
+      "evidence": [
+        {
+          "url": "https://mybacs.com/pages/karriere",
+          "note": "Own career page describes process; no readable actual vacancy titles."
+        },
+        {
+          "url": "https://mynacos.com/pages/karriere",
+          "note": "Own rebranded indexed career page also describes process; no concrete current marketing vacancy."
+        },
+        {
+          "url": "https://mybacs-vertriebs-gmbh.jobs.personio.com/?language=en",
+          "note": "Current board1 junior finance role Munich/remote; not marketing."
+        }
+      ],
+      "terms": {
+        "review": "No onboarding. Full terms/robots not pursued after zero observed marketing."
+      },
+      "id": "mybacs"
+    }
+  },
+  {
+    "company_id": "happybrush",
+    "name": "happybrush GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "observed_zero_marketing",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "name": "happybrush GmbH",
+      "official_website": "https://www.happybrush.de/",
+      "careers_url": "https://www.happybrush.de/pages/jobs",
+      "status": "observed_zero_marketing",
+      "board_url": "https://happybrush.jobs.personio.de/?language=de",
+      "board_identifier": "happybrush",
+      "official_link_verified": false,
+      "observed_total_board_positions": 2,
+      "observed_eligible_core": 0,
+      "observed_eligible_broader": 0,
+      "evidence": [
+        {
+          "url": "https://www.happybrush.de/pages/jobs",
+          "note": "Own career page has open-vacancy link; literal target not captured before zero result."
+        },
+        {
+          "url": "https://happybrush.jobs.personio.de/?language=de",
+          "note": "Supply-chain operations and initiative only. Team-member marketing titles not vacancies."
+        }
+      ],
+      "terms": {
+        "review": "Not approved. Full terms/robots not pursued after zero marketing."
+      },
+      "id": "happybrush"
+    }
+  },
+  {
+    "company_id": "limango",
+    "name": "limango",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "current_visible_list_zero_Germany_marketing",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "name": "limango",
+      "official_website": "https://www.limango.de/",
+      "careers_url": "https://joinus.limango.com/eng",
+      "status": "current_visible_list_zero_Germany_marketing",
+      "official_link_verified": true,
+      "observed_total_visible_positions": 6,
+      "observed_eligible_core": 0,
+      "observed_eligible_broader": 0,
+      "evidence": [
+        {
+          "url": "https://joinus.limango.com/eng",
+          "note": "Fresh official current list shows6 roles all Wroclaw in logistics/IT/BI. Older cached13role list includes Partnerships/Cooperations Munich but absent current collection; excluded."
+        }
+      ],
+      "terms": {
+        "review": "Not approved. Full terms/robots and dynamic completeness not further pursued after no current German marketing."
+      },
+      "id": "limango"
+    }
+  },
+  {
+    "company_id": "finn",
+    "name": "FINN GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "hold-explicit-private-use-and-content-copy-restrictions",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "id": "finn",
+      "name": "FINN GmbH",
+      "careers_url": "https://www.finn.com/de-DE/careers",
+      "status": "hold-explicit-private-use-and-content-copy-restrictions",
+      "source_chain": [
+        {
+          "from": "https://www.finn.com/de-DE/careers",
+          "anchor": "Explore open roles",
+          "to": "https://jobs.lever.co/finn"
+        }
+      ],
+      "adapter": "lever",
+      "board_identifier": "finn",
+      "current_list": {
+        "count": 29,
+        "evidence": "Official linked unfiltered Leverboard29unique roles. CustomerRetentionGermany andBusinessDevGrowthMunich areAccountManagement group, not automatically marketing; not expanded becauselegalhold."
+      },
+      "terms": [
+        {
+          "url": "https://www.finn.com/de-DE/terms-of-use",
+          "full_review": true,
+          "finding": "Full285-line terms read. Scope includes website/app eveninformationalvisits. Obligations restrictservices toprivatepurposes absentpermission; prohibits copying/downloading/republishing suppliedcontent and economicexploitation. HOLD; noLeverworkaround."
+        }
+      ],
+      "robots": "No additional probe after legal hold.",
+      "additional_lane_evidence": {
+        "name": "FINN auto",
+        "official_website": "https://www.finn.auto/",
+        "careers_url": "https://jobs.lever.co/finn",
+        "status": "pending_current_role_scope_and_official_chain",
+        "board_url": "https://jobs.lever.co/finn",
+        "board_identifier": "finn",
+        "official_link_verified": false,
+        "observed_eligible_core": 0,
+        "observed_eligible_broader": 0,
+        "evidence": [
+          {
+            "url": "https://jobs.lever.co/finn",
+            "note": "Current board observed Customer Retention Manager under Account Management and Senior Business Development Growth; neither verified as marketing duties. Do not classify title-only retention/growth sales as marketing."
+          }
+        ],
+        "terms": {
+          "review": "Not approved. Full employer terms/robots and literal official-to-Lever chain pending."
+        },
+        "excluded_confusions": [
+          "finnapp Greenhouse is a different company",
+          "hirefinn.ai and finn.agency are different companies"
+        ],
+        "id": "finn"
+      }
+    }
+  },
+  {
+    "company_id": "stylight",
+    "name": "Stylight",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "observed_zero_open_roles",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "name": "Stylight",
+      "official_website": "https://www.stylight.de/",
+      "careers_url": "https://www.stylight.ca/jobs/",
+      "status": "observed_zero_open_roles",
+      "official_link_verified": true,
+      "observed_eligible_core": 0,
+      "observed_eligible_broader": 0,
+      "evidence": [
+        {
+          "url": "https://www.stylight.ca/jobs/",
+          "note": "Own localized Stylight domain explicitly says no open positions; Munich employer in Inspiration Commerce Group."
+        },
+        {
+          "url": "https://join.com/companies/stylight",
+          "note": "Secondary employer board also zero. Old2023 performance role not counted."
+        }
+      ],
+      "terms": {
+        "review": "Not approved. Full terms/robots not pursued after no vacancies."
+      },
+      "id": "stylight"
+    }
+  },
+  {
+    "company_id": "holidu",
+    "name": "Holidu GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "hold-explicit-private-noncommercial-and-automated-access-ban",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "id": "holidu",
+      "name": "Holidu GmbH",
+      "careers_url": "https://www.holidu.com/careers",
+      "status": "hold-explicit-private-noncommercial-and-automated-access-ban",
+      "source_chain": [
+        {
+          "from": "https://www.holidu.com/careers",
+          "anchor": "Discover open positions",
+          "to": "https://www.holidu.com/careers/list"
+        },
+        {
+          "from": "https://www.holidu.com/careers/list",
+          "anchor": "sign up for our Talent Pool",
+          "to": "https://jobs.ashbyhq.com/Holidu/form/talent-pool?utm_source=xLrn1DpjaE"
+        }
+      ],
+      "adapter": "ashby",
+      "board_identifier": "Holidu",
+      "current_list": {
+        "count": 6,
+        "evidence": "Websnapshot native list6of6 foreignSales/CustomerService, noDEmarketing. Live result not needed afterlegalhold."
+      },
+      "terms": [
+        {
+          "url": "https://img.holidu.com/pdf/gtc/en-holidu-gtc-052023.pdf",
+          "full_review": true,
+          "pages": 11,
+          "finding": "Introduction definesUser asanywebsitevisitor. §5 restricts reuse of accessibleinformation; §6.1 restricts website topersonal/noncommercial and expressly prohibits automatedpage/contentaccess and copying. HOLD, noAshbybypass. FooterGTC label exists; exactcurrentGTCbindingPDF needsparent iffuturepermissiondiscussion butthisexplicitofficialrestriction enoughtohold."
+        }
+      ],
+      "robots": "No further automated access after explicit prohibition discovered.",
+      "additional_lane_evidence": {
+        "name": "Holidu",
+        "official_website": "https://www.holidu.com/",
+        "careers_url": "https://www.holidu.com/careers",
+        "status": "current_own_visible_list_zero_Germany",
+        "official_link_verified": true,
+        "observed_total_visible_positions": 5,
+        "observed_eligible_core": 0,
+        "observed_eligible_broader": 0,
+        "evidence": [
+          {
+            "url": "https://www.holidu.com/careers",
+            "note": "Own list5 roles across Milan, remote Italy, Valencia and Zagreb; no Germany role. Cached Junior Performance Munich absent current source and excluded."
+          },
+          {
+            "url": "https://www.holidu.com/about-us",
+            "note": "Current office counts explicitly Munich0; no assumption from Munich HQ."
+          }
+        ],
+        "terms": {
+          "review": "No onboarding. Full terms/robots and dynamic source completeness not pursued after no German marketing."
+        },
+        "id": "holidu"
+      }
+    }
+  },
+  {
+    "company_id": "freeletics",
+    "name": "Freeletics GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "pending_dynamic_career_source",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "name": "Freeletics GmbH",
+      "official_website": "https://www.freeletics.com/en/",
+      "careers_url": "https://www.freeletics.com/en/corporate/",
+      "status": "pending_dynamic_career_source",
+      "official_link_verified": true,
+      "observed_eligible_core": 0,
+      "observed_eligible_broader": 0,
+      "evidence": [
+        {
+          "url": "https://www.freeletics.com/en/",
+          "note": "Official navigation Careers links exactly /en/corporate/."
+        },
+        {
+          "url": "https://www.freeletics.com/en/corporate/",
+          "note": "Reader returns0lines; no current complete vacancy source/ATS proven, no job count asserted."
+        }
+      ],
+      "terms": {
+        "url": "https://www.freeletics.com/en/pages/terms/",
+        "review": "Official terms link found but reader0lines. Full rights/robots review unresolved; no onboarding."
+      },
+      "id": "freeletics"
+    }
+  },
+  {
+    "company_id": "hirmer",
+    "name": "Hirmer Gruppe",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "pending_dynamic_official_collection_no_verified_marketing",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "name": "Hirmer Gruppe",
+      "official_website": "https://www.hirmer-gruppe.de/",
+      "careers_url": "https://www.hirmer-gruppe.de/karriere",
+      "status": "pending_dynamic_official_collection_no_verified_marketing",
+      "official_link_verified": true,
+      "observed_eligible_core": 0,
+      "observed_eligible_broader": 0,
+      "evidence": [
+        {
+          "url": "https://www.hirmer-gruppe.de/karriere",
+          "note": "Official group career page discovered; full current ATS not resolved."
+        },
+        {
+          "url": "https://www.hirmer.de/c/karriere",
+          "note": "Own retailer career page has current vacancies button. Observed search results mainly retail sales/visual merchandising/design excluded; no positive marketing validated."
+        }
+      ],
+      "terms": {
+        "review": "Unreviewed full terms/robots; not approved."
+      },
+      "id": "hirmer"
+    }
+  },
+  {
+    "company_id": "sporthaus-schuster",
+    "name": "Sporthaus Schuster",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "current_visible_list_zero_marketing",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "name": "Sporthaus Schuster",
+      "official_website": "https://www.sport-schuster.de/",
+      "careers_url": "https://www.sport-schuster.de/ueber-uns/karriere/jobs/",
+      "status": "current_visible_list_zero_marketing",
+      "official_link_verified": true,
+      "observed_eligible_core": 0,
+      "observed_eligible_broader": 0,
+      "evidence": [
+        {
+          "url": "https://static.sport-schuster.de/ueber-uns/karriere/",
+          "note": "Own employer career overview."
+        },
+        {
+          "url": "https://www.sport-schuster.de/ueber-uns/karriere/jobs/",
+          "note": "Own observed current7 store/logistics/customer-service jobs plus initiative, no marketing. Team marketing descriptions are not positions."
+        }
+      ],
+      "terms": {
+        "review": "No onboarding. Full terms/robots not pursued after no marketing."
+      },
+      "id": "sporthaus-schuster"
+    }
+  },
+  {
+    "company_id": "ludwig-beck",
+    "name": "Ludwig Beck",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "pending_complete_current_list_and_legal",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "name": "Ludwig Beck",
+      "official_website": "https://unternehmen.ludwigbeck.de/",
+      "careers_url": "https://unternehmen.ludwigbeck.de/unternehmen/karriere",
+      "status": "pending_complete_current_list_and_legal",
+      "official_link_verified": true,
+      "observed_eligible_core": 0,
+      "observed_eligible_broader": 0,
+      "evidence": [
+        {
+          "url": "https://unternehmen.ludwigbeck.de/unternehmen/karriere",
+          "note": "Own career overview discovered but reader502 during current check. No complete active listing verified."
+        },
+        {
+          "url": "https://kaufhaus.ludwigbeck.de/unternehmen/karriere/7329",
+          "note": "Own older Werkstudent Marketing/CRM detail found, duties include campaigns/events/loyalty, but four-month-old cached detail without current-list confirmation excluded."
+        }
+      ],
+      "terms": {
+        "review": "No onboarding. Full terms/robots pending; do not count old detail alone."
+      },
+      "id": "ludwig-beck"
+    }
+  },
+  {
+    "company_id": "scompler",
+    "name": "Scompler Technologies GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "latest_southern_round6_research": {
+      "id": "scompler",
+      "name": "Scompler Technologies GmbH",
+      "careers_url": "https://scompler.com/karriere/",
+      "status": "active_metadata_only",
+      "source_chain": [
+        {
+          "from": "https://scompler.com/karriere/",
+          "element": "official iframe",
+          "to": "https://scompler-technologies-gmbh.jobs.personio.de/"
+        }
+      ],
+      "adapter": "personio",
+      "board_identifier": "scompler-technologies-gmbh",
+      "endpoint": "https://scompler-technologies-gmbh.jobs.personio.de/xml",
+      "current_list": {
+        "count": 1,
+        "evidence": "Parent live XML parsed locally; exactly one current position2801714. Official web board also one."
+      },
+      "roles": [
+        {
+          "id": "2801714",
+          "url": "https://scompler-technologies-gmbh.jobs.personio.de/job/2801714",
+          "title": "Product Marketing Manager (m/w/d)",
+          "city": "München",
+          "country": "DE",
+          "workplace": "hybrid / remote; detail expects ideally1–2days in Munich or Frankfurt, farther-away remote with regular exchanges/workshops",
+          "employment_type": "permanent",
+          "schedule": "full-time",
+          "scope": "broader product marketing with hands-on launch campaigns and activation/adoption metrics",
+          "task_evidence": "Plans and executes launch campaigns including landingpages, webinars and newsletters. Tracks adoption, activation and win rates; analyzes product/market/user data. Primary product positioning and GTM, no invention of Performance title.",
+          "summary_de": "Positioniere SaaS-Produkte, steuere Markteinführungen und setze Kampagnen über Landingpages, Webinare und Newsletter um. Analysiere die Ergebnisse und entwickle daraus Empfehlungen für Produkt und Vermarktung."
+        }
+      ],
+      "terms": [
+        {
+          "url": "https://scompler.com/impressum/",
+          "full_review": true,
+          "finding": "Complete imprint36lines: company/register/responsible identity and image credits. No general data/private-use/automation restriction."
+        },
+        {
+          "url": "https://scompler.com/allgemeine-geschaeftsbedingungen/",
+          "finding": "Current legal hub links DE AGB effective07.11.2024 plus SaaS SLA and AI-assistant extensions."
+        },
+        {
+          "url": "https://scompler.com/wp-content/uploads/20240711-Scompler-AGB-DEU.pdf",
+          "full_review": true,
+          "pages": 9,
+          "finding": "Entire §§1–14 plus annexes read. §1 expressly covers paid Scompler software service; §8 internal-use and browser-only restrictions apply to this licensed SaaS service. No express restriction on public career metadata identified. AI and SLA documents concern paid product and not accessed as job sources."
+        },
+        {
+          "url": "https://scompler.com/nutzungsbedingungen/",
+          "full_review": true,
+          "finding": "Older HTML terms likewise expressly limited to paid software service, not general public website ingestion."
+        }
+      ],
+      "robots": {
+        "urls": [
+          "https://scompler.com/robots.txt",
+          "https://scompler-technologies-gmbh.jobs.personio.de/robots.txt"
+        ],
+        "status": "Webtool unavailable; parent safeHTTP audit pending. Do not mark robots approved solely because webcache accessible."
+      },
+      "parent_verification": {
+        "verified_at": "2026-10-28T16:42:57.003Z",
+        "robots": "Passed exact source endpoint/detail checks in runtime safeHTTP import",
+        "source_id": "scompler-r6",
+        "raw_count": 1,
+        "jobs": 1,
+        "note": "Actual tasks/profile scoped; GTM-Strategien/GTM-Entscheidungen not Google Tag Manager."
+      }
+    }
+  },
+  {
+    "company_id": "remberg",
+    "name": "remberg GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "verified-live-list-no-marketing",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "id": "remberg",
+      "name": "remberg GmbH",
+      "careers_url": "https://remberg.com/de/karriere",
+      "status": "verified-live-list-no-marketing",
+      "source_chain": [
+        {
+          "from": "https://remberg.com/de/karriere",
+          "anchor": "Werde Teil unseres Talent Pools",
+          "to": "https://jobs.ashbyhq.com/remberg/form/talent-pool"
+        }
+      ],
+      "adapter": "ashby",
+      "board_identifier": "remberg",
+      "endpoint": "https://api.ashbyhq.com/posting-api/job-board/remberg",
+      "current_list": {
+        "count": 4,
+        "evidence": "Parent live posting API raw parsed locally; SeniorCSM,EnterpriseAE,VPSales,BDR, allMunichOffice. No actual marketing vacancy."
+      },
+      "matching_jobs": 0,
+      "terms": [
+        {
+          "url": "https://remberg.com/de/legal/imprint",
+          "full_review": true,
+          "finding": "Entire imprint read. Copyright clause explicitly addresses works protected by copyright and statutory exceptions; individual reproductions of a work private-only. No separate general metadata/data/automation prohibition. Parent may distinguish factual metadata plus own summary under established project policy; no current eligible role regardless."
+        }
+      ],
+      "robots": "Parent live API fetch succeeded through existing safe client; no ingestion needed for0matching."
+    }
+  },
+  {
+    "company_id": "kertos",
+    "name": "Kertos GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "hold-explicit-private-noncommercial-page-copy",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "id": "kertos",
+      "name": "Kertos GmbH",
+      "careers_url": "https://www.kertos.io/karriere",
+      "status": "hold-explicit-private-noncommercial-page-copy",
+      "source_chain": [
+        {
+          "from": "https://www.kertos.io/karriere",
+          "anchor": "Initiativbewerbung",
+          "to": "https://jobs.ashbyhq.com/kertos/c44cb66e-7756-4bb9-b434-1f0855876b0c"
+        }
+      ],
+      "adapter": "ashby",
+      "board_identifier": "kertos",
+      "current_list": {
+        "count": 6,
+        "evidence": "Parent liveAPI parsed locally;Sales,CS,SecurityExperts/Consulting and unsolicited. No marketing."
+      },
+      "matching_jobs": 0,
+      "terms": [
+        {
+          "url": "https://www.kertos.io/impressum",
+          "full_review": true,
+          "finding": "Explicit downloads and copies of this page restricted to private/noncommercial use; HOLD. No ATS workaround."
+        }
+      ],
+      "robots": "No additional probe after legal hold."
+    }
+  },
+  {
+    "company_id": "ftapi",
+    "name": "FTAPI Software GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "hold-explicit-private-noncommercial-page-copy",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "id": "ftapi",
+      "name": "FTAPI Software GmbH",
+      "careers_url": "https://www.ftapi.com/karriere/arbeiten-bei-ftapi",
+      "status": "hold-explicit-private-noncommercial-page-copy",
+      "source_chain": [
+        {
+          "from": "https://www.ftapi.com/karriere/arbeiten-bei-ftapi",
+          "anchor": "Offene Stellen",
+          "to": "https://ftapi.jobs.personio.de/"
+        }
+      ],
+      "adapter": "personio",
+      "board_identifier": "ftapi",
+      "current_list": {
+        "count": 5,
+        "evidence": "Official employer page and linked board5jobs,1page of1.2actual marketing titles below,2engineering,1initiative."
+      },
+      "roles": [
+        {
+          "title": "(Principal) Growth Marketing Manager (w/m/d)",
+          "city": "München",
+          "scope": "unactivated discovery only; detail not expanded after legal hold"
+        },
+        {
+          "title": "Senior Growth & Paid Media Manager (w/m/d)",
+          "city": "München",
+          "scope": "unactivated discovery only; detail not expanded after legal hold"
+        }
+      ],
+      "terms": [
+        {
+          "url": "https://www.ftapi.com/impressum",
+          "full_review": true,
+          "finding": "Express private/noncommercial restriction on downloads/copies of this page, separate from copyright-original rule. HOLD."
+        }
+      ],
+      "robots": "No additional probe after legal hold."
+    }
+  },
+  {
+    "company_id": "ocell",
+    "name": "ocell GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "hold-explicit-private-noncommercial-page-copy-and-no-current-marketing",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "id": "ocell",
+      "name": "ocell GmbH",
+      "careers_url": "https://www.ocell.io/de-de/career",
+      "status": "hold-explicit-private-noncommercial-page-copy-and-no-current-marketing",
+      "source_chain": [
+        {
+          "from": "https://www.ocell.io/de-de/career",
+          "anchor": "Alle offenen Stellen bei Personio ansehen",
+          "to": "https://ocell.jobs.personio.de/?language=de"
+        }
+      ],
+      "adapter": "personio",
+      "board_identifier": "ocell",
+      "current_list": {
+        "count": 1,
+        "evidence": "Official linked board only Product Builder Tech-rooted Munich; zero marketing in web snapshot."
+      },
+      "matching_jobs": 0,
+      "terms": [
+        {
+          "url": "https://www.ocell.io/de-de/imprint",
+          "full_review": true,
+          "finding": "Express private/noncommercial restriction on downloads/copies of this page. HOLD."
+        }
+      ],
+      "robots": "No additional probe after legal hold."
+    }
+  },
+  {
+    "company_id": "capmo",
+    "name": "Capmo GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "hold-explicit-private-noncommercial-page-copy",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "id": "capmo",
+      "name": "Capmo GmbH",
+      "careers_url": "https://www.capmo.com/jobs",
+      "status": "hold-explicit-private-noncommercial-page-copy",
+      "source_chain": [
+        {
+          "from": "https://www.capmo.com/jobs",
+          "anchor": "Find jobs",
+          "to": "https://capmo.jobs.personio.de/"
+        }
+      ],
+      "adapter": "personio",
+      "board_identifier": "capmo",
+      "current_list": {
+        "count": 9,
+        "evidence": "Linked board9positions. GTM Engineer RevenueOps potentially technical, no actual marketing duty confirmed; restCS/Sales/Engineering/initiative. Not falsely counted fromGTMtitle."
+      },
+      "matching_jobs": 0,
+      "terms": [
+        {
+          "url": "https://www.capmo.com/impressum",
+          "full_review": true,
+          "finding": "Explicit private/noncommercial restriction on downloads/copies of this page. HOLD."
+        }
+      ],
+      "robots": "No additional probe after legal hold."
+    }
+  },
+  {
+    "company_id": "clearops",
+    "name": "ClearOps GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "hold-explicit-private-noncommercial-site-copy",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "id": "clearops",
+      "name": "ClearOps GmbH",
+      "careers_url": "https://www.clearops.com/careers",
+      "status": "hold-explicit-private-noncommercial-site-copy",
+      "source_chain": [
+        {
+          "from": "https://www.clearops.com/careers",
+          "anchor": "See Open Positions / ClearOps jobs(Personio)",
+          "to": "https://clearops.jobs.personio.de/"
+        }
+      ],
+      "adapter": "personio",
+      "board_identifier": "clearops",
+      "current_list": {
+        "count": 5,
+        "evidence": "Official linked board5unique positions."
+      },
+      "roles": [
+        {
+          "id": "1937540",
+          "url": "https://clearops.jobs.personio.de/job/1937540",
+          "title": "Marketing Intern / Working Student (f/m/d)",
+          "city": "München",
+          "country": "DE",
+          "schedule": "part-time",
+          "scope": "core marketing actual paid campaigns",
+          "task_evidence": "Assist optimization and operate LinkedInAds/GoogleAds demand/lead-generation campaigns; CRM/Salesforce customer journey support; content and events. Detailed actual ownrole, not countable duelegalHOLD."
+        }
+      ],
+      "terms": [
+        {
+          "url": "https://clearops.com/legal/imprint",
+          "full_review": true,
+          "finding": "Whole notice175lines, effectiveJuly7,2026, appliesclearops.com. §4 explicitly restricts downloads/copies of site toprivate/noncommercial use. HOLD."
+        }
+      ],
+      "robots": "No additional probe after legal hold."
+    }
+  },
+  {
+    "company_id": "casavi",
+    "name": "casavi GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "hold-explicit-private-noncommercial-page-copy",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "id": "casavi",
+      "name": "casavi GmbH",
+      "careers_url": "https://www.casavi.com/de/unternehmen/karriere/",
+      "status": "hold-explicit-private-noncommercial-page-copy",
+      "source_chain": [
+        {
+          "from": "https://www.casavi.com/de/unternehmen/karriere/",
+          "anchor": "Jetzt bewerben",
+          "to": "https://www.casavi.com/de/unternehmen/karriere/offene-stellen/"
+        },
+        {
+          "from": "https://www.casavi.com/de/unternehmen/karriere/offene-stellen/",
+          "anchor": "Offene Stellen bei casavi",
+          "to": "https://casavi.jobs.personio.de/"
+        }
+      ],
+      "adapter": "personio",
+      "board_identifier": "casavi",
+      "current_list": {
+        "count": 2,
+        "evidence": "Parent live XML parsed locally."
+      },
+      "roles": [
+        {
+          "id": "2815277",
+          "title": "Senior Digital Marketing Manager (m/w/d)",
+          "city_label": "Munich/Berlin/Frankfurt a.M./remote",
+          "detail_url": "https://casavi.jobs.personio.de/job/2815277",
+          "scope": "current XML member but no detail expansion after legalhold"
+        }
+      ],
+      "terms": [
+        {
+          "url": "https://www.casavi.com/de/impressum/",
+          "full_review": true,
+          "finding": "Explicit private/noncommercial restriction on downloads/copies of this page. HOLD."
+        }
+      ],
+      "robots": "No additional probe after legal hold."
+    }
+  },
+  {
+    "company_id": "scalable-capital",
+    "name": "Scalable Capital",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "hold-explicit-private-use-and-link-restrictions",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "id": "scalable-capital",
+      "name": "Scalable Capital",
+      "careers_url": "https://de.scalable.capital/careers",
+      "status": "hold-explicit-private-use-and-link-restrictions",
+      "source_chain": [
+        {
+          "from": "https://de.scalable.capital/careers",
+          "anchor": "careers page",
+          "to": "https://careers.smartrecruiters.com/ScalableGmbH"
+        }
+      ],
+      "adapter": "smartrecruiters",
+      "board_identifier": "ScalableGmbH",
+      "current_list": {
+        "count": null,
+        "evidence": "Official linked board loaded categorycounts but not all jobs inwebtext; no completecount claimed."
+      },
+      "terms": [
+        {
+          "url": "https://de.scalable.capital/impressum",
+          "full_review": true,
+          "finding": "Full termssections1–8 in imprint: website/app digitaloffer solelyprivateuse naturalpersons (§2), linkingfromotherwebsites requiresconsent (§7). HOLD. NoSmartRecruitersworkaround."
+        }
+      ],
+      "robots": "No further probe after explicit private-use restriction."
+    }
+  },
+  {
+    "company_id": "apaleo",
+    "name": "Apaleo GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "verified-current-board-no-marketing",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "id": "apaleo",
+      "name": "Apaleo GmbH",
+      "careers_url": "https://apaleo.com/careers",
+      "status": "verified-current-board-no-marketing",
+      "source_chain": [
+        {
+          "from": "https://apaleo.com/careers",
+          "anchor": "Find your spot",
+          "to": "https://boards.greenhouse.io/apaleo"
+        },
+        {
+          "from": "https://boards.greenhouse.io/apaleo",
+          "element": "observed redirect",
+          "to": "https://job-boards.greenhouse.io/apaleo"
+        }
+      ],
+      "adapter": "greenhouse",
+      "board_identifier": "apaleo",
+      "current_list": {
+        "count": 11,
+        "evidence": "Current official linked board11unique jobs, allSales/partnerships/Engineering/Finance. No actual marketingrole."
+      },
+      "matching_jobs": 0,
+      "terms": [
+        {
+          "url": "https://apaleo.com/imprint",
+          "full_review": true,
+          "finding": "Imprintidentity only; product/API/storetermslinked. Fullproducttermsnotexpanded after0matching, nolegalclearance claimed."
+        }
+      ],
+      "robots": "Not expanded for0eligible."
+    }
+  },
+  {
+    "company_id": "simscale",
+    "name": "SimScale GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "verified-official-current-greenhouse-board-empty",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "id": "simscale",
+      "name": "SimScale GmbH",
+      "careers_url": "https://www.simscale.com/jobs/",
+      "status": "verified-official-current-greenhouse-board-empty",
+      "current_list": {
+        "count": 0,
+        "evidence": "Parent current robots-safe GH API200 raw30bytes parsed locally; zerojobs. Exacttenantconfirmed by officialGreenhouseembed."
+      },
+      "terms": [
+        {
+          "url": "https://www.simscale.com/imprint/",
+          "full_review": true,
+          "finding": "Entire imprint/disclaimer read; companyidentity, liability/external links/softwaretrademark notices; noexpresspage/data/privatecopyban."
+        },
+        {
+          "url": "https://www.simscale.com/terms-and-conditions/",
+          "full_review": true,
+          "version": "July2023",
+          "finding": "Entire §§1–20 read from parent safe raw. §1 covers customercontracts; §2 defines CAEsoftwareSaaS and its associatedservices designatedinAgreement. §3.5(g) forbids scraping/buildingdatabases of this contractedService; restrictions onFreePlan commercialuse concernsoftwarelicenses. PubliccareerpagesarenotclaimedlicensedServices; imprintnoexpressgeneralprivatecopy/datarestriction. Noingestionrecommendedbecauseactual0jobs; legalmetadata-scopeinterpretation parent-owned."
+        }
+      ],
+      "robots": "Parent officialcareer andGH API safeHTTP successful; current0, noactivation.",
+      "adapter": "greenhouse",
+      "board_identifier": "simscale",
+      "source_chain": [
+        {
+          "from": "https://www.simscale.com/jobs/",
+          "element": "literal script src in currentofficialrawHTML",
+          "to": "https://boards.greenhouse.io/embed/job_board/js?for=simscale",
+          "raw_file": "outputs/marketingjobs-germany/work/r6-simscale-career.html"
+        }
+      ],
+      "endpoint": "https://boards-api.greenhouse.io/v1/boards/simscale/jobs?content=true",
+      "matching_jobs": 0
+    }
+  },
+  {
+    "company_id": "egym",
+    "name": "EGYM SE",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "hold-explicit-automated-data-extraction-and-noncommercial-use-ban",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "id": "egym",
+      "name": "EGYM SE",
+      "careers_url": "https://egym.com/int/jobs",
+      "status": "hold-explicit-automated-data-extraction-and-noncommercial-use-ban",
+      "source_chain": [
+        {
+          "from": "https://egym.com/int/jobs",
+          "anchor": "EGYM careers",
+          "to": "https://us.egym.com/en-us/careers"
+        },
+        {
+          "from": "https://us.egym.com/en-us/careers",
+          "anchor": "View open positions",
+          "to": "https://us.egym.com/en-us/jobs"
+        },
+        {
+          "from": "https://us.egym.com/en-us/jobs",
+          "element": "literal dynamic script.src in official raw HTML",
+          "to": "https://jobs.ashbyhq.com/egym/embed?version=2",
+          "raw_file": "outputs/marketingjobs-germany/work/r6-egym-career.html"
+        }
+      ],
+      "current_list": {
+        "count": null,
+        "evidence": "No completejobcount asserted becauseautomationbanidentifiedbeforeAPIonboarding."
+      },
+      "terms": [
+        {
+          "url": "https://us.egym.com/en-us/terms",
+          "full_review": true,
+          "section": "§§2,13; scopeintro and§20",
+          "finding": "Complete terms read through§20. Intro explicitly includes websites operated byEGYM, alltext/data/materials and browsingvisitors. §2 grants personal/noncommercialuse only and excludes data mining, robots, automated processing/extraction; §13 repeatsdata-gathering/extractionban. §20 expressly identifiesEuropeanresidents ascontractingwithEGYMSE. HOLD; noAshbyAPIworkaround."
+        },
+        {
+          "url": "https://de.egym.com/de-de/impressum",
+          "provenance": "ExactclickfromGermanhomepagefooterImpressum, notguessed",
+          "finding": "Germanlegalentitynotice located; noalternativepubliccareersautomationlicense established."
+        }
+      ],
+      "robots": "Parent officialcareerraw200 via existingrobots-safeclient; stop furtherautomatedjobaccessaftertermsban.",
+      "adapter": "ashby",
+      "board_identifier": "egym"
+    }
+  },
+  {
+    "company_id": "ottonova",
+    "name": "ottonova",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "scope_withheld_design_role_no_core_match",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "id": "ottonova",
+      "name": "ottonova",
+      "careers_url": "https://www.ottonova.de/unternehmen/jobs",
+      "status": "scope_withheld_design_role_no_core_match",
+      "current_list": {
+        "count": 9,
+        "evidence": "Parent liveXML200 parsed locally:9current positions, one genuine marketing-communications-design student; noCorePerformance/Growth/CRM. Completefeed contains otherInsurance/Finance/AI/Account/HealthProduct roles."
+      },
+      "terms": [
+        {
+          "url": "https://www.ottonova.de/impressum",
+          "full_review": true,
+          "finding": "Complete imprintmain143–241 plusfooterlegalnavigation reviewed. Operator/Holding/Insurance/TechnologyServices identities,registers,regulator/complaints/whistlebloweraddresses. No generalcopy/privateuse/automationcondition. Footeradditionallegal links are insuranceconditions,SFCR/reports,cancellation; no generalwebsiteusageterms observed. Not blanketcopyrightlicense; factualmetadataandownsummaryonly."
+        }
+      ],
+      "robots": "Parent officialcareerraw200 via robots-safeclient; noexactAPItenantapprovedyet.",
+      "next_action": "Parent currentdetailHTTP verification ifonboardingbroaderrole. StandardPersonioadapter canuseexactcurrentXML, nevercountascore.",
+      "official_observed_loader": "https://www.ottonova.de/assets/dist/jobs.min.af0Pg5zH.js",
+      "adapter": "personio",
+      "board_identifier": "ottonova",
+      "endpoint": "https://ottonova.jobs.personio.de/xml",
+      "source_chain": [
+        {
+          "from": "https://www.ottonova.de/unternehmen/jobs",
+          "element": "literal script src in currentofficialrawHTML",
+          "to": "https://www.ottonova.de/assets/dist/jobs.min.af0Pg5zH.js"
+        },
+        {
+          "from": "https://www.ottonova.de/assets/dist/jobs.min.af0Pg5zH.js",
+          "element": "actual fetch call choosesDEfeed orENlanguage variant",
+          "to": "https://ottonova.jobs.personio.de/xml",
+          "raw_file": "outputs/marketingjobs-germany/work/r6-ottonova-loader.html"
+        }
+      ],
+      "matching_jobs": {
+        "core": 0,
+        "broader": 1
+      },
+      "roles": [
+        {
+          "id": "2791658",
+          "title": "Werkstudent – Kommunikationsdesign (m/w/d)",
+          "city": "München",
+          "country": "DE",
+          "employment_type": "intern",
+          "schedule": "part-time",
+          "created_at": "2026-09-10T12:12:56+00:00",
+          "detail_url_candidate": "https://ottonova.jobs.personio.de/job/2791658",
+          "native_slug_in_xml": "ws-kommunikationsdesign",
+          "scope": "broader marketing communications design; notperformance/growth/CRM",
+          "task_evidence": "Conceives and designs advertising and digitalcontent forcompanywebsite,onlinemarketingchannelsandcampaigns; SocialMedia/Printlayouts; imageproduction withmarketingteam; digitalcommunications/templates. Actualmarketingoutput, notsolelyUX/productdesign.",
+          "profile": "Currentlyenrolledcommunication/interactiondesignorrelated; initialexperience; AdobeCreativeCloud/Sketch/Figma,MSOffice; German/English.",
+          "workplace": "hybrid according to own ottonovaBalance benefit; nofullyremoteinference",
+          "summary_de": "Gestalte Werbemittel und digitale Inhalte für Website, Online-Marketing und Kampagnen. Entwickle Layouts und Vorlagen für Social Media, Print und eine konsistente Markenkommunikation.",
+          "salary": null
+        }
+      ],
+      "parent_decision": "Complete9-job XML from literal observed own JS URL. Kommunikationsdesign student2791658 real current creative role, but no Performance/Growth/CRM title and no current taxonomy marketing-title match. Not retitled or added only to increase count."
+    }
+  },
+  {
+    "company_id": "711media",
+    "name": "711media websolutions GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "hold-explicit-private-noncommercial",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "company_id": "711media",
+      "name": "711media websolutions GmbH",
+      "official_website": "https://www.711media.de/",
+      "careers_url": "https://www.711media.de/jobs-in-stuttgart",
+      "ats": "native-typo3",
+      "status": "hold-explicit-private-noncommercial",
+      "verified_at": "2026-10-28T16:21:50Z",
+      "existing_backlog_match": false,
+      "existing_source_match": false,
+      "listing": {
+        "url": "https://www.711media.de/jobs-in-stuttgart",
+        "observed_count": 8,
+        "observed_complete": true,
+        "method": "All 8 concrete job links in visible native collection; no next-page control; initiative excluded."
+      },
+      "jobs": [
+        {
+          "title": "SEA Manager (m/w/d)",
+          "url": "https://www.711media.de/jobs-in-stuttgart/sea-manager",
+          "city": "Stuttgart",
+          "country": "DE",
+          "employment_type": "Vollzeit",
+          "remote_type": "Hybrid",
+          "scope": "paid-search",
+          "own_summary": "Plant und optimiert digitale Werbekampagnen, Zielgruppen und Anzeigenstrategien; wertet Kampagnenkennzahlen aus."
+        },
+        {
+          "title": "SEO & GEO Manager (m/w/d) - Organic Search & AI Visibility",
+          "url": "https://www.711media.de/jobs-in-stuttgart/seo-manager",
+          "city": "Stuttgart",
+          "country": "DE",
+          "employment_type": "Vollzeit",
+          "remote_type": "Hybrid",
+          "scope": "seo-organic",
+          "own_summary": "Entwickelt SEO- und GEO-Strategien, analysiert technische Websites und verbessert organische Sichtbarkeit für B2B-Kunden."
+        },
+        {
+          "title": "Senior Web-Analyst (m/w/d)",
+          "url": "https://www.711media.de/jobs-in-stuttgart/senior-webanalyst",
+          "city": "Stuttgart",
+          "country": "DE",
+          "employment_type": "Vollzeit",
+          "remote_type": "Hybrid",
+          "scope": "analytics-tracking",
+          "own_summary": "Verantwortet Webanalyse, Trackingkonzepte und Kennzahlenberichte und untersucht die Wirkung von Performance-Kampagnen."
+        }
+      ],
+      "official_link_evidence": [
+        {
+          "url": "https://www.711media.de/jobs-in-stuttgart",
+          "targets": [
+            "https://www.711media.de/jobs-in-stuttgart/sea-manager",
+            "https://www.711media.de/jobs-in-stuttgart/seo-manager",
+            "https://www.711media.de/jobs-in-stuttgart/senior-webanalyst"
+          ],
+          "method": "Clicked actual current native list anchors; all role headers explicitly state Stuttgart/Vollzeit/Hybrid."
+        }
+      ],
+      "terms_review": {
+        "url": "https://www.711media.de/impressum-und-datenschutz",
+        "status": "explicit_restriction_hold",
+        "reviewed": "Full rendered combined imprint/privacy page, Urheberrecht paragraph at lines50-52",
+        "restriction_quote": "Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet."
+      },
+      "robots_review": {
+        "url": "https://www.711media.de/robots.txt",
+        "status": "unavailable_via_web_tool_and_child_shell_ENOTFOUND",
+        "not_equivalent_to": "HTTP404 or permission"
+      },
+      "notes": "Do not ingest or switch ATS to bypass explicit restriction. Native source has 3 matching roles, but no cleared source.",
+      "id": "711media"
+    }
+  },
+  {
+    "company_id": "teamviewer",
+    "name": "TeamViewer Germany GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "latest_southern_round6_research": {
+      "company_id": "teamviewer",
+      "name": "TeamViewer Germany GmbH",
+      "official_website": "https://www.teamviewer.com/",
+      "careers_url": "https://www.teamviewer.com/en/global/company/careers/",
+      "ats": "teamtailor-native",
+      "status": "active_metadata_only",
+      "verified_at": "2026-10-28T16:26:05Z",
+      "existing_backlog_match": false,
+      "existing_source_match": false,
+      "listing": {
+        "url": "https://careers.teamviewer.com/jobs?department=Marketing",
+        "observed_count": 1,
+        "observed_all_employer_count": 172,
+        "observed_complete": true,
+        "scope": "Exact employer-published Marketing department filter",
+        "method": "Parent safeHTTP200 rawHTML: selected option Marketing in select[name=department], h2 1 job (out of172), ul#jobs_list_container exactly1 native anchor; no next/show_more/pagination markers. This is complete official Marketing department collection, not a claim to have traversed all172 roles.",
+        "local_evidence": "outputs/marketingjobs-germany/work/r6-teamviewer-list.html",
+        "bytes": 100773
+      },
+      "jobs": [
+        {
+          "id": "8126360",
+          "title": "Vice President, Customer & Retention Marketing",
+          "url": "https://careers.teamviewer.com/jobs/8126360-vice-president-customer-retention-marketing",
+          "cities_de": [
+            "München",
+            "Göppingen",
+            "Berlin"
+          ],
+          "other_cities": [
+            "London",
+            "Porto"
+          ],
+          "country": "DE",
+          "employment_type": "Full-time",
+          "remote_type": "Hybrid",
+          "scope": "crm-lifecycle",
+          "own_summary": "Führt Lifecycle- und Kundenbindungsmarketing mit segmentierten Kampagnen, automatisiertem Onboarding und CRM-gestützter Kommunikation. Verantwortet Kundenbindung, Abwanderung und Wachstum bestehender Kunden.",
+          "date_posted": "2026-07-24T21:30:22+02:00",
+          "valid_through": null,
+          "language": "en",
+          "local_detail_evidence": "outputs/marketingjobs-germany/work/r6-teamviewer-detail.html",
+          "current_membership": "same exact native URL in current one-row official Marketing list"
+        }
+      ],
+      "official_link_evidence": [
+        {
+          "url": "https://www.teamviewer.com/en/global/company/careers/",
+          "target": "https://teamviewer.teamtailor.com/jobs?department=Marketing",
+          "method": "Clicked actual Marketing > See open positions anchor122, redirects to https://careers.teamviewer.com/jobs?department=Marketing."
+        },
+        {
+          "url": "https://careers.teamviewer.com/jobs?department=Marketing",
+          "target": "https://careers.teamviewer.com/jobs/8126360-vice-president-customer-retention-marketing",
+          "method": "Current direct canonical page membership; detail explicitly lists London/München/Göppingen/Porto/Berlin and Hybrid/Full-time."
+        }
+      ],
+      "terms_review": {
+        "status": "reviewed_metadata_only_recommendation_no_career_copy_or_automation_ban_found",
+        "reviewed_at": "2026-10-28T16:26:05Z",
+        "reviewed_urls": [
+          "https://www.teamviewer.com/en/legal/imprint/",
+          "https://careers.teamviewer.com/data-privacy",
+          "https://careers.teamviewer.com/privacy-policy",
+          "https://www.teamviewer.com/en/legal/eula/"
+        ],
+        "career_policy": "Full Applicant Privacy Policy covers protocol data, cookies, applications, interviews, applicant accounts, personal-data recipients/transfers/retention/rights. It establishes Teamtailor application handling, not a ban on factual job metadata.",
+        "corporate_eula": {
+          "url": "https://www.teamviewer.com/en/legal/eula/",
+          "version": "EULA July27,2026; DPA February02,2026",
+          "scope": "Modular customer contract for licensed software/cloud services, hardware and professional services. A.1 formation through orders, quotes, contract documents or software download; B.1.1.2 private/noncommercial restriction concerns Free Version of selected Software Products. B.1.6 prohibited uses and IP provisions concern licensed software/services, not an express career-page facts clause. DPA governs customer personal-data processing.",
+          "specific_metadata_database_or_automated_career_collection_ban_found": false,
+          "no_website_private_copy_clause_found": true,
+          "not_a_republication_license": true
+        },
+        "conclusion": "Under repository AGENTS metadata plus own-summary policy, bounded native Marketing collection and source-specific identity/scope checks are supportable. Do not publish original text/media or treat software Free Version terms as a general website metadata ban. Parent controls final registry approval."
+      },
+      "robots_review": {
+        "urls": [
+          "https://www.teamviewer.com/robots.txt",
+          "https://careers.teamviewer.com/robots.txt"
+        ],
+        "corporate": "Web text accessible; /en/global/company/careers/ not disallowed. /api/, /content/, /bin/, /libs/ among blocked paths; no bypass.",
+        "career_origin": "Parent confirms runtime robots checks and safeHTTP200 for current list and detail. Child has not received/persisted exact robots text; parent must retain actual source approval evidence."
+      },
+      "notes": "Single currently listed marketing role is technically onboardable via a source-specific native adapter. Parent confirms robots runtime checks and safeHTTP200 list/detail. Keep exact Marketing filter and host/path identity guards; no guessed API, no generic Teamtailor opening. Original descriptions/media not published. Stale redirect-origin cache9 roles ignored.",
+      "native_parser_evidence": {
+        "list": {
+          "frame_id": "jobs_list",
+          "container_id": "jobs_list_container",
+          "filter_form": "form#blocks-jobs-filters-form action=/jobs method=get; selected option Marketing in select name=department",
+          "row_selector": "ul#jobs_list_container > li > a[data-turbo=false]",
+          "observed_rows": 1,
+          "observed_ids": [
+            "8126360"
+          ],
+          "row_location_evidence": "span[title] is London, München, Göppingen, Porto, Berlin; department Marketing; visible Hybrid. These are not hyperlinks.",
+          "completeness_contract": "Parse selected Marketing filter, result count and unique native numeric-ID anchors; require actual rows==filtered count. No next/show_more/pagination markers today. New markers or count mismatch must fail/retain last-good, not silently truncate.",
+          "scope_limit": "Source is complete only for official Marketing department; unrelated departments are intentionally not collected."
+        },
+        "detail": {
+          "jsonld_count": 1,
+          "jobposting_count": 1,
+          "identifier_path": "identifier.value=8126360; identifier.name=TeamViewer Germany GmbH",
+          "hiringOrganization_name": "TeamViewer Germany GmbH",
+          "hiringOrganization_sameAs": "https://careers.teamviewer.com",
+          "og_url": "https://careers.teamviewer.com/jobs/8126360-vice-president-customer-retention-marketing",
+          "canonical_link_present": false,
+          "h1_count": 2,
+          "h1_unique_count": 1,
+          "h1_note": "Two equal H1 titles are cover and application overlay, not two job identities. Decode amp entity in both H1 and JSON-LD title.",
+          "application_url": "https://careers.teamviewer.com/jobs/8126360-vice-president-customer-retention-marketing/applications/new",
+          "application_url_evidence": "main data-careersite--jobs--form-overlay-job-id-value and job-application-url-value; do not request application form",
+          "body_selector": "div[data-controller=\"careersite--responsive-video\"]",
+          "visible_body_equals_schema_description_after_plain_decode": true,
+          "tasks_start": "<h5>Responsibilities</h5>",
+          "tasks_end_profile_start": "<h5>Requirements</h5>",
+          "profile_end": "<h5><strong>What we offer</strong></h5>",
+          "tasks_chars_plain": 2341,
+          "profile_chars_plain": 1441,
+          "exclusion": "Exclude company intro before Responsibilities and benefits/diversity/application/modal/footer after profile; no original descriptions in public output.",
+          "employment_evidence": "JobPosting.employmentType FULL_TIME + visible Employment type DD Full-time",
+          "remote_evidence": "Visible row and detail Remote status DD Hybrid; not remote-only",
+          "date_evidence": "Actual JobPosting.datePosted2026-07-24T21:30:22+02:00, no new publication fabricated; no validThrough property"
+        },
+        "workplaces": {
+          "visible_locations": [
+            "London",
+            "München",
+            "Göppingen",
+            "Porto",
+            "Berlin"
+          ],
+          "individual_city_links_present": false,
+          "country_evidence": "JobPosting.jobLocation[].address.addressCountry explicitly matches city; visible detail Locations DD agrees with all5 cities. Use DE entries only, one vacancy total.",
+          "de": [
+            {
+              "city": "München",
+              "country": "DE",
+              "postal_code": "80639"
+            },
+            {
+              "city": "Göppingen",
+              "country": "DE",
+              "postal_code": "73033"
+            },
+            {
+              "city": "Berlin",
+              "country": "DE",
+              "postal_code": "10243"
+            }
+          ],
+          "excluded_non_de": [
+            {
+              "city": "London",
+              "country": "GB"
+            },
+            {
+              "city": "Porto",
+              "country": "PT"
+            }
+          ],
+          "stuttgart_is_job_workplace": false,
+          "do_not_infer": "Stuttgart exists in company-wide location-map options but is absent this jobLocations list; do not add it."
+        }
+      },
+      "id": "teamviewer",
+      "parent_verification": {
+        "verified_at": "2026-10-28T16:42:57.003Z",
+        "robots": "Passed exact source endpoint/detail checks in runtime safeHTTP import",
+        "source_id": "teamviewer-r6",
+        "raw_count": 1,
+        "jobs": 1,
+        "note": "Selected native Marketing filter complete1. Single role actualDElocationsMunich/Göppingen/Berlin; GB/PT addresses not published. NoStuttgartHQ inference."
+      }
+    }
+  },
+  {
+    "company_id": "olymp",
+    "name": "OLYMP Bezner KG / ETERNA lead",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "no-current-qualifying-role-old-detail-not-current",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "company_id": "olymp",
+      "name": "OLYMP Bezner KG / ETERNA lead",
+      "official_website": "https://company.olymp.com/",
+      "careers_url": "https://company.olymp.com/de/karriere/jobs-im-olymp/",
+      "ats": "guidecom-native",
+      "status": "no-current-qualifying-role-old-detail-not-current",
+      "verified_at": "2026-10-28T16:21:50Z",
+      "existing_backlog_match": false,
+      "existing_source_match": false,
+      "listing": {
+        "url": "https://jobs.guidecom.de/jobportal/olymp/viewAusschreibungen.html",
+        "observed_count": 32,
+        "observed_complete": true,
+        "method": "32 advertised current jobs, 32 visible concrete anchors, then initiative links; no next page."
+      },
+      "jobs": [
+        {
+          "id": "1378",
+          "title": "Senior Expert eCommerce New Business (m/w/d)",
+          "url": "https://www.olymp.com/stellenangebote/Senior-Expert-eCommerce-New-Business-mwd-de-j1378.html",
+          "city": "Bietigheim-Bissingen",
+          "country": "DE",
+          "employer_in_detail": "ETERNA KG",
+          "status": "held_absent_from_current_official_guidecom_list",
+          "scope": "Actual CRM/automation/online-marketing and conversion tasks, but missing current membership."
+        }
+      ],
+      "official_link_evidence": [
+        {
+          "url": "https://company.olymp.com/de/karriere/jobs-im-olymp/",
+          "target": "https://jobs.guidecom.de/jobportal/olymp/viewAusschreibungen.html",
+          "method": "Clicked actual Unser Jobportal anchor34."
+        }
+      ],
+      "terms_review": {
+        "url": "https://company.olymp.com/de/impressum/",
+        "status": "full_corporate_imprint_reviewed_identity_only_no_explicit_data_ban_found",
+        "additional": "Current GuideCom footer links www.olymp.com imprint/privacy; not fully reviewed because no eligible current role."
+      },
+      "robots_review": {
+        "url": "https://jobs.guidecom.de/robots.txt",
+        "status": "unavailable_via_web_tool"
+      },
+      "notes": "Current official corporate links switched to GuideCom. Old olymp.com/rexx detail1378 still renders appealing ETERNA eCommerce/CRM role, but it is absent from current32 list. Do not import old detail or use old6-row list as current membership.",
+      "id": "olymp"
+    }
+  },
+  {
+    "company_id": "diva-e",
+    "name": "diva-e Conclusion",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "hold-explicit-private-noncommercial",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "company_id": "diva-e",
+      "name": "diva-e Conclusion",
+      "official_website": "https://www.diva-e.com/",
+      "careers_url": "https://karriere.diva-e.com/",
+      "ats": "talentsconnect-and-personio-observed",
+      "status": "hold-explicit-private-noncommercial",
+      "verified_at": "2026-10-28T16:21:50Z",
+      "existing_backlog_match": false,
+      "existing_source_match": false,
+      "listing": {
+        "url": "https://karriere.diva-e.com/search",
+        "observed_count": 5,
+        "observed_complete": true,
+        "scope": "Rendered native German job search; actual outbound offer-redirect links",
+        "method": "5 visible concrete result anchors. Separate Personio search result shows6 including Sofia SEA; no feed imported."
+      },
+      "jobs": [
+        {
+          "title": "Senior SEA Manager / Performance Marketing Consultant (all genders)",
+          "native_link": "https://karriere.diva-e.com/offer-redirect/?offerApiId=MjI2ODI1Mg%3D%3D&showApplicationForm=false",
+          "cities_de": [
+            "München",
+            "Hamburg",
+            "Jena",
+            "Leipzig",
+            "Karlsruhe",
+            "Berlin"
+          ],
+          "status": "hold_terms",
+          "detail_fetch_status": "Actual native anchor clicked; web cache miss, not a verified current complete detail."
+        }
+      ],
+      "official_link_evidence": [
+        {
+          "url": "https://www.diva-e.com/de/impressum/",
+          "target": "https://karriere.diva-e.com/",
+          "method": "Actual corporate Jobs link."
+        },
+        {
+          "url": "https://karriere.diva-e.com/",
+          "target": "https://karriere.diva-e.com/search",
+          "method": "Clicked Zu den Jobangeboten."
+        }
+      ],
+      "terms_review": {
+        "url": "https://www.diva-e.com/de/impressum/",
+        "status": "explicit_restriction_hold",
+        "reviewed": "Full rendered imprint, Urheberrecht paragraph lines118-120",
+        "restriction_quote": "Downloads und Kopien dieser Seite sind nur für den privaten, nicht kommerziellen Gebrauch gestattet."
+      },
+      "robots_review": {
+        "url": "https://www.diva-e.com/robots.txt",
+        "status": "unavailable_via_web_tool"
+      },
+      "notes": "Corporate imprint explicitly limits copies/downloads to private/noncommercial use. Do not switch to observed diva-e Personio board to bypass. Current marketing role includes München among locations; not Stuttgart from actual job list.",
+      "id": "diva-e"
+    }
+  },
+  {
+    "company_id": "vialytics",
+    "name": "vialytics GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "no-current-marketing-title-candidate",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "company_id": "vialytics",
+      "name": "vialytics GmbH",
+      "official_website": "https://www.vialytics.com/",
+      "careers_url": "https://career.vialytics.com/jobs",
+      "ats": "teamtailor",
+      "status": "no-current-marketing-title-candidate",
+      "verified_at": "2026-10-28T16:21:50Z",
+      "existing_backlog_match": false,
+      "existing_source_match": false,
+      "listing": {
+        "url": "https://career.vialytics.com/jobs",
+        "observed_count": 4,
+        "observed_complete": true,
+        "method": "4 listed roles and exactly4 anchors: Computer Vision Intern, Customer Success Manager, Chief of Staff, Account Executive Atlanta."
+      },
+      "jobs": [],
+      "official_link_evidence": [],
+      "terms_review": {
+        "status": "not_fully_reviewed_no_qualifying_current_role"
+      },
+      "robots_review": {
+        "status": "not_verified_no_import_approval"
+      },
+      "notes": "No actual Performance/Growth/CRM marketing vacancy in current collection. Older external Marketing Manager hit concerns US and is not current official membership.",
+      "id": "vialytics"
+    }
+  },
+  {
+    "company_id": "instagrid",
+    "name": "Instagrid",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "pending-completeness-no-marketing-in-visible-rows",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "company_id": "instagrid",
+      "name": "Instagrid",
+      "official_website": "https://instagrid.co/",
+      "careers_url": "https://instagrid.co/gb/people",
+      "ats": "recruitee-custom-domain",
+      "status": "pending-completeness-no-marketing-in-visible-rows",
+      "verified_at": "2026-10-28T16:21:50Z",
+      "existing_backlog_match": false,
+      "existing_source_match": false,
+      "listing": {
+        "url": "https://careers.instagrid.co/",
+        "observed_count": 11,
+        "visible_count": 10,
+        "observed_complete": false,
+        "method": "Current board shows10 of11 and Show more jobs. Ten visible roles are Engineering/Sales/Finance/People; no full feed fetched."
+      },
+      "jobs": [],
+      "official_link_evidence": [
+        {
+          "url": "https://instagrid.co/gb/people",
+          "target": "https://careers.instagrid.co/",
+          "method": "Official People page See all open positions; source result confirms careers domain, exact anchor must be retained by parent before any import."
+        }
+      ],
+      "terms_review": {
+        "status": "not_fully_reviewed_no_qualifying_current_role"
+      },
+      "robots_review": {
+        "status": "not_verified_no_import_approval"
+      },
+      "notes": "Do not assert zero with incomplete11th row. Older VP Marketing external result is not official current membership. Current departments visible exclude Marketing. No tenant/API guessed.",
+      "id": "instagrid"
+    }
+  },
+  {
+    "company_id": "filestage",
+    "name": "Filestage GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "no-current-open-positions",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "company_id": "filestage",
+      "name": "Filestage GmbH",
+      "official_website": "https://filestage.io/",
+      "careers_url": "https://careers.filestage.io/",
+      "ats": "recruitee-custom-domain",
+      "status": "no-current-open-positions",
+      "verified_at": "2026-10-28T16:21:50Z",
+      "existing_backlog_match": false,
+      "existing_source_match": false,
+      "listing": {
+        "url": "https://careers.filestage.io/",
+        "observed_count": 0,
+        "observed_complete": true,
+        "method": "Current positions section explicitly states no open positions."
+      },
+      "jobs": [],
+      "official_link_evidence": [
+        {
+          "url": "https://filestage.io/about-us/",
+          "target": "https://careers.filestage.io/",
+          "method": "Official about-us recruitment CTA; careers board also links corporate homepage."
+        }
+      ],
+      "terms_review": {
+        "status": "not_fully_reviewed_no_qualifying_current_role"
+      },
+      "robots_review": {
+        "status": "not_verified_no_import_approval"
+      },
+      "notes": "External older Growth/SaaS marketing result is not a current official vacancy. Corporate about-us page links See open positions; no false Stuttgart workplace inference for worldwide remote team.",
+      "id": "filestage"
+    }
+  },
+  {
+    "company_id": "netzgefaehrten",
+    "name": "netzgefährten GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "no-current-open-positions",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "company_id": "netzgefaehrten",
+      "name": "netzgefährten GmbH",
+      "official_website": "https://www.netzgefaehrten.de/",
+      "careers_url": "https://www.netzgefaehrten.de/jobs/",
+      "ats": "native",
+      "status": "no-current-open-positions",
+      "verified_at": "2026-10-28T16:21:50Z",
+      "existing_backlog_match": false,
+      "existing_source_match": false,
+      "listing": {
+        "url": "https://www.netzgefaehrten.de/jobs/",
+        "observed_count": 0,
+        "observed_complete": true,
+        "method": "Offene Stellen section explicitly says Currently no job offers available."
+      },
+      "jobs": [],
+      "official_link_evidence": [],
+      "terms_review": {
+        "status": "not_fully_reviewed_no_qualifying_current_role"
+      },
+      "robots_review": {
+        "status": "not_verified_no_import_approval"
+      },
+      "notes": "Initiative email only. Search result from Indeed was not opened/automated and does not establish current vacancy; no import.",
+      "id": "netzgefaehrten"
+    }
+  },
+  {
+    "company_id": "schmittgall",
+    "name": "Schmittgall HEALTH / Schmittgall-Gruppe",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "initiative-only-no-current-concrete-role",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "company_id": "schmittgall",
+      "name": "Schmittgall HEALTH / Schmittgall-Gruppe",
+      "official_website": "https://www.schmittgall.de/",
+      "careers_url": "https://www.schmittgall.de/jobs/",
+      "ats": "personio-observed",
+      "status": "initiative-only-no-current-concrete-role",
+      "verified_at": "2026-10-28T16:21:50Z",
+      "existing_backlog_match": false,
+      "existing_source_match": false,
+      "listing": {
+        "url": "https://www.schmittgall.de/jobs/",
+        "observed_count": 1,
+        "observed_complete": true,
+        "method": "Only Initiativbewerbung Stuttgart. Current Personio board likewise1 initiative."
+      },
+      "jobs": [],
+      "official_link_evidence": [
+        {
+          "url": "https://www.schmittgall.de/jobs/",
+          "observed_board": "https://schmittgall.jobs.personio.de/?language=en",
+          "method": "Corporate current initiative listing plus matching observed Personio board; no eligible role, no endpoint called."
+        }
+      ],
+      "terms_review": {
+        "status": "not_fully_reviewed_no_qualifying_current_role"
+      },
+      "robots_review": {
+        "status": "not_verified_no_import_approval"
+      },
+      "notes": "Older Account Manager1333146 exists in search but absent current collection; account role also not proven marketing delivery. No current import.",
+      "id": "schmittgall"
+    }
+  },
+  {
+    "company_id": "mosaiq",
+    "name": "MOSAIQ GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "no-current-marketing-title-candidate",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "company_id": "mosaiq",
+      "name": "MOSAIQ GmbH",
+      "official_website": "https://www.mosaiq.com/",
+      "careers_url": "https://www.mosaiq.com/de/die-agentur/stellenangebote",
+      "ats": "native",
+      "status": "no-current-marketing-title-candidate",
+      "verified_at": "2026-10-28T16:21:50Z",
+      "existing_backlog_match": false,
+      "existing_source_match": false,
+      "listing": {
+        "url": "https://www.mosaiq.com/de/die-agentur/stellenangebote",
+        "observed_count": 1,
+        "observed_complete": true,
+        "method": "Current concrete list contains Senior PHP-Developer Full-Time only, then initiative."
+      },
+      "jobs": [],
+      "official_link_evidence": [],
+      "terms_review": {
+        "status": "not_fully_reviewed_no_qualifying_current_role"
+      },
+      "robots_review": {
+        "status": "not_verified_no_import_approval"
+      },
+      "notes": "Services mention CRM/marketing but that is no current role evidence.",
+      "id": "mosaiq"
+    }
+  },
+  {
+    "company_id": "ifixit",
+    "name": "iFixit GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "no-current-marketing-title-candidate",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "company_id": "ifixit",
+      "name": "iFixit GmbH",
+      "official_website": "https://de.ifixit.com/",
+      "careers_url": "https://de.ifixit.com/ueber-uns/karriere/stellenangebote-de",
+      "ats": "personio-observed",
+      "status": "no-current-marketing-title-candidate",
+      "verified_at": "2026-10-28T16:21:50Z",
+      "existing_backlog_match": false,
+      "existing_source_match": false,
+      "listing": {
+        "url": "https://ifixit.jobs.personio.de/",
+        "observed_count": 1,
+        "observed_complete": true,
+        "method": "Observed public board lists warehouse/shipping worker Stuttgart only."
+      },
+      "jobs": [],
+      "official_link_evidence": [],
+      "terms_review": {
+        "status": "not_fully_reviewed_no_qualifying_current_role"
+      },
+      "robots_review": {
+        "status": "not_verified_no_import_approval"
+      },
+      "notes": "Corporate department descriptions Marketing & Sales/E-Commerce do not constitute vacancies. Exact corporate-to-Personio outbound chain not fully verified; no endpoint guessed or imported.",
+      "id": "ifixit"
+    }
+  },
+  {
+    "company_id": "diconium",
+    "name": "Diconium Group GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "pending-dynamic-current-list-unresolved",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "company_id": "diconium",
+      "name": "Diconium Group GmbH",
+      "official_website": "https://diconium.com/",
+      "careers_url": "https://diconium.com/de/karriere",
+      "ats": "workday",
+      "status": "pending-dynamic-current-list-unresolved",
+      "verified_at": "2026-10-28T16:21:50Z",
+      "existing_backlog_match": false,
+      "existing_source_match": false,
+      "listing": {
+        "url": "https://diconium.wd3.myworkdayjobs.com/de-DE/diconium",
+        "observed_complete": false,
+        "method": "Actual corporate Jobs link clicked; Workday page returned no rendered rows through web tool."
+      },
+      "jobs": [],
+      "official_link_evidence": [
+        {
+          "url": "https://diconium.com/de/karriere",
+          "target": "https://diconium.wd3.myworkdayjobs.com/de-DE/diconium",
+          "method": "Clicked actual Jobs navigation anchor16."
+        }
+      ],
+      "terms_review": {
+        "url": "https://diconium.com/de/mehr/impressum",
+        "status": "full_rendered_imprint_reviewed_no_private_or_automation_restriction_found",
+        "finding": "No express reuse license. Dynamic list and robots remain unresolved."
+      },
+      "robots_review": {
+        "status": "not_verified_no_import_approval"
+      },
+      "notes": "No zero claim. No Workday API route guessed. Older OMR Content Marketing role explicitly expired and excluded.",
+      "id": "diconium"
+    }
+  },
+  {
+    "company_id": "21torr",
+    "name": "21TORR",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "no-current-marketing-title-candidate",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "company_id": "21torr",
+      "name": "21TORR",
+      "official_website": "https://www.21torr.com/",
+      "careers_url": "https://www.21torr.com/de/karriere/offene-stellen",
+      "ats": "personio-observed",
+      "status": "no-current-marketing-title-candidate",
+      "verified_at": "2026-10-28T16:21:50Z",
+      "existing_backlog_match": false,
+      "existing_source_match": false,
+      "listing": {
+        "url": "https://www.21torr.com/de/karriere/offene-stellen",
+        "observed_count": 5,
+        "observed_complete": true,
+        "method": "Account Manager; two Senior Developers; Intern Design UI/UX; Junior People & Culture. All5 shown before initiative."
+      },
+      "jobs": [],
+      "official_link_evidence": [],
+      "terms_review": {
+        "status": "not_fully_reviewed_no_qualifying_current_role"
+      },
+      "robots_review": {
+        "status": "not_verified_no_import_approval"
+      },
+      "notes": "Matching public Personio board observed https://21torr.jobs.personio.de/; no qualifying current role. Account management not automatically marketing delivery; do not count technical/design jobs.",
+      "id": "21torr"
+    }
+  },
+  {
+    "company_id": "conceptboard",
+    "name": "Conceptboard Cloud Service GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "no-current-concrete-marketing-role",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "company_id": "conceptboard",
+      "name": "Conceptboard Cloud Service GmbH",
+      "official_website": "https://conceptboard.com/",
+      "careers_url": "https://conceptboard.com/de/karriere/",
+      "ats": "personio-observed",
+      "status": "no-current-concrete-marketing-role",
+      "verified_at": "2026-10-28T16:21:50Z",
+      "existing_backlog_match": false,
+      "existing_source_match": false,
+      "listing": {
+        "url": "https://conceptboard.com/de/karriere/",
+        "observed_count": 2,
+        "observed_complete": true,
+        "method": "Account Executive Enterprise and Initiativbewerbung only. Matching public Personio board2."
+      },
+      "jobs": [],
+      "official_link_evidence": [],
+      "terms_review": {
+        "status": "not_fully_reviewed_no_qualifying_current_role"
+      },
+      "robots_review": {
+        "status": "not_verified_no_import_approval"
+      },
+      "notes": "Team lead Marketing testimonial is not a job; current Account Executive is Sales. No marketing import.",
+      "id": "conceptboard"
+    }
+  },
+  {
+    "company_id": "anydesk",
+    "name": "AnyDesk Software GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "no-current-de-marketing-title-candidate",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "company_id": "anydesk",
+      "name": "AnyDesk Software GmbH",
+      "official_website": "https://www.anydesk.com/",
+      "careers_url": "https://www.anydesk.com/de/karriere",
+      "ats": "greenhouse-observed",
+      "status": "no-current-de-marketing-title-candidate",
+      "verified_at": "2026-10-28T16:21:50Z",
+      "existing_backlog_match": false,
+      "existing_source_match": false,
+      "listing": {
+        "url": "https://www.anydesk.com/de/karriere",
+        "observed_complete": false,
+        "method": "Native visible career list has technical/Sales roles and speculative Stuttgart; no total counter. Public Greenhouse board observed separately but not fully compared live."
+      },
+      "jobs": [],
+      "official_link_evidence": [],
+      "terms_review": {
+        "status": "not_fully_reviewed_no_qualifying_current_role"
+      },
+      "robots_review": {
+        "status": "not_verified_no_import_approval"
+      },
+      "notes": "Customer Loyalty and Growth Associate is explicitly Lisbon/Portugal, not DE. Do not infer Germany from HQ Stuttgart. Native list completeness not proven; no zero claim for entire ATS.",
+      "id": "anydesk"
+    }
+  },
+  {
+    "company_id": "newflag",
+    "name": "New Flag GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "latest_southern_round6_research": {
+      "name": "New Flag GmbH",
+      "careers_url": "https://www.new-flag.com/de/karriere",
+      "status": "active_metadata_only",
+      "evidence": "Exact corporate HOT JOBS links to Personio; current XML16 and scoped German Brand/Social jobs4. Reuse existing Arbeitnow-discovered company feed-e72e1ebf86977498. Two known matching feed jobs deduplicate against direct source, not4 net new. Full currently linked imprint/social privacy page and footer read; no general private-copy/data/automation restriction observed. Source profile/task boundaries reviewed, Paris role excluded.",
+      "id": "newflag",
+      "parent_verification": {
+        "verified_at": "2026-10-28T16:42:57.003Z",
+        "robots": "Passed exact source endpoint/detail checks in runtime safeHTTP import",
+        "source_id": "newflag-r6",
+        "raw_count": 16,
+        "jobs": 4,
+        "registry_company_id": "feed-e72e1ebf86977498"
+      }
+    }
+  },
+  {
+    "company_id": "assetmetrix",
+    "name": "AssetMetrix GmbH",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "held_explicit_information_data_reproduction_consent",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "name": "AssetMetrix GmbH",
+      "careers_url": "https://www.asset-metrix.com/career",
+      "status": "held_explicit_information_data_reproduction_consent",
+      "evidence": "Exact corporate Personio link observed but no further feed probing after full legal notice https://www.asset-metrix.com/legal-notice explicitly requires prior approval for reproduction of information/data, particularly text/excerpts/images. Secondary Growth Marketing lead not counted, no ATS workaround.",
+      "id": "assetmetrix"
+    }
+  },
+  {
+    "company_id": "dataguard",
+    "name": "DataGuard",
+    "verified_at": "2026-10-28T16:42:57.003Z",
+    "status": "pending_dynamic_current_collection_no_verified_role",
+    "publication_mode": "withheld",
+    "latest_southern_round6_research": {
+      "name": "DataGuard",
+      "careers_url": "https://www.dataguard.com/careers/",
+      "status": "pending_dynamic_current_collection_no_verified_role",
+      "evidence": "Official careers and marketing-team pages reached. Department/personal marketing introductions are not vacancies. Current complete own role collection/ATS chain unresolved; no zero count or activation asserted.",
+      "id": "dataguard"
+    }
   }
 ]
