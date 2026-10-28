@@ -105,3 +105,18 @@ test('source-specific review changes invalidate conditional feeds before reconfi
     assert.equal(jobs[0].status,'review');
   }finally{await rm(root,{recursive:true,force:true});}
 });
+
+test('bounded daily retries rotate toward oldest open snapshots instead of starving later names',async()=>{
+  const root=await mkdtemp(join(tmpdir(),'atlas-fair-refresh-'));await mkdir(join(root,'data'));
+  const ids=['a-recent','b-recent','c-recent','z-oldest'],sources=ids.map(id=>({...source,id,endpoint:'https://example.com/'+id+'/xml'}));
+  const state=Object.fromEntries(ids.map(id=>[id,{complete_snapshot:true,raw_count:1,accepted_count:1,status:'complete',last_success:id==='z-oldest'?'2026-10-25T00:00:00Z':'2026-10-26T00:00:00Z'}]));
+  const values={sources,companies:[{id:'fixture',name:'Fixture',slug:'fixture'}],jobs:sources.map(s=>normalizeJob(parsePersonio(xml,s)[0],s,'2026-10-26T00:00:00Z')),review:[],'source-state':state};
+  for(const [name,data] of Object.entries(values))await writeFile(join(root,`data/${name}.json`),JSON.stringify(data));
+  let accepted=0;const client={get:async url=>{if(url.endsWith('robots.txt'))return{status:200,body:'User-agent: *\nAllow: /',headers:{}};if(accepted++>=1)throw new PartialError('Request-/Laufzeitbudget erreicht');return{status:200,body:xml,headers:{}};},metrics:()=>({requests:1,duration_ms:1})};
+  try{
+    await ingest({rootDir:root,client,now:'2026-10-27T12:00:00Z'});
+    let result=JSON.parse(await readFile(join(root,'data/source-state.json')));assert.equal(result['z-oldest'].last_success,'2026-10-27T12:00:00Z');assert.equal(result['a-recent'].status,'partial');
+    accepted=0;await ingest({rootDir:root,client,now:'2026-10-28T12:00:00Z'});
+    result=JSON.parse(await readFile(join(root,'data/source-state.json')));assert.equal(result['a-recent'].last_success,'2026-10-28T12:00:00Z');assert.equal(result['z-oldest'].last_success,'2026-10-27T12:00:00Z');
+  }finally{await rm(root,{recursive:true,force:true});}
+});
