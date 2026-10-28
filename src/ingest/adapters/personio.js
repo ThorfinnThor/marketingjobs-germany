@@ -11,14 +11,23 @@ export function parsePersonio(xml,source) {
   return blocks.map(([,block])=>{
     const id=field(block,'id'),title=plain(field(block,'name'));
     if(!id||!title) throw new Error('Personio-Position ohne ID/Titel');
-    const descriptions=[...block.matchAll(/<jobDescription>([\s\S]*?)<\/jobDescription>/gi)].map(([,part])=>`${plain(field(part,'name'))}:\n${plain(field(part,'value'))}`).join('\n');
+    const parts=[...block.matchAll(/<jobDescription>([\s\S]*?)<\/jobDescription>/gi)].map(([,part])=>({name:plain(field(part,'name')),value:plain(field(part,'value'))}));
+    let descriptions=parts.map(p=>`${p.name}:\n${p.value}`).join('\n');
+    const sections=source.role_sections?.[id];
+    if(sections){
+      const one=name=>{const matches=parts.filter(p=>p.name===name);if(matches.length!==1||!matches[0].value)throw new Error('Personio: geprüfte Aufgaben-/Profilabschnitte verändert');return matches[0].value;};
+      descriptions=`Deine Aufgaben:\n${one(sections.tasks)}\nDein Profil:\n${one(sections.profile)}`;
+    }
     const office=field(block,'office');
     const others=[...field(block,'additionalOffices').matchAll(/<office>([\s\S]*?)<\/office>/gi)].map(([,v])=>plain(v));
     const employment=field(block,'employmentType'),schedule=field(block,'schedule');
     const employment_type=/intern/i.test(employment)?'Praktikum':/working.?student|werkstudent/i.test(employment)?'Werkstudent':/part.?time/i.test(schedule)?'Teilzeit':/full.?time/i.test(schedule)?'Vollzeit':/freelanc/i.test(employment)?'Freelance':null;
-    return {id,title,locations:[office,...others].filter(Boolean).map(label=>({label})),description:descriptions,
+    const roleOffices=[office,...others].filter(Boolean);
+    if(sections?.remote_type==='Hybrid'&&!roleOffices.some(p=>!/^(?:remote|home ?office)$/i.test(p)))throw new Error('Personio: Hybrid ohne konkreten Arbeitsort');
+    const hybrid=sections?.remote_type==='Hybrid'&&sections.hybrid_evidence&&parts.some(p=>p.value.includes(sections.hybrid_evidence));
+    return {id,title,locations:roleOffices.filter(p=>!(sections?.remote_type==='Hybrid'&&/^(?:remote|home ?office)$/i.test(p))).map(label=>({label})),description:descriptions,
       ...(source.position_aliases?.[id]?{position_id:source.position_aliases[id]}:{}),
-      employment_type,remote_type:/\bremote\b/i.test(office)||/remote in (?:DE\b|germany|deutschland)/i.test(title)?'Remote':/hybrid/i.test(office)?'Hybrid':null,
+      employment_type,remote_type:sections?.remote_type==='Hybrid'?(hybrid?'Hybrid':null):(/\bremote\b/i.test(office)||/remote in (?:DE\b|germany|deutschland)/i.test(title)?'Remote':/hybrid/i.test(office)?'Hybrid':null),
       eligible_countries:/remote[^\n]{0,25}(?:germany|deutschland|\bDE\b)|(?:germany|deutschland)[\s,(-]*remote/i.test(office+'\n'+title)?['DE']:[],
       // createdAt is an ATS creation date, not necessarily the publication date.
       date_posted:field(block,'publishedAt')||null,

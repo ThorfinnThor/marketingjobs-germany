@@ -4,9 +4,9 @@ export const skillGroups = ['Werbung & Kanäle','Analyse & Optimierung','CRM & W
 export const skillCatalog = [
   ['Google Ads',0,/\bgoogle[ -]ads\b|\b(?:google )?adwords\b/i,['AdWords','Google AdWords']],
   ['Microsoft Ads',0,/microsoft (?:ads|advertising)|bing ads/i,['Bing Ads','Microsoft Advertising']],
-  ['Meta Ads',0,/meta ads|facebook ads|meta advertising/i,['Facebook Ads','Meta Advertising']],
+  ['Meta Ads',0,/meta ads|facebook ads|meta advertising|facebook[- ]werbeanzeigen/i,['Facebook Ads','Meta Advertising']],
   ['TikTok Ads',0,/tiktok[ -]ads|tiktok advertising/i,['TikTok Advertising']],
-  ['LinkedIn Ads',0,/linkedin ads|linkedin advertising/i,['LinkedIn Advertising']],
+  ['LinkedIn Ads',0,/linkedin ads|linkedin advertising|linkedin[- ]werbeanzeigen|linkedin-\s*\/\s*facebook[- ]werbeanzeigen/i,['LinkedIn Advertising']],
   ['Amazon Ads',0,/amazon (?:ads|advertising|ppc)|sponsored (?:products|brands)/i,['Amazon PPC','Amazon Advertising']],
   ['SEA / Paid Search',0,/\bSEA\b|paid search|search engine advertising|suchmaschinenwerbung/i,['SEA','Paid Search','Suchmaschinenwerbung']],
   ['Paid Social',0,/paid social|social media advertising|social[ -]ads/i,['Social Ads']],

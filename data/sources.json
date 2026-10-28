@@ -5187,5 +5187,103 @@
         "reason": "Exact inverted schema interval: expiry predates posting. Current own complete visible list explicitly advertises this role, with actual Ulm employment teaser and current application instructions. Ignore only this reviewed contradictory pair; dates remain null, coherent real deadlines remain effective."
       }
     }
+  },
+  {
+    "id": "magirus-personio",
+    "company_id": "magirus",
+    "ats": "personio",
+    "board_identifier": "magirus",
+    "board_url": "https://magirus.jobs.personio.de/",
+    "endpoint": "https://magirus.jobs.personio.de/xml?language=de",
+    "allowed_hosts": [
+      "magirus.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.magirusgroup.com/de/de/unternehmen/karriere/stellenangebote/",
+      "target": "https://magirus.jobs.personio.de/?language=de",
+      "method": "Exact own corporate career anchor followed to current Personio board. Board/list, relevant details and complete public XML checked over verified TLS, with robots checks."
+    },
+    "endpoint_verified_at": "2026-10-28T14:02:05.556Z",
+    "terms_reviewed_at": "2026-10-28T14:02:05.556Z",
+    "terms_urls": [
+      "https://www.magirusgroup.com/de/de/special/impressum/"
+    ],
+    "terms_review_method": "Full corporate imprint sections1-3 and actual ATS footer reviewed. Copyright clause covers original texts, images and graphics, requiring consent for their storage/copy. No general factual-metadata/data/automation/private-only clause observed. No originals republished, only factual metadata, source task/profile evidence and own summaries; no open licence asserted.",
+    "robots_url": "https://magirus.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-28T14:02:05.556Z",
+    "verified_at": "2026-10-28T14:02:05.556Z",
+    "language": "de",
+    "role_sections": {
+      "2749998": {
+        "tasks": "Dein zukünftiges Aufgabengebiet",
+        "profile": "Dein Profil",
+        "remote_type": "Hybrid",
+        "hybrid_evidence": "Möglichkeit, teilweise mobil zu arbeiten"
+      },
+      "2843076": {
+        "tasks": "Dein zukünftiges Aufgabengebiet",
+        "profile": "Dein Profil",
+        "remote_type": "Hybrid",
+        "hybrid_evidence": "mobiles Arbeiten im Rahmen der betrieblichen Möglichkeiten"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-10-28T14:02:05.556Z",
+      "urls": [
+        "https://magirus.jobs.personio.de/job/2749998?language=de",
+        "https://magirus.jobs.personio.de/job/2843076?language=de"
+      ],
+      "reason": "Exact own jobDescription task/profile names; benefits/company discarded. Current detail mobile-work evidence establishes Hybrid for both actual Ulm positions. Brand partnerships owns co-branding/joint campaigns/activation, distinct from sales."
+    }
+  },
+  {
+    "id": "bisonaire-personio",
+    "company_id": "bisonaire",
+    "ats": "personio",
+    "board_identifier": "bisonaire",
+    "board_url": "https://bisonaire.jobs.personio.de/",
+    "endpoint": "https://bisonaire.jobs.personio.de/xml?language=de",
+    "allowed_hosts": [
+      "bisonaire.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://bisonaire.com/de/karriere",
+      "target": "https://bisonaire.jobs.personio.de/",
+      "method": "Exact own corporate career anchor followed to current Personio board. Board/list, relevant details and complete public XML checked over verified TLS, with robots checks."
+    },
+    "endpoint_verified_at": "2026-10-28T14:02:05.556Z",
+    "terms_reviewed_at": "2026-10-28T14:02:05.556Z",
+    "terms_urls": [
+      "https://bisonaire.com/de/impressum",
+      "https://bisonaire.com/de/agbs"
+    ],
+    "terms_review_method": "Full German imprint and all16 AGB sections read. AGB govern B2B software/customer contracts, not general website-fact or automated-index reuse. No explicit factual-metadata/data/automation/private-only restriction found. Metadata and own summaries only, no original descriptions/media or licence inferred.",
+    "robots_url": "https://bisonaire.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-10-28T14:02:05.556Z",
+    "verified_at": "2026-10-28T14:02:05.556Z",
+    "language": "de",
+    "role_sections": {
+      "2729444": {
+        "tasks": "Deine Aufgaben",
+        "profile": "Dein Mindset - Folgendes solltest du mitbringen",
+        "remote_type": "Hybrid",
+        "hybrid_evidence": "Möglichkeit, bis zu 50 % mobil zu arbeiten"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-10-28T14:02:05.556Z",
+      "urls": [
+        "https://bisonaire.jobs.personio.de/job/2729444?language=de"
+      ],
+      "reason": "Actual tasks plus explicit technical-qualification heading, excluding benefits/company. Physical Weißenhorn office plus up to50% mobile work establish Hybrid, not remote-only; Remote additional-office placeholder removed."
+    }
   }
 ]

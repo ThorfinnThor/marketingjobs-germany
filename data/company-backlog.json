@@ -8560,8 +8560,8 @@
     "company_id": "acaluna",
     "name": "Acaluna",
     "careers_url": "https://acaluna.com/karriere",
-    "status": "held-policy",
-    "verified_at": "2026-10-27T15:20:42.725Z",
+    "status": "hold-retained",
+    "verified_at": "2026-10-28T14:05:10.173Z",
     "reason": "Explicit private/noncommercial page-copy restriction.",
     "blockers": [
       "explicit_use_restriction"
@@ -8572,6 +8572,18 @@
       ],
       "reviewed_at": "2026-10-27T15:20:42.725Z",
       "note": "Explicit private/noncommercial page-copy restriction."
+    },
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "id": "acaluna",
+      "new_employer": false,
+      "status": "hold-retained",
+      "careers_url": "https://acaluna.com/karriere",
+      "complete_list_count": 4,
+      "role": "Werkstudent (m/w/d) Marketing und Social Media, Ulm, broader; owncontent/reach/leadideasanalysis, performance/email/CRM merelylearninginsights.",
+      "terms_url": "https://acaluna.com/impressum",
+      "finding": "Completeofficialimprintstill limits downloads/copies ofpage toprivate,noncommercialuse. Do notactivate.",
+      "robots": "Not repeatedafterhold."
     }
   },
   {
@@ -10357,9 +10369,9 @@
   {
     "company_id": "magirus",
     "name": "Magirus GmbH",
-    "status": "researched-pending",
-    "publication_mode": "withheld",
-    "verified_at": "2026-10-27T21:10:54.528Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "verified_at": "2026-10-28T14:05:10.173Z",
     "latest_local_research": {
       "id": "magirus",
       "name": "Magirus GmbH",
@@ -10431,7 +10443,14 @@
     },
     "blockers": [
       "Potential broader roles; full source and metadata-only terms verification not completed."
-    ]
+    ],
+    "latest_regional_round5_research": {
+      "name": "Magirus GmbH",
+      "careers_url": "https://www.magirusgroup.com/de/de/unternehmen/karriere/stellenangebote/",
+      "evidence": "Own exact Personio anchor, complete XML30 IDs and two current Ulm details confirmed with robots/TLS. Original-text/media copyright distinguished from abstract factual metadata; full own imprint sections1-3 reviewed. Metadata/own summaries only.",
+      "status": "active_metadata_only",
+      "id": "magirus"
+    }
   },
   {
     "company_id": "bendl",
@@ -13253,5 +13272,797 @@
     "verified_at": "2026-10-28T10:45:01.687Z",
     "status": "reject-regional-inference-from-secondary-results",
     "publication_mode": "withheld"
+  },
+  {
+    "company_id": "honold",
+    "name": "Honold Logistik & Immobilien Gruppe GmbH & Co. KG",
+    "status": "bounded_current_list_no_marketing_found_not_global_zero",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "Honold Logistik & Immobilien Gruppe GmbH & Co. KG",
+      "official_website": "https://honold.net/",
+      "careers_url": "https://honold.net/category/stellenangebote/",
+      "official_link_verified": true,
+      "status": "bounded_current_list_no_marketing_found_not_global_zero",
+      "evidence": "Global own Karriere navigation links native current page. Search-reader version exposed roughly50 logistics/IT/sales roles without marketing; fresh open returns filter-only shell. Do not assert a complete current zero from this inconsistency.",
+      "regional_context": "Actual own headquarters Neu-Ulm; individual job cities still required.",
+      "terms": {
+        "status": "Not expanded after0observedmarketing"
+      },
+      "blockers": [
+        "fresh_complete_dynamic_list",
+        "no_current_marketing_detail",
+        "robots_unverified"
+      ],
+      "id": "honold",
+      "official_url": "https://honold.net/",
+      "complete_list": {
+        "count": null,
+        "evidence": "Currentnativearchive1203linesfullinlinejobdetails. NoNext/Älterelinkreturnedbyfind. Exactallrolecountnotasserted; no marketingmatch in inspectednativebody/search."
+      },
+      "matching_jobs_observed": 0,
+      "warning": "ActualMalsch/Memmingen/Aachen/Butzbachjobs carryNeu-Ulmapplicationcontactaddress. Never inferworkplacefromrecruitingcontact. Nativepositionslogistics/production/qualitymanagement/ITprojects.",
+      "robots": "Not batch-probed after0observedmarketing.",
+      "other_lane_evidence": {
+        "name": "Honold Logistik & Immobilien Gruppe GmbH & Co. KG",
+        "official_website": "https://honold.net/",
+        "careers_url": "https://honold.net/karriere/offene-stellen/",
+        "official_link_verified": true,
+        "status": "dynamic_list_unresolved_no_confirmed_marketing",
+        "evidence": "Global own Karriere navigation links native current page. Search-reader version exposed roughly50 logistics/IT/sales roles without marketing; fresh open returns filter-only shell. Do not assert a complete current zero from this inconsistency.",
+        "regional_context": "Actual own headquarters Neu-Ulm; individual job cities still required.",
+        "terms": {
+          "url": "https://honold.net/impressum/",
+          "review": "Complete current imprint read: legal operator/register, liability and image credits; no explicit data/automation/private-only restriction observed. No activation licence inferred."
+        },
+        "blockers": [
+          "fresh_complete_dynamic_list",
+          "no_current_marketing_detail",
+          "robots_unverified"
+        ],
+        "id": "honold"
+      }
+    }
+  },
+  {
+    "company_id": "seifert-logistics",
+    "name": "Seifert Logistics Group",
+    "status": "verified_visible_complete_current_list_no_marketing",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "Seifert Logistics Group",
+      "official_website": "https://seifert-logistics.com/",
+      "careers_url": "https://seifert-logistics.com/de/arbeitswelt/stellenangebote/",
+      "official_link_verified": true,
+      "status": "verified_visible_complete_current_list_no_marketing",
+      "verified_marketing_count": 0,
+      "evidence": "Own complete single SSR collection reviewed, literal application links on hr-portal-02.pi-asp.de. Lists64distinct job/apply identities including initiative; logistics,IT,sales,admin and training. No actual marketing title. No unverified tenant/API proposed.",
+      "regional_context": "Actual own Ulm/Ehingen/Burgau positions visible but none eligible marketing.",
+      "terms": {
+        "url": "https://seifert-logistics.com/de/impressum.php",
+        "review": "Complete current imprint read: operator/register, liability and design attribution only; sales/purchase AGB PDFs not fully reviewed because no candidate job. No automation approval asserted."
+      },
+      "blockers": [
+        "no_current_marketing_role",
+        "runtime_robots_before_any_future_activation"
+      ],
+      "id": "seifert-logistics"
+    }
+  },
+  {
+    "company_id": "mayser",
+    "name": "Mayser GmbH & Co. KG",
+    "status": "two_nonmarketing_rows_seen_then503_no_definitive_global_zero",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "Mayser GmbH & Co. KG",
+      "official_website": "https://www.mayser.com/",
+      "careers_url": "https://www.mayser.com/de/karriere/offene-stellen-direkteinstieg",
+      "status": "two_nonmarketing_rows_seen_then503_no_definitive_global_zero",
+      "evidence": "Primary indexed current collection exposes Senior SAP Inhouse Consultant SD/PP Ulm and Verkäufer Lindenberg; no eligible marketing. Fresh direct source503, bounded stop, no retry or alternate ATS.",
+      "roles": [],
+      "blockers": [
+        "primary503",
+        "full_terms_unreviewed",
+        "robots_unverified"
+      ],
+      "regional_context": "Ulm actual SAP job is IT rather than marketing.",
+      "id": "mayser"
+    }
+  },
+  {
+    "company_id": "wiedenmann",
+    "name": "Wiedenmann GmbH",
+    "status": "verified_current_native_list_no_marketing",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "Wiedenmann GmbH",
+      "official_website": "https://wiedenmann.com/",
+      "careers_url": "https://wiedenmann.com/karriere/",
+      "official_link_verified": true,
+      "status": "verified_current_native_list_no_marketing",
+      "verified_marketing_count": 0,
+      "evidence": "Native single complete own collection lists5technical jobs plus apprenticeships and generic student options. No actual Marketing/CRM/SEO opening. Old exportmanager PDF not in current collection and sales anyway.",
+      "regional_context": "Rammingen89192 explicitly stated; not similarly named Wiedemann northGerman retailer.",
+      "terms": {
+        "url": "https://wiedenmann.com/impressum/",
+        "review": "Full imprint reviewed: identity, image copyright and responsible-vulnerability-disclosure instructions. Security-scanner conditions concern vulnerability research, not assumed metadata permission. No activation because0matching jobs."
+      },
+      "blockers": [
+        "no_current_marketing_role",
+        "runtime_robots_before_future_activation"
+      ],
+      "id": "wiedenmann"
+    }
+  },
+  {
+    "company_id": "centrotherm",
+    "name": "centrotherm international AG",
+    "status": "current_visible_nonmarketing_list_no_verified_match",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "centrotherm international AG",
+      "official_website": "https://www.centrotherm.de/",
+      "careers_url": "https://www.centrotherm.de/de/karriere",
+      "official_link_verified": true,
+      "status": "current_visible_nonmarketing_list_no_verified_match",
+      "evidence": "Own career page and indexed original filtered list show ITarchitecture,ERP/CRMconsultant,M365,productionplanner,leadengineer plus initiative. CRM role is Business Applications Consultant, not actual campaign/retention evidence. No core claim from title alone.",
+      "regional_context": "Actual Blaubeuren. Separate centrotherm.com Systemtechnik Marketing internship is Brilon59929, unrelated company and not regional.",
+      "terms": {
+        "url": "https://www.centrotherm.de/de/impressum",
+        "review": "Complete imprint identifies Blaubeuren public company. Linked Datenschutz/AGB requires further full review before any future source activation; none proposed without genuine role."
+      },
+      "blockers": [
+        "no_genuine_marketing_role",
+        "robots_unverified",
+        "full_linked_terms_pending"
+      ],
+      "id": "centrotherm"
+    }
+  },
+  {
+    "company_id": "munk-group",
+    "name": "MUNK GmbH / MUNK Group",
+    "status": "held_policy_explicit_information_data_copy_restriction",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "MUNK GmbH / MUNK Group",
+      "official_website": "https://www.munk-group.com/",
+      "careers_url": "https://www.munk-group.com/de/unternehmen/karriere/stellenangebote",
+      "official_link_verified": true,
+      "status": "held_policy_explicit_information_data_copy_restriction",
+      "evidence": "Own current career source links branded karriere.munk-group.com for initiative. Source portal not followed after explicit information/data restriction. No inferred zero or vacancies.",
+      "regional_context": "Günzburg explicit employer location; no actual marketing workplace asserted.",
+      "terms": {
+        "url": "https://www.munk-group.com/de/impressum",
+        "review": "Full current imprint expressly requires prior consent for duplication of information or data, with text/images as examples. This is broader than generic protection of original creative media. Follow project HOLD policy; no alternate ATS route."
+      },
+      "blockers": [
+        "explicit_information_data_reuse_restriction"
+      ],
+      "further_fetch_stopped": true,
+      "id": "munk-group"
+    }
+  },
+  {
+    "company_id": "sport-sohn",
+    "name": "SPORT-SOHN Handel GmbH & Co. KG",
+    "status": "verified_current_native_collection_no_marketing",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "SPORT-SOHN Handel GmbH & Co. KG",
+      "official_website": "https://www.sportsohn.de/",
+      "careers_url": "https://www.sportsohn.de/karriere/",
+      "official_link_verified": true,
+      "status": "verified_current_native_collection_no_marketing",
+      "verified_marketing_count": 0,
+      "evidence": "Complete own inline source lists retail sales and associated retail apprenticeship only. Marketing employee testimonials/appnews not vacancies. No pagination/ATS.",
+      "regional_context": "Ulm, Bahnhofstraße16; no marketing vacancy.",
+      "terms": {
+        "url": "https://www.sportsohn.de/impressum/",
+        "review": "Complete legal identity and image credits reviewed; no express data/automation/privatecopy clause. Goods-shop AGB not fully reviewed; no source activation proposed."
+      },
+      "blockers": [
+        "no_marketing_vacancy",
+        "robots_before_future_activation"
+      ],
+      "id": "sport-sohn"
+    }
+  },
+  {
+    "company_id": "elbit-systems-deutschland",
+    "name": "Elbit Systems Deutschland GmbH & Co. KG",
+    "status": "official_website_tls_chain_unverified_current_source_pending",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "Elbit Systems Deutschland GmbH & Co. KG",
+      "official_website": "https://elbitsystems-de.com/",
+      "careers_urls": [
+        "https://elbitsystems-de.com/jobs/",
+        "https://elbitsystems-de.com/karriere/"
+      ],
+      "status": "official_website_tls_chain_unverified_current_source_pending",
+      "official_link_verified": false,
+      "discovery_evidence": "Regional employer-linked portal current60-role list includes Teamlead Marketing & Communications and Strategic Communications Manager Defence Ulm. This is discovery, not an importable complete employer source. Corporate homepage timeout; own jobs/karriere returned502 in reader. Parent safeHTTP requested; no guessed ATS.",
+      "potential_roles_not_counted": [
+        {
+          "title": "Teamlead Marketing & Communications (m/w/d)",
+          "workplace": "Ulm",
+          "core_fit": false,
+          "broader_fit": true,
+          "discovery_url": "https://karriere-innovationsregion.de/job-postings/elbit-systems-deutschland-gmbh-co-kg-teamlead-marketing-communications-m-w-d",
+          "finding": "Broad marketing strategy,campaigns,budget/team and external communications; no proven Paid/CRMspecialist ownership. Actual original details and identity still required."
+        },
+        {
+          "title": "Strategic Communications Manager Defence (m/w/d)",
+          "workplace": "Ulm",
+          "core_fit": false,
+          "broader_fit": true,
+          "finding": "Current regional employer collection title only; original duties/identity not confirmed."
+        }
+      ],
+      "terms": {
+        "status": "full_official_terms_pending_no_clearance_asserted"
+      },
+      "blockers": [
+        "official_source_chain",
+        "complete_current_own_list",
+        "exact_original_detail_ids",
+        "full_terms",
+        "robots"
+      ],
+      "id": "elbit-systems-deutschland",
+      "runtime_evidence": "Both observed own/jobs/ and /karriere/ fail certificate-chain validation under trusted bundled+system roots. No TLS bypass or secondary ad import."
+    }
+  },
+  {
+    "company_id": "haeussler-sanitaetshaus",
+    "name": "Häussler Sanitätshaus / Häussler Ulm",
+    "status": "dynamic_collection_loading_failed_not_zero",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "Häussler Sanitätshaus / Häussler Ulm",
+      "official_website": "https://haeussler-ulm.de/",
+      "careers_url": "https://haeussler-ulm.de/karriere",
+      "official_link_verified": true,
+      "status": "dynamic_collection_loading_failed_not_zero",
+      "evidence": "Own homepage links OffeneStellen. Current reader career page says Stellenangebote konnten nicht geladen werden; another extraction has onlytrackingiframe. No guessed API or job count. Distinct from Backdorf/Häussler industrial bakeryequipment source.",
+      "roles": [],
+      "terms": {
+        "status": "not_reviewed_no_activation_proposed"
+      },
+      "blockers": [
+        "complete_list_unavailable",
+        "no_original_marketing_detail",
+        "terms",
+        "robots"
+      ],
+      "id": "haeussler-sanitaetshaus"
+    }
+  },
+  {
+    "company_id": "zubler-geraetebau",
+    "name": "Zubler Gerätebau GmbH",
+    "status": "verified_current_inline_collection_excluded_sales_and_pure_design",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "Zubler Gerätebau GmbH",
+      "official_website": "https://zubler.de/",
+      "careers_url": "https://zubler.de/karriere/",
+      "official_link_verified": true,
+      "status": "verified_current_inline_collection_excluded_sales_and_pure_design",
+      "verified_marketing_count": 0,
+      "evidence": "Complete current inline roles read including actual Ulm AreaSales,InsideSales,Monteur,PersonalRechnungswesen,warehouseapprentice and Grafikdesigner/Kommunikationsdesigner20h. SalesCRMuse/marketingcollaboration is not owncampaignwork. Graphic role owns layout/typography/printassets, no independent campaign/SEO/CRMtasks, excluded under puredesignrule. RepeatedMonteurheading is duplicate.",
+      "regional_context": "Ulm actual original roles explicit; ENtranslatedcollection not extra openings.",
+      "terms": {
+        "status": "not_fully_reviewed_scope_exclusion_before_activation"
+      },
+      "blockers": [
+        "no_eligible_marketing_role",
+        "terms_and_robots_before_future_activation"
+      ],
+      "id": "zubler-geraetebau"
+    }
+  },
+  {
+    "company_id": "bader-gruppe",
+    "name": "Bader Holding GmbH / Bader Gruppe",
+    "status": "verified_complete7_current_jobs_no_marketing",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "Bader Holding GmbH / Bader Gruppe",
+      "official_website": "https://badergruppe.com/",
+      "careers_url": "https://badergruppe.com/karriere/offene-stellen/",
+      "official_link_verified": true,
+      "status": "verified_complete7_current_jobs_no_marketing",
+      "verified_marketing_count": 0,
+      "evidence": "Complete7native rows:3Wachau technical and4KirchbergIller technical; Pecs empty. No marketing. Global navigation links exactownlist. Do not confuse VersandhausBADERPforzheim or SwissBaderadvertisements.",
+      "regional_context": "Actual current localworkplaceKirchberganderIller, not stalepagetitleUlm/Senden.",
+      "terms": {
+        "url": "https://badergruppe.com/impressum/",
+        "review": "Complete current imprint/operator/media credits read, no expressprivatecopy/dataautomationban. AGBpurchasePDFs not fullyreviewed; noactivationbecause0matchingjobs."
+      },
+      "blockers": [
+        "no_current_marketing_role",
+        "runtime_robots_before_future_activation"
+      ],
+      "id": "bader-gruppe"
+    }
+  },
+  {
+    "company_id": "pegro",
+    "name": "pegro GmbH",
+    "status": "official_website_expired_tls_certificate_current_source_unverified",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "pegro GmbH",
+      "official_website": "https://www.pegro-gmbh.de/",
+      "status": "official_website_expired_tls_certificate_current_source_unverified",
+      "official_link_verified": false,
+      "roles": [],
+      "potential_roles_not_counted": [
+        {
+          "title": "Mitarbeiter E-Commerce & Online-Marketing (m/w/d) – Teilzeit (20–25Std./Woche)",
+          "workplace": "Günzburg",
+          "core_fit_if_confirmed": true,
+          "employment_type": "part_time",
+          "finding": "DiscoveredsecondarySEO/SEA/emailtasksandShopifyoptimisation, genuinepotentialcoremixedcommerceprofile. NoemployeroriginaldetailIDorlistverified;20–25hderivedonlysecondarynotpublishedasconfirmed."
+        }
+      ],
+      "evidence": "Officialwww.pegro-gmbh.de established from employerprofile/dated2026productcatalogue contact, no guessedtenant. Homepage readerinaccessible; parent safeHTTP requested. No guessedcareerspath orimportfromBA/Stepstone.",
+      "terms": {
+        "status": "official_fullterms_unavailable_no_clearance"
+      },
+      "blockers": [
+        "own_current_complete_source",
+        "original_detail_identity",
+        "official_fullterms",
+        "robots"
+      ],
+      "id": "pegro",
+      "runtime_evidence": "Exact corporate domain https://www.pegro-gmbh.de/ returns certificate has expired. TLS never disabled. Secondary SEO/SEA/Email parttime lead not imported."
+    }
+  },
+  {
+    "company_id": "bisonaire",
+    "name": "bisonaire GmbH",
+    "status": "active_metadata_only",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "metadata-only-approved",
+    "latest_regional_round5_research": {
+      "id": "bisonaire",
+      "name": "bisonaire GmbH",
+      "status": "active_metadata_only",
+      "official_url": "https://bisonaire.com/",
+      "careers_url": "https://bisonaire.com/de/karriere",
+      "source_chain": [
+        {
+          "from": "https://bisonaire.com/de/karriere",
+          "anchor": "Zur Karriereseite",
+          "to": "https://bisonaire.jobs.personio.de/"
+        }
+      ],
+      "board_identifier": "bisonaire",
+      "board_url": "https://bisonaire.jobs.personio.de/",
+      "complete_list": {
+        "count": 1,
+        "evidence": "Parent live safeHTTP board/XML200 current feed contains exactly1position2729444. Child parsed localXML and matchingdetail, confirms actualmembership. Olderwebcache0isstale, notcurrenttruth.",
+        "raw_file": "outputs/marketingjobs-germany/work/r5-bisonaire-xml.html"
+      },
+      "terms": [
+        {
+          "url": "https://bisonaire.com/de/impressum",
+          "review": "Full page read; operator identity/VSBG only, no website copying restriction observed."
+        },
+        {
+          "url": "https://bisonaire.com/de/agbs",
+          "review": "Full §§1–16 read. Scope expressly B2B software sales/development/install/services and precontractual customer relationships. Software/customer document rights/confidentiality restrictions apply to contracted products; no explicit website metadata or automation prohibition observed. Not blanket permission."
+        }
+      ],
+      "robots": {
+        "urls": [
+          "https://bisonaire.com/robots.txt",
+          "https://bisonaire.jobs.personio.de/robots.txt"
+        ],
+        "status": "Parent safeHTTP board/XML200 with own existingrobots-awareclient. Exactrobotsresults parentaudit; child didnotinferpermissionfromwebcache."
+      },
+      "parser_recommendation": "Existing Personio XML only if live feed contains eligible role. Completeempty should remain0.",
+      "endpoint": "https://bisonaire.jobs.personio.de/xml",
+      "role": {
+        "title": "Marketing Allrounder (Mensch) - Teilzeit (20 bis 30 h/Woche)",
+        "city": "Weißenhorn",
+        "scope": "core-mixed-confirmed-own-campaign-execution",
+        "secondary_url": "https://www.stepstone.de/stellenangebote--Marketing-Allrounder-Mensch-Teilzeit-20-bis-30-h-Woche-Weissenhorn-Remote-bisonaire-GmbH--14686310-inline.html",
+        "secondary_date": "2026-10-26",
+        "detail_url": "https://bisonaire.jobs.personio.de/job/2729444?language=de",
+        "id": "2729444",
+        "employment_type": "permanent",
+        "schedule": "part-time",
+        "hours_per_week": "20–30",
+        "workplace": "hybrid, up to50%mobile per own benefits; additional office Remote isnotunrestrictedworldwide",
+        "created_at": "2026-07-27T10:41:42+00:00",
+        "salary": null,
+        "duties_confirmed": "Own integratedcampaigns includingLinkedIn/Facebook ads, content/landingpages/productmarketing and actual account-based marketing/cold-email campaign creation/execution/ongoingoptimization. Mixedrole includesgraphiccontent/events/salesenablement but actualmarketingcampaignexecution clearlyestablished. Not pureSales despiteXMLdepartmentSales.",
+        "profile_confirmed": "PowerPoint, graphics tools, WordPress, fluentGerman/English; HTML/CSSoptional. Experiencepreferrednotstrictrequired.",
+        "summary_de": "Gestalte digitale Kampagnen, Inhalte und Landingpages für Produktionsplanungssoftware und optimiere gemeinsam mit Marketing und Vertrieb die Ansprache ausgewählter Geschäftskunden."
+      },
+      "runtime_evidence": "SafeHTTP current primary XML1 actualjob2729444 and matching detail200, unlike older webcache0. Weißenhorn actual office plus up to50%mobile meansHybrid. Teilzeit20–30h. DatePosted unknown; createdAt not republished."
+    }
+  },
+  {
+    "company_id": "e-vita-kids",
+    "name": "e-vita gGmbH / e-vita Kids",
+    "status": "hold-secondary-only-no-official-current-job-membership",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "id": "e-vita-kids",
+      "name": "e-vita gGmbH / e-vita Kids",
+      "status": "hold-secondary-only-no-official-current-job-membership",
+      "official_url": "https://e-vita-kids.de/",
+      "careers_url": null,
+      "source_chain": [
+        {
+          "from": "https://www.e-vita-kids.de/",
+          "element": "observed redirect, parent safe HTTP",
+          "to": "https://e-vita-kids.de/"
+        }
+      ],
+      "complete_list": {
+        "count": null,
+        "evidence": "Parent safe HTTP confirmed official homepage200 after www-to-bare-domain redirect. No own job or career links observed. SEO/SEA ad remains secondary only; no current complete employer list and corresponding official detail established."
+      },
+      "discovery_role": {
+        "title": "Online Marketing Manager (m/w/d) – SEO / SEA / Social Media",
+        "city": "Ulm",
+        "scope": "potential-core",
+        "tasks": "SEO/keyword research/technical optimization, independently plan and optimize Google Ads, analyze traffic/conversions/campaign performance; GEO/AI Search.10–20h/week. Real primary publication and workplace must still be checked.",
+        "secondary_url": "https://www.simplyhired.de/job/65-tGc1TATDxu0IeziBau-3AN4odf7vtASBwRhxWlHR_zduZO1FerA",
+        "detail_url": null
+      },
+      "terms": {
+        "status": "unverified; do not activate"
+      },
+      "robots": {
+        "url": "https://www.e-vita-kids.de/robots.txt",
+        "status": "Parent homepage fetch succeeded through existing safe client; no ingestion proposed. Exact source audit remains parent-owned."
+      },
+      "runtime_evidence": "Observed www redirect to https://e-vita-kids.de/ followed with safeHTTP/robots, homepage200. No native jobs/careers link/current vacancy found. Secondary Ulm SEO/SEA lead not imported."
+    }
+  },
+  {
+    "company_id": "artiso",
+    "name": "artiso solutions GmbH",
+    "status": "hold-explicit-private-noncommercial-page-copies",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "id": "artiso",
+      "name": "artiso solutions GmbH",
+      "status": "hold-explicit-private-noncommercial-page-copies",
+      "official_url": "https://artiso.com/",
+      "careers_url": "https://artiso.com/jobs/",
+      "source_chain": [
+        {
+          "from": "https://artiso.com/jobs/",
+          "anchor": "Marketing-Communications-Manager m/w/d Blaustein Ab sofort",
+          "to": "https://artiso.com/wp-content/uploads/2025/10/artiso-Stellenanzeige-Marketing.pdf"
+        }
+      ],
+      "complete_list": {
+        "count": 5,
+        "evidence": "German official list:2education/dual-study,2software,1marketing. English list contains only2software; German list is current fuller source. No pagination observed."
+      },
+      "role": {
+        "title": "Marketing-Communications-Manager m/w/d",
+        "city": "Blaustein",
+        "country": "DE",
+        "employment": [
+          "part-time",
+          "full-time"
+        ],
+        "workplace": "hybrid",
+        "detail_url": "https://artiso.com/wp-content/uploads/2025/10/artiso-Stellenanzeige-Marketing.pdf",
+        "scope": "broader-marketing-with-digital-skills",
+        "tasks": "Overall marketing/internal-external communications, companywebsite/LinkedIn, events/campaigns, employer branding. Profile explicitly CMS/newslettertools/SEO/SEA/WebAnalytics. PDF bottom confirms Blaustein, part/fulltime, immediate start. No invented date from2025/10assetpath."
+      },
+      "terms": {
+        "url": "https://artiso.com/impressum/",
+        "full_review": true,
+        "section": "Urheberrecht",
+        "finding": "Explicitly restricts downloads/copies of this page to private, noncommercial use in addition to protected originals clause. HOLD under project source policy; do not use ATS/PDF as workaround."
+      },
+      "robots": "Not probed further after explicit legal hold.",
+      "secondary_quality_warning": "StudySmarter/JobLeads misassign Uzin-Utz Performance andArturoSales roles to artiso. Those are not artiso vacancies."
+    }
+  },
+  {
+    "company_id": "inway-systems",
+    "name": "Inway Systems GmbH",
+    "status": "verified-current-list-no-marketing",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "id": "inway-systems",
+      "name": "Inway Systems GmbH",
+      "status": "verified-current-list-no-marketing",
+      "official_url": "https://www.inway.de/",
+      "careers_url": "https://www.inway.de/karriere/jobs",
+      "source_chain": [
+        {
+          "from": "https://www.inway.de/",
+          "anchor": "Jobs bei Inway Systems – Jetzt bewerben",
+          "to": "https://www.inway.de/karriere/jobs"
+        },
+        {
+          "from": "https://www.inway.de/karriere/jobs",
+          "element": "official iframe",
+          "to": "https://inway-systems.softgarden.io/widgets/jobs"
+        },
+        {
+          "from": "https://inway-systems.softgarden.io/widgets/jobs",
+          "element": "redirect",
+          "to": "https://inway-systems.softgarden.io/de/widgets/jobs"
+        }
+      ],
+      "complete_list": {
+        "count": 10,
+        "evidence": "Current unfiltered official widget contains10unique role links, no pagination visible; ERP/IT consulting,SalesDevelopment,ISVsales,dualstudy. No marketing role."
+      },
+      "matching_jobs": 0,
+      "warning": "Old native Partnervertrieb remains indexed but primarilySales; JOIN WerkstudentMarketing and remotely MarketingManager have no current officialwidgetmembership. Do not import based on snippets.",
+      "terms": {
+        "urls": [
+          "https://www.inway.de/fileadmin/content/Legal/AGB-Inway-Stand_06-2026-DE.pdf",
+          "https://inway.de/impressum"
+        ],
+        "status": "Exact footer links observed but webtool cachemiss; unnecessary expansion stopped after0matchingcurrent."
+      },
+      "robots": "Not batch-probed because no eligible role."
+    }
+  },
+  {
+    "company_id": "ingenics",
+    "name": "Ingenics AG / Ingenics Consulting",
+    "status": "verified-current-list-no-marketing",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "id": "ingenics",
+      "name": "Ingenics AG / Ingenics Consulting",
+      "status": "verified-current-list-no-marketing",
+      "careers_url": "https://career.ingenics.com/de/jobboerse/",
+      "complete_list": {
+        "count": 68,
+        "evidence": "Native full list unique detail links14through81 inclusive. No pagination visible; qualifications/jobfields/cities filters. None have marketing/demandgen/SEO/CRM campaign duties established."
+      },
+      "matching_jobs": 0,
+      "warning": "DigitalProductLifecycleManagement4325 isindustrialtransformation; StrategyandProcess4550 isbusinessprocess; PerformanceManagement ismanagementconsulting. Do not qualify title fragments.",
+      "terms": {
+        "status": "Not expanded after0matching. Footer exposes exact legal/AGB/AEBlinks; not activated."
+      },
+      "robots": "Not batch-probed after0matching."
+    }
+  },
+  {
+    "company_id": "it-sure",
+    "name": "IT sure GmbH",
+    "status": "verified-current-list-no-marketing",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "id": "it-sure",
+      "name": "IT sure GmbH",
+      "status": "verified-current-list-no-marketing",
+      "official_url": "https://www.it-sure.de/",
+      "careers_url": "https://www.it-sure.de/karriere/",
+      "complete_list": {
+        "count": null,
+        "evidence": "Full native careerpage362lines, current roles DataAIConsulting and AccountManagerCloud plusInitiativ; mobile/desktop duplicates and namevariation make preciseunique count not asserted. No marketingtitle."
+      },
+      "matching_jobs": 0,
+      "warning": "MarketingManagerContentCampaigns andSeniorMarketing appear only older employerLinkedInposts9months/1year. No currentnative membership; do not count.",
+      "terms": {
+        "status": "Not expanded after0matching"
+      },
+      "robots": "Not batch-probed after0matching."
+    }
+  },
+  {
+    "company_id": "npg",
+    "name": "Neue Pressegesellschaft / NPG Digital GmbH",
+    "status": "verified-current-list-no-local-marketing",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "id": "npg",
+      "name": "Neue Pressegesellschaft / NPG Digital GmbH",
+      "status": "verified-current-list-no-local-marketing",
+      "official_url": "https://neue-pressegesellschaft.de/",
+      "careers_url": "https://neue-pressegesellschaft.de/karriere/",
+      "source_chain": [
+        {
+          "from": "https://neue-pressegesellschaft.de/karriere/",
+          "element": "official iframe",
+          "to": "https://k31469.coveto.de/public/jobs/?kategorie=17%2C16%2C30%2C14%2C31%2C15%2C25%2C27%2C33%2C18%2C34%2C35%2C36%2C26%2C37%2C13%2C32%2C11%2C38%2C29%22"
+        }
+      ],
+      "complete_list": {
+        "count": 21,
+        "evidence": "OfficiallinkedCovetopage21unique tablejobs. Parameter includes trailingquote andUIwarns obsoletecategoryselection, butrenders21jobs. Parent wouldneedcanonicaloverviewmembershipbeforecompleteglobalclaim."
+      },
+      "matching_local_jobs": 0,
+      "out_of_local_roles": [
+        {
+          "title": "Marketing Manager*in Lesermarkt (m/w/d) Schwerpunkt Kundengewinnung und Kundenbindung",
+          "city": "Stuttgart"
+        },
+        {
+          "title": "Senior Technical SEO Manager*in (m/w/d)",
+          "city": "Berlin"
+        }
+      ],
+      "warning": "Older E-MailMarketingManager secondary postings differUlm/Stuttgart and absent currentofficial21table. No HQplaceinference.",
+      "terms": {
+        "url": "https://neue-pressegesellschaft.de/impressum/",
+        "full_review": true,
+        "finding": "Protectedpublication/contributions/images requirepermission unlesscopyrightlawexception; specifically storage/processingindatasystemswithoutpublisherpermission. No legalclearance inferred; local0regardless. Parent review if futuremetadataonlynonlocalcandidate."
+      },
+      "robots": "Not batch-probed after0localmatching."
+    }
+  },
+  {
+    "company_id": "gatscher",
+    "name": "gatscher GmbH",
+    "status": "verified-list-only-marketing-outside-DE",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "id": "gatscher",
+      "name": "gatscher GmbH",
+      "status": "verified-list-only-marketing-outside-DE",
+      "careers_url": "https://karriere.gatscher-media.de/",
+      "complete_list": {
+        "count": 6,
+        "evidence": "Recruitee-powered native board6unique cardsduplicateddesktop/mobile.1SEO/WebdesignmarketingValencia; other5SalesValencia/Neu-Ulm."
+      },
+      "matching_jobs": 0,
+      "rejected_role": {
+        "title": "Marketing-Mitarbeiter mit Fokus Suchmaschinenoptimierung & Webdesign (m/w/d)",
+        "city": "Valencia",
+        "country": "ES",
+        "workplace": "onsite"
+      },
+      "warning": "Neu-Ulm appliesSalesonly, must nottransfercityfromothercards.",
+      "terms": {
+        "status": "Not expanded after0eligibleDEmarketing"
+      },
+      "robots": "Not batch-probed after0eligibleDEmarketing."
+    }
+  },
+  {
+    "company_id": "scs-scheiffele-schmiederer",
+    "name": "Scheiffele-Schmiederer KG",
+    "status": "held_policy_explicit_private_noncommercial_page_copy",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "Scheiffele-Schmiederer KG",
+      "careers_url": "https://www.scheiffele-schmiederer.de/stellenangebote/",
+      "terms_url": "https://www.scheiffele-schmiederer.de/impressum/",
+      "status": "held_policy_explicit_private_noncommercial_page_copy",
+      "finding": "Full currentcollection technical/trade jobs only; actualcentralregionGundremmingen, notDornstadt. Imprint explicitprivate/noncommercialpagecopyrestriction; stop anyonboarding/ATSfollowups.",
+      "id": "scs-scheiffele-schmiederer"
+    }
+  },
+  {
+    "company_id": "academia-genetikum",
+    "name": "Academia / genetikum",
+    "status": "verified_current_feed_no_marketing",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "Academia / genetikum",
+      "careers_url": "https://www.academia-gruppe.de/en/career",
+      "evidence": "Current primary Personio XML35 unique positions, no marketing titles; stale corporate role2537297 returns404. No import of stale corporate list. Full official imprint identity only.",
+      "status": "verified_current_feed_no_marketing",
+      "id": "academia-genetikum"
+    }
+  },
+  {
+    "company_id": "koegl-bubesheim",
+    "name": "KÖGL GmbH Betriebs-, Lager- und Fahrzeugeinrichtungen",
+    "status": "held_explicit_private_noncommercial_page_copy",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "KÖGL GmbH Betriebs-, Lager- und Fahrzeugeinrichtungen",
+      "careers_url": "https://www.koegl.de/unternehmen/karriere/fachkraefte/",
+      "evidence": "Real Bubesheim MarketingAssistent/ContentCreator lead and exact BITE loader found. Full own imprint explicitly restricts page copies/downloads to private/noncommercial use. No ATS workaround. Distinct employer from KögelTrailer.",
+      "status": "held_explicit_private_noncommercial_page_copy",
+      "id": "koegl-bubesheim"
+    }
+  },
+  {
+    "company_id": "wanzl",
+    "name": "Wanzl GmbH & Co. KGaA",
+    "status": "verified_current_collection_no_marketing",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "Wanzl GmbH & Co. KGaA",
+      "careers_url": "https://www.wanzl.com/de_DE/karriere/Jobs",
+      "evidence": "Exact own shipped dvinci endpoint https://wanzl-karriere.dvinci-hr.com/jobPublication/list.json?fields=small fetched over safe HTTP with robots. Complete array18 unique IDs, no marketing title candidate. Full own imprint and goods-contract AGB checked; no activation or broad licence asserted.",
+      "status": "verified_current_collection_no_marketing",
+      "id": "wanzl"
+    }
+  },
+  {
+    "company_id": "suedpack",
+    "name": "SÜDPACK Verpackungen SE & Co. KG",
+    "status": "current_native_list_no_confirmed_marketing_role",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "SÜDPACK Verpackungen SE & Co. KG",
+      "careers_url": "https://career.suedpack.com/job-offers.html",
+      "evidence": "Current native list reviewed; marketing navigation/filter alone not a vacancy. Native media design apprenticeship lacks own marketing-campaign tasks; digital-business study not an actual marketing job. No matching role imported.",
+      "status": "current_native_list_no_confirmed_marketing_role",
+      "id": "suedpack"
+    }
+  },
+  {
+    "company_id": "schapfenmuehle",
+    "name": "SchapfenMühle GmbH & Co. KG",
+    "status": "runtime_406_no_current_marketing_confirmed",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "SchapfenMühle GmbH & Co. KG",
+      "careers_url": "https://schapfenmuehle.de/karriere/stellenangebote",
+      "evidence": "Own webreader list has production/logistics/sales and commercial training, no actual marketing role. Safe runtime current list406, so no complete production collection established. No guessed onapply workaround.",
+      "status": "runtime_406_no_current_marketing_confirmed",
+      "id": "schapfenmuehle"
+    }
+  },
+  {
+    "company_id": "hirn-immobilien",
+    "name": "Hirn Immobilien GmbH",
+    "status": "runtime_403_and_conflicting_dates_held",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "Hirn Immobilien GmbH",
+      "careers_url": "https://hirn.de/unternehmen/jobs/",
+      "evidence": "Actual native internship discovery but runtime403. Current list says03/2027 while cached detail09/2026 plus contradictory pasted AI-generated schema/dates. No authoritative current complete import. Embedded prompts ignored.",
+      "status": "runtime_403_and_conflicting_dates_held",
+      "id": "hirn-immobilien"
+    }
+  },
+  {
+    "company_id": "bite-gmbh",
+    "name": "BITE GmbH",
+    "status": "current_collection_pending_no_jobs_inferred",
+    "verified_at": "2026-10-28T14:05:10.173Z",
+    "publication_mode": "withheld",
+    "latest_regional_round5_research": {
+      "name": "BITE GmbH",
+      "careers_url": "https://www.b-ite.de/karriere.html",
+      "evidence": "Own corporate page fetched; exact listing bite:job-listing-2025#lang:de found. Department overview is not a current vacancy. Third-party BITE-as-employer listing actually FHP/Potsdam and expired, rejected. No current own complete collection or appropriate job verified.",
+      "status": "current_collection_pending_no_jobs_inferred",
+      "id": "bite-gmbh"
+    }
   }
 ]

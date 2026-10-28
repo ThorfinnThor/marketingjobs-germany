@@ -16,7 +16,7 @@ export const categories = [
   ['seo-organic','SEO / Organic Growth', /\bSEO\b|organic growth|suchmaschinenoptimierung/i, false],
   ['affiliate-partnerships','Affiliate / Partnership Marketing', /affiliate|partnerships? marketing|partnerships?\s*[&/]\s*influencer marketing/i, false],
   ['digital-marketing','Digital / Product Marketing', /(?:online|digital|product|produkt)[ -]?(?:marketing|marketer)/i, false],
-  ['brand-marketing','Brand / Markenmarketing', /brand[ -]?(?:marketing|manager|management|strateg|communication)|marken(?:marketing|manager|management|strategie)/i, false, true],
+  ['brand-marketing','Brand / Markenmarketing', /brand[ -]?(?:marketing|manager|management|strateg|communication|partnerships?)|marken(?:marketing|manager|management|strategie)/i, false, true],
   ['content-marketing','Content Marketing', /content[ -]?(?:marketing|manager|management|strateg|creator|erstellung|optimierung)|content writer/i, false, true],
   ['social-media-marketing','Social Media / Community Marketing', /social[ -]?media|social[ -]?strategy|social[ -]?marketing|social[ -]?commerce|community[ -]?marketing/i, false, true],
   ['influencer-marketing','Influencer / Creator Marketing', /influencer[ -]?(?:marketing|manager|management|expert)|creator[ -]?marketing/i, false, true],

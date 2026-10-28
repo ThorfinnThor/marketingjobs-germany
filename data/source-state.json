@@ -5164,15 +5164,15 @@
   },
   "attacke-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:16:02.503Z",
-    "last_success": "2026-10-28T10:16:02.503Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
     "observed_ids": [
       "jobs"
     ],
-    "processing_version": "b0d8ed9987650365ce2773e2f8b8cc66a8fbcee2ba797a73a818070bb7d67cbf",
+    "processing_version": "6dd4c4bba651a7de5eb32e7b9549163a1f3ffbe1d6b4b8dd265cdd36df03517c",
     "etag": null,
     "last_modified": null,
     "error": null,
@@ -5229,22 +5229,22 @@
   },
   "baetter-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
     "observed_ids": [
       "performance-marketing-managerin"
     ],
-    "processing_version": "7cb614c7fa2ef9d287ec271a3ae277c776b4e48121720e48af9af9280947d893",
+    "processing_version": "9f68c28476eac495ed3ee3235ed8d45bf6bd23babb55b75e029fba915cfa7f2c",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "performance-marketing-managerin": {
         "fingerprint": "f2726f2bc93aa65369a196e3de5050f1a591913cf47b5fcb0c0d29b5ea1fc578",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
@@ -5316,8 +5316,8 @@
   },
   "bergfreunde-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 14,
     "accepted_count": 1,
@@ -5337,21 +5337,21 @@
       "aushilfe_im_bereich_lager_und_logistik_m_w_d",
       "teamlead_produktdatenmanagement_pim_e_commerce_m_w_d"
     ],
-    "processing_version": "51b6c97dc2ec3fe7a213cbb1b134c98ba583f770b74c4328cfd2449e0818fa27",
+    "processing_version": "8f70ae41d1691ed4f12fef991c8ec152c51b1659fc9f53d9c5820e887f01664d",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "sea_manager_m_w_d": {
         "fingerprint": "b5e98f83edd81c0c31b0d7e16993765dc67590293a0bea3775fb434cf5138b97",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
   "betten-scheel-round4": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 6,
     "accepted_count": 1,
@@ -5363,14 +5363,14 @@
       "auslieferungsfahrer-moebelmonteur",
       "schreiner-tischler"
     ],
-    "processing_version": "7d36f47fe0e98fdf354350896e771efc987e6c50c702cacfe8b8ccb6091395ca",
+    "processing_version": "d14edfc0cd098ae9993f8f5b7dc1e51570e992c67538388d842ab03479c75f17",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "online-marketing-manager": {
         "fingerprint": "0f1282505b4ac18098f87afae5d65c36b1ce8d4110ff76df6a1862239d9aab85",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       }
     }
   },
@@ -5429,6 +5429,21 @@
     ],
     "processing_version": "9015f53a399b0156bbc9d53fa2290f51b50fe60ffbb4e988b9f27fcee4b8f7a5",
     "etag": "\"94ba60d2ebbc3ac6bb02fdf46d127dd1\"",
+    "last_modified": null,
+    "error": null
+  },
+  "bisonaire-personio": {
+    "status": "complete",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2729444"
+    ],
+    "processing_version": "85caac4dee174177ef96447d3c32621643f85da4245a77cff2988e26900a404d",
+    "etag": "\"2bc2c265ef578f7a5026e22b99212ff7\"",
     "last_modified": null,
     "error": null
   },
@@ -5527,11 +5542,11 @@
   },
   "burda-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
-    "raw_count": 50,
-    "accepted_count": 1,
+    "raw_count": 46,
+    "accepted_count": 0,
     "observed_ids": [
       "301089",
       "301049",
@@ -5541,11 +5556,9 @@
       "301056",
       "301171",
       "301045",
-      "301052",
       "300928",
       "300927",
       "300919",
-      "301169",
       "301165",
       "301043",
       "301058",
@@ -5553,7 +5566,6 @@
       "300923",
       "300911",
       "301170",
-      "301055",
       "301168",
       "301172",
       "300917",
@@ -5579,26 +5591,20 @@
       "301179",
       "301178",
       "301041",
-      "301062",
       "301167",
       "300936",
       "301061"
     ],
-    "processing_version": "6daa56df1b98e98f87224bb2b95cfac0866b0e057f5b7a6820d28a72dccfd2bc",
+    "processing_version": "8678c19a3d9e1a8d7c1ad73ba771070ac44871e050980d9209a03d02522ad724",
     "etag": null,
     "last_modified": null,
     "error": null,
-    "detail_cache": {
-      "301052": {
-        "fingerprint": "1742730aa639bc60c56280147638828f61a0198bfa5dbe39dd605b3237aa29bd",
-        "verified_at": "2026-10-28T10:40:27.313Z"
-      }
-    }
+    "detail_cache": {}
   },
   "carnegiea-local": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 9,
     "accepted_count": 2,
@@ -5613,35 +5619,35 @@
       "3004e0432bba460d932074fdafcff95d15e3d6c0",
       "9f85c2e2c8e863d97f8f139b5314c2092980f44c"
     ],
-    "processing_version": "979c5281135a23266f0bd24c50c832712f38472e9a61bf3c6d563bb0ad98bcf2",
+    "processing_version": "ef2adc2a1ff3fc2dc0d7959e47d140345aaebf969b349cd94e5d530faf0ff86e",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "522308dfa5fc73964f795031ccedbfd74c008ba6": {
         "fingerprint": "fafd63274c88798154c6f45dfd4b838d072cbaa0cc27b3ca325ef44a682a6c63",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       },
       "c4855d0a917213487982b1c88a345e6641ed4650": {
         "fingerprint": "c5c8465dabec952f63f89dd8737d570c459bf7085eafdf546c387a8c1de4a5d1",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       },
       "17ed83518ac9dcfc74488a880c666f756a1b302a": {
         "fingerprint": "fca34197a34587902635a7d805eb0a295f635fa51093e71047109e381c6d698e",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       },
       "1e4806fa8c5ef3fc94201968ce816c6742e0270d": {
         "fingerprint": "4b2685f5f8b2b9ceaf56768c50f3be02b65608907c09e7e9d9f062f9193dd075",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       }
     }
   },
   "compassio-regional": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
-    "raw_count": 801,
+    "raw_count": 802,
     "accepted_count": 1,
     "observed_ids": [
       "766-37-1386",
@@ -6444,23 +6450,24 @@
       "766-1-2600",
       "766-301-3404",
       "766-20-3405",
-      "766-20-1678"
+      "766-20-1678",
+      "766-20-946"
     ],
-    "processing_version": "48f27886659539396ff7c35931d710187c13239209e4641ad7e815d7a287b627",
+    "processing_version": "5e05c0158ca3e33cc5044a3869120b07feb883bf56571385a6c0f2508d471fea",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "766-200-127": {
         "fingerprint": "65121fdfb035b6979a1ecc237cddaf3fb52e05840a5118741e4304bdb27e08a1",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       }
     }
   },
   "customlytics-personio-html": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 5,
     "accepted_count": 4,
@@ -6471,33 +6478,33 @@
       "2424953",
       "2424926"
     ],
-    "processing_version": "1b3d516b946b70521d639d0f5355172b31de26ba1a32a4374d5ed1d7bf36d04a",
+    "processing_version": "e7235db52f825fb24ad1ecfd5946041f9b426e303076537e9cef3a7d4e1e4d39",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "2424837": {
         "fingerprint": "d0f56c347df246d49aa9f4ceb6d4d4b60aab894bbb37f0d6450322dad2e5caa9",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2424926": {
         "fingerprint": "a3dcc3a65e02093b1e8ea9afe00a1b637cd7d8f82b09384afd77952c6fccfc3d",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2425035": {
         "fingerprint": "16734fa79d53c77a5be28e4b3a42261434461d318f892757ef946ee57ab3a89d",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2425042": {
         "fingerprint": "97050ccd33d6e72c80a263eefebd48788dde9bec047c118f8ebd6e486e477d97",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
   "decathlon-commerce": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 35,
     "accepted_count": 5,
@@ -6538,34 +6545,34 @@
       "2037803-34661695",
       "2037801-34647887"
     ],
-    "processing_version": "71eeb1884a5d55cfbc2b276a7fa527b7d47bdd69cc6966af9f7a11410c9371df",
+    "processing_version": "5e8bb8245eb3c17777dd516c9dfcd3ac7f36b1b7628d0c506a61f70bbee4c41e",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "4656881-78981175": {
         "fingerprint": "d3675f6de0d214b795d22dbeec799872d2a4ebb0e3677403d2e649e6304f378d",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       },
       "4653141-78981175": {
         "fingerprint": "a1b3066fcea157fa8c115ca8b450a791f09e3d5f8424665707a8284b0ca7ca95",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       },
       "3906467-78976945": {
         "fingerprint": "9bb5132cab7cfc3b4c016156d17d06b29a2fb1547fbd453f0d117ca752fe6d52",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       },
       "3906467-103861451": {
         "fingerprint": "e48753a0293bfba72d679cd924e53c4630ec6ebdd0850702d7f984123a4521de",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       },
       "3906467-103861455": {
         "fingerprint": "b48cdedc6e4b40d8809a910866af6ec4de14e1927e15917dd9f65c0cf41dcdeb",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       },
       "4646187-78976945": {
         "fingerprint": "8aa487d69c21cd30ec50a2db1e675af3cf529bf11e088048b4cb0d3c7682a90b",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       }
     }
   },
@@ -6612,8 +6619,8 @@
   },
   "deitron-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 12,
     "accepted_count": 5,
@@ -6631,34 +6638,34 @@
       "frontend-entwickler-bzw-webentwickler-m-w-d",
       "ausbildung-zum-fachinformatiker-fuer-anwendungsentwicklung-m-w-d"
     ],
-    "processing_version": "db372b933e4e05f0b5157ebb0c210d1adc629c38e548d9925cce7f3e35a48b9c",
+    "processing_version": "3a9d1b5b01c5a73c90450a8a592c3357ada0043fb7a9f5c740850158ca5df6af",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "online-marketing-manager-fuer-performance-creative-performance-creative-manager-m-w-d": {
         "fingerprint": "52963d09c8a5ccb92c12c273c09bc1e3eeae29252e882639dab7955d44dabe34",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "mediengestalter-digital-grafikdesigner-schwerpunkt-online-marketing-m-w-d": {
         "fingerprint": "538315f761b70f6f3a3745aadaa69e05e70b56890f5de18603bf6e6d65f7791d",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "digital-marketing-online-marketing-manager-m-w-d": {
         "fingerprint": "4f2d50e4314dc14c594dc1523e2419b42fba773a5f349fefacf34a7ffb4b7abd",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "ausbildung-kauffrau-kaufmann-fuer-marketingkommunikation": {
         "fingerprint": "e10b521686e6ad2d4d77be552ec11a5c4dba728acfcf91c5b9917482edbb2fe9",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "online-marketing-manager-paid-search-m-w-d": {
         "fingerprint": "b582adca117177443670202405668f505a151e8baf9bb6b2a2f6b4730a1a39ad",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "performance-marketing-manager-m-w-d": {
         "fingerprint": "aa09800a07329df16e8071f1c37033df8882797a0c2c0615ba955a0159bcdad2",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
@@ -6839,8 +6846,8 @@
   },
   "diehl-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 2,
     "accepted_count": 1,
@@ -6848,14 +6855,14 @@
       "leiter-m-w-d-marketing-und-vertrieb-produktbereich-schutzsysteme",
       "werkstudent-m-w-d-marketing-mediengestaltung"
     ],
-    "processing_version": "05d897e92792d2f8116d96f37552400689029ffd63063e9158c6e25cb30f2808",
+    "processing_version": "a4a3107302409665d2f236a4d09f621f66b423627bbdf9fbd3b7249142d88410",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "werkstudent-m-w-d-marketing-mediengestaltung": {
         "fingerprint": "31e58939321bef370c09f46cc03ed3d30c0f04f6c69c2ada75f6639acad7af5c",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       }
     }
   },
@@ -6971,10 +6978,10 @@
   },
   "emil-frey-trade": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
-    "raw_count": 218,
+    "raw_count": 219,
     "accepted_count": 1,
     "observed_ids": [
       "33981079",
@@ -7194,9 +7201,10 @@
       "68311558",
       "68337478",
       "68339263",
-      "68339943"
+      "68339943",
+      "68372347"
     ],
-    "processing_version": "cd09db126d5b9f6bcb5463a7b30eed7e5482bea9b83c25aa5aafb9de6a02942b",
+    "processing_version": "f767a4b38e73bc6be503e0d59144ec04efa793dd711134048dd0478aff0983b0",
     "etag": null,
     "last_modified": null,
     "error": null,
@@ -7239,8 +7247,8 @@
   },
   "erwin-hymer-group-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 69,
     "accepted_count": 1,
@@ -7248,19 +7256,19 @@
       "3677294",
       "4462391",
       "4395700",
-      "4462363",
       "4406641",
+      "4462363",
       "4574564",
       "4445385",
       "4554754",
       "4553704",
       "4547940",
-      "4390879",
-      "4390934",
-      "4390818",
-      "4390514",
       "4390627",
       "4390750",
+      "4390818",
+      "4390879",
+      "4390934",
+      "4390514",
       "4547232",
       "265918",
       "264732",
@@ -7275,15 +7283,15 @@
       "265919",
       "4512338",
       "4512302",
-      "4511623",
       "4508488",
       "4508551",
       "4508439",
+      "4511623",
       "4511587",
       "4499036",
       "4498654",
-      "4498621",
       "4498589",
+      "4498621",
       "4498998",
       "4498547",
       "4498469",
@@ -7294,9 +7302,9 @@
       "4447541",
       "4438800",
       "4421798",
-      "2200907",
-      "2200906",
       "1178209",
+      "2200906",
+      "2200907",
       "4300151",
       "4252838",
       "4230028",
@@ -7315,14 +7323,14 @@
       "55654",
       "1310243"
     ],
-    "processing_version": "265e9572fe14206cc1f48f5524e1d9bb0e0f59c9d049591c6d338e8079b0a8f5",
+    "processing_version": "5cb855a621c3f0afc2dfa62bcb9bf8f26a67c02b9db148d85168254ac469218f",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "3677294": {
         "fingerprint": "43e7b3a83060b465d363a92f4b0b87948317f6b9501e4b34b65eef6fd6aaa53e",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       }
     }
   },
@@ -7444,8 +7452,8 @@
   },
   "fahrradprofis-round4": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 7,
     "accepted_count": 1,
@@ -7458,7 +7466,7 @@
       "saHeading6",
       "saHeading7"
     ],
-    "processing_version": "5457004077ed61a858378c087c2b12e2ae1110ffd8f415c239e890eca0cce32c",
+    "processing_version": "f6a22ddfbbcc840f52440f19db98482a8037320f38e14dab0d1d7b68653e47ce",
     "etag": null,
     "last_modified": null,
     "error": null,
@@ -7466,8 +7474,8 @@
   },
   "falch-regional": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 23,
     "accepted_count": 2,
@@ -7496,18 +7504,18 @@
       "tnew67c947ff96b12263280124",
       "tnew674996949c563295494675"
     ],
-    "processing_version": "4f27c32bc39fb77c862c7afcf7d2c5be2366c0762629b9af46c0f4e551eaf54b",
+    "processing_version": "a767fcf995c1e9e9021fd966813184eced344ebffb714a9b53119e003d7f591e",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "tnew69e9ea438446c355331872": {
         "fingerprint": "4884bbdf5f8cb4e441bd2fa4368a2f819b78375e1f279736b1190d5bb3567a6d",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       },
       "tnew69e9e68874c46440620555": {
         "fingerprint": "3f23a68f4f4c36d1cb9b24fb6388bac75ed17340c1274b2c00e2abb3a69c7aa9",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       }
     }
   },
@@ -7685,8 +7693,8 @@
   },
   "hama-trade": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 23,
     "accepted_count": 1,
@@ -7700,7 +7708,6 @@
       "8a70ab828dea8abf018f614546740448",
       "8a70ab829e21e80501a05804ebf06a2f",
       "8a70ab829e21e80501a0d304cd542e49",
-      "8a70ab829cd81075019db1dfb9a35aa2",
       "8a70ab829e21e80501a04343831166d3",
       "8a70ab829e21e80501a14e05dff657d7",
       "8a70ab828dea8abf018f3d37e47070f4",
@@ -7713,9 +7720,10 @@
       "8a70ab82995d5fec019c761c55265841",
       "8a70ab829e21e80501a139b494cd2a43",
       "8a70ab829e21e80501a1307cb2b925b5",
-      "8a70ab829e21e80501a1638f99e71acc"
+      "8a70ab829e21e80501a1638f99e71acc",
+      "8a70ab829cd81075019db1dfb9a35aa2"
     ],
-    "processing_version": "cddc85e5f6119e271576a52abeb70cab4e304be3b23f27fdbcded56e983d075f",
+    "processing_version": "927559602cd92481dfe241d5765943ed77e8458fe333e0cdbc5fa05ecdeb7abd",
     "etag": null,
     "last_modified": null,
     "error": null,
@@ -7723,8 +7731,8 @@
   },
   "hammer-sport-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 22,
     "accepted_count": 2,
@@ -7752,7 +7760,7 @@
       "DYXO7WQ",
       "GGI49TP"
     ],
-    "processing_version": "ac862177d08ec6d0ce7b9fc724bca00928e0b3793d5b7f52f0b64c979fb3bd6d",
+    "processing_version": "dd38084a2dcab7190eff2bfe6fd0bc8f9127257097def7c9a139aa81bdb9bbfc",
     "etag": null,
     "last_modified": null,
     "error": null,
@@ -7833,8 +7841,8 @@
   },
   "hirschen-public": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 42,
     "accepted_count": 15,
@@ -7882,74 +7890,74 @@
       "13937",
       "13936"
     ],
-    "processing_version": "bcad606c81566ac3d31b90d3a7a63368a93267404bcc00cc5a3c8381c91a6730",
+    "processing_version": "55756283164b6cb4a86602e94e821ec52e1203b483cce8d11975df1388d1dc15",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "13938": {
         "fingerprint": "7c444bd4c41c47062bfd5dff684d80864185ec5c0ef1f3c4b0665325b62a8bc7",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "13940": {
         "fingerprint": "895c49d5a1ba23faf213445f873d59776bedabf5c50ebcd206386059233025a6",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "13944": {
         "fingerprint": "b652e63f93cde68a60c3caede0afc97bf0eb8cb8a6a06d1de7e9b56689c45d65",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "13945": {
         "fingerprint": "e5a42c84f6d51bcb54b152aa278fe69e6d36fb51f8780895372505720f8f553f",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "13946": {
         "fingerprint": "2c26d314b1d7ff8c8583bfa9348198a2a086a010e8ab10c92dea1a08db307ad5",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "13947": {
         "fingerprint": "6e9fcb7f85f2ae8510edb795d2e428ca32e27438ec161b8de1af08bb77c07957",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "13956": {
         "fingerprint": "c441684490c6d4b0eca8e618393708291048784c7fdc93a55b36e9a6c0688172",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "13957": {
         "fingerprint": "c3b6f6c00650747c14076848b0a087a01c07b5fe74c5aa253445d52afce6d90f",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "13959": {
         "fingerprint": "1be36a055a0868839aebd557e2b1d0bf80f7e6d9bcc6a25854e6372db318edd1",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "13960": {
         "fingerprint": "c8c140688e21207fca46d48c5d4363fcc5f6dbc03b49a3a995d4bab836ade1d3",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "13968": {
         "fingerprint": "4815979efd46e5577645558a8258fe3d09bf4dcf1ed6d14806590de037faaccf",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "13969": {
         "fingerprint": "637b197da44024496ea9ccb23a10af0f995bd5314d0cf021d1d1d89d03e653b4",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "13971": {
         "fingerprint": "95b425cdedaa05e104a0873a10a4f45917608891635178ede59f5284110b74c9",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "13972": {
         "fingerprint": "bfe2c685d649c6d61484029f12c6ccae3598e8d25cfb6aacda30758c34311fcf",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "13973": {
         "fingerprint": "459c99c6bb1f50d14c400cf4f8c080d7f9fd1dad685aae97f9893eff475021ed",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "13974": {
         "fingerprint": "699ce0a52a5076147d10fa182aa762caf1bc60e4c6b8f5592278dc1d8b0d5a8e",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
@@ -7968,8 +7976,8 @@
   },
   "intersem-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 2,
     "accepted_count": 2,
@@ -7977,18 +7985,18 @@
       "werkstudent",
       "online-marketing-manager"
     ],
-    "processing_version": "79cc419df122c902613d42df78d56e66e9e5c48c72a747a1d0fbfb8dcbf57d09",
+    "processing_version": "ac399d14be1a87845443387a639d27ccc47f3d1d115ab3f625d88c3beb61f594",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "werkstudent": {
         "fingerprint": "40e40f9434a3cd3572346d9ea3f0672600ac9311463950d74168fba9958db87b",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "online-marketing-manager": {
         "fingerprint": "b7c787ff6682696b7b0768ccfea3d2ded428523a322b7e7880250ba79d1245ec",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
@@ -8011,8 +8019,8 @@
   },
   "itlogware-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 2,
     "accepted_count": 1,
@@ -8020,14 +8028,14 @@
       "initiativbewerbung",
       "praktikum-werkstudium-im-marketing-w-m-d"
     ],
-    "processing_version": "1bfb9abdeb3867b0558ad0c14d694ec37f7511025ec719b988e7a2a81e9e5b05",
+    "processing_version": "e13800dabd1fac421496fc65b8d4a73e87ebfda8b4972b3b7ef2df0dc1dd8d33",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "praktikum-werkstudium-im-marketing-w-m-d": {
         "fingerprint": "e065355cc116307c2ccb72bf820a37cf0dd1c414a19da49629a216acf156058f",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
@@ -8264,8 +8272,8 @@
   },
   "justaddsugar-personio-html": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 5,
     "accepted_count": 3,
@@ -8276,22 +8284,22 @@
       "2784464",
       "2764896"
     ],
-    "processing_version": "f0a38387e03827862079afbdd5be8f2bb5da918527259599c1dd7f6b3713778a",
+    "processing_version": "3cc09d3508f2b514bafe083846800da18f1fed961da1da2787585275bcfd40ed",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "2764896": {
         "fingerprint": "fe6e1fc2c822626f2663e0d3685da44a0f245601d0c58a6e1a72e240ad9f818a",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2777057": {
         "fingerprint": "1cbd5fe9771e96c929f770fbf6d8f367b0a89da0c080966e04a2a25fd9f49e98",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2784464": {
         "fingerprint": "195915bf74252a51358aec34ea12473797596e6ba868981286987590bac9d2ea",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
@@ -8345,10 +8353,10 @@
   },
   "kaercher-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:09:35.722Z",
+    "last_success": "2026-10-28T14:09:35.722Z",
     "complete_snapshot": true,
-    "raw_count": 257,
+    "raw_count": 252,
     "accepted_count": 2,
     "observed_ids": [
       "1369870155",
@@ -8454,7 +8462,6 @@
       "1356530655",
       "1356627555",
       "1365317655",
-      "1332219455",
       "1373318255",
       "1373264855",
       "1365257055",
@@ -8484,7 +8491,6 @@
       "1368837555",
       "1356233255",
       "1343447455",
-      "1364989355",
       "1365005555",
       "1361691455",
       "1361750855",
@@ -8493,6 +8499,7 @@
       "1365008755",
       "1364988055",
       "1365007855",
+      "1364989355",
       "1373102755",
       "1373101655",
       "1373102155",
@@ -8518,7 +8525,6 @@
       "1372747755",
       "1372834155",
       "1372747255",
-      "1353075855",
       "1368166555",
       "1371420455",
       "1372630855",
@@ -8554,23 +8560,21 @@
       "1359597455",
       "1367688555",
       "1367720755",
-      "1335636055",
       "1367722555",
-      "1335639255",
       "988229355",
+      "1335639255",
       "1370976555",
       "1363489555",
       "1370781055",
       "1370748455",
       "1370743255",
-      "1370739955",
       "1370856655",
       "1342153655",
       "1370597555",
       "1370630455",
       "1335376055",
-      "1348980555",
       "1360041855",
+      "1348980555",
       "1370460855",
       "1370537855",
       "1370495755",
@@ -8599,7 +8603,6 @@
       "1370304555",
       "1348660055",
       "1365512755",
-      "1364990155",
       "1370168055",
       "1370213055",
       "1370231055",
@@ -8609,26 +8612,26 @@
       "1366270755",
       "1347884155"
     ],
-    "processing_version": "265095377feeb5a56ceb5f17d081accac4d81684917738fbab7abb3b198c08f2",
+    "processing_version": "37ccc80fafe13c7613d8b6140e5fb776855decf5360ab5617d3d8897238a53ea",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "1362537455": {
         "fingerprint": "fa47b4779f85f5658a7f0c05ff85c5bf8c14c52756a74c40d7c7e6f171b232d5",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:09:35.722Z"
       },
       "1364895955": {
         "fingerprint": "92e4fcde5fc5f0aca53c5f3de72a7cffee32f3e384d733bc409c4ea9ce21ba91",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:09:35.722Z"
       },
       "1365005555": {
         "fingerprint": "b4162db1c1f247e1771474632232e2aa78bc8f18448f74d5a5d7bee0339ad3ba",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:09:35.722Z"
       },
       "1369480155": {
         "fingerprint": "034f5bfb31a21c92ee1c0ddd11b16bb60a37afdefc1ff5b4dfc4bcf9dd949d53",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:09:35.722Z"
       }
     }
   },
@@ -8699,8 +8702,8 @@
   },
   "landig-regional": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 21,
     "accepted_count": 3,
@@ -8727,7 +8730,7 @@
       "317322",
       "317317"
     ],
-    "processing_version": "2678887fb0521746e724a84440859f8aaaf8b672832a06b35da869d20dd81c64",
+    "processing_version": "f29114fd5d4bc2366e75da81db0cc469a80011a92a916adb900fccb6b4be6ce0",
     "etag": null,
     "last_modified": null,
     "error": null,
@@ -8754,8 +8757,8 @@
   },
   "lidl-commerce": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 36,
     "accepted_count": 18,
@@ -8797,7 +8800,7 @@
       "751174",
       "750027"
     ],
-    "processing_version": "c75d8cd662898d441c03f9a239b00dbcad2abe301b6de726461f59419a87d972",
+    "processing_version": "32a69d31acd21d42bfdc1ead56cd941dcf65a09346243b359ce5da1dbd2fb5fa",
     "etag": null,
     "last_modified": null,
     "error": null,
@@ -8831,8 +8834,8 @@
   },
   "lucent-studio-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:16:02.503Z",
-    "last_success": "2026-10-28T10:16:02.503Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 7,
     "accepted_count": 3,
@@ -8845,11 +8848,55 @@
       "werkstudent-social-media-content-ulm",
       "freelance-videograf-editor"
     ],
-    "processing_version": "5e5119b459f96aa4b44f024e8835a2018c4295488e1a92b3f85748f12baf7d14",
+    "processing_version": "96c0acb9bb52be7103a9d0d47a9f23e061f3e749a7d4c3bc17a16df624b6f80d",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {}
+  },
+  "magirus-personio": {
+    "status": "complete",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
+    "complete_snapshot": true,
+    "raw_count": 30,
+    "accepted_count": 2,
+    "observed_ids": [
+      "2693329",
+      "2797710",
+      "2785935",
+      "2865026",
+      "2865035",
+      "2833654",
+      "2789380",
+      "2681045",
+      "2815122",
+      "2725892",
+      "2693724",
+      "2849503",
+      "2833154",
+      "2749998",
+      "2708211",
+      "2708202",
+      "2843067",
+      "2745448",
+      "2843076",
+      "2708075",
+      "2750499",
+      "2844742",
+      "2789690",
+      "2690898",
+      "2821508",
+      "2697223",
+      "2815163",
+      "2815152",
+      "2854373",
+      "2854458"
+    ],
+    "processing_version": "cbf0472a03eeaab4465d574ab5c1d2de5a2abd18c8c1d6ac4485df3992f653cb",
+    "etag": "\"f1deb1cf05b69ea01e151b44f4ea1fbd\"",
+    "last_modified": null,
+    "error": null
   },
   "mai-group-personio": {
     "status": "not_modified",
@@ -9008,8 +9055,8 @@
   },
   "metzler-commerce": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 1,
@@ -9019,21 +9066,21 @@
       "c3d991cb91a31a1c",
       "df162ca7c8003de1"
     ],
-    "processing_version": "d0dba5e6e34e1acc9be988b38912460362c2dd2a4c07e35bbf54ada0b8bd43f5",
+    "processing_version": "c7fb6b233802cf283ec29b747d794f1b0f36b8e09586d20164a79879fe0d65a0",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "c3d991cb91a31a1c": {
         "fingerprint": "179d655f76218e7260a0327420ef5feb5845a1d9bebd8c00717dbec76413df11",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       }
     }
   },
   "mihalca-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 7,
     "accepted_count": 1,
@@ -9046,7 +9093,7 @@
       "heading-ae6a989",
       "heading-2ba903d"
     ],
-    "processing_version": "146af0272342effa2b432722d3f5a67bb6e447469e45f4f7cc4bec308c263acb",
+    "processing_version": "eb75ec643d34b5f3d851e8dc3caab59d124b6318d9828a6ffb9fb483af007a00",
     "etag": null,
     "last_modified": null,
     "error": null,
@@ -9054,29 +9101,29 @@
   },
   "mindgruve-germany-personio-html": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
     "observed_ids": [
       "2805637"
     ],
-    "processing_version": "211873a43e576968a5e01f6f4da643da9199fa31dc1a254e712bd2527824a8b5",
+    "processing_version": "7ef153b747b9a6f65fcd0a80f1fa2650f838ad09e3db23ad6e4f052b6dfc0ad3",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "2805637": {
         "fingerprint": "67ff5fd7ea553cb20762b740f62b1e7236ab03473e0ecfeeee7580b7103c578e",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
   "motor-presse-commerce": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 15,
     "accepted_count": 3,
@@ -9097,22 +9144,22 @@
       "373",
       "286"
     ],
-    "processing_version": "d21a9147cc2289dd76d912ede28df36adfa2e93e74b2358d05c5d10df790155a",
+    "processing_version": "f447d9a2ee660693878b34edf5c2b3e309939dbf92187e96edeb628364cab3af",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "434": {
         "fingerprint": "aaaf37a09d3bb5b29e1287cb0f6ca5ef30de333520f5c4f09c1e657f86ea2dab",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       },
       "442": {
         "fingerprint": "78719bb871e106680eccccc60f30c915af41687e16fdbac12ffbd818bcb5446f",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       },
       "456": {
         "fingerprint": "f17fb27f2b7a993f5715ec7ad8924a99e1ab8e372cbc36911eb53dd164461e3d",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       }
     }
   },
@@ -10073,8 +10120,8 @@
   },
   "naturtreu-personio-html": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 8,
     "accepted_count": 4,
@@ -10088,26 +10135,26 @@
       "2799158",
       "2781943"
     ],
-    "processing_version": "449c684ee1d948a745fc4cb5a81832e832144170c727024011d977f12840bbbf",
+    "processing_version": "aadbba2b182a0afcad9904081e38fac8cb29e34458abed50234dde6f76412764",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "2781943": {
         "fingerprint": "fe9050abf042fdbe9f9c0dbeb119b1f35fd32f5a1aa11cee69bdc2e0d7c8a61b",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2799158": {
         "fingerprint": "9d630f0b2e0e6992f70c8ccc87f87f3d37d823f78a0dbe39fd235eab9745b8ce",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2807689": {
         "fingerprint": "c16ba181489e8064e010a43ca17649b49bb92f460b17e761ab12a3768b8b329f",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2825408": {
         "fingerprint": "811dcc87011ea6e807d1e0e932441d262e7b459aa061fb07eb38bde09ee7544a",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
@@ -10235,12 +10282,13 @@
   },
   "omr-jobs-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 53,
     "accepted_count": 31,
     "observed_ids": [
+      "digital-marketing-manager-m-w-d-hauraton-gmbh-co-kg-rastatt-054aa57d-d20e-4149-83f5-51fb2ec499c1",
       "director-marketing-all-genders-armedangels-social-fashion-company-gmbh-koeln",
       "manager-neugeschaeft-sponsoring-beratung-m-w-d-in-koeln-zu-digitalen-sponsoringformaten-social-value-gmbh-fuer-eine-bessere-gesellschaft-koeln",
       "retail-media-manager-m-w-d-queisser-pharma-gmbh-co-kg-flensburg",
@@ -10291,158 +10339,157 @@
       "werkstudent-in-marketing-m-w-d-paid-ads-creatives-boot1-gmbh-gruenwald",
       "senior-marketing-manager-in-b2b-software-m-w-d-kontextwork-hannover",
       "contentcreator-social-media-m-w-d-distorted-people-gmbh-muenchen",
-      "chief-marketing-officer-m-w-d-bodyfokus-gmbh-koeln",
       "senior-crm-manager-in-m-w-d-strategy-campaigns-omr-hamburg",
       "crm-automation-operations-manager-in-m-w-d-omr-hamburg"
     ],
-    "processing_version": "1aa7256cf6c0f17717a635973e98d45337cd048b8fe1b2a30c6576e072d3d906",
+    "processing_version": "d9a60beafab9927edfe7cada3fae038dbe488d7dfa192a925ab11058a25700e1",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
+      "digital-marketing-manager-m-w-d-hauraton-gmbh-co-kg-rastatt-054aa57d-d20e-4149-83f5-51fb2ec499c1": {
+        "fingerprint": "230ef645e3a921600f9fdc03826c2acbd42594c5f8b6e1fa3e3a302fe24b84f0",
+        "verified_at": "2026-10-28T14:07:35.834Z"
+      },
       "director-marketing-all-genders-armedangels-social-fashion-company-gmbh-koeln": {
         "fingerprint": "3085c4f197f224a524a95a775ceab2ddeb609723ee1798d763a6fd53a1b9b700",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "retail-media-manager-m-w-d-queisser-pharma-gmbh-co-kg-flensburg": {
         "fingerprint": "e54abebcda0504bc1f80c568af5c1b6293e8afc38448149e3fd33a960d119cf0",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "referent-marketing-und-kommunikation-m-w-d-teilzeit-25-stunden-woche-elternzeitvertretung-auf-2-jahre-befristet-mindener-stadtwerke-gmbh-minden": {
         "fingerprint": "139e4ea4f9a8f63262dd6dfb62d6d64c658a17c2c44fc373ecc8f365dea1b38d",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "teamlead-crm-und-customer-experience-m-w-d-hygi-de-gmbh-kg-telgte": {
         "fingerprint": "5a8fb2a55bbc412c50ea0b5dc5797cadb4f730d0a06874591cd43baaa3060639",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "performance-marketing-manager-w-m-d-logitel-gmbh-kiel-neumuenster": {
         "fingerprint": "b219c60403d794f4c59c4af8eae1ab4ca15d4bae2efdf7fb7a53df0ba5b63491",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "senior-performance-consultant-m-w-d-paid-social-lobeco-gmbh-muenchen-berlin": {
         "fingerprint": "8b4f4d4c2838cd71a675a1055d1ddd9a7e64a9f44001218e118565fa31f47bc8",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "werkstudent-marketing-kommunikation-energiewirtschaft-m-w-d-metergrid-berlin": {
         "fingerprint": "c69293d23b73134b0ffc3786d16774f3318c52905b2fb2008f0636a258c715d1",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "marketing-manager-m-w-d-dorothee-schumacher-mannheim": {
         "fingerprint": "f81bd05fe3836651e4b2949023ac3076c09d55045a0691a3ced2db981c504adc",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "performance-marketing-manager-high-growth-start-up-lisbon-or-remote-planeco-buildiung-gmbh-hamburg-lisbon": {
         "fingerprint": "5c675ae2c706de1d4d2c752f687029bf8f775ab8a6e4200f5594bbb15d85fb48",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "social-media-content-manager-m-w-d-schumacher-gmbh-mannheim": {
         "fingerprint": "a2ac53de75c8759d26f4f290a81edc6c4c58682d84652315128ee69874eb3f5a",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "content-performance-marketing-intern-m-w-d-lunary-hamburg": {
         "fingerprint": "331191631c27a2ac3f757cc014ac49d35e56b8b1666e51e067715925d892b532",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "data-analyst-w-m-d-schwerpunkt-marketing-digitalisierung-moehlenhoff-gmbh-bereich-mitarbeiter-salzgitter": {
         "fingerprint": "1e9752317272ee9957777ceb28a7be43d327ea75fd6bc2763302ab76ca21c385",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "head-of-d2c-brand-management-m-w-d-queisser-pharma-gmbh-co-kg-flensburg": {
         "fingerprint": "2c3e4e9748d4ea2d8e97f1b87322f74115104474a97773c5f9f506e1e25d422c",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "crm-lifecycle-manager-w-m-d-direktmarketing-kundenbindung-huk-coburg-versicherungsgruppe-coburg": {
         "fingerprint": "36f305b20ec574feda0e921fc9d363a7cbdf1744fe8b419965719fb5dcf01564",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "crm-lifecycle-manager-w-m-d-strategie-technologie-huk-coburg-versicherungsgruppe-coburg": {
         "fingerprint": "d8efe940e192b3ce1f5d04dd9ef1c86fedac7daa9aad1708e4cd74f4dabccc4c",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "online-marketing-manager-in-in-teilzeit-20-std-woche-dapr-gmbh-duesseldorf": {
         "fingerprint": "7df37b26d609c2b8df4921f85bdc5ee05c240f4c7f4c1f311f4585173b4673a5",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "vollzeit-marketing-m-w-d-paid-ads-creatives-boot1-gmbh-gruenwald": {
         "fingerprint": "61853a71881d9c8d84163a700a62acd7e8addcdb9949bb96168e02ea65903453",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "online-marketing-manager-m-w-d-25-30-stunden-i3-membrane-gmbh-hamburg": {
         "fingerprint": "d60698dfc1816aeb495f62f046c2de7014f1ead281a9d3c03e37df78a1bec318",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "social-media-manager-m-w-d-mittwald-cm-service-gmbh-co-kg-espelkamp": {
         "fingerprint": "b34eb38c2659fc3bfc255a89e92ac1376db0de31d91c7c83c9d937053d502c85",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "senior-seo-manager-ai-search-geo-m-w-d-dalma-berlin": {
         "fingerprint": "f8f32722d655e3e2b32e835e5506915fd541b7b5725320a108f09081683c8ef0",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "international-senior-brand-manager-m-w-d-fuer-die-marke-underberg-semper-idem-underberg-ag-rheinberg": {
         "fingerprint": "a267f12af171f49c0cf2732c13b948fca80ea9a7ddafe250365e590cfeff6fa2",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "online-marketing-manager-m-w-d-ewolff-gmbh-bielefeld-2ed3a59b-6fe2-448a-8421-b16cbdd42896": {
         "fingerprint": "b43d501c3aac1bd9642a6395d52169c8f230c7fe61c8fda9feac4687dde05185",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "sea-manager-m-w-d-performance-marketing-search-huk-coburg-versicherungsgruppe-coburg": {
         "fingerprint": "0c462c42e9cde6f3ebbfbcbf4ef0714e2eeaf3df3cdab15740e2dc0de282c65c",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "senior-brand-manager-in-m-w-d-festanstellung-vollzeit-leisure-one-gmbh-hamburg": {
         "fingerprint": "0863814f93cf6270cb4e7d8bd2aecf15aa236e371b4d07515f51359cbadb8bbf",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "google-ads-manager-sea-manager-m-w-d-festanstellung-vollzeit-leisure-one-gmbh-hamburg": {
         "fingerprint": "370c0031ade791470a4e024d5c384536dba41cca8b8d02b9eb127d2f3b61fba7",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "senior-implementation-consultant-marketing-technology-d-f-m-gateb-gmbh-hamburg": {
         "fingerprint": "30c94e52146af72617c4247f8ad6350fd226ad4afff25994fdd3016db0a7ce3b",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "content-performance-marketing-manager-m-w-d-lunary-hamburg": {
         "fingerprint": "d04daaf916ad6f4be3830e1758bdd7d8bb00beb59d5c79d76e93fe3a45936498",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "b2b-marketing-specialist-m-w-d-product-customer-value-dataforce-verlagsgesellschaft-fuer-business-informationen-mbh-frankfurt-am-main": {
         "fingerprint": "1aa39717367f6466959a3e632199be9663982f2e1419d9a4df43602e7c7726fd",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "senior-international-growth-manager-m-w-d-novafon-elektromedizinische-geraete-gmbh-weinstadt": {
         "fingerprint": "6fab8093be41995d03c01083df0905f87c2e9037299316015b2555c28a0c6e34",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "marketing-operations-performance-manager-in-m-w-d-sympatient-gmbh-hamburg": {
         "fingerprint": "f32460c9590f8ce921918e7a22476b3cd23b06a254c7f3c25b93e83e9bf63191",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "werkstudent-in-marketing-m-w-d-paid-ads-creatives-boot1-gmbh-gruenwald": {
         "fingerprint": "efa4d1f44d7711a4f1098d081d5c91263070c3021b8b60db6809fc338a5aa6e6",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "senior-marketing-manager-in-b2b-software-m-w-d-kontextwork-hannover": {
         "fingerprint": "4f3684c39a9caacc687f5c126b6c14ff71aaa801e121f03eadbfbafdff9e67ad",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "contentcreator-social-media-m-w-d-distorted-people-gmbh-muenchen": {
         "fingerprint": "7670dd725cd33018aea9d3adf3a00cf5d8f5da53ec88833f507ee152c094b105",
-        "verified_at": "2026-10-28T10:40:27.313Z"
-      },
-      "chief-marketing-officer-m-w-d-bodyfokus-gmbh-koeln": {
-        "fingerprint": "e063172f2e20d860ecf8c7f35298666c4e75bef8b49dc5bd4f443eed3cfb08d7",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "senior-crm-manager-in-m-w-d-strategy-campaigns-omr-hamburg": {
         "fingerprint": "71702a14f64b8adc4093aa3717319d19f43a36ae0f24bad7dfd1d367368f2fa9",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "crm-automation-operations-manager-in-m-w-d-omr-hamburg": {
         "fingerprint": "fbb0e715295bdbd1f2d6b14a1adbc2cd1dc3841f3a52c0b2050fb3ad32c576a0",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
@@ -10675,8 +10722,8 @@
     "error": null
   },
   "pilot-native": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T14:09:35.722Z",
     "last_success": "2026-10-28T10:40:27.313Z",
     "complete_snapshot": true,
     "raw_count": 19,
@@ -10705,7 +10752,7 @@
     "processing_version": "d063f9e6acd2b138e478f6518e242c6b136ff8591e4f5637c680f6d729e2ab94",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "pilot: Aufgaben/Anforderungen fehlen",
     "detail_cache": {
       "mediaplanerin-digital-m-w-d-x": {
         "fingerprint": "be3f2d62980ea6217c4628cb3db48cafde89b91fb65519e788c1f3f49d78b8ac",
@@ -10848,8 +10895,8 @@
   },
   "pn21-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 3,
     "accepted_count": 1,
@@ -10858,14 +10905,14 @@
       "online-marketing-managerin-mwd",
       "video-fotograin-mwd"
     ],
-    "processing_version": "a7b919529ea98a9cf9dfb1cab1fd17202686c97097b60415de6b494f96aae899",
+    "processing_version": "bbf83a243dbce0eb878f62a848cd81868a1114ee4ef574ef0b9afbb328e480b7",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "online-marketing-managerin-mwd": {
         "fingerprint": "398507537a283f32873e569bc7106efc8d58869be1e9506688d5dbc8d3c4581d",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
@@ -10887,8 +10934,8 @@
   },
   "port-neo-regional": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 3,
     "accepted_count": 2,
@@ -10897,25 +10944,25 @@
       "67525167",
       "67453112"
     ],
-    "processing_version": "1ff0ef9a425fb6130ae0dc01658a2ee264b97fff8e29ed896cc0b8c6154e19ad",
+    "processing_version": "f169d54b5b4d56f4b342b1b9f38d2bee9eed9b699cb15f49d56c8d7758b41403",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "67453112": {
         "fingerprint": "99556ddcb36ba92943ded1d8d7a2fc5873c1c7595cce993d8fda46924177aacb",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       },
       "67527312": {
         "fingerprint": "ac5fc8648ddcdf593c120373b073a5d315943c031cef503f565ccc9af529a196",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       }
     }
   },
   "projecter-personio-html": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 6,
     "accepted_count": 6,
@@ -10927,41 +10974,41 @@
       "2658713",
       "2774362"
     ],
-    "processing_version": "0135070218ff4622afe7db1a7165cb9d847c44963c671d3b705d468298fa43c4",
+    "processing_version": "7475d19452d07207ad129ac23a1ac51e0043b4da30eeeb335502458c29e90c8b",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "2658713": {
         "fingerprint": "6856ab6a174e3c9b66af29a1741dedc7347f75bd940e249a05831d2d275f9270",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2658779": {
         "fingerprint": "39372d26b718401a9b23009f75d4d5379b651b4b7f504b2573ebc6ede0d34bad",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2774362": {
         "fingerprint": "f39620d81b6b99a9d7f3d422843eb964cd62e0774f21ef254d118504838db891",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2814831": {
         "fingerprint": "8e2283bd889449741a4cd209ed179bb22661220cfbb16fbb9d162269979abdb8",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2821069": {
         "fingerprint": "14ab651c594ce1dc1d834abc12728d5bd24eeb1a722e7c2d8841982fc732ae87",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2852968": {
         "fingerprint": "b52df45746f27d5c96c077092b2ce77467d57ef2139a4c08d810d33ee8698d42",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
   "provitex-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 2,
     "accepted_count": 1,
@@ -10969,14 +11016,14 @@
       "karriere-shopware-6-full-stack-entwickler-m-w-d",
       "karriere-sem-manager-m-w-d-schwerpunkt-seo-konzeption"
     ],
-    "processing_version": "31dc329a3ceb1d43058cff290acead05837436f6708651087cd73dfb487454be",
+    "processing_version": "58ac8f854458256c7dd7064d61e30144716fc2014d8ab155b4148fac2a69825a",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "karriere-sem-manager-m-w-d-schwerpunkt-seo-konzeption": {
         "fingerprint": "f3f1494dc7acb428fee6df6e4c80d3fc822fa2147f39ecab56b3db5779e2ea3a",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
@@ -11349,8 +11396,8 @@
   },
   "roma-regional": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 42,
     "accepted_count": 1,
@@ -11398,27 +11445,27 @@
       "c1c6263f07cbfdaa40fc801436697f681460bff4",
       "a4a57fbf81d522a8ed10813348176b54b6608f06"
     ],
-    "processing_version": "840572a3895717cc3ac0bf1775affe07247f682186c5731f8d6a8f23d0af2167",
+    "processing_version": "5120b417db06f1821a3cbe37438b2d6747390fcdce3d855c7058c3f809829e7d",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "dae4f7327ad01ca251f5326a20341d4df8ea00a4": {
         "fingerprint": "a0089fb0291647cf1769e1f4b956f8f18f46d57d0943c5c012dc20d4b0a2c811",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       },
       "c1c6263f07cbfdaa40fc801436697f681460bff4": {
         "fingerprint": "85002cb1bfab440e01243487dd9378ba4d9b7b54ac5edf76869b78b27c117412",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       }
     }
   },
   "rosental-organics-personio-html": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
-    "raw_count": 15,
+    "raw_count": 18,
     "accepted_count": 7,
     "observed_ids": [
       "2830892",
@@ -11428,51 +11475,54 @@
       "2855266",
       "2812720",
       "2829499",
+      "2865144",
       "2763371",
       "2858617",
       "2840968",
       "2571045",
       "2665662",
       "2795090",
+      "2858059",
+      "2696115",
       "2758312",
       "2819590"
     ],
-    "processing_version": "56f7e78655ff767ff06def70fcb9adc9200c1d5957e31c4d916a34dc1beb8335",
+    "processing_version": "50b24dd9c71f1081bd0b53b12f8e26484b101ed86166152017ea3cd8ec9b9efe",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "2571045": {
-        "fingerprint": "d3ea8d0eeab7966633b1dfb03b3fe9db781901d389e26b6853649633fc5bdd1c",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "fingerprint": "fe081634f5ed2748ea3b76f5696b4377ef21cb2d433cbc37d3d97601617eb967",
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2598864": {
         "fingerprint": "64e0a6cbdb4c106e093566d7fdeb7e28308554d0b0df35b85f16113d4bd6586f",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2674061": {
         "fingerprint": "d8ba6cc38faf3108a442fb03e17c356bce77cc1c26be9c0878ffcd68fa0020fe",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2742931": {
         "fingerprint": "84290f8761cd33400231a7b31c5273791af66b788c059ce849718bfdee3a087f",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2795090": {
         "fingerprint": "6abb65068dc19ab9b400d601de3a2ffa348c93e2f787961749f3ab83a5f7af91",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2812720": {
         "fingerprint": "8c54da1bbc99192336023a8e55f061da6ffef6883f9977f1ba6a505902309b43",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2840968": {
-        "fingerprint": "ffe51b48bea6e7a6e46727d0aab249aeaefb97b2a7e32f0765fd23092c996fee",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "fingerprint": "9ef6e0ea2dcc2919f7bf4b474b745d33e6cf73a7c1114073598886d7db872738",
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "2858617": {
         "fingerprint": "8b08b70b6b96a70f49827169465aad459257bed565a00710520ea0cf21be7598",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
@@ -11527,8 +11577,8 @@
   },
   "schwoererhaus-trade": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 46,
     "accepted_count": 1,
@@ -11580,21 +11630,21 @@
       "1d5a9fb71a4881e9",
       "5e6b0e37a64301ae"
     ],
-    "processing_version": "af72e51129247748c76cc14d137aeae205a985edec46aa848a6d8bd591f249db",
+    "processing_version": "981a22741584bc7854b38b9a124cee89f30f54c1afb8a6a34134bbab6a6ef5d1",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "75b1efab4bdc7ae0": {
         "fingerprint": "798dbf99135c8253fcba74671fb876cacf6af831246c26ef5cac5b732b18b27a",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       }
     }
   },
   "seeberger-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 22,
     "accepted_count": 2,
@@ -11622,29 +11672,34 @@
       "61057",
       "61050"
     ],
-    "processing_version": "5b514b8cb226d218b7268e59836403f5130a6959046513df7b9eb4985c7f55dd",
+    "processing_version": "caf59672fa818af44dbeaa8ba2fcae8c3d50ae8111e4f6c0a15e5beae847eaf9",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "61053": {
         "fingerprint": "7151805948ff79eadab40a8e8ce0fe46543f2db5a0c4fb15388b1c530b5c8d9c",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       },
       "61057": {
         "fingerprint": "075e00e39c45c72d15e812e39d55810b10062ef9b1ff23ec1f9182572c28f9be",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       }
     }
   },
   "serviceplan-group-softgarden": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 107,
     "accepted_count": 31,
     "observed_ids": [
+      "67034580",
+      "66331573",
+      "67034375",
+      "67034925",
+      "64383613",
       "68360767",
       "68360597",
       "68310753",
@@ -11743,184 +11798,179 @@
       "67096910",
       "65799581",
       "67117320",
-      "64383613",
       "67817157",
       "67785637",
       "67785357",
-      "67315925",
-      "67034580",
-      "66331573",
-      "67034375",
-      "67034925"
+      "67315925"
     ],
-    "processing_version": "e2c3cc74d4d5dfc4b6d1aaee749c9142653198a8a21c9cb70848cb3de73f7225",
+    "processing_version": "07c7ef6b4c17caeda351db73e5331062a28ace1fa507344919fabfe7bc770a5d",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "63612789": {
         "fingerprint": "a05807019cac8d4d5d7f0a160ae01aff38060e7e8be9f70ac443fd5dcda18fbf",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "63616799": {
         "fingerprint": "e1d82b52187478f271ae7d139b34a43d4ad3e7e9dd44f89aed7e3e889e90a10b",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "64370693": {
         "fingerprint": "86e8b90dc4775081c31a0bae5a0596650d79d2a16fd1422a6acbfa805cbd01ca",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "65058518": {
         "fingerprint": "77af8d02f7af0d5fd83daa13fc4bcfa1da7ba14a66e8e10e4fe64d5b0eb46d1c",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "65533061": {
         "fingerprint": "28254b0b9527cad1d35ce23a62794b981060cdf2ff66714ded213b124143f8b6",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "65799581": {
         "fingerprint": "84793cf8b5643df91312709713b45176f65afe07fc12335df009f62f3333fc75",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "65918639": {
         "fingerprint": "6fd02ec91c5f81bf7bc4d815624bb27197cc2fa5a4c49aa23537fbf30749e468",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "66059683": {
         "fingerprint": "8b174ee3033b91722da36ac1e9596a3d5de5615b75fac37a06002b11e8edcc44",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "66290078": {
         "fingerprint": "b3affff4f64da0302ae999908ecf31606eb61b817ea5d1da0da287cdeebded58",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "66583123": {
         "fingerprint": "6bdc4e286db051e5ddc674bd41b286353cf8aae9c207785d599c4fa26f14eee1",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "66584083": {
         "fingerprint": "fed45cda4ad604457e7ae11efbd1a71b14e64b23b3123cdc5f7802e86cb8e33f",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "66845975": {
         "fingerprint": "431979eeee4d86224e17c6be685edc6ba005947070791147ffee4822f2431f79",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "66952340": {
         "fingerprint": "0f9b11ea3ef23423a93fd3526de9c21d3a1e36d3cb32d89e71e56c8b0d53068f",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "66954090": {
         "fingerprint": "099698865b22f2be230456821416f0944fe3e3050f1e856c7ad4f124c481bde7",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "67308895": {
         "fingerprint": "6ee1f88e73b17c7804368d24f7cce9f5ba28031d792d091b46223cb7961f60eb",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "67322385": {
         "fingerprint": "5b718e0476f6f8a701c4cc368a0a1fa19532196d0309f20e509216d95acf18ff",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "67322485": {
         "fingerprint": "ff381626bcc560d21295e63b42c97caf018db8b42f8a37008f87939a04cfd474",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "67529087": {
         "fingerprint": "196d7ee579bd925467f54fda374126f018d616f7b81e47e9e991504d0680c3f7",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "67547007": {
         "fingerprint": "822e1f6245b0d3814de7d3e82077d47937647a64132c4f8c883c942f8d66cbaf",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "67588132": {
         "fingerprint": "ab07b2043d354378908eb8c5a3eac4a73079aaf7586c4079aaeed68229371005",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "67674647": {
         "fingerprint": "f1d418f3edc13584e7a4e0203cca4acf8077deac5fbcc923269ba96a47cab847",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "67674682": {
         "fingerprint": "dc39f9974a53090be868fd54c72c9b4f58fe6e28891514f2c3928b9f4949f7ab",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "67826748": {
         "fingerprint": "f2e4a197507422cae81fe8053e5cf1aa85ee18fb7c06f58a616d2c54ba193b69",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "67855857": {
         "fingerprint": "ed5383f2d3e0a5be92911950d2862313ba67931c8faa93a1d8a94c02be6d60d2",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "67943127": {
         "fingerprint": "2c127524c1c599b348f8e5d9994b9882ae772a449fde65ff469c0eb20cbdedbd",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "67947977": {
         "fingerprint": "8fd147be77cab5e52d5ab5243939f73e6d45481091833cf91f30e401ef879cfb",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "67953152": {
         "fingerprint": "f4a9d8a8b6cc04490a97b3a2bb4a87aa64688e6aab96c882576c56b32c6a0866",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "68012052": {
         "fingerprint": "e44bc97b2622a0e1f69581b6b11b217503071229c91f5c7f56d3d9fc1214ef0e",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "68105556": {
         "fingerprint": "3ba1e4c2debfa70a4cc6b24852ddb2806b56852dcc2d970857fea90d4b558f06",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "68187226": {
         "fingerprint": "229692200e9131368dbcc8f14a9c07df3e438e9e0ebdc3c075124e450ea91c99",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "68216491": {
         "fingerprint": "be8456e63c48845a6599574519a9e0393baf8b47eb9a2b02fe252e5579cbc31a",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "68310753": {
         "fingerprint": "8fd39b8c7b57af3cade88558c87855ca7b9a36e28c20f03fb3e3cff87becb1a1",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "68327258": {
         "fingerprint": "edd0f6db7ce0ce168862cdfe6ac52835461445f6e1ecafe1e5a2ed127d2b4231",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "68331373": {
         "fingerprint": "097c4cc856a5f8cd925b0bc814d59d998bea7ed7a612d768d0f6d0e798fbd151",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
   "sfxonline-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
     "observed_ids": [
       "SEA-Manager"
     ],
-    "processing_version": "0ff6ec1094aea309639dc45f423a124e7406dfec4285c1e53eb32390ce10fcfa",
+    "processing_version": "1a9c340916f43ce6c1a397d37e3703d94f267d99b06883ae54f19997fe64c444",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "SEA-Manager": {
         "fingerprint": "a65db992593f3687e0b8042c31850055fd21f76379ba4d6129d01ebf9e4e1b67",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
   "shopdirect-bohnacker-local": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 7,
     "accepted_count": 2,
@@ -11933,7 +11983,7 @@
       "heading13",
       "heading14"
     ],
-    "processing_version": "c7848222f8341bea5fee1191a45ee0181f9a31ed6bfc73da6a20a0ab4845823f",
+    "processing_version": "a3b3d1cfd5ad09414c452c836d56c4ac8f3f999fb88700dd4eecc9f4236f1a6a",
     "etag": null,
     "last_modified": null,
     "error": null,
@@ -11941,8 +11991,8 @@
   },
   "smarketer-group-smarketer-html": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 23,
     "accepted_count": 6,
@@ -11971,42 +12021,42 @@
       "power-bi-developer",
       "databi-developer-azure"
     ],
-    "processing_version": "75be6385f4303fcb32241676c63ba693cfa2095d67efe85ed0ea2712a07250b0",
+    "processing_version": "e30e261d8f76047a6a68240386134f61aa5ff02bc5bc65e40cb68ff7727eae7f",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "webanalytics-tracking-consultant-w-m-d": {
         "fingerprint": "e44b032037fb4997edfb040547ab961eb2a54914195e3719e3b6f1ac3d18f54e",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "technical-account-manager-sea-f-m-d": {
         "fingerprint": "d3dbf0728672c63a0cacb8975b6c7e67987a7a5883dda0c3d09848d65aa5c563",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "senior-seo-geo-consultant-w-m-d": {
         "fingerprint": "46a32b50ad8911e6cacb9ce1952e450a499764aaa441c242522440029cc50d25",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "seo-geo-consultant-w-m-d": {
         "fingerprint": "a274d9ec7ab97e3274733fa7a9123decd50e4aad7794fd43dc2b245a4174a2df",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "senior-paid-social-consultant-w-m-d": {
         "fingerprint": "638554c1914bebe4f63cd088539f65f5ae07adf3334fa02d89633b97b701a604",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "projektmanager-online-marketing-w-m-d": {
         "fingerprint": "d5f7d5f3d952395f8df3743ac74afbdbda5a1366ce74125d5dfbf217898dfd15",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "senior-paid-social-manager-w-m-d": {
         "fingerprint": "badae6e6fc247800fcc66ededa4cbde958f1242e66d157fd6bc60a73ec4fa44c",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "senior-sea-manager-w-m-d": {
         "fingerprint": "ef5adb77a23a71bef8b470fdcf48c6b5eb5f5ab037ca5bc6fc581dacf278b6d1",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
@@ -12190,8 +12240,8 @@
   },
   "stihl-trade": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 144,
     "accepted_count": 1,
@@ -12341,7 +12391,7 @@
       "106",
       "22"
     ],
-    "processing_version": "ec4faf91e2e0ada9b52a80108ffbf0f8a57acfb992f29ccce2469d2bf0ba3165",
+    "processing_version": "28cd392579e16a4292d99ab2c08dbca4392369e194cfe1f7e151426c49ac35c3",
     "etag": null,
     "last_modified": null,
     "error": null,
@@ -12481,8 +12531,8 @@
   },
   "syzygy-performance-personio-html": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 2,
     "accepted_count": 1,
@@ -12490,14 +12540,14 @@
       "2791187",
       "779920"
     ],
-    "processing_version": "eae79de9e333b457e69fc6a05c849a7e4e6b9d21c8f1fd3b32bf4ad158e8d1e8",
+    "processing_version": "2a47239cfbf2f3bc5e89dfb027ca14f3ac0669a5e8022809c162c5b6482fa97a",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "2791187": {
         "fingerprint": "f38766bdeb5235f9bfe5ef6d844af3988d1bb47148eb1cdb4bea190ef71b773d",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
@@ -12741,8 +12791,8 @@
   },
   "unimess-round4": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 3,
     "accepted_count": 1,
@@ -12751,29 +12801,26 @@
       "1007",
       "1019"
     ],
-    "processing_version": "dbe545d84fbc84328e817c648a16df8711be1b54fb672176cb3d6f16839dbe01",
+    "processing_version": "fdad7d96b63d7cfa4bd306ac44f5b60ade09abc7353c2b1c6b829083513397cf",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "1140": {
         "fingerprint": "af8278d1c98a6e0931f83544a4be256681c593ccfb3f317c638cb1bfb680f17f",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       }
     }
   },
   "united-internet-html": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 120,
     "accepted_count": 10,
     "observed_ids": [
-      "I-1295",
       "I-1306",
-      "SF-5900",
-      "I-1659",
       "I-1590",
       "I-1613",
       "I-1567",
@@ -12782,7 +12829,9 @@
       "I-1635",
       "I-1579",
       "I-1431",
+      "I-1659",
       "I-1615",
+      "I-1295",
       "I-1633",
       "I-1662",
       "I-1521",
@@ -12793,6 +12842,7 @@
       "I-1651",
       "I-1235",
       "I-1581",
+      "SF-5900",
       "M-380",
       "SF-5989",
       "M-369",
@@ -12891,57 +12941,57 @@
       "SF-4107",
       "SF-1143"
     ],
-    "processing_version": "0ca2f69ac17390772bcf752a25f1e8ac56449cfc266aa358362ca15c1abdc57c",
+    "processing_version": "89b6bb626d20c5c05858816f4d697a828a7d3351aa4b11d10b9a72e4a202cf6d",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "I-1650": {
         "fingerprint": "8f0ea177f829dae98d175e820e1e7377a54bca76b2c9f746128c1360bb986e77",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "M-380": {
         "fingerprint": "efcd08eb8f1158dfc66c94b9fe541e0a064cbde12e925336c289cbd52fbc8dae",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "M-372": {
         "fingerprint": "fdeaa97e043b7f0983bb7441a19f2187212bdd583f6340229fbd6c22a14fc6c5",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "M-366": {
         "fingerprint": "b89d3d08372738f5d8f6d08acfcefc7db34e4f4ffbd6b6e4bf4429f5c62f233c",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "SF-5865": {
         "fingerprint": "9f57763397d750d4e3dabffbde36f6da8a8972399cf998ed56cc388f8f28c828",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "SF-5867": {
         "fingerprint": "9de1f73bc02d5a366172504252160bd5cf3eebb5e1ac958f6434514823fdb465",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "SF-5875": {
         "fingerprint": "95364a05a130f98463da7ea705696eae65600cfef3eb920cf2b13938a5dc0886",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "SF-5848": {
         "fingerprint": "e1032098a1191eb8aaad52ff7ad23a78735189ef57b0b62f9c601e861f4eebde",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "SF-5687": {
         "fingerprint": "90b441fddf1ad4d5f7e3ce5023df6072e4ffb179b8264bc5a6f26ef4ec9f3b83",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       },
       "SF-5748": {
         "fingerprint": "5441fe540ee6686a3dca477cb7978184f896322169900c96a2a04e8edc7788fd",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
   "unitex-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:16:02.503Z",
-    "last_success": "2026-10-28T10:16:02.503Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 6,
     "accepted_count": 3,
@@ -12953,7 +13003,7 @@
       "elementor-tab-title-1256",
       "elementor-tab-title-1257"
     ],
-    "processing_version": "552d2dc88a584aeb39d9d627a3f36b13c3c0f5e5337bef6904e46a59aab81163",
+    "processing_version": "f37849854a6f6167ce586998c56c7eeef300bb3bfe883024c257eb9d12babbe4",
     "etag": null,
     "last_modified": null,
     "error": null,
@@ -12961,33 +13011,34 @@
   },
   "userwerk-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
-    "last_success": "2026-10-28T10:40:27.313Z",
+    "last_attempt": "2026-10-28T14:07:35.834Z",
+    "last_success": "2026-10-28T14:07:35.834Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
     "observed_ids": [
       "senior-marketing-manager"
     ],
-    "processing_version": "93f91d2ad364043b62598a6441f63d12baccfe035983f443eee0d19f22e5261c",
+    "processing_version": "38304230eaf0bacd95c6d6c9b801b90131594d20634b2e6b817c58e33958eb01",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "senior-marketing-manager": {
         "fingerprint": "b3130ffa0646eabdf44d56b589bbbc67c83b9cc7ac50bb81844aec8454b4daae",
-        "verified_at": "2026-10-28T10:40:27.313Z"
+        "verified_at": "2026-10-28T14:07:35.834Z"
       }
     }
   },
   "uzin-utz-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
-    "raw_count": 16,
+    "raw_count": 17,
     "accepted_count": 1,
     "observed_ids": [
+      "546",
       "545",
       "543",
       "542",
@@ -13005,14 +13056,14 @@
       "105",
       "34"
     ],
-    "processing_version": "99442cc9f5dd45a96b1969869a471f77396ba4cdc3b19a73cb45c65c5d775850",
+    "processing_version": "3bfb90f32edd1f4eaedb3849ab06624bb0a048ef1ac04496f8ab8f83eb2499ab",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "545": {
         "fingerprint": "12d695d197737e73e56b327e5401e102755f000ffefb8f08573715cc053986bd",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       }
     }
   },
@@ -13037,8 +13088,8 @@
   },
   "versandhaus-walz-trade": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 38,
     "accepted_count": 2,
@@ -13082,24 +13133,24 @@
       "2958",
       "2952"
     ],
-    "processing_version": "b34b56bee60d87e0a067bd8c20882b34d14e9f8371aa4c1c8a53b43aca6becde",
+    "processing_version": "955c680c30dda51f19a3a933272faee71d3046abfab69f45847f10378e4cba55",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "2952": {
         "fingerprint": "7d10e8462ed53627777dd79cd8012713490234fc2110968e46ad02ad5c509117",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       },
       "2954": {
         "fingerprint": "a84dabe31f150454049318582e8cc349910d21785e851ce30df5f061aa04c487",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       }
     }
   },
   "vodafone-public": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T10:40:27.313Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T14:09:35.722Z",
     "last_success": "2026-10-28T10:40:27.313Z",
     "complete_snapshot": true,
     "raw_count": 108,
@@ -13217,7 +13268,7 @@
     "processing_version": "5d94ded5387ed29101dd20527096eab8a6ade2816ecc18a067f43a92244cadb0",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Vodafone: doppelte/unvollständige Position",
     "detail_cache": {
       "563018696773251": {
         "fingerprint": "fc51417f672b66972a84a3fc918bd5b21b3b621030be454aff33b6122cfc7056",
@@ -13624,8 +13675,8 @@
   },
   "zwickroell-local": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:45:09.839Z",
-    "last_success": "2026-10-28T10:45:09.839Z",
+    "last_attempt": "2026-10-28T14:06:24.106Z",
+    "last_success": "2026-10-28T14:06:24.106Z",
     "complete_snapshot": true,
     "raw_count": 41,
     "accepted_count": 1,
@@ -13672,14 +13723,14 @@
       "996",
       "1003"
     ],
-    "processing_version": "5f9ff878d9d4db74b7af5f212f490e1339f1e58000f4c262a176e3b08fed6571",
+    "processing_version": "646ee80a69683cc2684ec1a32c52facb78a134ce57ba5185d2bd775a2ab7a173",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "991": {
         "fingerprint": "93128d735e0554f0c36182749b024747a20ad7ffab2d6b2635c5748dab9a1f71",
-        "verified_at": "2026-10-28T10:45:09.839Z"
+        "verified_at": "2026-10-28T14:06:24.106Z"
       }
     }
   }
