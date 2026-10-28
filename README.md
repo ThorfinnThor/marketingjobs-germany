@@ -4,19 +4,20 @@ Statischer Deutschland-Atlas für Marketing-Stellen aus geprüften Arbeitgeberqu
 Node 24 LTS für Import/Tests/Build, Vanilla JS/CSS im Browser. Keine Datenbank und
 kein Produktionsserver. Ein privates Repository macht die Website nicht privat.
 
-Aktuell veröffentlicht und geprüft (28.10.2026): **667 eindeutige aktive Jobs bei
-294 Arbeitgebern**, davon 352 Performance/Growth und verwandte Rollen.
-166 aktivierte Quellen, täglich 03:17 UTC, Ulm/Stuttgart-, Süddeutschland- und Skillfilter.
-191 Tests und 63 Live-Prüfungen bestanden; Quellenabgleich mit gezielten Nachprüfungen veröffentlicht.
+Aktuell veröffentlicht und geprüft (28.10.2026): **677 eindeutige aktive Jobs bei
+299 Arbeitgebern**, davon 358 Performance/Growth und verwandte Rollen.
+172 aktivierte Quellen, täglich 03:17 UTC, Ulm/Stuttgart-, München/Umgebung-, Süddeutschland- und Skillfilter.
+201 Tests und 70 Live-Prüfungen bestanden; Quellenabgleich mit gezielten Nachprüfungen veröffentlicht.
 **Das neue Ziel von 1.000 echten Jobs ist noch nicht erreicht.**
 [Live-Jobs](https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/) ·
-[Verifizierte Veröffentlichung](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40703510500) ·
+[Verifizierte Veröffentlichung](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40729853124) ·
 [Quellenprüfung und offene Zugänge](docs/source-expansion-1000.md).
 
-Weitere Arbeitgeber direkt im Ulmer Umfeld: Magirus mit zwei breiteren Marken-/Contentrollen
-in Ulm und bisonaire mit einer Teilzeit-Marketingrolle mit eigenen LinkedIn-/Facebook-Anzeigen
-in Weißenhorn. 82 bestätigte Jobs in der gemeinsamen Region.
-[Neue Quellen und offene Prüfungen](docs/regional-employers-round5-2026-10-28.md).
+Neu: Bergzeit, LODENFREY, TeamViewer, Vitafy, Scompler und New Flag. Elf direkte
+Stellen, zwei bekannte Feed-Dubletten zusammengeführt, plus eine neue Serviceplan-Stelle:
+zehn zusätzliche Jobs. 83 bestätigte Jobs in Ulm/Stuttgart und Umgebung;
+122 im neuen Filter München & Umgebung, jeweils eindeutige Stellen.
+[Neue Quellen und offene Prüfungen](docs/southern-employers-round6-2026-10-28.md).
 
 ## Installation und Vorschau
 
@@ -47,7 +48,7 @@ npm run check:budget
 ```
 
 Registry und letzter guter Stand liegen unter `data/`; unsichere Treffer in
-`review.json`, 364 dokumentierte Kandidaten in `company-backlog.json`. Keine
+`review.json`, 410 dokumentierte Kandidaten in `company-backlog.json`. Keine
 Roh-HTML-Archive. Vollbeschreibungen werden nur vorübergehend verarbeitet;
 veröffentlicht werden Fakten und eigene Kurzfassungen. Unbekanntes bleibt null.
 
@@ -59,7 +60,7 @@ erfordert `approval: "metadata-only-approved"`, offizielle Verlinkung sowie
 Endpoint- und Bedingungs-Prüfdatum. Bei Unsicherheit zurückstellen. Öffentliche
 Erreichbarkeit ist keine Volltextlizenz und keine pauschale Rechtsfreigabe.
 
-Aktiv: 166 aktivierte Quellen über Personio XML, das beobachtete Personio-HTML-
+Aktiv: 172 aktivierte Quellen über Personio XML, das beobachtete Personio-HTML-
 Template, die öffentliche Ashby Posting API und die Greenhouse Job Board API.
 Dazu kommt die geprüfte eigene Stellenliste der Smarketer Group: vollständiges
 eingebettetes JSON wird gegen die sichtbare Stellenanzahl geprüft; relevante

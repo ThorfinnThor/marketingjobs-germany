@@ -42,3 +42,7 @@ Weiterhin statisches JSON/HTML, keine Datenbank/KV/D1/R2 und kein zusätzlicher 
 Nach abgeschlossenem Parserstand zwei begrenzte Cache-/Quellenläufe: Gruppe A 34/34 erfolgreich, 127 Requests, 36.350 ms; Gruppe B 26/27 erfolgreich, 257 Requests, 141.270 ms. Jeder Lauf unter dem unveränderten Budget 300 Requests / acht Minuten, gleicher Rate-/Hostschutz. Kein vollständiger Neuabruf aller Quellen behauptet. Vodafone ist wieder erfolgreich; nur bestehende pilot-Quelle unvollständig (fehlender Aufgaben-/Anforderungsabschnitt), letzter guter Stand bleibt erhalten und wird erneut geprüft.
 
 201 Offline-Tests und 70 lokale Ende-zu-Ende-Prüfungen bestanden: alle neuen Detailseiten, Such-/Skillkombinationen, tatsächliche Gemeinden, Dubletten, öffentliche/private Dateien, Build-Hash und 404-Verhalten. Veröffentlichung und tatsächliche Live-Prüfung werden nach erfolgreichem Workflow ergänzt.
+
+## Tatsächliche Veröffentlichung
+
+[Workflow 40729853124](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40729853124) erfolgreich; Code/Snapshot `984414f715a049d09f6a752579973d4ef057797a`, Cloudflare-Version `aeb24820-ad9d-4be9-8fa5-cdb906c8ae02`, öffentlicher Hash `6e7ca5a86241856ce14c2eb1d00dcfa4685bd4e9de9ddb3a9bb9a27044c0e4fc`. Alle **70 tatsächlichen Live-Prüfungen** bestanden. Browser auf der veröffentlichten Seite: München & Umgebung + Otterfing + CRM zeigt genau Teamlead CRM bei Bergzeit. Screenshot `work/region-round6-live.png` (privat/ignoriert). 201 Offline-Tests bestanden.

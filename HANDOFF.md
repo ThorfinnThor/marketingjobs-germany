@@ -1,21 +1,21 @@
 # Current handoff
 
 Published: https://marketingjob-atlas-de.shuu9599.workers.dev/
-Cloudflare version: 342bbcb5-bcf3-4a0a-9503-d5222b7d49af
-Code and snapshot commit: 6d6e75e.
-Latest publication: https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40703510500
+Cloudflare version: aeb24820-ad9d-4be9-8fa5-cdb906c8ae02
+Code and snapshot commit: 984414f.
+Latest publication: https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40729853124
 Refresh: https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40670648041
 
-Verified: 667 unique active jobs / 294 hiring employers.
-352 specialist Performance/Growth and related; 315 broader marketing.
-Local region 82 unique jobs (39 specialist), previously79.
+Verified: 677 unique active jobs / 299 hiring employers.
+358 specialist Performance/Growth and related; 319 broader marketing.
+Local region 83 unique jobs (40 specialist), previously82. Munich preset122, city114, Otterfing3, Göppingen1.
 Latest city counts: {"Ulm": 17, "Neu-Ulm": 7, "Stuttgart": 30, "Biberach an der Riß": 2, "Biberach": 1, "Laupheim": 1, "Bad Waldsee": 4, "Bad Saulgau": 3, "Merklingen": 2, "Burgau": 1, "Geislingen an der Steige": 1, "Ravensburg": 1, "Weißenhorn": 1}. Bare Biberach does NOT establish Biberach an der Riß.
 Carnegiea establishes two actual Biberach an der Riß jobs via JobPosting postal addresses.
 ShopDirect individual city remains null despite Blaubeuren HQ; not counted as local.
 
 Target 1000 remains unmet; no licensed API access supplied. Never pad with duplicate
 titles/translations, foreign jobs, test ads, courses, estimated or stale indexed ads.
-364 candidates, 166 enabled / 167 configured sources; WENKO disabled.
+410 candidates, 172 enabled / 173 configured sources; WENKO disabled.
 New regional commerce sources: {"decathlon":3,"lidl":18,"motor-presse":3,"metzler":1} (unique active job counts). Müller contributes
 zero matching marketing jobs despite a complete 890-entry German employer list.
 See docs/regional-commerce-expansion-2026-10-27.md and measurements.json for provenance.
@@ -46,7 +46,7 @@ stays compatible and includes Ehningen, Plochingen and documented Biberach-area 
 Exact municipalities precede city substrings (Neu-Ulm != Ulm), unknown coordinates
 stay null. Unitex only uses verified actual DOM sections; arbitrary fragments dedup.
 
-191 offline tests and 63 final live checks passed. Static JSON/HTML/browser
+201 offline tests and 70 final live checks passed. Static JSON/HTML/browser
 JS, no DB/KV/D1/R2 or paid service. Publish dist only; backlog/review/source-state
 and secrets private. Independent Worker/DNS unchanged. No Indeed/LinkedIn/SERP
 imports; no restricted-source ATS bypass. Raw HTML/PDFs/logs remain ignored work.
@@ -176,3 +176,7 @@ The last published664 also contained a CMO ad expiring28Oct11:51UTC. It is now
 excluded. Existing approved OMR source added one fresh Rastatt Digital Marketing role.
 Net current667 = previous664 -1 expired +3 new direct +1 current partner role.
 Public hash: d1eb71fe8af852399e0e1811776e2c5c0dbb481ab7480d8cf6aca7994b3d42a4
+
+Latest southern round6: six direct sources, eleven current marketing jobs, two existing New Flag feed duplicates merged; plus one new existing Serviceplan job = net+10. See docs/southern-employers-round6-2026-10-28.md and measurements.southern_employer_round6.
+Bergzeit complete self-published DataFeed15, actual Otterfing; CRM product-owner IT role held. LODENFREY16 unique URLs/31 responsive cards, actual Munich not Swiss target market. TeamViewer exact native selected Marketing filter1; one role actual DE Berlin/Göppingen/Munich, no Stuttgart-HQ inference or foreign town import. Vitafy8, Scompler1, NewFlag16 full Personio entries; actual task/profile sections scoped. Go-to-market GTM-Strategien/Entscheidungen not Google Tag Manager. Munich preset exact Bayern/DE municipalities: München, Otterfing, Gräfelfing, Grünwald, Gilching; multi-town opening counts once.
+Two bounded cache warm/import groups127 and257 requests, no full-source run or budget increase claimed. Vodafone recovered; pilot only existing partial, last-good retained/daily retry. 46 further candidates documented; explicit restrictions remain held with no ATS bypass. New research did not exhaust region. Static JSON and daily03:17UTC remain.
