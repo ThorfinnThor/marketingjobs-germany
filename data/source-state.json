@@ -13033,9 +13033,9 @@
     }
   },
   "vodafone-public": {
-    "status": "partial",
-    "last_attempt": "2026-10-28T10:16:02.503Z",
-    "last_success": "2026-10-28T10:13:04.956Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:21:39.513Z",
+    "last_success": "2026-10-28T10:21:39.513Z",
     "complete_snapshot": true,
     "raw_count": 108,
     "accepted_count": 28,
@@ -13152,7 +13152,7 @@
     "processing_version": "087c81ac7c64e62838c19ad87b0fff2cc169fd8c6ca1f5340c6a93080fac2d70",
     "etag": null,
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht",
+    "error": null,
     "detail_cache": {
       "563018696773251": {
         "fingerprint": "fc51417f672b66972a84a3fc918bd5b21b3b621030be454aff33b6122cfc7056",

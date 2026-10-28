@@ -79,6 +79,15 @@ ausdrückliche Fristen, wiederholtes vollständiges Fehlen und die Zehntages-Fri
 bleiben wirksam. Teilfehler behalten den letzten bestätigten Snapshot. Limits
 bleiben 300 Requests und acht Minuten pro Import.
 
+Nach Zusammenführung mit dem zwischenzeitlichen Tages-Snapshot mussten weitere
+Details mit der neuen Skills-Verarbeitung geprüft werden. Der erste vollständige
+Lauf erreichte sein 300-Anfragen-Limit; 44 Quellen behielten ihren letzten
+bestätigten Stand. Ein gezielter begrenzter Nachlauf bestätigte alle 44 Quellen
+mit 202 Anfragen in 86.760ms. Anschließend wurde der Gesamtlauf erneut gestartet.
+Offene Quellen mit älterem erfolgreichem Prüfstand erhalten jetzt Vorrang vor
+bereits frischer geprüften Quellen. Ein Integrationstest prüft, dass nach einem
+erreichten Limit beim nächsten Lauf tatsächlich andere ältere Quellen drankommen.
+
 Es bleibt bei JSON und statischen Dateien ohne zusätzliche Datenbank oder
 kostenpflichtigen Feed. Private Recherche, Review und Quellenzustand werden nicht
 veröffentlicht. Offline-Tests prüfen neue Identitäten, vollständige Pagination,
