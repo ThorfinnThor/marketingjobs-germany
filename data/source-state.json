@@ -1,8 +1,8 @@
 {
   "1komma5grad-personio": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 309,
     "accepted_count": 3,
@@ -317,14 +317,14 @@
       "2731209",
       "2654776"
     ],
-    "processing_version": "4500fb446c6acac309d39f19cfca7b743284f5af2e2987a1f9e562044c334834",
+    "processing_version": "bb0c525529a48c20fe83cd30cccdcd88c90b498d00903e6a5d038b3e05a2194c",
     "etag": "\"0fae6fc7a80389f64069e098d3c2e45d\"",
     "last_modified": null,
     "error": null
   },
   "achtung-personio": {
-    "status": "complete",
-    "last_attempt": "2026-10-27T10:36:36.633Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 1,
@@ -335,11 +335,11 @@
     "processing_version": "e816f327e611a992e076d63ad91496b5c68be165cd4aca4c27fc3b15900476f9",
     "etag": "\"e3facde9417024170e97db4fb0e0994a\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "ad-agents-personio": {
-    "status": "complete",
-    "last_attempt": "2026-10-27T10:36:36.633Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 2,
@@ -351,12 +351,12 @@
     "processing_version": "dac58a172f9732431e89e8a9ded4645c388cbdd50acb059881317013c2a11c81",
     "etag": "\"704f07199178794bcd102060fa15a7d7\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "adbaker-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 21,
     "accepted_count": 8,
@@ -383,15 +383,15 @@
       "2851414",
       "2860797"
     ],
-    "processing_version": "f06d2d410fcaaad7415fcb8fb6d95c1243b5cf4475afeddfa38abab53510c32d",
+    "processing_version": "093747b3b9e7cae68edac7fde90a8a43bf1c639b3e24f504b13a0dc717d5e9c6",
     "etag": "\"9bdbff6fc25260aabb5ed4aafcc55674\"",
     "last_modified": null,
     "error": null
   },
   "adjoe-ashby": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 46,
     "accepted_count": 1,
@@ -443,22 +443,22 @@
       "f51fffe9-5057-4684-971c-a47256072dd4",
       "8220883e-b58a-419f-9ded-254fc0130c70"
     ],
-    "processing_version": "22c40ed09b2124ada544ccd4ec5a35859971dfe967b70c4424734bd1cb70ee6d",
+    "processing_version": "d20aa1ea3e607265703f59a3b80520fbd2e167057a3213a99b57714b5730a822",
     "etag": "W/\"job-board:8bce6a74849001c018b521758742720b6e68a310318e2e9a8b10357d749be4f3\"",
     "last_modified": null,
     "error": null
   },
   "adstrive-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
     "observed_ids": [
       "426699"
     ],
-    "processing_version": "307e2ad0c2f2d1a98fa48b970fe6a70951b457e832b7a4f6d1c8d0ef4b853044",
+    "processing_version": "95f6c039d8d3232b259d46d987917a21f4f677089a82cba72c1b09f2a56e257a",
     "etag": "\"078e8d598a1d324595bdaa86c0fd50fd\"",
     "last_modified": null,
     "error": null
@@ -477,9 +477,9 @@
     "error": null
   },
   "afilio-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 3,
     "accepted_count": 2,
@@ -488,15 +488,15 @@
       "2840239",
       "1776297"
     ],
-    "processing_version": "3e853a42e8fb367f920d4a2556ddb05101e2ed43935ee6c12774ce2b6ffd03c9",
+    "processing_version": "67115a7252cef205b28ed44ffb3687975c2b687a50d85d0cef5fb430161d29fc",
     "etag": "\"795d756b7b94633ba1c32c9cbb801983\"",
     "last_modified": null,
     "error": null
   },
   "allright-group-personio": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 7,
     "accepted_count": 2,
@@ -509,15 +509,15 @@
       "1854502",
       "1854896"
     ],
-    "processing_version": "820f3320098ef025ee372fecc70de5b4507eef33add4f60ab84fbe581bb50f40",
+    "processing_version": "43e2dd910d24a5006ab753684a19dbe327d7fb1f3934c67ad371d458291dfe7b",
     "etag": "\"e8107093a7ee6bfb1c586716fdf3b537\"",
     "last_modified": null,
     "error": null
   },
   "almedia-ashby": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 36,
     "accepted_count": 2,
@@ -559,15 +559,15 @@
       "5cb8381e-5ef9-4793-b85d-e3d4dc63802a",
       "cba2b04e-a7a5-4142-a77a-e816fc541b4f"
     ],
-    "processing_version": "a709b40d90bc2a58c5f85a613ed23a538d09c571601cee169a0ba35c47169dfd",
+    "processing_version": "4183a58072f2620c7d52c21d376466fc86e5e2be6e819453f93d5380246aa3cd",
     "etag": "W/\"job-board:98e9a10794da297219eb1bc8d8b1a0c87c754d9e5896abfb275a25ea6ba0ae52\"",
     "last_modified": null,
     "error": null
   },
   "alphapet-ventures-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 1,
@@ -577,7 +577,7 @@
       "2860988",
       "2789986"
     ],
-    "processing_version": "7583b89a23cf731bf35ef6563f586eeec390e99a00e51998c1e07c166956ad32",
+    "processing_version": "23aa4f643381ad1bc3a136e12fa22cf14f8dad53d435ca9b5a92353a0ff93a2f",
     "etag": "\"a9692d1cf2f702ecbd77eb5efee1d640\"",
     "last_modified": null,
     "error": null
@@ -619,12 +619,15 @@
   },
   "arbeitnow-api": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
-    "raw_count": 4607,
-    "accepted_count": 195,
+    "raw_count": 4513,
+    "accepted_count": 193,
     "observed_ids": [
+      "werkstudent-finance-beratung-unternehmerisch-leistungsbasiert-hamburg-76505",
+      "senior-social-media-manager-windeck-489452",
+      "senior-sales-manager-all-genders-100-home-office-kassel-95875",
       "senior-legal-counsel-employment-law-berlin-munich-255062",
       "ai-edge-deployment-engineer-berlin-181670",
       "procurement-manager-eclss-tcs-munich-400774",
@@ -722,9 +725,8 @@
       "remote-sales-director-8457",
       "senior-affiliate-manager-full-remote-germany-176971",
       "working-student-ai-software-engineer-langchain-all-genders-boblingen-394512",
-      "backend-developer-golang-hamburg-417101",
-      "data-engineer-berlin-58843",
-      "working-student-ceo-office-karlsruhe-54254",
+      "account-executive-sales-talent-pool-register-your-interest-london-71174",
+      "senior-data-engineer-uddingston-297287",
       "account-executive-sales-talent-pool-register-your-interest-43480",
       "account-executive-mid-market-french-or-german-speaking-359268",
       "pr-account-director-london-81568",
@@ -773,8 +775,7 @@
       "cloud-native-security-engineer-24852",
       "senior-technical-account-manager-london-254417",
       "localization-operations-specialist-contractor-london-197699",
-      "staff-backend-developer-threat-intelligence-403073",
-      "remote-director-of-sales-europe-34402",
+      "administrateur-systemes-reseaux-cloud-f-h-nantes-46821",
       "fullstack-engineer-paris-15296",
       "procurement-manager-thermal-protection-bordeaux-200240",
       "corporate-paralegal-paris-422541",
@@ -824,7 +825,6 @@
       "software-engineer-i-224216",
       "machine-learning-engineer-paris-39300",
       "france-senior-enterprise-account-executive-bordeaux-343097",
-      "field-marketing-manager-paris-29181",
       "associate-director-patient-advocacy-skeletal-dysplasia-zug-459574",
       "group-fitness-instructor-lenzburg-153482",
       "senior-account-executive-agency-203876",
@@ -925,6 +925,9 @@
       "senior-consumer-insights-consultant-commercial-arnhem-246489",
       "enterprise-business-development-representative-amsterdam-473473",
       "technical-founder-amsterdam-442436",
+      "backend-developer-golang-hamburg-417101",
+      "data-engineer-berlin-58843",
+      "working-student-ceo-office-karlsruhe-54254",
       "senior-talent-acquisition-manager-tech-berlin-163665",
       "investment-associate-manager-private-markets-berlin-50454",
       "sustainability-solutions-consultant-french-german-speaking-london-or-berlin-231728",
@@ -1006,22 +1009,8 @@
       "produktmanager-halle-saale-349798",
       "mitarbeiter-qualitat-qualitatsmanager-weissensberg-339943",
       "praktikant-praktikum-marketing-prasentationsgestaltung-berlin-155248",
-      "werkstudentin-kommunikation-projekte-frankfurt-am-main-148669",
-      "senior-ai-software-engineer-368837",
-      "senior-people-operations-specialist-munich-350479",
-      "senior-hr-operations-process-specialist-munich-220293",
-      "working-student-interceptor-data-analytics-munich-262701",
-      "senior-seeker-specialist-munich-186813",
-      "working-student-3d-printing-area-prototyping-lab-munich-387600",
-      "senior-ground-sensor-specialist-munich-442581",
-      "remote-ai-solution-architect-nurnberg-mittelfranken-132164",
-      "remote-senior-oracle-data-engineer-karlsruhe-26886",
-      "remote-senior-devops-engineer-314207",
-      "ui-ux-engineer-berlin-276613",
-      "product-engineer-berlin-347131",
-      "chief-of-staff-cco-berlin-24210",
-      "weg-verwalter-hamburg-15370",
-      "chief-product-officer-berlin-106542",
+      "staff-backend-developer-threat-intelligence-403073",
+      "remote-director-of-sales-europe-34402",
       "director-product-led-growth-germany-spain-or-france-224687",
       "partner-solutions-engineer-london-453341",
       "growth-marketing-manager-london-404271",
@@ -1061,15 +1050,7 @@
       "staff-senior-product-manager-payments-london-21830",
       "uk-head-of-strategic-engagement-partnerships-london-111927",
       "senior-statistician-permanent-role-remote-in-uk-222091",
-      "principal-statistician-permanent-role-remote-in-uk-397867",
-      "graduate-data-scientist-cyber-analytics-position-located-in-cheltenham-united-kingdom-472101",
-      "senior-paid-social-manager-43004",
-      "lead-country-commercial-manager-for-business-management-software-252966",
-      "software-engineer-research-participants-united-kingdom-254107",
-      "sales-account-executive-research-participants-united-kingdom-22917",
-      "quality-assurance-engineer-research-participants-united-kingdom-243736",
-      "product-manager-research-participants-united-kingdom-466228",
-      "machine-learning-engineer-research-participants-united-kingdom-316859",
+      "field-marketing-manager-paris-29181",
       "senior-affiliate-manager-full-remote-france-354350",
       "enterprise-sales-strategy-associate-internship-paris-283061",
       "senior-user-researcher-paris-france-bordeaux-france-marseille-france-brussels-belgium-madrid-spain-barcelona-spain-215887",
@@ -1106,19 +1087,6 @@
       "technicien-ne-support-it-levallois-perret-165959",
       "gestionnaire-relation-client-et-saisie-de-donnees-h-f-avesnes-sur-helpe-72295",
       "consultant-grc-confirme-paris-137528",
-      "senior-hardware-devops-engineer-linux-bare-metal-lille-394212",
-      "stage-direction-financiere-paris-27022",
-      "machine-learning-engineer-intern-paris-paris-291838",
-      "stage-assistante-marketing-360-h-f-paris-459248",
-      "responsable-de-site-h-f-besancon-82281",
-      "quality-process-stage-6-mois-paris-201459",
-      "talent-acquisition-stage-6-mois-lyon-495564",
-      "remote-sales-account-executive-cybersecurity-montrouge-23147",
-      "benevole-developpeur-testeur-dapplication-association-startup-de-tech-solidaire-teletravail-montpellier-45193",
-      "benevolat-responsable-relations-client-et-partenariats-association-startup-de-tech-solidaire-montpellier-352210",
-      "stage-assistant-reseaux-sociaux-influence-f-h-paris-254725",
-      "comptable-clients-aulnay-sous-bois-186282",
-      "strategic-alliances-director-france-paris-443401",
       "software-engineer-embedded-security-zurich-357319",
       "ai-ml-engineer-switzerland-476244",
       "ai-tooling-engineer-switzerland-335267",
@@ -1217,8 +1185,25 @@
       "key-account-en-field-salesmanager-zwolle-403462",
       "online-marketing-en-communicatie-stagiaire-eindhoven-153322",
       "vacature-stagiair-illustrator-designer-eindhoven-64598",
-      "junior-adviseur-bedrijfsovernames-bergen-op-zoom-79705",
-      "technical-support-consultant-almere-80154",
+      "werkstudentin-kommunikation-projekte-frankfurt-am-main-148669",
+      "senior-ai-software-engineer-368837",
+      "senior-people-operations-specialist-munich-350479",
+      "senior-hr-operations-process-specialist-munich-220293",
+      "working-student-interceptor-data-analytics-munich-262701",
+      "senior-seeker-specialist-munich-186813",
+      "working-student-3d-printing-area-prototyping-lab-munich-387600",
+      "senior-ground-sensor-specialist-munich-442581",
+      "remote-ai-solution-architect-nurnberg-mittelfranken-132164",
+      "remote-senior-oracle-data-engineer-karlsruhe-26886",
+      "remote-senior-devops-engineer-314207",
+      "ui-ux-engineer-berlin-276613",
+      "product-engineer-berlin-347131",
+      "chief-of-staff-cco-berlin-24210",
+      "weg-verwalter-hamburg-15370",
+      "chief-product-officer-berlin-106542",
+      "mitarbeiter-in-der-kundenbetreuung-berlin-493789",
+      "senior-product-manager-berlin-497399",
+      "principal-product-manager-berlin-473759",
       "product-lead-berlin-18471",
       "weg-verwalter-berlin-229314",
       "ma-associate-berlin-121325",
@@ -1300,25 +1285,17 @@
       "senior-customer-success-manager-munich-449479",
       "social-ads-manager-leipzig-417933",
       "head-of-sales-ai-startup-berlin-78269",
-      "product-owner-produktmanagerin-digital-health-hamburg-47340",
-      "sap-sd-consultant-berlin-217889",
-      "senior-sap-sd-consultant-frankfurt-am-main-30813",
-      "sap-plm-consultant-stuttgart-260741",
-      "sap-bi-analytics-architect-hamburg-498226",
-      "sap-inhouse-consultant-co-stuttgart-228381",
-      "senior-creator-marketing-coordinator-berlin-441202",
-      "sap-gts-consultant-cologne-67058",
-      "kosmetiker-skin-therapist-laser-haarentfernung-nisv-leipzig-385590",
-      "werkstudentin-ai-solution-architecture-ki-produktentwicklung-bremen-360176",
-      "gcp-cloud-architect-network-berlin-49011",
-      "founder-ceo-vico-lead-mit-sap-fokus-berlin-421083",
-      "sales-manager-berlin-290087",
-      "product-manager-growth-innovation-all-genders-100-home-office-kassel-135798",
-      "kosmetiker-skin-therapist-laser-haarentfernung-nisv-dortmund-333190",
-      "interviewer-fur-busse-zuge-im-opnv-gesucht-flexibler-nebenjob-monheim-am-rhein-197969",
-      "kosmetiker-skin-therapist-laser-haarentfernung-nisv-essen-195546",
-      "interviewer-fur-busse-zuge-im-opnv-gesucht-flexibler-nebenjob-4064-velbert-185920",
-      "interviewer-fur-busse-zuge-im-opnv-gesucht-flexibler-nebenjob-4064-wulfrath-401143",
+      "principal-statistician-permanent-role-remote-in-uk-397867",
+      "graduate-data-scientist-cyber-analytics-position-located-in-cheltenham-united-kingdom-472101",
+      "senior-paid-social-manager-43004",
+      "lead-country-commercial-manager-for-business-management-software-252966",
+      "software-engineer-research-participants-united-kingdom-254107",
+      "sales-account-executive-research-participants-united-kingdom-22917",
+      "quality-assurance-engineer-research-participants-united-kingdom-243736",
+      "product-manager-research-participants-united-kingdom-466228",
+      "machine-learning-engineer-research-participants-united-kingdom-316859",
+      "engineering-manager-research-participants-united-kingdom-149070",
+      "devops-engineer-research-participants-united-kingdom-289387",
       "data-scientist-research-participants-united-kingdom-497747",
       "data-entry-clerk-research-participants-united-kingdom-273618",
       "data-engineer-research-participants-united-kingdom-37980",
@@ -1358,17 +1335,20 @@
       "senior-contracts-administrator-london-374029",
       "programme-director-london-466705",
       "senior-account-manager-london-64562",
-      "senior-account-manager-united-kingdom-397512",
-      "account-executive-london-436739",
-      "account-executive-united-kingdom-297877",
-      "global-account-executive-at-united-media-london-67161",
-      "senior-hr-advisor-manchester-238010",
-      "staff-software-engineer-event-streaming-systems-london-100848",
-      "senior-director-controls-automation-london-456215",
-      "inventory-specialist-london-130452",
-      "marketing-lead-london-303294",
-      "account-executive-london-171089",
-      "mts-behavioral-research-scientist-london-22245",
+      "senior-hardware-devops-engineer-linux-bare-metal-lille-394212",
+      "stage-direction-financiere-paris-27022",
+      "machine-learning-engineer-intern-paris-paris-291838",
+      "stage-assistante-marketing-360-h-f-paris-459248",
+      "responsable-de-site-h-f-besancon-82281",
+      "quality-process-stage-6-mois-paris-201459",
+      "talent-acquisition-stage-6-mois-lyon-495564",
+      "remote-sales-account-executive-cybersecurity-montrouge-23147",
+      "benevole-developpeur-testeur-dapplication-association-startup-de-tech-solidaire-teletravail-montpellier-45193",
+      "benevolat-responsable-relations-client-et-partenariats-association-startup-de-tech-solidaire-montpellier-352210",
+      "stage-assistant-reseaux-sociaux-influence-f-h-paris-254725",
+      "comptable-clients-aulnay-sous-bois-186282",
+      "strategic-alliances-director-france-paris-443401",
+      "senior-solution-consultant-paris-280367",
       "director-account-management-sales-development-mirakl-connect-paris-417952",
       "customer-lead-paris-368856",
       "analyste-de-donnees-ressources-humaines-paris-81200",
@@ -1405,20 +1385,6 @@
       "transaction-services-fig-senior-paris-51027",
       "transaction-services-actuariat-senior-paris-109252",
       "restructuring-senior-paris-85100",
-      "strategy-senior-paris-281825",
-      "working-capital-senior-paris-191390",
-      "strategic-valuation-modeling-senior-lyon-289512",
-      "transaction-services-restructuring-senior-lyon-241913",
-      "transaction-services-senior-paris-198307",
-      "transaction-services-restructuring-senior-nantes-419133",
-      "transaction-services-restructuring-senior-rennes-368381",
-      "strategic-valuation-modeling-senior-paris-268383",
-      "customer-success-leader-southern-europe-dach-paris-85389",
-      "strategic-account-executive-paris-181635",
-      "staff-engineer-data-platform-experience-paris-420727",
-      "staff-engineer-compute-paris-343286",
-      "services-architect-3-paris-london-200835",
-      "senior-software-engineer-incident-insights-readiness-paris-169199",
       "quantitative-finance-risk-analyst-asset-management-zurich-182864",
       "operational-risk-analyst-geneva-490093",
       "associate-operational-risk-geneva-323131",
@@ -1469,6 +1435,8 @@
       "software-engineer-expenses-team-zurich-72683",
       "strategic-account-executive-switzerland-376413",
       "gestionnaire-ressources-humaines-geneva-142613",
+      "junior-adviseur-bedrijfsovernames-bergen-op-zoom-79705",
+      "technical-support-consultant-almere-80154",
       "monteur-bouwplaatsbeveiliging-koudekerk-aan-den-rijn-232093",
       "procurement-specialist-enschede-119802",
       "tender-manager-utrecht-34808",
@@ -1517,8 +1485,22 @@
       "creator-manager-tiktok-shop-nl-arnhem-255816",
       "software-application-engineer-rotterdam-256076",
       "product-designer-cloud-rotterdam-294566",
-      "intelligence-center-x-engineering-manager-emea-rotterdam-416382",
-      "senior-business-analyst-amsterdam-hq-north-holland-269731",
+      "sap-plm-consultant-stuttgart-260741",
+      "sap-bi-analytics-architect-hamburg-498226",
+      "sap-inhouse-consultant-co-stuttgart-228381",
+      "senior-creator-marketing-coordinator-berlin-441202",
+      "sap-gts-consultant-cologne-67058",
+      "kosmetiker-skin-therapist-laser-haarentfernung-nisv-leipzig-385590",
+      "werkstudentin-ai-solution-architecture-ki-produktentwicklung-bremen-360176",
+      "gcp-cloud-architect-network-berlin-49011",
+      "founder-ceo-vico-lead-mit-sap-fokus-berlin-421083",
+      "sales-manager-berlin-290087",
+      "product-manager-growth-innovation-all-genders-100-home-office-kassel-135798",
+      "kosmetiker-skin-therapist-laser-haarentfernung-nisv-dortmund-333190",
+      "interviewer-fur-busse-zuge-im-opnv-gesucht-flexibler-nebenjob-monheim-am-rhein-197969",
+      "kosmetiker-skin-therapist-laser-haarentfernung-nisv-essen-195546",
+      "interviewer-fur-busse-zuge-im-opnv-gesucht-flexibler-nebenjob-4064-velbert-185920",
+      "interviewer-fur-busse-zuge-im-opnv-gesucht-flexibler-nebenjob-4064-wulfrath-401143",
       "interviewer-fur-busse-zuge-im-opnv-gesucht-flexibler-nebenjob-4064-ratingen-127811",
       "interviewer-fur-busse-zuge-im-opnv-gesucht-flexibler-nebenjob-4064-neuss-300276",
       "interviewer-fur-busse-zuge-im-opnv-gesucht-flexibler-nebenjob-4064-hagen-381743",
@@ -1603,22 +1585,11 @@
       "senior-recruiter-germany-berlin-205551",
       "customer-support-nl-eng-working-student-berlin-1051",
       "teamleiter-kundenservice-stuttgart-186552",
-      "nageldesignerin-fusspflegerin-evtl-auch-wimpernstylistin-dusseldorf-498655",
-      "business-development-representative-bdr-munich-34180",
-      "gtm-manager-ai-startup-berlin-58998",
-      "werkstudentin-influencer-ugc-marketing-purecha-kiel-85629",
-      "business-development-manager-multi-omics-services-berlin-162333",
-      "geschaftsfuhrer-anlagenbau-luftungstechnik-schallschutz-geeste-392551",
-      "mainz-teamleiter-operations-481367",
-      "enterprise-business-development-representative-berlin-68185",
-      "internship-g2m-stuttgart-353604",
-      "product-manager-intern-stuttgart-343244",
-      "product-marketing-intern-stuttgart-41693",
-      "remote-product-designer-builder-stellartech-47148",
-      "brand-strategy-social-media-at-health-startup-berlin-433176",
-      "brand-strategy-social-media-intern-berlin-178730",
-      "content-creator-personal-brand-50-100-berlin-34800",
-      "senior-ai-engineer-munich-6103",
+      "senior-director-controls-automation-london-456215",
+      "inventory-specialist-london-130452",
+      "marketing-lead-london-303294",
+      "account-executive-london-171089",
+      "mts-behavioral-research-scientist-london-22245",
       "mts-ai-research-engineer-london-353129",
       "business-development-representative-solihull-144102",
       "manager-software-engineering-solihull-494271",
@@ -1664,11 +1635,12 @@
       "product-associate-london-37335",
       "product-lead-london-364913",
       "principal-software-engineer-full-stack-ai-york-346812",
-      "principal-software-engineer-full-stack-ai-manchester-116276",
-      "sales-director-44252",
-      "senior-growth-marketing-manager-london-474447",
-      "lead-product-designer-6-month-ftc-london-74971",
-      "senior-manager-revenue-operations-london-428196",
+      "customer-success-leader-southern-europe-dach-paris-85389",
+      "strategic-account-executive-paris-181635",
+      "staff-engineer-data-platform-experience-paris-420727",
+      "staff-engineer-compute-paris-343286",
+      "services-architect-3-paris-london-200835",
+      "senior-software-engineer-incident-insights-readiness-paris-169199",
       "senior-software-engineer-backend-bordeaux-paris-184086",
       "senior-software-engineer-action-platform-paris-186348",
       "senior-sales-engineer-paris-393161",
@@ -1713,12 +1685,6 @@
       "ai-deployment-strategist-critical-and-sovereign-institutions-paris-468219",
       "consolidation-manager-paris-490109",
       "senior-third-party-risk-specialist-paris-246298",
-      "technical-program-manager-human-data-annotation-code-paris-63526",
-      "applied-scientist-emea-paris-464756",
-      "technical-program-manager-engineering-paris-204953",
-      "engineering-team-lead-backend-paris-72989",
-      "applied-ai-engineer-prototyping-paris-247487",
-      "research-engineer-machine-learning-paris-136874",
       "werkstudentin-implementation-customer-operations-zurich-317935",
       "content-social-growth-managerin-80-100-zurich-184989",
       "ml-intern-optimization-quality-monitoring-zurich-167634",
@@ -1755,9 +1721,7 @@
       "personalfachperson-80-100-niederglatt-415050",
       "fachperson-digitalisierung-abteilung-finanz-und-rechnungswesen-lucerne-99918",
       "leiter-in-digital-solutions-cio-bern-87372",
-      "customer-support-manager-80-100-zurich-448846",
       "industrial-software-engineer-railway-applications-80-100-regensdorf-310451",
-      "kosmetikerin-brow-stylistin-50-100-ab-sofort-lucerne-383106",
       "senior-control-systems-engineer-lausanne-423621",
       "senior-software-ingenieur-python-fastapi-kafka-100-refnr-48028-bern-457504",
       "senior-it-projektleiter-netzwerk-migration-cenelec-refnr-48017-bern-108726",
@@ -1769,6 +1733,9 @@
       "robotics-diagnostics-engineer-stallikon-80695",
       "senior-genai-solution-architekt-refnr-47981-zurich-131400",
       "senior-spark-data-engineer-big-data-engineer-50-60-refnr-47975-zurich-472287",
+      "growth-hacker-b2b-b2c-baar-479571",
+      "control-flight-test-engineer-zurich-295252",
+      "senior-business-analyst-amsterdam-hq-north-holland-269731",
       "ai-ml-engineer-netherlands-110951",
       "senior-xsiam-consultant-engineer-emea-amsterdam-487334",
       "part-time-it-administrator-middelharnis-15893",
@@ -1818,7 +1785,22 @@
       "senior-principal-mendix-developer-utrecht-252417",
       "senior-mendix-developer-utrecht-414674",
       "senior-java-kotlin-engineer-breda-321059",
-      "marketplace-specialist-die-scoort-niet-alleen-beheert-herten-367110",
+      "nageldesignerin-fusspflegerin-evtl-auch-wimpernstylistin-dusseldorf-498655",
+      "business-development-representative-bdr-munich-34180",
+      "gtm-manager-ai-startup-berlin-58998",
+      "werkstudentin-influencer-ugc-marketing-purecha-kiel-85629",
+      "business-development-manager-multi-omics-services-berlin-162333",
+      "geschaftsfuhrer-anlagenbau-luftungstechnik-schallschutz-geeste-392551",
+      "mainz-teamleiter-operations-481367",
+      "enterprise-business-development-representative-berlin-68185",
+      "internship-g2m-stuttgart-353604",
+      "product-manager-intern-stuttgart-343244",
+      "product-marketing-intern-stuttgart-41693",
+      "remote-product-designer-builder-stellartech-47148",
+      "brand-strategy-social-media-at-health-startup-berlin-433176",
+      "brand-strategy-social-media-intern-berlin-178730",
+      "content-creator-personal-brand-50-100-berlin-34800",
+      "senior-ai-engineer-munich-6103",
       "senior-seo-geo-manager-ai-music-video-platform-berlin-296524",
       "senior-product-designer-ux-ui-conversational-agentic-ai-hamburg-310054",
       "senior-recruitment-consultant-it-berlin-40973",
@@ -1903,22 +1885,11 @@
       "head-of-sales-international-sicherheitssysteme-private-equity-backed-cologne-254659",
       "haustechniker-pflegeheim-biblis-279793",
       "haustechniker-pflegeheim-kirchhain-147108",
-      "hosting-architekt-berlin-104581",
-      "duales-studium-bsc-wirtschaftsinformatik-2027-berlin-229462",
-      "partnerin-fur-social-media-budgetierung-mit-unternehmensbeteiligung-berlin-305081",
-      "financial-controller-munich-356537",
-      "head-of-operations-berlin-90516",
-      "partnership-manager-healthcare-krankenkassen-berlin-418609",
-      "it-administration-berlin-316200",
-      "kundenbetreuer-im-1st-und-2nd-level-support-muhldorf-137523",
-      "ki-expertin-muhldorf-179694",
-      "auszubildende-r-fachinformatiker-fur-anwendungsentwicklung-muhldorf-58137",
-      "auszubildende-r-fachinformatiker-fur-systemintegration-muhldorf-36590",
-      "devops-engineer-muhldorf-271721",
-      "it-support-technische-kundenbetreuung-berlin-71212",
-      "senior-technical-customer-success-manager-all-genders-berlin-409599",
-      "ai-manager-social-media-quereinstieg-moglich-berlin-36179",
-      "teaching-assistant-operations-ai-automation-traineeship-cologne-458605",
+      "principal-software-engineer-full-stack-ai-manchester-116276",
+      "sales-director-44252",
+      "senior-growth-marketing-manager-london-474447",
+      "lead-product-designer-6-month-ftc-london-74971",
+      "senior-manager-revenue-operations-london-428196",
       "manufacturing-process-engineer-london-471251",
       "senior-compiler-engineer-london-134561",
       "data-engineer-united-kingdom-16523",
@@ -1964,11 +1935,12 @@
       "data-privacy-analyst-regulatory-compliance-london-331652",
       "uk-communications-executive-london-77864",
       "business-operations-senior-program-manager-london-319225",
-      "fitness-director-womens-health-12-month-ftc-london-greater-london-263837",
-      "deputy-director-of-video-london-greater-london-216271",
-      "client-director-technology-entertainment-london-greater-london-492793",
-      "senior-ai-gtm-engineer-ai-and-applications-london-200177",
-      "software-engineer-enterprise-london-314594",
+      "technical-program-manager-human-data-annotation-code-paris-63526",
+      "applied-scientist-emea-paris-464756",
+      "technical-program-manager-engineering-paris-204953",
+      "engineering-team-lead-backend-paris-72989",
+      "applied-ai-engineer-prototyping-paris-247487",
+      "research-engineer-machine-learning-paris-136874",
       "ai-scientist-physics-models-paris-64118",
       "talent-acquisition-specialist-emea-contractor-paris-234073",
       "recruiting-operations-manager-paris-99986",
@@ -2012,15 +1984,6 @@
       "representante-commerciale-team-lead-clermont-ferrand-327251",
       "representante-commerciale-team-lead-bordeaux-131005",
       "representante-commerciale-team-lead-toulouse-497553",
-      "representante-commerciale-compiegne-alentours-377781",
-      "representante-commerciale-lyon-149820",
-      "chef-de-projet-joaillerie-repetitive-cdd-f-h-paris-274894",
-      "responsable-service-pierre-f-h-paris-210111",
-      "charge-de-communication-marketing-francais-anglais-nogent-sur-seine-267621",
-      "charge-de-support-et-innovation-informatique-h-f-nogent-sur-seine-404804",
-      "director-product-paris-paris-172878",
-      "growth-hacker-b2b-b2c-baar-479571",
-      "control-flight-test-engineer-zurich-295252",
       "full-stack-developer-80-100-rapperswil-jona-455602",
       "anwendungstechniker-cad-cam-fur-die-west-und-mittelschweiz-bern-344363",
       "senior-applikations-entwickler-spring-boot-angular-dokumentenmanagement-refnr-47954-zurich-141162",
@@ -2044,6 +2007,7 @@
       "hr-payroll-manager-lgav-spezialist-60-100-zurich-216197",
       "servicetechniker-in-robotik-basel-143205",
       "grafiker-100-st-gallen-213181",
+      "marketplace-specialist-die-scoort-niet-alleen-beheert-herten-367110",
       "it-project-delivery-management-consultant-experienced-utrecht-320258",
       "stage-online-marketing-toerisme-amsterdam-385866",
       "it-project-delivery-management-consultant-early-career-utrecht-395897",
@@ -2093,7 +2057,9 @@
       "hr-consultant-amsterdam-44490",
       "ai-platform-engineer-schiphol-rijk-482062",
       "ai-solution-architect-eindhoven-352116",
-      "product-owner-credit-amsterdam-385876",
+      "senior-technical-customer-success-manager-all-genders-berlin-409599",
+      "ai-manager-social-media-quereinstieg-moglich-berlin-36179",
+      "teaching-assistant-operations-ai-automation-traineeship-cologne-458605",
       "geschaftsfuhrung-vertrieb-und-service-stuttgart-19487",
       "tum-project-study-earned-linkedin-media-for-enterprise-berlin-98870",
       "etl-entwicklerin-im-bankenumfeld-hanover-418233",
@@ -2191,6 +2157,8 @@
       "projektmanager-power-bi-mit-entscheidungsbefugnis-berlin-425898",
       "customer-success-manager-power-bi-mit-entscheidungsbefugnis-berlin-404293",
       "consultant-power-bi-customer-success-mit-entscheidungsbefugnis-berlin-383992",
+      "senior-ai-gtm-engineer-ai-and-applications-london-200177",
+      "software-engineer-enterprise-london-314594",
       "senior-product-design-manager-enterprise-london-220226",
       "senior-applied-researcher-london-43817",
       "senior-systems-engineer-bristol-471876",
@@ -2239,6 +2207,7 @@
       "forward-deployed-engineer-london-128990",
       "business-development-representative-london-213773",
       "treasury-operations-analyst-london-10934",
+      "director-product-paris-paris-172878",
       "senior-manager-martech-sales-oriented-paris-256238",
       "head-of-b2b-energy-f-h-senior-manager-paris-252452",
       "consultant-developpeur-marketing-technology-crm-data-3-a-5-ans-dexperience-paris-251838",
@@ -3164,19 +3133,6 @@
       "projektingenieur-verfahrenstechnik-munich-276539",
       "applikationsingenieur-munich-321569",
       "private-banking-berater-ulm-8176",
-      "technischer-redakteur-ersatzteildokumentation-munich-486823",
-      "senior-accountant-munich-321435",
-      "debitorenbuchhalter-munich-72518",
-      "personalreferent-hr-administration-kassel-440260",
-      "qualitatsprufer-wareneingang-munich-237",
-      "auftragskoordinator-produktionsplanung-munich-276757",
-      "it-support-specialist-2nd-level-munich-201344",
-      "personalreferent-hr-administration-arbeitnehmeruberlassung-munich-442524",
-      "personalreferent-munich-397416",
-      "berechnungsingenieur-strukturanalyse-munich-188082",
-      "kreditorenbuchhalter-sap-munich-436368",
-      "projektleiter-simulationssysteme-munich-300207",
-      "technischer-objektverwalter-stuttgart-214100",
       "performance-engineer-london-237596",
       "platform-engineer-london-424820",
       "materials-knowledge-architect-london-340951",
@@ -3209,7 +3165,6 @@
       "brand-marketing-lead-london-146587",
       "vp-of-data-london-167285",
       "engineering-manager-london-476157",
-      "associate-data-scientist-london-88840",
       "associate-editorial-director-2-year-ftc-307404",
       "senior-data-scientist-cardiff-345766",
       "senior-content-designer-uk-london-96916",
@@ -3219,14 +3174,6 @@
       "gtm-systems-lead-old-street-142487",
       "data-engineer-cardiff-121842",
       "senior-account-executive-manchester-186832",
-      "people-operations-specialist-london-133973",
-      "senior-software-engineer-moorgate-173856",
-      "product-manager-ops-tooling-moorgate-441413",
-      "engineering-manager-london-180852",
-      "strategic-account-executive-uk-london-35785",
-      "enterprise-account-executive-uk-london-335237",
-      "strategic-account-executive-financial-services-uk-london-87257",
-      "strategic-account-executive-uki-united-kingdom-434279",
       "senior-ai-support-engineer-paris-325847",
       "global-sourcing-manager-electronics-paris-377212",
       "assistante-responsable-de-boutique-lille-4370",
@@ -3264,19 +3211,6 @@
       "strategic-enterprise-account-executive-media-paris-56231",
       "sr-specialist-solutions-architect-platform-security-and-cloud-infrastructure-232808",
       "staff-site-reliability-engineer-tools-systems-391062",
-      "senior-software-engineer-privacy-299929",
-      "sales-enablement-stage-paris-30677",
-      "stage-assistante-controle-de-gestion-international-h-f-paris-213056",
-      "software-engineer-web-full-stack-paris-462123",
-      "software-engineer-web-growth-paris-437744",
-      "mid-market-account-executive-french-speaker-paris-469853",
-      "enterprise-account-executive-paris-82422",
-      "gtm-engineer-growth-paris-22627",
-      "communications-brand-events-lead-villejuif-53086",
-      "product-marketing-lead-villejuif-192763",
-      "senior-business-development-manager-villejuif-223610",
-      "senior-full-stack-engineer-paris-164464",
-      "amazon-performance-ppc-automation-manager-paris-48766",
       "senior-php-go-developer-zaltbommel-292626",
       "traineeship-cybersecurity-zaltbommel-14823",
       "account-executive-new-business-zaltbommel-184364",
@@ -3325,8 +3259,21 @@
       "robot-transporter-c-driver-amsterdam-252941",
       "finance-growth-projects-specialist-delft-28088",
       "rf-test-infrastructure-engineer-delft-364041",
-      "staff-software-engineer-backend-amsterdam-482212",
-      "senior-supply-chain-coordinator-capelle-a-d-ijssel-416924",
+      "senior-accountant-munich-321435",
+      "debitorenbuchhalter-munich-72518",
+      "personalreferent-hr-administration-kassel-440260",
+      "qualitatsprufer-wareneingang-munich-237",
+      "auftragskoordinator-produktionsplanung-munich-276757",
+      "it-support-specialist-2nd-level-munich-201344",
+      "personalreferent-hr-administration-arbeitnehmeruberlassung-munich-442524",
+      "personalreferent-munich-397416",
+      "berechnungsingenieur-strukturanalyse-munich-188082",
+      "kreditorenbuchhalter-sap-munich-436368",
+      "projektleiter-simulationssysteme-munich-300207",
+      "technischer-objektverwalter-stuttgart-214100",
+      "objektverwalter-facility-management-munich-433543",
+      "kundenberater-private-banking-munich-315162",
+      "saas-content-marketing-manager-cologne-361459",
       "quality-control-expert-warmepumpe-berlin-420083",
       "software-engineering-praktikum-hamburg-427628",
       "senior-sap-softwareentwicklerin-mit-karriereambitionen-jetzt-mit-uns-voll-durchstarten-berlin-89296",
@@ -3412,21 +3359,11 @@
       "gtm-founders-associate-intern-vertical-ai-startup-berlin-55527",
       "senior-software-engineer-net-munich-468312",
       "senior-commercial-finance-business-partner-berlin-443825",
-      "bereichsleitung-kommunikation-chief-communications-officer-berlin-75218",
-      "specialist-employer-branding-hr-projekte-berlin-162912",
-      "specialist-employer-branding-hr-projekte-karlsruhe-378401",
-      "entwicklungsingenieur-bremssysteme-all-gender-munich-369077",
-      "sales-engineer-b2b-software-physical-ai-osnabruck-338653",
-      "sales-business-innovation-manager-stuttgart-352238",
-      "php-entwickler-wurzburg-27841",
-      "praktikant-ma-business-development-ab-dezember-2026-munchen-414306",
-      "working-student-it-operations-berlin-282027",
-      "strategy-operations-lead-berlin-200974",
-      "information-security-officer-berlin-450911",
-      "teilzeit-marketing-cologne-333797",
-      "junior-e-commerce-specialist-dusseldorf-131673",
-      "founders-associate-strategic-projects-ceo-office-internship-working-student-leipzig-117107",
-      "event-experience-manager-greentech-munich-481083",
+      "enterprise-account-executive-uk-london-335237",
+      "strategic-account-executive-financial-services-uk-london-87257",
+      "strategic-account-executive-uki-united-kingdom-434279",
+      "director-sales-middle-east-london-410517",
+      "director-sales-middle-east-london-241955",
       "staff-application-security-engineer-london-198231",
       "strategy-director-london-230555",
       "senior-associate-analytics-london-435421",
@@ -3472,11 +3409,13 @@
       "talent-acquisition-manager-operations-london-321426",
       "analytics-engineer-london-169024",
       "staff-software-security-engineer-london-268764",
-      "software-engineer-observability-profiling-london-399414",
-      "senior-sales-operations-manager-london-355123",
-      "remote-senior-product-engineer-499608",
-      "data-analyst-supply-22629",
-      "senior-software-engineer-data-ml-london-133324",
+      "gtm-engineer-growth-paris-22627",
+      "communications-brand-events-lead-villejuif-53086",
+      "product-marketing-lead-villejuif-192763",
+      "senior-business-development-manager-villejuif-223610",
+      "senior-full-stack-engineer-paris-164464",
+      "amazon-performance-ppc-automation-manager-paris-48766",
+      "senior-backend-engineer-golang-draft-showdown-paris-203948",
       "senior-backend-engineer-golang-castle-busters-paris-289540",
       "stage-assistant-chef-de-projet-evenementiel-lyon-477646",
       "ingenieur-conception-instrumentation-equipements-et-bancs-dessais-h-f-lyon-294146",
@@ -3520,13 +3459,7 @@
       "auditeur-auditrice-financiere-toulouse-331995",
       "remote-seo-digital-marketing-specialist-france-101137",
       "senior-business-value-consultant-paris-295262",
-      "chief-of-staff-seur-sales-paris-57149",
-      "logistics-manager-paris-445604",
-      "data-center-operations-manager-paris-29779",
-      "data-centre-safety-manager-paris-490474",
-      "design-reliability-engineering-manager-paris-244688",
-      "critical-infrastructure-engineering-lead-paris-468025",
-      "data-center-hardware-engineer-besse-sur-braye-pays-de-la-loire-150383",
+      "senior-supply-chain-coordinator-capelle-a-d-ijssel-416924",
       "contract-software-engineer-webcompat-tooling-dashboards-and-reporting-firefox-173655",
       "remote-product-designer-netherlands-77442",
       "remote-corporate-development-director-182149",
@@ -3553,6 +3486,21 @@
       "c005486-senior-engineer-devsecops-ns-mon-2-nov-brunssum-482101",
       "scientific-product-manager-amsterdam-436063",
       "software-engineer-java-schiphol-rijk-414666",
+      "bereichsleitung-kommunikation-chief-communications-officer-berlin-75218",
+      "specialist-employer-branding-hr-projekte-berlin-162912",
+      "specialist-employer-branding-hr-projekte-karlsruhe-378401",
+      "entwicklungsingenieur-bremssysteme-all-gender-munich-369077",
+      "sales-engineer-b2b-software-physical-ai-osnabruck-338653",
+      "sales-business-innovation-manager-stuttgart-352238",
+      "php-entwickler-wurzburg-27841",
+      "praktikant-ma-business-development-ab-dezember-2026-munchen-414306",
+      "working-student-it-operations-berlin-282027",
+      "strategy-operations-lead-berlin-200974",
+      "information-security-officer-berlin-450911",
+      "teilzeit-marketing-cologne-333797",
+      "junior-e-commerce-specialist-dusseldorf-131673",
+      "founders-associate-strategic-projects-ceo-office-internship-working-student-leipzig-117107",
+      "event-experience-manager-greentech-munich-481083",
       "lead-frontend-fullstack-engineer-berlin-131896",
       "engineering-manager-robotics-tooling-munich-104636",
       "lead-manager-governance-risk-compliance-fur-die-digital-experiences-group-saarbrucken-362249",
@@ -3638,21 +3586,11 @@
       "operations-process-systems-manager-frankfurt-am-main-281650",
       "technical-project-manager-emea-munich-159310",
       "technical-project-manager-amer-munich-263624",
-      "marketing-events-working-student-berlin-389696",
-      "customer-success-manager-scale-berlin-419953",
-      "field-accound-manager-germany-north-336865",
-      "thermal-analysis-engineer-munich-442826",
-      "composite-cad-design-engineer-munich-416982",
-      "cad-plm-administration-intern-munich-291228",
-      "account-executive-berlin-447779",
-      "remote-selbststandiger-handelsvertreter-vertrieb-landwirtschaftliche-software-munchen-233979",
-      "werkstudent-technik-administration-frankfurt-am-main-237342",
-      "karriereschritt-fur-buchhalter-senior-accountant-bilanzbuchhalter-digitalisierung-gruppeninterner-finanzprozesse-hannover-74319",
-      "karriereschritt-fur-buchhalter-senior-accountant-bilanzbuchhalter-digitalisierung-gruppeninterner-finanzprozesse-bielefeld-247617",
-      "senior-accountant-hildesheim-403533",
-      "teamleiter-strategischer-einkauf-mwd-bielefeld-284863",
-      "teamleiter-strategischer-einkauf-mwd-bad-salzuflen-paderborn-399228",
-      "teamleiter-strategischer-einkauf-mwd-grosshandel-bad-salzuflen-324530",
+      "software-engineer-observability-profiling-london-399414",
+      "senior-sales-operations-manager-london-355123",
+      "remote-senior-product-engineer-499608",
+      "data-analyst-supply-22629",
+      "senior-software-engineer-data-ml-london-133324",
       "data-scientist-london-397529",
       "analytics-manager-central-data-products-hatfield-159585",
       "product-operations-london-195102",
@@ -3698,11 +3636,12 @@
       "consultant-or-senior-consultant-telco-media-and-technology-london-290032",
       "senior-mechanical-engineer-sydney-australia-444703",
       "senior-director-commercial-lead-london-97926",
-      "senior-manager-client-analytics-partner-103197",
-      "senior-people-business-partner-london-214926",
-      "alignment-red-team-research-engineer-research-scientist-london-265860",
-      "senior-risk-assurance-manager-eu-uk-london-7432",
-      "experience-operations-london-221275",
+      "logistics-manager-paris-445604",
+      "data-center-operations-manager-paris-29779",
+      "data-centre-safety-manager-paris-490474",
+      "design-reliability-engineering-manager-paris-244688",
+      "critical-infrastructure-engineering-lead-paris-468025",
+      "data-center-hardware-engineer-besse-sur-braye-pays-de-la-loire-150383",
       "bid-project-manager-eu-nato-h-f-paris-482228",
       "ingenieurs-hvac-f-h-lyon-134170",
       "junior-supply-chain-engineer-operations-h-f-issy-les-moulineaux-410004",
@@ -3747,12 +3686,21 @@
       "head-of-sales-paris-75402",
       "presales-engineer-saas-paris-265896",
       "adjoint-responsable-de-production-ingenieur-process-junior-h-f-saint-laurent-blangy-465507",
-      "data-analyst-h-f-paris-207445",
-      "account-manager-ia-data-digital-h-f-paris-86196",
-      "data-engineer-h-f-paris-250437",
-      "data-scientist-confirmee-h-f-lyon-162700",
-      "data-scientist-h-f-nantes-217294",
-      "data-scientist-h-f-paris-293734",
+      "marketing-events-working-student-berlin-389696",
+      "customer-success-manager-scale-berlin-419953",
+      "field-accound-manager-germany-north-336865",
+      "thermal-analysis-engineer-munich-442826",
+      "composite-cad-design-engineer-munich-416982",
+      "cad-plm-administration-intern-munich-291228",
+      "account-executive-berlin-447779",
+      "remote-selbststandiger-handelsvertreter-vertrieb-landwirtschaftliche-software-munchen-233979",
+      "werkstudent-technik-administration-frankfurt-am-main-237342",
+      "karriereschritt-fur-buchhalter-senior-accountant-bilanzbuchhalter-digitalisierung-gruppeninterner-finanzprozesse-hannover-74319",
+      "karriereschritt-fur-buchhalter-senior-accountant-bilanzbuchhalter-digitalisierung-gruppeninterner-finanzprozesse-bielefeld-247617",
+      "senior-accountant-hildesheim-403533",
+      "teamleiter-strategischer-einkauf-mwd-bielefeld-284863",
+      "teamleiter-strategischer-einkauf-mwd-bad-salzuflen-paderborn-399228",
+      "teamleiter-strategischer-einkauf-mwd-grosshandel-bad-salzuflen-324530",
       "senior-sales-executive-scale-up-mwd-munchen-174555",
       "saas-senior-sales-executive-firmenwagen-uncapped-bonus-impact-mwd-augsburg-453302",
       "senior-key-account-manager-saas-munchen-298560",
@@ -3838,21 +3786,11 @@
       "crm-marketing-intelligence-manager-berlin-154382",
       "senior-projektmanager-shopify-michendorf-152870",
       "field-account-executive-emea-105996",
-      "netzwerkingenieur-berlin-103374",
-      "senior-manager-tax-planning-strategy-berlin-231646",
-      "senior-manager-tax-planning-strategy-berlin-384978",
-      "senior-hardware-engineer-berlin-342987",
-      "international-expansion-germany-284502",
-      "director-of-customer-programs-berlin-402989",
-      "senior-software-engineer-cloud-connectivity-berlin-423508",
-      "remote-community-lead-multiple-langs-491904",
-      "junior-growth-associate-berlin-304019",
-      "account-manager-ii-german-speaking-berlin-310564",
-      "ald-lab-working-student-aachen-448257",
-      "talent-acquisition-manager-munchen-186841",
-      "senior-einkaufer-bau-und-ingenieurleistungen-essen-263873",
-      "werkstudent-transformation-management-kommunikation-munchen-270455",
-      "remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-89280",
+      "senior-manager-client-analytics-partner-103197",
+      "senior-people-business-partner-london-214926",
+      "alignment-red-team-research-engineer-research-scientist-london-265860",
+      "senior-risk-assurance-manager-eu-uk-london-7432",
+      "experience-operations-london-221275",
       "product-manager-london-319520",
       "senior-compliance-officer-regulatory-and-advisory-headquarters-123129",
       "senior-backend-engineer-low-latency-headquarters-442263",
@@ -3898,11 +3836,12 @@
       "head-of-finance-london-57706",
       "growth-marketing-manager-london-199345",
       "digital-marketing-manager-london-171459",
-      "brand-and-content-manager-london-341429",
-      "chief-technology-officer-london-138135",
-      "founders-associate-intern-london-382232",
-      "manager-social-analytics-emea-london-35589",
-      "director-client-engagement-knowledge-legal-research-services-84810",
+      "data-analyst-h-f-paris-207445",
+      "account-manager-ia-data-digital-h-f-paris-86196",
+      "data-engineer-h-f-paris-250437",
+      "data-scientist-confirmee-h-f-lyon-162700",
+      "data-scientist-h-f-nantes-217294",
+      "data-scientist-h-f-paris-293734",
       "data-analyst-confirmee-h-f-lille-34846",
       "ai-engineer-h-f-paris-91626",
       "stage-de-fin-detudes-consultant-data-ia-h-f-regions-nantes-185809",
@@ -3946,13 +3885,21 @@
       "cdd-chef-de-produit-f-h-la-meilleraie-tillay-68640",
       "stage-assistant-securite-f-h-chantonnay-155719",
       "responsable-ressources-humaines-cdd-f-h-la-meilleraie-tillay-93893",
-      "architecte-satellite-f-h-toulouse-435379",
-      "stage-ingenieur-mecanique-vol-simulation-haps-f-h-ayguesvives-222137",
-      "architecte-mecanique-et-thermique-f-h-toulouse-417064",
-      "architecte-systemes-electroniques-embarques-f-h-toulouse-52546",
-      "developpeur-logiciel-f-h-16000-angouleme-181357",
-      "responsable-commercial-smallsats-f-h-toulouse-276852",
-      "architecte-electrique-satellite-f-h-toulouse-156780",
+      "netzwerkingenieur-berlin-103374",
+      "senior-manager-tax-planning-strategy-berlin-231646",
+      "senior-manager-tax-planning-strategy-berlin-384978",
+      "senior-hardware-engineer-berlin-342987",
+      "international-expansion-germany-284502",
+      "director-of-customer-programs-berlin-402989",
+      "senior-software-engineer-cloud-connectivity-berlin-423508",
+      "remote-community-lead-multiple-langs-491904",
+      "junior-growth-associate-berlin-304019",
+      "account-manager-ii-german-speaking-berlin-310564",
+      "ald-lab-working-student-aachen-448257",
+      "talent-acquisition-manager-munchen-186841",
+      "senior-einkaufer-bau-und-ingenieurleistungen-essen-263873",
+      "werkstudent-transformation-management-kommunikation-munchen-270455",
+      "remote-kubernetes-administrator-private-cloud-engineer-karlsruhe-89280",
       "senior-java-fullstack-developer-hamburg-471554",
       "senior-java-fullstack-developer-hamburg-364023",
       "senior-oracle-data-warehouse-bi-developer-karlsruhe-172375",
@@ -4037,19 +3984,11 @@
       "senior-frontend-softwareentwickler-berlin-422309",
       "werkstudent-sales-business-development-berlin-17919",
       "integrator-munich-444216",
-      "social-media-marketing-intern-berlin-449665",
-      "technischer-produktdesigner-konstrukteur-emsburen-161949",
-      "senior-customer-support-agent-berlin-75030",
-      "praktikum-im-finanzwesen-finance-and-accounting-ecommerce-bremen-335160",
-      "unternehmerische-r-manager-in-luft-seefracht-mit-potential-zur-co-geschaftsfuhrung-bremen-132800",
-      "vertriebsingenieur-technischer-vertrieb-fokus-netzbetreiber-stadtwerke-freiburg-im-breisgau-371100",
-      "werkstudent-in-marketing-greifswald-217083",
-      "site-reliability-engineer-berlin-410549",
-      "junior-ad-operations-managerin-programmatic-display-video-hamburg-101135",
-      "junior-marketing-social-media-manager-hosbach-484384",
-      "junior-produktentwickler-sportequipment-munster-227978",
-      "teamleiter-it-system-engineering-giessen-176367",
-      "manager-personalprozesse-digitalisierung-isernhagen-222757",
+      "brand-and-content-manager-london-341429",
+      "chief-technology-officer-london-138135",
+      "founders-associate-intern-london-382232",
+      "manager-social-analytics-emea-london-35589",
+      "director-client-engagement-knowledge-legal-research-services-84810",
       "senior-specialist-qa-ireland-switzerland-168458",
       "devops-engineer-100-remote-united-kindom-97107",
       "remote-account-executive-uk-london-403786",
@@ -4090,14 +4029,13 @@
       "senior-regulatory-counsel-europe-london-486494",
       "origination-director-specialty-finance-london-418588",
       "data-privacy-associate-ftc-12-months-london-14545",
-      "enterprise-sales-leader-uk-based-london-128203",
-      "senior-finance-business-partner-london-90175",
-      "account-lead-mid-market-london-296402",
-      "senior-account-lead-client-success-london-432171",
-      "associate-director-client-success-london-306716",
-      "account-lead-client-success-london-5627",
-      "customer-success-manager-enterprise-london-86976",
-      "revenue-enablement-manager-london-192573",
+      "architecte-satellite-f-h-toulouse-435379",
+      "stage-ingenieur-mecanique-vol-simulation-haps-f-h-ayguesvives-222137",
+      "architecte-mecanique-et-thermique-f-h-toulouse-417064",
+      "architecte-systemes-electroniques-embarques-f-h-toulouse-52546",
+      "developpeur-logiciel-f-h-16000-angouleme-181357",
+      "responsable-commercial-smallsats-f-h-toulouse-276852",
+      "architecte-electrique-satellite-f-h-toulouse-156780",
       "responsable-centre-de-competences-hardware-electrique-et-avionique-f-h-toulouse-200139",
       "chef-de-produit-bid-manager-f-h-villebon-sur-yvette-416613",
       "stage-analyse-et-digitalisation-de-loutil-de-chiffrage-projet-via-ia-f-h-toulouse-152387",
@@ -4134,19 +4072,19 @@
       "platform-architect-banking-france-469992",
       "assistante-chef-de-projet-marketing-alternance-paris-206069",
       "senior-ai-engineer-freelance-bordeaux-296181",
-      "senior-ai-engineer-freelance-paris-82276",
-      "senior-software-engineer-python-paris-paris-208736",
-      "account-executive-idf-paris-paris-61563",
-      "account-executive-mid-market-eur60-80k-bspce-paris-180599",
-      "senior-account-executive-mid-market-and-enterprise-eur70-90k-bspce-paris-164551",
-      "strategic-account-executive-eu-paris-237303",
-      "ai-implementation-intern-paris-305790",
-      "cheffe-de-projet-hopitaux-project-manager-hospital-paris-248505",
-      "senior-customer-success-manager-usage-adoption-paris-483821",
-      "founding-deployment-strategist-erp-ai-paris-114494",
-      "product-tech-senior-forward-deployed-engineer-ai-data-paris-302475",
-      "associate-director-sustainability-impact-lyon-france-183472",
-      "senior-ai-engineer-freelance-paris-110658",
+      "social-media-marketing-intern-berlin-449665",
+      "technischer-produktdesigner-konstrukteur-emsburen-161949",
+      "senior-customer-support-agent-berlin-75030",
+      "praktikum-im-finanzwesen-finance-and-accounting-ecommerce-bremen-335160",
+      "unternehmerische-r-manager-in-luft-seefracht-mit-potential-zur-co-geschaftsfuhrung-bremen-132800",
+      "vertriebsingenieur-technischer-vertrieb-fokus-netzbetreiber-stadtwerke-freiburg-im-breisgau-371100",
+      "werkstudent-in-marketing-greifswald-217083",
+      "site-reliability-engineer-berlin-410549",
+      "junior-ad-operations-managerin-programmatic-display-video-hamburg-101135",
+      "junior-marketing-social-media-manager-hosbach-484384",
+      "junior-produktentwickler-sportequipment-munster-227978",
+      "teamleiter-it-system-engineering-giessen-176367",
+      "manager-personalprozesse-digitalisierung-isernhagen-222757",
       "recruiting-consultant-mit-entwicklungsmoglichkeiten-zur-fuhrungskraft-hamburg-170076",
       "senior-propulsion-engineer-combustion-devices-parsdorf-bavaria-54009",
       "qc-inspector-parsdorf-bavaria-61974",
@@ -4234,19 +4172,10 @@
       "senior-product-manager-customer-taxation-berlin-berlin-409955",
       "senior-media-consultant-mensch-dusseldorf-52236",
       "senior-contract-c-javascript-software-engineer-firefox-browser-engine-300146",
-      "contract-staff-software-engineer-firefox-cstorage-encryption-22897",
-      "contract-staff-software-engineer-bug-burndown-24999",
-      "product-manager-english-french-berlin-berlin-319659",
-      "growth-lead-berlin-214002",
-      "event-community-manager-ai-x-greentech-berlin-219897",
-      "security-engineer-munich-486071",
-      "lead-rd-engineer-tritium-breeding-blanket-munich-53731",
-      "customer-service-advisor-berlin-413011",
-      "platform-engineer-munich-244268",
-      "al-video-creator-social-media-short-form-content-tiktok-instagram-reels-youtube-shorts-berlin-464742",
-      "it-systemadministrator-erfurt-27961",
-      "kundenservice-backoffice-mitarbeiter-dormagen-200579",
-      "chief-of-staff-munich-311735",
+      "account-lead-client-success-london-5627",
+      "customer-success-manager-enterprise-london-86976",
+      "revenue-enablement-manager-london-192573",
+      "director-emea-sales-operations-london-35294",
       "remote-senior-geospatial-consultant-fme-cambridge-455045",
       "senior-ar-analyst-credit-control-london-11543",
       "apprentice-bi-data-analyst-london-199573",
@@ -4293,10 +4222,11 @@
       "technical-account-manager-emea-united-kingdom-414824",
       "commercial-london-45456",
       "director-of-strategic-affairs-emea-london-294736",
-      "director-sanctions-london-431141",
-      "associate-director-transaction-monitoring-london-139021",
-      "software-engineer-privacy-engineering-lawful-access-london-195442",
-      "marketing-operations-manager-united-kingdom-231483",
+      "senior-customer-success-manager-usage-adoption-paris-483821",
+      "founding-deployment-strategist-erp-ai-paris-114494",
+      "product-tech-senior-forward-deployed-engineer-ai-data-paris-302475",
+      "associate-director-sustainability-impact-lyon-france-183472",
+      "senior-ai-engineer-freelance-paris-110658",
       "senior-ai-engineer-freelance-bordeaux-325712",
       "assistante-marketing-digital-filtr-b-stage-europe-paris-382213",
       "manager-key-accounts-hotels-paris-5138",
@@ -4330,23 +4260,20 @@
       "stagiaire-chargee-de-communication-et-des-partenariats-paris-261272",
       "comptable-h-f-la-rochelle-462490",
       "aws-infrastructure-cloud-architect-paris-142316",
-      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-billere-185869",
-      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-pau-63764",
-      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-saint-jean-de-luz-128505",
-      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-hendaye-121934",
-      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-biarritz-334763",
-      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-anglet-387448",
-      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-villeneuve-sur-lot-442442",
-      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-agen-405129",
-      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-bergerac-179290",
-      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-perigueux-50026",
-      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-tulle-421771",
-      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-brive-la-gaillarde-80127",
-      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-carcassonne-126872",
-      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-ales-181302",
-      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-albi-41860",
-      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-narbonne-65114",
-      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-montauban-478617",
+      "product-owner-stage-belfort-46680",
+      "product-owner-stage-strasbourg-299662",
+      "stage-assistante-marketing-comunication-paris-473933",
+      "stage-graphiste-designer-h-f-paris-462979",
+      "chargee-de-communication-digital-cdi-grasse-356150",
+      "ingenieur-infrastructure-cloud-hybride-guyancourt-27646",
+      "estheticienne-laseriste-h-f-a-paris-et-melun-temps-plein-391843",
+      "lead-rd-engineer-tritium-breeding-blanket-munich-53731",
+      "customer-service-advisor-berlin-413011",
+      "platform-engineer-munich-244268",
+      "al-video-creator-social-media-short-form-content-tiktok-instagram-reels-youtube-shorts-berlin-464742",
+      "it-systemadministrator-erfurt-27961",
+      "kundenservice-backoffice-mitarbeiter-dormagen-200579",
+      "chief-of-staff-munich-311735",
       "remote-senior-full-stack-engineer-web-infrastructure-germany-245745",
       "tga-bauleiterin-berlin-302893",
       "sea-manager-google-ads-berlin-209086",
@@ -4440,6 +4367,7 @@
       "technical-procurement-specialist-munich-480181",
       "technical-buyer-munich-298329",
       "operativer-einkaufer-robotics-munich-479408",
+      "marketing-operations-manager-united-kingdom-231483",
       "marketing-operations-manager-london-459568",
       "staff-software-engineer-london-409908",
       "infrastructure-engineer-addlestone-337550",
@@ -4489,6 +4417,10 @@
       "senior-software-engineer-net-167769",
       "senior-software-engineer-net-175364",
       "senior-software-engineer-kotlin-spring-boot-368140",
+      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-ales-181302",
+      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-albi-41860",
+      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-narbonne-65114",
+      "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-montauban-478617",
       "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-beziers-282215",
       "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-perpignan-225803",
       "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-nimes-269848",
@@ -4507,13 +4439,13 @@
       "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-limoges-28561",
       "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-la-rochelle-479151",
       "specialiste-support-pilotage-et-comptabilite-teletravail-complet-possible-bayonne-324934",
-      "product-owner-stage-belfort-46680",
-      "product-owner-stage-strasbourg-299662",
-      "stage-assistante-marketing-comunication-paris-473933",
-      "stage-graphiste-designer-h-f-paris-462979",
-      "chargee-de-communication-digital-cdi-grasse-356150",
-      "ingenieur-infrastructure-cloud-hybride-guyancourt-27646",
-      "estheticienne-laseriste-h-f-a-paris-et-melun-temps-plein-391843",
+      "technischer-einkaufer-munich-36839",
+      "pricing-deal-desk-manager-berlin-128928",
+      "area-manager-lift-bischofsheim-196485",
+      "technical-outsource-manager-munich-193500",
+      "global-director-mid-market-onboarding-83939",
+      "staff-machine-learning-engineer-llm-inference-optimization-berlin-249546",
+      "senior-software-engineer-ydb-team-berlin-328709",
       "senior-machine-learning-engineer-llm-inference-optimization-berlin-249817",
       "customer-service-specialist-telefonservice-berlin-450197",
       "member-of-technical-staff-machine-learning-research-engineer-berlin-289465",
@@ -4599,21 +4531,6 @@
       "food-safety-coordinator-hamburg-404198",
       "junior-recruiter-leipzig-247533",
       "steuerfachangestellter-in-regensburg-168913",
-      "online-marketing-manager-digital-health-nuremberg-380084",
-      "remote-product-designer-germany-348547",
-      "forward-deployed-engineer-baruth-109291",
-      "werkstudentin-in-der-redaktion-von-design-perspectives-frankfurt-am-main-477086",
-      "werkstudent-social-media-content-creator-berlin-283882",
-      "qualitatstechniker-hamburg-478403",
-      "leitung-qualitatsmanagement-qualitatswesen-wurzburg-198330",
-      "entwicklungsingenieur-pruftechnik-labview-hamburg-113337",
-      "werkstoffprufer-qualitatsprufer-metalltechnik-hamm-252736",
-      "produkt-manager-hamburg-248507",
-      "senior-hr-tech-business-analyst-automation-ai-berlin-23802",
-      "senior-hr-tech-business-analyst-workday-process-optimization-berlin-89223",
-      "senior-people-development-partner-berlin-215036",
-      "senior-ios-engineer-kmp-pos-berlin-466968",
-      "senior-product-designer-sell-online-berlin-122679",
       "senior-software-engineer-java-spring-aws-139588",
       "senior-software-engineer-java-nodejs-aws-174184",
       "senior-software-engineer-java-igaming-285352",
@@ -4655,15 +4572,19 @@
       "senior-product-manager-358328",
       "new-business-enterprise-account-executive-public-sector-london-239720",
       "remote-principal-engineer-software-engineering-devops-62745",
-      "senior-enterprise-ae-london-217069",
-      "uki-sales-leader-london-403552",
-      "engineering-manager-london-55321",
-      "mid-market-account-executive-london-14335",
-      "revops-lead-london-296259",
-      "ai-ops-engineer-business-operations-london-312834",
-      "senior-product-engineer-london-49862",
-      "legal-counsel-london-419989",
-      "trade-compliance-manager-london-jj-mack-59779",
+      "forward-deployed-engineer-baruth-109291",
+      "werkstudentin-in-der-redaktion-von-design-perspectives-frankfurt-am-main-477086",
+      "werkstudent-social-media-content-creator-berlin-283882",
+      "qualitatstechniker-hamburg-478403",
+      "leitung-qualitatsmanagement-qualitatswesen-wurzburg-198330",
+      "entwicklungsingenieur-pruftechnik-labview-hamburg-113337",
+      "werkstoffprufer-qualitatsprufer-metalltechnik-hamm-252736",
+      "produkt-manager-hamburg-248507",
+      "senior-hr-tech-business-analyst-automation-ai-berlin-23802",
+      "senior-hr-tech-business-analyst-workday-process-optimization-berlin-89223",
+      "senior-people-development-partner-berlin-215036",
+      "senior-ios-engineer-kmp-pos-berlin-466968",
+      "senior-product-designer-sell-online-berlin-122679",
       "senior-product-designer-pos-berlin-202129",
       "senior-android-engineer-kmp-berlin-121367",
       "teamlead-crm-und-customer-experience-telgte-157525",
@@ -4725,22 +4646,9 @@
       "personalsachbearbeiter-entgeltabrechnung-barleben-343094",
       "hr-administrator-entgelt-barleben-337986",
       "demand-generation-marketing-manager-berlin-362792",
-      "microsoft-principle-project-manager-berlin-312463",
-      "head-of-regulatory-and-prrc-for-a-core-product-incl-project-management-cologne-253461",
-      "tiktok-livestreamer-pleidelsheim-352811",
       "business-development-project-manager-green-energy-industrial-services-nuremberg-102743",
-      "produktentwickler-entwicklungsingenieur-wurselen-322791",
-      "fachassistent-digitalisierung-und-it-prozesse-fait-erfurt-391660",
-      "fachassistent-fur-digitalisierung-und-it-prozesse-lampertheim-134248",
       "full-stack-entwickler-darmstadt-119461",
-      "senior-programmatic-sales-gsa-hamburg-hamburg-150670",
-      "senior-solutions-consultant-berlin-munich-244123",
-      "sales-development-representative-munich-259825",
-      "phd-research-intern-3d-world-models-munich-416905",
-      "engineering-fellowship-berlin-220598",
       "praktikum-oder-werkstudent-hr-generalist-berlin-327261",
-      "werkstudent-recruiting-langenfeld-370735",
-      "a-b-tester-e-commerce-product-listings-conversion-hybrid-oder-remote-hamburg-442753",
       "junior-paid-social-manager-dortmund-149743",
       "customer-success-manager-regensburg-288781",
       "customer-journey-manager-automotive-buchloe-128107",
@@ -4764,6 +4672,14 @@
       "chief-technology-officer-dusseldorf-781",
       "it-consultant-business-analyst-munich-463852",
       "vertriebsprofi-kreditberatung-im-homeoffice-berlin-247462",
+      "uki-sales-leader-london-403552",
+      "engineering-manager-london-55321",
+      "mid-market-account-executive-london-14335",
+      "revops-lead-london-296259",
+      "ai-ops-engineer-business-operations-london-312834",
+      "senior-product-engineer-london-49862",
+      "legal-counsel-london-419989",
+      "trade-compliance-manager-london-jj-mack-59779",
       "market-product-lead-london-85279",
       "senior-ai-ml-engineer-london-73889",
       "ai-ml-engineer-london-270895",
@@ -4806,14 +4722,6 @@
       "select-major-account-executive-uki-290995",
       "marketing-manager-seo-london-266012",
       "android-engineer-fixed-term-london-156138",
-      "account-executive-london-452090",
-      "senior-databricks-data-engineer-london-455331",
-      "commissioning-field-deployment-engineer-london-280361",
-      "deployment-manager-london-255433",
-      "operations-manager-london-399527",
-      "gtm-operations-manager-emea-79096",
-      "product-manager-agents-london-107698",
-      "software-engineer-data-london-478719",
       "telesales-agent-im-home-office-outbound-berlin-388259",
       "vertriebsprofi-kreditberatung-hamburg-201118",
       "vertriebsmitarbeiter-kreditvermittlung-hamburg-26827",
@@ -4908,6 +4816,14 @@
       "senior-network-security-engineer-d-berlin-111274",
       "senior-react-native-engineer-app-owner-d-berlin-421435",
       "pflichtpraktikum-im-performance-marketing-frankfurt-am-main-396756",
+      "account-executive-london-452090",
+      "senior-databricks-data-engineer-london-455331",
+      "commissioning-field-deployment-engineer-london-280361",
+      "deployment-manager-london-255433",
+      "operations-manager-london-399527",
+      "gtm-operations-manager-emea-79096",
+      "product-manager-agents-london-107698",
+      "software-engineer-data-london-478719",
       "senior-people-partner-london-241519",
       "strategic-customer-success-manager-london-443044",
       "senior-paid-media-manager-6-month-ftc-uk-based-388889",
@@ -4950,14 +4866,6 @@
       "crm-marketing-operations-associate-london-united-kingdom-218132",
       "crm-revenue-operations-analyst-london-485429",
       "business-development-representative-bdr-london-233917",
-      "account-director-central-london-206716",
-      "content-writer-uk-54292",
-      "compliance-risk-lead-maternity-cover-uk-482798",
-      "business-development-representative-uk-345403",
-      "it-support-specialist-norwich-476721",
-      "graduate-insights-analyst-london-493008",
-      "senior-data-engineer-london-423630",
-      "staff-engineer-telematics-united-kingdom-235173",
       "founders-associate-praktikum-munich-183568",
       "masseur-im-minijob-im-4-wellnesshotel-bad-griesbach-462977",
       "finance-manager-munich-142101",
@@ -5010,7 +4918,6 @@
       "marketing-manager-frankfurt-am-main-386317",
       "certification-lead-bess-power-electronics-digital-systems-munich-180330",
       "business-development-manager-in-berlin-13434",
-      "va-virtuelle-assistenz-social-media-content-manager-freelance-100-remote-stuttgart-379278",
       "projektmanagerin-social-media-paid-ads-cologne-341144",
       "social-creative-konzepterin-cologne-491681",
       "sap-junior-full-stack-developer-sap-hcm-sap-successfactors-sap-btp-frankfurt-am-main-1538",
@@ -5057,7 +4964,10 @@
       "it-entwickler-veloconnect-bidex-schnittstellenentwicklung-darmstadt-148626",
       "senior-plattform-architekt-plattform-engineer-ampfing-435166",
       "applied-ai-engineer-remote-cologne-460022",
-      "ai-engineer-llm-products-remote-cologne-81674",
+      "graduate-insights-analyst-london-493008",
+      "senior-data-engineer-london-423630",
+      "staff-engineer-telematics-united-kingdom-235173",
+      "staff-engineer-telematics-london-498239",
       "senior-meta-designer-unannouced-project-london-271265",
       "account-executive-smb-emea-london-321396",
       "smb-new-business-account-executive-london-445804",
@@ -5104,10 +5014,6 @@
       "principal-software-engineer-london-37015",
       "data-scientist-iwocapay-credit-risk-modelling-london-446934",
       "group-product-design-manager-london-103001",
-      "reporting-data-analyst-269756",
-      "senior-portfolio-solution-engineer-actimize-337986",
-      "account-executive-34023",
-      "lead-software-engineer-pub-admin-london-8957",
       "head-of-finance-controlling-bergisch-gladbach-20452",
       "head-of-accounting-syndikus-steuerberater-in-bergisch-gladbach-462723",
       "sap-business-consultant-natural-resources-all-genders-berlin-464562",
@@ -5182,6 +5088,7 @@
       "sap-functional-director-manager-for-aerospace-and-defense-all-genders-frankfurt-am-main-133536",
       "business-project-development-manager-sales-dusseldorf-33946",
       "junior-controller-in-paderborn-225999",
+      "lead-software-engineer-pub-admin-london-8957",
       "senior-growth-consultant-crm-maternity-cover-493771",
       "senior-business-operations-lead-london-766",
       "senior-program-manager-scale-onboarding-london-united-kingdom-488150",
@@ -5230,18 +5137,17 @@
       "people-operations-partner-united-kingdom-211116",
       "engineering-manager-experiment-platform-robot-software-london-united-kingdom-167114",
       "software-engineer-map-route-london-united-kingdom-127957",
-      "bid-manager-uk-all-genders-london-255183",
-      "staff-software-engineer-uddingston-281004"
+      "bid-manager-uk-all-genders-london-255183"
     ],
-    "processing_version": "7de4010a9d202b561e74e2158b6057feea4abe78c15458c2a6760918519756bc",
+    "processing_version": "f6d5df196b828b3e84dbe01f5f4c4a41c11b16c50f3bde9324dfe49c59378440",
     "etag": null,
     "last_modified": null,
     "error": null
   },
   "asellerate-gmbh-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 9,
     "accepted_count": 2,
@@ -5256,33 +5162,33 @@
       "689403",
       "2829632"
     ],
-    "processing_version": "1aa0f7f690864b87b865c0633ffe7b0a8c259b270dc5b2839b29127a9e27140a",
+    "processing_version": "3a4e6993d12d48e35e0237a9f7e4a58daa456c774726ecdd47f4010f4e598f6b",
     "etag": "\"85e7ca7c4bac8fa57308b1b63b2cff4f\"",
     "last_modified": null,
     "error": null
   },
   "attacke-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
     "observed_ids": [
       "jobs"
     ],
-    "processing_version": "74726b1a80856d4b69a9fabd2da676445341adce0d9571aee6c5373fb0490ac7",
+    "processing_version": "b0d8ed9987650365ce2773e2f8b8cc66a8fbcee2ba797a73a818070bb7d67cbf",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {}
   },
   "autoscout24-greenhouse": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
-    "raw_count": 34,
+    "raw_count": 35,
     "accepted_count": 2,
     "observed_ids": [
       "8045998003",
@@ -5298,6 +5204,7 @@
       "7981571003",
       "7668016003",
       "8026636003",
+      "8044517003",
       "7681898003",
       "8036889003",
       "7977878003",
@@ -5320,36 +5227,36 @@
       "7677369003",
       "7773011003"
     ],
-    "processing_version": "771b8641d26852ad9ca55808e08323cf631d880bf9221c68da570b42e9feed67",
-    "etag": "W/\"792f59ec5feadb12cb3e5e01ef98b9d4\"",
+    "processing_version": "c2e5b67ff1392163b0036eca13ebb48f569c8977d62b6ab01308800cd945baea",
+    "etag": "W/\"fb9d88edaf68c3879d6da450b984a067\"",
     "last_modified": null,
     "error": null
   },
   "baetter-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
     "observed_ids": [
       "performance-marketing-managerin"
     ],
-    "processing_version": "af9d0fa69c2c801619897012d65a691e5c33e3f93a62861bb26474dfc066b466",
+    "processing_version": "4d692736e5c7dae8c436e33b8e1e12fcbc0c5b77d02b6a76c1a8a6b073f7bcbd",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "performance-marketing-managerin": {
         "fingerprint": "f2726f2bc93aa65369a196e3de5050f1a591913cf47b5fcb0c0d29b5ea1fc578",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       }
     }
   },
   "bears-with-benefits-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 7,
     "accepted_count": 5,
@@ -5362,15 +5269,15 @@
       "2725461",
       "2756600"
     ],
-    "processing_version": "29ebc2da783aed22d181c67026b45cb9c40175f5a6838516825a050805c563fa",
+    "processing_version": "2f078ecff8979ec6e3ddabacb9985033c4810574db55e930055cbac31e1ebfaa",
     "etag": "\"7e08e348e8f70bfef37dff9cc41b15a7\"",
     "last_modified": null,
     "error": null
   },
   "bedrop-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 11,
     "accepted_count": 4,
@@ -5387,15 +5294,15 @@
       "2757431",
       "2763799"
     ],
-    "processing_version": "1cbf0af4270567f6533995f86de787ba580764894f0a91ec621f4d6e6b62f8ce",
+    "processing_version": "ee02d1a74181a47d366f1a8d7e3c9bbfcdfc6e8ad7f769512e6f8362b1f77239",
     "etag": "\"4bdcae4635d9caf95635756a593af406\"",
     "last_modified": null,
     "error": null
   },
   "beilmann-marketing-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 6,
     "accepted_count": 1,
@@ -5407,15 +5314,15 @@
       "2806940",
       "2478753"
     ],
-    "processing_version": "7f1d9b1d3bf05039da70e85a0e40f4ad58dca74e977ff41392b7acf7855bb087",
+    "processing_version": "52adee0e72dcbc9e4d531d2cf900fb2a0a2609bf0b0bb3c086095d710b28c7fa",
     "etag": "\"a7c4ef7e760fbd307b52e3fe32263e73\"",
     "last_modified": null,
     "error": null
   },
   "bergfreunde-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 14,
     "accepted_count": 1,
@@ -5435,14 +5342,14 @@
       "aushilfe_im_bereich_lager_und_logistik_m_w_d",
       "teamlead_produktdatenmanagement_pim_e_commerce_m_w_d"
     ],
-    "processing_version": "d028720993b771669289278f8ea18d354e3601f88bb07eac25388ecd34514fe2",
+    "processing_version": "b083ea4ae542f3f65380f11bfe9b9604c6ad5af82f0e378d153017b27c9175dd",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "sea_manager_m_w_d": {
         "fingerprint": "b5e98f83edd81c0c31b0d7e16993765dc67590293a0bea3775fb434cf5138b97",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       }
     }
   },
@@ -5477,8 +5384,8 @@
   },
   "bikeleasing-personio": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 15,
     "accepted_count": 1,
@@ -5499,15 +5406,15 @@
       "2829587",
       "2805346"
     ],
-    "processing_version": "cd28bb73a96e2cbb72193a08dc9b27854433114a68d34eaf8f82b66acef63ab8",
-    "etag": "\"6465e3648c4bde0e954d3e9c814c14cb\"",
+    "processing_version": "9015f53a399b0156bbc9d53fa2290f51b50fe60ffbb4e988b9f27fcee4b8f7a5",
+    "etag": "\"94ba60d2ebbc3ac6bb02fdf46d127dd1\"",
     "last_modified": null,
     "error": null
   },
   "bitop-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 8,
     "accepted_count": 2,
@@ -5521,18 +5428,18 @@
       "2848223",
       "2803419"
     ],
-    "processing_version": "25462760ba127095c128f76b450f7449ecf9992db55ea3286ab729108bfe3015",
+    "processing_version": "9081b95ad3b1b9a9b5fd4754605478f65c05d4e52a9f8f25f7c50ce08e82564a",
     "etag": "\"e54c6399e656a52f780e8bba67b71305\"",
     "last_modified": null,
     "error": null
   },
   "braineffect-greenhouse": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
-    "raw_count": 7,
-    "accepted_count": 5,
+    "raw_count": 8,
+    "accepted_count": 6,
     "observed_ids": [
       "6220209004",
       "6122389004",
@@ -5540,17 +5447,18 @@
       "6225254004",
       "6187968004",
       "6145104004",
+      "6235934004",
       "5813754004"
     ],
-    "processing_version": "0d6519bb5f44c648a4631c10a8c9dcef517f3b7d0536c83a1f0215e8f4326bfd",
-    "etag": "W/\"e984a2e9b857e41b00d938992b19a151\"",
+    "processing_version": "b35adba731082c16b041e4366b9f54bdcc9ed901ae56ce91a44d5731f0e2d08e",
+    "etag": "W/\"725e818c72667127f01998822a70c338\"",
     "last_modified": null,
     "error": null
   },
   "buddybrand-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 3,
@@ -5560,15 +5468,15 @@
       "2844387",
       "2844429"
     ],
-    "processing_version": "3a205863c270c752cacd218bb2b1c94e9bdd28bb30e166866dfcb4bdb155b3af",
+    "processing_version": "771857b4a58e5f6639a3a2ff863170e63e937bfcfaa6e6104c149730574973d9",
     "etag": "\"ec227cb73b92a28ac880b91db66ae7ed\"",
     "last_modified": null,
     "error": null
   },
   "buhl-personio": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 17,
     "accepted_count": 4,
@@ -5591,15 +5499,15 @@
       "2425864",
       "425425"
     ],
-    "processing_version": "dd6d285530c99012c7f8a1a79b5008c1f0e81810bd71ee9faf6e5b9700018d85",
+    "processing_version": "8843e6c4be3598f80a60e62af41286fe0c6aea14eb204b1fd557a02481540d3f",
     "etag": "\"802f6764efdea7506b0a4898b2c8b37b\"",
     "last_modified": null,
     "error": null
   },
   "burda-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 50,
     "accepted_count": 1,
@@ -5655,21 +5563,21 @@
       "300936",
       "301061"
     ],
-    "processing_version": "1a8d2851ab536580d248aedac473f31dc26fe5f5efd6e6feae582de7ae67a747",
+    "processing_version": "0bc1224a2a0b750568233170ab57ec8b99b98793d8d811313da61abd317e998e",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "301052": {
         "fingerprint": "1742730aa639bc60c56280147638828f61a0198bfa5dbe39dd605b3237aa29bd",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       }
     }
   },
   "carnegiea-local": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
-    "last_success": "2026-10-28T10:05:14.923Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 9,
     "accepted_count": 2,
@@ -5709,8 +5617,8 @@
   },
   "compassio-regional": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
-    "last_success": "2026-10-28T10:05:14.923Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 801,
     "accepted_count": 1,
@@ -6530,8 +6438,8 @@
   },
   "customlytics-personio-html": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 5,
     "accepted_count": 4,
@@ -6542,33 +6450,33 @@
       "2424953",
       "2424926"
     ],
-    "processing_version": "af995c7321c0483aa9386a2bc6b41979600663c573aaae80c92dac53d5162429",
+    "processing_version": "4deae7aab358d4ff5a3942b938271abd759e3efa08a5653261538dd0c7744cbf",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "2424837": {
         "fingerprint": "d0f56c347df246d49aa9f4ceb6d4d4b60aab894bbb37f0d6450322dad2e5caa9",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "2424926": {
         "fingerprint": "a3dcc3a65e02093b1e8ea9afe00a1b637cd7d8f82b09384afd77952c6fccfc3d",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "2425035": {
         "fingerprint": "16734fa79d53c77a5be28e4b3a42261434461d318f892757ef946ee57ab3a89d",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "2425042": {
         "fingerprint": "97050ccd33d6e72c80a263eefebd48788dde9bec047c118f8ebd6e486e477d97",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       }
     }
   },
   "decathlon-commerce": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
-    "last_success": "2026-10-28T10:05:14.923Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 35,
     "accepted_count": 5,
@@ -6642,8 +6550,8 @@
   },
   "deepl-ashby": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 9,
     "accepted_count": 1,
@@ -6658,15 +6566,15 @@
       "76f247cf-bfd4-4025-b3c3-84d433e52510",
       "c7054218-328f-4cbd-b3da-58884146f1e6"
     ],
-    "processing_version": "793b0bfd46ef6bb8c5220bfa183aefa34abbbe23edbd52fa9c262370bcf38a9b",
+    "processing_version": "ac8400f6841c0ab363789211c23ae66c20a495f241f622221b3968eee31d044d",
     "etag": "W/\"job-board:a33b4d7cd0ae2f7de2eaedadc673ff196d17174b15f801f750481eeae20da2b5\"",
     "last_modified": null,
     "error": null
   },
   "deepset-ashby": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 1,
@@ -6676,15 +6584,15 @@
       "18e3167e-7727-43df-9166-06b185421ded",
       "0f272bd8-6d4a-4986-ae00-8f78ac34a9ff"
     ],
-    "processing_version": "7ce636ca9b0c332ebda8b962b475eb94abf23416cccf166ead4a4e4cd05b9de0",
+    "processing_version": "c7e8a84257ad3af91c038b17b3997c62bf9404db847dc46d5bae2617330bbfe3",
     "etag": "W/\"job-board:8b6a5c101dbf231cd7f568af6fadcaded4914515767a2888f8b02f9c86d0bd2b\"",
     "last_modified": null,
     "error": null
   },
   "deitron-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 12,
     "accepted_count": 5,
@@ -6702,41 +6610,41 @@
       "frontend-entwickler-bzw-webentwickler-m-w-d",
       "ausbildung-zum-fachinformatiker-fuer-anwendungsentwicklung-m-w-d"
     ],
-    "processing_version": "64f6f89c61047cd9fca232afdcb215fe3aa639bdc9163595b828f158d61ad0fe",
+    "processing_version": "6db884c00b1ad59eafd36b07a56ce2e32dd0760f849dbff185fa3441e5fc6eca",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "online-marketing-manager-fuer-performance-creative-performance-creative-manager-m-w-d": {
         "fingerprint": "52963d09c8a5ccb92c12c273c09bc1e3eeae29252e882639dab7955d44dabe34",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "mediengestalter-digital-grafikdesigner-schwerpunkt-online-marketing-m-w-d": {
         "fingerprint": "538315f761b70f6f3a3745aadaa69e05e70b56890f5de18603bf6e6d65f7791d",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "digital-marketing-online-marketing-manager-m-w-d": {
         "fingerprint": "4f2d50e4314dc14c594dc1523e2419b42fba773a5f349fefacf34a7ffb4b7abd",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "ausbildung-kauffrau-kaufmann-fuer-marketingkommunikation": {
         "fingerprint": "e10b521686e6ad2d4d77be552ec11a5c4dba728acfcf91c5b9917482edbb2fe9",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "online-marketing-manager-paid-search-m-w-d": {
         "fingerprint": "b582adca117177443670202405668f505a151e8baf9bb6b2a2f6b4730a1a39ad",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "performance-marketing-manager-m-w-d": {
         "fingerprint": "aa09800a07329df16e8071f1c37033df8882797a0c2c0615ba955a0159bcdad2",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       }
     }
   },
   "dept-greenhouse": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 161,
     "accepted_count": 2,
@@ -6903,15 +6811,15 @@
       "8264174",
       "8068184"
     ],
-    "processing_version": "a54ec6306eb371d010f87a09677a7d0ff40a421724a76bb7e84bc920699bf530",
+    "processing_version": "d27789a0d68c2d56c2d68cec514352431dd873efcfe5c673dcee00ea739c6b70",
     "etag": "W/\"7c414a56bf83c5bbb078db7136a358fe\"",
     "last_modified": null,
     "error": null
   },
   "diehl-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
-    "last_success": "2026-10-28T10:05:14.923Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 2,
     "accepted_count": 1,
@@ -6931,9 +6839,9 @@
     }
   },
   "dymatrix-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 12,
     "accepted_count": 2,
@@ -6951,7 +6859,7 @@
       "2559504",
       "529521"
     ],
-    "processing_version": "02d6f8a453e7957c9bc94f1d3b169de1e5b1bca302bc2d255d138a453cceec88",
+    "processing_version": "694cf058eb5e04e3185434f827470d0d5983debf2cb685b3d8694b1c99761e8c",
     "etag": "\"af8bd690edcd5183bf8c89c7fdef2cef\"",
     "last_modified": null,
     "error": null
@@ -6977,8 +6885,8 @@
   },
   "easygenerator-ashby": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 14,
     "accepted_count": 1,
@@ -6998,15 +6906,15 @@
       "62502c68-b395-48ec-9f85-9454b2fcc1d0",
       "e01edd5a-d321-48d9-878a-f1d86a137921"
     ],
-    "processing_version": "88c116508d993cb047a0d27fec67faf5f6f27f5cefff9db998efe5e2f861d1ac",
+    "processing_version": "e3afa1e04258f88b5023578655ec5bbf84ce57635466580a15415b73af4f8e36",
     "etag": "W/\"job-board:501c98a04bc541ffc532e28e8db9c9e69d2384af3f7117c93e80552a50283e97\"",
     "last_modified": null,
     "error": null
   },
   "elephant-digital-recruitee": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 5,
     "accepted_count": 4,
@@ -7017,15 +6925,15 @@
       "2259963",
       "2094699"
     ],
-    "processing_version": "853a55b1611e8b5a4ba147054c422f32acb7fffd7829e14bb4fa776bc0ed15c5",
+    "processing_version": "3122822874c918c03132cfa5a78f2927d1dc6c97cd80009b463a78f623f1a377",
     "etag": null,
     "last_modified": null,
     "error": null
   },
   "emetriq-recruitee": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 1,
@@ -7035,15 +6943,15 @@
       "2773587",
       "2760941"
     ],
-    "processing_version": "87f1d5dad31a1b9055f2f6a068b2fe36f4ce1b8738a5390a6ba6a38b0fe0837e",
+    "processing_version": "20c8f093f8b2e329f54b565daa50d611f837cc0f387413d1265e7bb236417fb4",
     "etag": null,
     "last_modified": null,
     "error": null
   },
   "emil-frey-trade": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
-    "last_success": "2026-10-28T10:05:14.923Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 219,
     "accepted_count": 1,
@@ -7290,9 +7198,9 @@
     "error": null
   },
   "entityx-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 6,
     "accepted_count": 2,
@@ -7304,15 +7212,15 @@
       "2775006",
       "2715673"
     ],
-    "processing_version": "2554f24c40a8cd34646b03a8c05bce690b70fbff935fb80ea398b575957c11be",
+    "processing_version": "907890c670db93a80d59fc8db1f3395a72aafef9df884f0099c82aed799f9e1d",
     "etag": "\"e290676dbd71c2aabec62353f2989ec3\"",
     "last_modified": null,
     "error": null
   },
   "erwin-hymer-group-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
-    "last_success": "2026-10-28T10:05:14.923Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 69,
     "accepted_count": 1,
@@ -7400,8 +7308,8 @@
   },
   "eucalyptus-greenhouse": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 102,
     "accepted_count": 3,
@@ -7509,15 +7417,15 @@
       "4663594005",
       "4685548005"
     ],
-    "processing_version": "f074afe07bfb5263bbfec9861ae109bc2ea5f971af2a25399d31331b780a3137",
+    "processing_version": "eff0ee2328afc6ccd3078a0d03195713a5142bb779a902bcf7c86da6464978e9",
     "etag": "W/\"af4d5796489fc2022a10116016336d53\"",
     "last_modified": null,
     "error": null
   },
   "falch-regional": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:05:40.701Z",
-    "last_success": "2026-10-28T10:05:40.701Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 23,
     "accepted_count": 2,
@@ -7562,8 +7470,8 @@
     }
   },
   "finway-personio": {
-    "status": "complete",
-    "last_attempt": "2026-10-27T10:36:36.633Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 1,
@@ -7574,12 +7482,12 @@
     "processing_version": "4aca480cb449cfd47be6a8398d4413aa1c271e754b317257098dd1b4383041ab",
     "etag": "\"734946687b162c2de5a534f1dd646e3f\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "flip-ashby": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 15,
     "accepted_count": 2,
@@ -7600,15 +7508,15 @@
       "06858195-a8ed-44d2-8efe-45690970e94e",
       "f89e66ea-8c68-402f-81b0-a63b57a84465"
     ],
-    "processing_version": "db3f068238a88650d0ff28f5df2c7c05389b9a89014212fef507c22af07ca0f6",
+    "processing_version": "57d9605e88ccc9e77cab0058c57c38ba149776fc54ed090209201c78f906ba65",
     "etag": "W/\"job-board:cb16fbf008f98b4c3efc140b45c969503a6e57edd124c01e67cc7b2274c196db\"",
     "last_modified": null,
     "error": null
   },
   "getpress-personio": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 8,
     "accepted_count": 1,
@@ -7622,14 +7530,14 @@
       "2863514",
       "2795369"
     ],
-    "processing_version": "d7195ee4fe410ea98bc2ef8443685268df72c0cd8e8e6bb9d4e0b135b9d3e6a2",
+    "processing_version": "7510830433f582fabafb236dc1fa8385d933c7ae64f4bd5e66fac491b46dda89",
     "etag": "\"167924dd02b91c8d369d517e43013d7b\"",
     "last_modified": null,
     "error": null
   },
   "getsafe-personio-html": {
-    "status": "complete",
-    "last_attempt": "2026-10-27T12:21:06.742Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-27T12:21:06.742Z",
     "complete_snapshot": true,
     "raw_count": 5,
@@ -7644,15 +7552,15 @@
     "processing_version": "b402414c896f386ae7676f8c8b2070ec311d46205a6c915317659cf39e9182a6",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {}
   },
   "getyourguide-greenhouse": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
-    "raw_count": 71,
+    "raw_count": 72,
     "accepted_count": 1,
     "observed_ids": [
       "8173479",
@@ -7674,6 +7582,7 @@
       "8266579",
       "8264075",
       "8232776",
+      "8330376",
       "8152691",
       "8242277",
       "8071476",
@@ -7701,8 +7610,8 @@
       "8121229",
       "8203717",
       "8281487",
-      "8278560",
       "8278320",
+      "8278560",
       "7422312",
       "8111651",
       "8146892",
@@ -7727,15 +7636,15 @@
       "8076460",
       "8090626"
     ],
-    "processing_version": "b0e87d2006f4f122eb4d81293d4cc7f3224eee604eba86da1adac397ee9a9d6a",
-    "etag": "W/\"312c80bfcb1af440c76597d74cdf54f7\"",
+    "processing_version": "a1d8ab1a6a33e10e49f744a828adf0cee3e9ba8d57f7e2d58d42573a6f00f238",
+    "etag": "W/\"8dff015316a440500bd0b39ec2661995\"",
     "last_modified": null,
     "error": null
   },
   "hama-trade": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
-    "last_success": "2026-10-28T10:05:14.923Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 23,
     "accepted_count": 1,
@@ -7772,8 +7681,8 @@
   },
   "hammer-sport-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
-    "last_success": "2026-10-28T10:05:14.923Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 22,
     "accepted_count": 2,
@@ -7809,8 +7718,8 @@
   },
   "havas-media-havas-html": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 21,
     "accepted_count": 6,
@@ -7837,15 +7746,15 @@
       "JR0073620",
       "JR0070403"
     ],
-    "processing_version": "777be8a76413661379159515ca160b07d93b1da20ad1129ca7f61a2e1bc11479",
+    "processing_version": "7bf53e9026a807dd40e79932406a9b0fd11bace59409e1ed8a821321730d50ff",
     "etag": null,
     "last_modified": "Wed, 28 Oct 2026 09:38:57 GMT",
     "error": null
   },
   "hemro-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 24,
     "accepted_count": 2,
@@ -7875,15 +7784,15 @@
       "2813483",
       "2369955"
     ],
-    "processing_version": "8e367180094bfe508a3499975116bac1450c5addfe9dad389528e4503ec3dff4",
+    "processing_version": "cc02324138589bc97605817ea29596965d927ddf058d4c9f280db8b2bef7af38",
     "etag": "\"33b55f5f9adbe4a13cc2a9dc71025f7a\"",
     "last_modified": null,
     "error": null
   },
   "hirschen-public": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 42,
     "accepted_count": 15,
@@ -7931,80 +7840,80 @@
       "13937",
       "13936"
     ],
-    "processing_version": "9ffef102349c7f484d6ae97644adf365ca7bc4f41f099c93284e4f37317c566c",
+    "processing_version": "82cb82ce19ee08f45ee2598566dcd82a5ce2a70e83e98bcde242175e9b54e617",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "13938": {
         "fingerprint": "7c444bd4c41c47062bfd5dff684d80864185ec5c0ef1f3c4b0665325b62a8bc7",
-        "verified_at": "2026-10-28T09:38:20.028Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "13940": {
         "fingerprint": "895c49d5a1ba23faf213445f873d59776bedabf5c50ebcd206386059233025a6",
-        "verified_at": "2026-10-28T09:38:20.028Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "13944": {
         "fingerprint": "b652e63f93cde68a60c3caede0afc97bf0eb8cb8a6a06d1de7e9b56689c45d65",
-        "verified_at": "2026-10-28T09:38:20.028Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "13945": {
         "fingerprint": "e5a42c84f6d51bcb54b152aa278fe69e6d36fb51f8780895372505720f8f553f",
-        "verified_at": "2026-10-28T09:38:20.028Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "13946": {
         "fingerprint": "2c26d314b1d7ff8c8583bfa9348198a2a086a010e8ab10c92dea1a08db307ad5",
-        "verified_at": "2026-10-28T09:38:20.028Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "13947": {
         "fingerprint": "6e9fcb7f85f2ae8510edb795d2e428ca32e27438ec161b8de1af08bb77c07957",
-        "verified_at": "2026-10-28T09:38:20.028Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "13956": {
         "fingerprint": "c441684490c6d4b0eca8e618393708291048784c7fdc93a55b36e9a6c0688172",
-        "verified_at": "2026-10-28T09:38:20.028Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "13957": {
         "fingerprint": "c3b6f6c00650747c14076848b0a087a01c07b5fe74c5aa253445d52afce6d90f",
-        "verified_at": "2026-10-28T09:38:20.028Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "13959": {
         "fingerprint": "1be36a055a0868839aebd557e2b1d0bf80f7e6d9bcc6a25854e6372db318edd1",
-        "verified_at": "2026-10-28T09:38:20.028Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "13960": {
         "fingerprint": "c8c140688e21207fca46d48c5d4363fcc5f6dbc03b49a3a995d4bab836ade1d3",
-        "verified_at": "2026-10-28T09:38:20.028Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "13968": {
         "fingerprint": "4815979efd46e5577645558a8258fe3d09bf4dcf1ed6d14806590de037faaccf",
-        "verified_at": "2026-10-28T09:38:20.028Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "13969": {
         "fingerprint": "637b197da44024496ea9ccb23a10af0f995bd5314d0cf021d1d1d89d03e653b4",
-        "verified_at": "2026-10-28T09:38:20.028Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "13971": {
         "fingerprint": "95b425cdedaa05e104a0873a10a4f45917608891635178ede59f5284110b74c9",
-        "verified_at": "2026-10-28T09:38:20.028Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "13972": {
         "fingerprint": "bfe2c685d649c6d61484029f12c6ccae3598e8d25cfb6aacda30758c34311fcf",
-        "verified_at": "2026-10-28T09:38:20.028Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "13973": {
         "fingerprint": "459c99c6bb1f50d14c400cf4f8c080d7f9fd1dad685aae97f9893eff475021ed",
-        "verified_at": "2026-10-28T09:38:20.028Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "13974": {
         "fingerprint": "699ce0a52a5076147d10fa182aa762caf1bc60e4c6b8f5592278dc1d8b0d5a8e",
-        "verified_at": "2026-10-28T09:38:20.028Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       }
     }
   },
   "hr-pioneers-personio": {
-    "status": "complete",
-    "last_attempt": "2026-10-27T10:36:36.633Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 0,
@@ -8013,12 +7922,12 @@
     "processing_version": "e299095db76bbe980b6756a4e5d6fefce52393beaddabbd207416a39720931f7",
     "etag": "\"679e30294f297eac3cd813895d0a31d4\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "intersem-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 2,
     "accepted_count": 2,
@@ -8026,25 +7935,25 @@
       "werkstudent",
       "online-marketing-manager"
     ],
-    "processing_version": "23c6509d4ffb610f3cd6da209bc8f3f171c5904e0cbe9d37d140ef6c698cb4dc",
+    "processing_version": "98b604fa4d663ca5b716abb0e866dcb4a14354b35abfaed40baf6babdb0b5b06",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "werkstudent": {
         "fingerprint": "40e40f9434a3cd3572346d9ea3f0672600ac9311463950d74168fba9958db87b",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "online-marketing-manager": {
         "fingerprint": "b7c787ff6682696b7b0768ccfea3d2ded428523a322b7e7880250ba79d1245ec",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       }
     }
   },
   "it-wings-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 3,
     "accepted_count": 2,
@@ -8053,15 +7962,15 @@
       "2722838",
       "1863893"
     ],
-    "processing_version": "e835affca0d28f087bb8409deaf15ca653dc0851d9ec1524cce42adfb8f59ced",
+    "processing_version": "476851e9694d8dfe93eb773205a9ecbefdd1b3877593f7290d42455e9c2fff4f",
     "etag": "\"481dc65237d13f2ca317e9778a8967cb\"",
     "last_modified": null,
     "error": null
   },
   "itlogware-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 2,
     "accepted_count": 1,
@@ -8069,21 +7978,21 @@
       "initiativbewerbung",
       "praktikum-werkstudium-im-marketing-w-m-d"
     ],
-    "processing_version": "6f0d84449e6096d9b37bfae505cd8d4ac7c09a3b4ad11e5e3ad0473f97ffca6b",
+    "processing_version": "21d0f5fc17f8a7bcc19284b849e4fea2f6851beb410179f34b0a9b345df23563",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "praktikum-werkstudium-im-marketing-w-m-d": {
         "fingerprint": "e065355cc116307c2ccb72bf820a37cf0dd1c414a19da49629a216acf156058f",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       }
     }
   },
   "iwoca-ashby": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 59,
     "accepted_count": 2,
@@ -8148,7 +8057,7 @@
       "d061f5c7-d898-4029-8ab7-d1eb8ec6fade",
       "ca57bd02-3433-460c-8a7a-bff6cf4c16a7"
     ],
-    "processing_version": "dfe3169b517466dfd1fcb73c6ef73152d9f3d0018a541537a3e11d2f73e34498",
+    "processing_version": "e588f579ae17d8eb2f620ed49cb8368cf2356166ab30e7133eb827472943eacd",
     "etag": "W/\"job-board:f13164d862fc1605238f61e57121af1fddb42586eedd576c50a04607874856f5\"",
     "last_modified": null,
     "error": null
@@ -8238,9 +8147,9 @@
     ]
   },
   "jung-von-matt-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 34,
     "accepted_count": 5,
@@ -8280,15 +8189,15 @@
       "2787218",
       "2787222"
     ],
-    "processing_version": "a8e58c2be54873ee1d63536324016fdd1872ac541c3dd61c6cacb510d6e8f5b9",
-    "etag": "\"d2908fb1e6337d02a77dce07415ba792\"",
+    "processing_version": "ddb1f85afdd4039830be476b73b3d3d1108feb9df8a1358c38cee15dabe575c9",
+    "etag": "\"0b2214f9e7ea69dc5d9c8fbf88b2a453\"",
     "last_modified": null,
     "error": null
   },
   "junglueck-personio": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 12,
     "accepted_count": 3,
@@ -8306,15 +8215,15 @@
       "2605277",
       "2844714"
     ],
-    "processing_version": "1af9b6498524a68b3351d16149e00362812c7043fd42ce1de2f2566da02bb7f8",
+    "processing_version": "23b79d8449e46d82c0c4663001f7d53af2fa2436bcdfe99514704acc9acf5243",
     "etag": "\"5713e9b5ee96778058264ac77a205344\"",
     "last_modified": null,
     "error": null
   },
   "justaddsugar-personio-html": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 5,
     "accepted_count": 3,
@@ -8325,29 +8234,29 @@
       "2784464",
       "2764896"
     ],
-    "processing_version": "8b43d736b1ccab9d26b04005a1316274578bb64799bf5ead6874ddc148297f65",
+    "processing_version": "4ed0668fc822471a04ea786069b12118927b65974aaa8b0bff66a7e977f88c44",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "2764896": {
         "fingerprint": "fe6e1fc2c822626f2663e0d3685da44a0f245601d0c58a6e1a72e240ad9f818a",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "2777057": {
         "fingerprint": "1cbd5fe9771e96c929f770fbf6d8f367b0a89da0c080966e04a2a25fd9f49e98",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "2784464": {
         "fingerprint": "195915bf74252a51358aec34ea12473797596e6ba868981286987590bac9d2ea",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       }
     }
   },
   "justdice-ashby": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 3,
     "accepted_count": 2,
@@ -8356,7 +8265,7 @@
       "837ac361-7035-4a57-831a-b3574a06780d",
       "b13f806e-06d3-4b1c-bdba-a938923f7db4"
     ],
-    "processing_version": "c3369ef289094d5f8eb3ba0986d9ae5843dc43fdd2f72b39095aa7e45b82f81d",
+    "processing_version": "d75edb15de18ff44b21006667c21187d16be26c4183827e0f5ebe7861c0d7d9e",
     "etag": "W/\"job-board:5ff09f2b16457856a775fa04ae0d4be4e40c03802f6c7f0b65a0199f963a484f\"",
     "last_modified": null,
     "error": null
@@ -8394,8 +8303,8 @@
   },
   "kaercher-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
-    "last_success": "2026-10-28T10:05:14.923Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 257,
     "accepted_count": 2,
@@ -8501,9 +8410,9 @@
       "1362107055",
       "1362099855",
       "1356530655",
-      "1332219455",
       "1356627555",
       "1365317655",
+      "1332219455",
       "1373318255",
       "1373264855",
       "1365257055",
@@ -8706,9 +8615,9 @@
     "error": null
   },
   "kleineskraftwerk-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 9,
     "accepted_count": 2,
@@ -8723,15 +8632,15 @@
       "2774515",
       "2676498"
     ],
-    "processing_version": "174fca9ab6a24c317de8e8094e6b0b0f7cd43668e43f31a3e167af1f9efe0a1b",
+    "processing_version": "354cfc60294feae265ef2ff31d771d21c24d8f96a32229bac9127ebcbb7ef0ba",
     "etag": "\"0f2d91d63a4d8b3612cbdaa61e3f6fa5\"",
     "last_modified": null,
     "error": null
   },
   "kosch-klink-performance-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 2,
@@ -8741,15 +8650,15 @@
       "2851209",
       "2444583"
     ],
-    "processing_version": "50b4860b912cd028a0443f76e78e64383acc579ed8121b84323b0bd54603d2c1",
+    "processing_version": "0641d6e6b219868e415e1e815908faa191ab53a188d75ef3781f0c1e5be797a4",
     "etag": "\"9cefb330b2ebd53b8abf837ad936c91e\"",
     "last_modified": null,
     "error": null
   },
   "landig-regional": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
-    "last_success": "2026-10-28T10:05:14.923Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 21,
     "accepted_count": 3,
@@ -8783,9 +8692,9 @@
     "detail_cache": {}
   },
   "lemundo-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 5,
     "accepted_count": 2,
@@ -8796,15 +8705,15 @@
       "2811077",
       "714658"
     ],
-    "processing_version": "e0b0fd709320a41e89cb67819b0d18bd912932dfe9a7446dda63f828d52e238c",
+    "processing_version": "685071d9f65f8a71d48ed177b7aeccc02ef053554c412a37733b18b766d8b6bc",
     "etag": "\"2c8e66a741866232c65f4f27b0dd4613\"",
     "last_modified": null,
     "error": null
   },
   "lidl-commerce": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
-    "last_success": "2026-10-28T10:05:14.923Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 36,
     "accepted_count": 18,
@@ -8853,9 +8762,9 @@
     "detail_cache": {}
   },
   "lobeco-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 12,
     "accepted_count": 5,
@@ -8873,15 +8782,15 @@
       "2721821",
       "1701541"
     ],
-    "processing_version": "0d25347829e8fcd6026848bd158c63669ca7d0e5904c2a29b62cf3f1ed959a08",
+    "processing_version": "9595908f17e29041fa5bc83d419d0e5eca6bce69269f800ecef33aea9e3dfd13",
     "etag": "\"865f241783afc98e2a1582ddf1be0e5a\"",
     "last_modified": null,
     "error": null
   },
   "lucent-studio-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 7,
     "accepted_count": 3,
@@ -8894,7 +8803,7 @@
       "werkstudent-social-media-content-ulm",
       "freelance-videograf-editor"
     ],
-    "processing_version": "5d5a7d3a8ed7efda47d2443774ac69a2fecd31528f57220365ab26277e93fda3",
+    "processing_version": "5e5119b459f96aa4b44f024e8835a2018c4295488e1a92b3f85748f12baf7d14",
     "etag": null,
     "last_modified": null,
     "error": null,
@@ -8902,8 +8811,8 @@
   },
   "mai-group-personio": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 34,
     "accepted_count": 7,
@@ -8943,37 +8852,37 @@
       "2842894",
       "2848166"
     ],
-    "processing_version": "4a320a39613e5bdb54263bacc575aac47b4f02cfb7e51ea52f546b458a3cc6f3",
+    "processing_version": "5738ba3127a98cad4e4761407df6d2a06d9ef146583ab2402435530783ac99b7",
     "etag": "\"7a115b93050b59ebb3195a8c96ea4685\"",
     "last_modified": null,
     "error": null
   },
   "mammaly-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 8,
     "accepted_count": 4,
     "observed_ids": [
       "2790384",
       "2791530",
+      "2772802",
       "2617148",
       "2827915",
       "2776059",
       "2750304",
-      "2772802",
       "2665190"
     ],
-    "processing_version": "d85a8a24cc81ce22353b3491a5a99bf9ca496d20d739cfde7ce4c528282e950b",
-    "etag": "\"beaea6d73c42744c838745e9fa6c6bc7\"",
+    "processing_version": "9282896984ef81fd6a5ecaf6dfd39bfc2334521316b771ea07cbb8d2b30a2ed1",
+    "etag": "\"02155207ac5498acb30ae9a55c5c7d16\"",
     "last_modified": null,
     "error": null
   },
   "maniko-recruitee": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 5,
     "accepted_count": 2,
@@ -8984,15 +8893,15 @@
       "2765307",
       "2765340"
     ],
-    "processing_version": "dc4d5728a0e7fc3ea7aceb4fc80fe1c14e4654574a09096e959fe5e0792fb2b3",
+    "processing_version": "6569a14ab78c2af15704680d6331cdedc3424b6d391177b9b365c1a17e8c7e98",
     "etag": null,
     "last_modified": null,
     "error": null
   },
   "matchandmake-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 22,
     "accepted_count": 6,
@@ -9020,13 +8929,13 @@
       "1710066",
       "1703549"
     ],
-    "processing_version": "232a69e3436cf2888a34b312d634877d11747aac5ec6f295d948a20376d50a9c",
+    "processing_version": "dc3ed274eb576563f9585877edf454d0a58a3deb2b61e0dd05b6e1a5b7242085",
     "error": null
   },
   "mawave-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 18,
     "accepted_count": 5,
@@ -9050,15 +8959,15 @@
       "2632186",
       "2802048"
     ],
-    "processing_version": "24743b22b9b8172d3479effef22da11cad729eb37f6c5fd286edff37a5f93e29",
+    "processing_version": "63c142bc42cd4043bd54c3f9877ecf4dfad1856fd13aab26e96bc5e51c98c1bc",
     "etag": "\"fbcfdea0128b7761255e8118c97cccb7\"",
     "last_modified": null,
     "error": null
   },
   "metzler-commerce": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
-    "last_success": "2026-10-28T10:05:14.923Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 1,
@@ -9081,8 +8990,8 @@
   },
   "mihalca-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 7,
     "accepted_count": 1,
@@ -9095,7 +9004,7 @@
       "heading-ae6a989",
       "heading-2ba903d"
     ],
-    "processing_version": "2154a4bc0f55c30203e8060ee209ee80db021103597c2956fc82557d11ef7321",
+    "processing_version": "dad2e733c35c2a659922cd2702b6ecf6228afd0b594b491f3e4b51fbef30391e",
     "etag": null,
     "last_modified": null,
     "error": null,
@@ -9103,29 +9012,29 @@
   },
   "mindgruve-germany-personio-html": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
     "observed_ids": [
       "2805637"
     ],
-    "processing_version": "a3f91ede248907beb38a1e7cbb2e2d95f9ef9d4cd9306349e2bc76fb9cc932dd",
+    "processing_version": "4e7bd6c3a81b081134b1a9b24bdd4fde24f59a0f873b15014c18cf12d52adfed",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "2805637": {
         "fingerprint": "67ff5fd7ea553cb20762b740f62b1e7236ab03473e0ecfeeee7580b7103c578e",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       }
     }
   },
   "motor-presse-commerce": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
-    "last_success": "2026-10-28T10:05:14.923Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 15,
     "accepted_count": 3,
@@ -10122,8 +10031,8 @@
   },
   "naturtreu-personio-html": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 8,
     "accepted_count": 4,
@@ -10137,33 +10046,33 @@
       "2799158",
       "2781943"
     ],
-    "processing_version": "63f202baa3b4f7b0934bcf5a70f1cbc49172c0948f95dbc68e5419a4f68b8901",
+    "processing_version": "7a8ebcc105767eaf3da5bb610f08ce2b786f704d0139c76ea465edafa683477b",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "2781943": {
         "fingerprint": "fe9050abf042fdbe9f9c0dbeb119b1f35fd32f5a1aa11cee69bdc2e0d7c8a61b",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "2799158": {
         "fingerprint": "9d630f0b2e0e6992f70c8ccc87f87f3d37d823f78a0dbe39fd235eab9745b8ce",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "2807689": {
         "fingerprint": "c16ba181489e8064e010a43ca17649b49bb92f460b17e761ab12a3768b8b329f",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "2825408": {
         "fingerprint": "811dcc87011ea6e807d1e0e932441d262e7b459aa061fb07eb38bde09ee7544a",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       }
     }
   },
   "netzstrategen-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 6,
     "accepted_count": 2,
@@ -10175,15 +10084,15 @@
       "2758431",
       "446655"
     ],
-    "processing_version": "5c5891f7e370e16a46e3358461458fd36db202842d7d92eec6b935743e6aa267",
+    "processing_version": "5546787984f4446bfb49dcff115bcec49f6301123539d7e357442767667ed38d",
     "etag": "\"8049fbf47fc9e2cbcf0ef65939181267\"",
     "last_modified": null,
     "error": null
   },
   "ogilvy-germany-greenhouse": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 1,
@@ -10193,15 +10102,15 @@
       "4186368005",
       "4721502005"
     ],
-    "processing_version": "f2edecf94237b59257480bf69f681d820fbdae87a0427656746aa882482f17cf",
+    "processing_version": "56ea5c12d9f0261446a5361ed2be534265f4a61b680c25dd7c5c4550ee25725a",
     "etag": "W/\"24a0ee97260a9dc52d2e968448de18e9\"",
     "last_modified": null,
     "error": null
   },
   "omnicom-media-germany-greenhouse": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 70,
     "accepted_count": 46,
@@ -10277,14 +10186,14 @@
       "5200380007",
       "5197292007"
     ],
-    "processing_version": "219d21fc9c51195a3332df94f0c7de6cb40e68d3d9343b071e1311a71abfb9e8",
+    "processing_version": "8abb103a714d4a3056ba8d132ede9b899d513c165a55da3301732bd7469abe50",
     "etag": "W/\"c29b5609c78ff18fe86e6bc224c01711\"",
     "last_modified": null,
     "error": null
   },
   "omr-jobs-native": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 54,
@@ -10348,7 +10257,7 @@
     "processing_version": "0a84b9bb80534e430497b4ccb71ad9c6527612a5eac1ef95fc8eaca56189c99e",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "director-marketing-all-genders-armedangels-social-fashion-company-gmbh-koeln": {
         "fingerprint": "3085c4f197f224a524a95a775ceab2ddeb609723ee1798d763a6fd53a1b9b700",
@@ -10502,8 +10411,8 @@
   },
   "omr-personio": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 27,
     "accepted_count": 4,
@@ -10536,15 +10445,15 @@
       "2839814",
       "2835551"
     ],
-    "processing_version": "92a26b5e43a2badc7c9e5c51096371f5c1ea4b40d613ccc26653079a817ab617",
+    "processing_version": "4ab60d11d37c001feab264fd618faba940719a4559c4aed503034b5ba3880cc6",
     "etag": "\"885bc8d95cf31f4dd37065816f65a3d3\"",
     "last_modified": null,
     "error": null
   },
   "oviva-ashby": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 33,
     "accepted_count": 3,
@@ -10583,15 +10492,15 @@
       "88a77527-9926-4c06-984a-4ec382e992ea",
       "5aa91404-3540-468c-ae4b-b50aa438ad63"
     ],
-    "processing_version": "4fba20ce49c410083d63d494519b5abe7e34a37145c0d875b9995c7a14252912",
+    "processing_version": "cae187ce21da2af5e491674fa582d3982447ee09f3cde1422bf04c80af1231b9",
     "etag": "W/\"job-board:bac70689e7c1813cb98c897d39d2a77c4cfa7a99fc7797c1b65dc0f2b6110a94\"",
     "last_modified": null,
     "error": null
   },
   "paperandtea-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 6,
     "accepted_count": 3,
@@ -10603,15 +10512,15 @@
       "2830531",
       "1659870"
     ],
-    "processing_version": "fbec8d2d56ba1e00dff839624efc9b62b8462cb4c4eb48a9846cfd842e0bdf17",
+    "processing_version": "f125da7338fc638ff1650ad9bfd081de6d9b0a2ccfb5891c17f380d7bc4cecd7",
     "etag": "\"73e8aa46ab6a3a759afeda86445ae176\"",
     "last_modified": null,
     "error": null
   },
   "peakace-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 3,
@@ -10621,15 +10530,15 @@
       "2823807",
       "2842674"
     ],
-    "processing_version": "453889ec182f816ff4610ebcdc34dc587f818e773948d8ec6f4ada7baf80a9c0",
+    "processing_version": "bf823482d56370c931ab357cf8f220556ee71dfc594cca49eee4db8b9aa103ad",
     "etag": "\"8b69ceab7770a8feae99ade04a0d059e\"",
     "last_modified": null,
     "error": null
   },
   "pergolux-ashby": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 38,
     "accepted_count": 3,
@@ -10662,7 +10571,6 @@
       "fa68aca1-b6c5-46b6-ae96-ed24b38e080e",
       "afabae37-8fdd-4b31-a080-d117e5e9f5f2",
       "a90ca034-6760-41c5-8475-10071f972214",
-      "7cedb230-844c-4452-b64b-2ae1911d185c",
       "60fa43dc-0241-4084-b103-576185f1a667",
       "53611cd4-a68e-4b76-8ba5-b0bd85218e45",
       "7a8cb674-2d32-4d25-b3d9-4749a441cbaf",
@@ -10670,18 +10578,19 @@
       "6956c682-392a-4b07-b587-8869265164d0",
       "6a46e08b-d95d-40cb-9982-f4bf42a46e7c",
       "c123fb45-71e1-4062-be4a-5ff6854c988b",
+      "6977c009-db20-4857-bbaa-6c660517c3eb",
       "a67eaede-3427-4403-9f15-f5d295a7a2a0",
       "8e03f2f6-a2e0-4572-9813-47d1eb6a49b9"
     ],
-    "processing_version": "f06d4d9ac26a9ae60523ef38ebe5475b43b2384d837c5fd2fbcdba2e22e92788",
-    "etag": "W/\"job-board:63b4349db4dc0fdaf24cbdd8379ae8d16664c2c3e7a89ac4add9b4ba7291ccb7\"",
+    "processing_version": "b3f38ea0ec6552de5e49e0c8b427c83a4450839b4e29667eaf15e02c0a80939b",
+    "etag": "W/\"job-board:5be496d4dae2ff02ceb0008e5c2eed2406d1c08617b1a98a23adee54fb9fee20\"",
     "last_modified": null,
     "error": null
   },
   "peter-park-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 36,
     "accepted_count": 2,
@@ -10723,15 +10632,15 @@
       "2680584",
       "2737398"
     ],
-    "processing_version": "ad1c3d54db6b0f67ada0df66f53154439ae382728d0f6a7834c118fc19c18838",
+    "processing_version": "c2c5fefaa1594229e2a483c23142e56ec9c082f4602698f6e1990664b7a94546",
     "etag": "\"0871f40740acfd0d57bd741f7ce60c3b\"",
     "last_modified": null,
     "error": null
   },
   "pilot-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 19,
     "accepted_count": 7,
@@ -10756,38 +10665,38 @@
       "senior-research-insights-consultant-m-w-d-x",
       "senior-campaign-managerin-programmatic-advertising-m-w-d-x"
     ],
-    "processing_version": "3ca919092f0128f6c7fc8c745c1fe7eb5e8202c6d06af6d549e382705916c845",
+    "processing_version": "3cc028dae4a0ceff7c0f21b53c69cb807ebf657bf7f5fd46bd1503e7b2bb0a1d",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "mediaplanerin-digital-m-w-d-x": {
         "fingerprint": "be3f2d62980ea6217c4628cb3db48cafde89b91fb65519e788c1f3f49d78b8ac",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "senior-mediaplanerin-crossmedial-m-w-d-x": {
         "fingerprint": "9f30a9aa1f4bdb8d786333656d9e33da388fb12aa980f4ea90997eeb3b47db5e",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "senior-mediaplanerin-digital-m-w-d-x": {
         "fingerprint": "6bef6307f2106f078435a0c401aaa2d0f6b494b5603d087ef7c5957ded070b00",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "senior-mediaplanerin-m-w-d-x-schwerpunkt-tv-bewegtbild": {
         "fingerprint": "9146c0684e9660fb47e565fd3966e85884e75bde6c270072907cd9b23cdcf29e",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "senior-mediaplanerin-audio-aussenwerbung-m-w-d-x": {
         "fingerprint": "e75a61b1d2091cca95c82ec163bc509d834b369004ad9ec04dd4c6c12cd60216",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "mediaplanerin-klassische-medien-m-w-d-x": {
         "fingerprint": "85c054e57a8c8983162f5288b6822103146b4e3e513901e94e8f5fd2e5e2bd5d",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "senior-campaign-managerin-programmatic-advertising-m-w-d-x": {
         "fingerprint": "e25f04e3a16c5b83f4faa9cecc7da4c39d83a54cc02fb0489d0f36336c90a764",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       }
     }
   },
@@ -10820,9 +10729,9 @@
     "error": null
   },
   "plantura-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 3,
     "accepted_count": 1,
@@ -10831,7 +10740,7 @@
       "161001",
       "2840351"
     ],
-    "processing_version": "6266678b50c4a87c1ac364617b0bee728065acabe0462758fbdba3208bc49932",
+    "processing_version": "29efc9e9752e8f7864640c7bc7e5604cd838042f9978f00460edabb421577929",
     "etag": "\"bbf223495c8d5d9e275bd250c955a4bf\"",
     "last_modified": null,
     "error": null
@@ -10853,8 +10762,8 @@
   },
   "pleo-ashby": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 35,
     "accepted_count": 3,
@@ -10895,15 +10804,15 @@
       "d719bde5-027d-48f0-95df-da0bfe89e971",
       "a14cd528-70ed-4b1e-9b50-04705c9af78a"
     ],
-    "processing_version": "9a89155be0706263e0cc579ce1c3781f66c2f216d0b33cf7a608bbdc8f00933c",
+    "processing_version": "728d4c7d3217c9c72d75897c03a933338f5d1ec7edf655046478ffe7fe26ba3e",
     "etag": "W/\"job-board:b8fff7bf8512cbeb5566777166f7308641200d23f661a051488f1df7ae3a1b89\"",
     "last_modified": null,
     "error": null
   },
   "pn21-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 3,
     "accepted_count": 1,
@@ -10912,21 +10821,21 @@
       "online-marketing-managerin-mwd",
       "video-fotograin-mwd"
     ],
-    "processing_version": "6a17123ccb4da07f877d327287ec5d364362f1ddfc80285148cdcfd1077d52a9",
+    "processing_version": "6dcba63092a21a326fabd2d6488120685b8327146bc633eb0c0092d1aa504816",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "online-marketing-managerin-mwd": {
         "fingerprint": "398507537a283f32873e569bc7106efc8d58869be1e9506688d5dbc8d3c4581d",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       }
     }
   },
   "pomelo-co-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 2,
     "accepted_count": 2,
@@ -10934,15 +10843,15 @@
       "2750289",
       "2709484"
     ],
-    "processing_version": "12b88e01f8392a5430bf33c684623f84e7c8f6cafa0051f6a5452ecb9a1b0147",
+    "processing_version": "741ae5d53d177ac97e9b415efb0f530f164b15321940185d37488679f0db7181",
     "etag": "\"e4ba1d01d29b0e6a4e03b3ceca068b0d\"",
     "last_modified": null,
     "error": null
   },
   "port-neo-regional": {
     "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
-    "last_success": "2026-10-28T10:05:14.923Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 3,
     "accepted_count": 2,
@@ -10968,8 +10877,8 @@
   },
   "projecter-personio-html": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 6,
     "accepted_count": 6,
@@ -10981,41 +10890,41 @@
       "2658713",
       "2774362"
     ],
-    "processing_version": "92a36e3269bf8f72fb352ed76c594091bdf1a43f68472ddf0348df9ad2a1d5f6",
+    "processing_version": "c87a7a160661fecc91ca26f9dc6eece0c83852d391e23d59714121e4b3295d7c",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "2658713": {
         "fingerprint": "6856ab6a174e3c9b66af29a1741dedc7347f75bd940e249a05831d2d275f9270",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "2658779": {
         "fingerprint": "39372d26b718401a9b23009f75d4d5379b651b4b7f504b2573ebc6ede0d34bad",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "2774362": {
         "fingerprint": "f39620d81b6b99a9d7f3d422843eb964cd62e0774f21ef254d118504838db891",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "2814831": {
         "fingerprint": "8e2283bd889449741a4cd209ed179bb22661220cfbb16fbb9d162269979abdb8",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "2821069": {
         "fingerprint": "14ab651c594ce1dc1d834abc12728d5bd24eeb1a722e7c2d8841982fc732ae87",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       },
       "2852968": {
         "fingerprint": "b52df45746f27d5c96c077092b2ce77467d57ef2139a4c08d810d33ee8698d42",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       }
     }
   },
   "provitex-native": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 2,
     "accepted_count": 1,
@@ -11023,21 +10932,21 @@
       "karriere-shopware-6-full-stack-entwickler-m-w-d",
       "karriere-sem-manager-m-w-d-schwerpunkt-seo-konzeption"
     ],
-    "processing_version": "7943ef2950daa8aeb7acaba492ce75255308db5b6032a25fb33b629126b1e628",
+    "processing_version": "c212ad2f2e6086b99ec7f01376e86aa5c0cd8d1715e07a8781fa64df07a0d27c",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
       "karriere-sem-manager-m-w-d-schwerpunkt-seo-konzeption": {
         "fingerprint": "f3f1494dc7acb428fee6df6e4c80d3fc822fa2147f39ecab56b3db5779e2ea3a",
-        "verified_at": "2026-10-27T21:51:59.832Z"
+        "verified_at": "2026-10-28T10:08:33.362Z"
       }
     }
   },
   "qonto-ashby": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 43,
     "accepted_count": 1,
@@ -11086,15 +10995,15 @@
       "782fd6af-b371-4be4-b877-a378f3b3db2f",
       "f32bcd63-83c4-4897-9ec4-166ff3b322da"
     ],
-    "processing_version": "c4e1fcaea7c2a8b253bc5675465e5f5d8d09ec4924c49bb93f02cc21eca2a8a7",
-    "etag": "W/\"job-board:fce434cbbbc21ff1fa07f0d5fff7da2bcbcf53a2be2c8cd242253774f7de3089\"",
+    "processing_version": "5ada987e5f6a9d8fa6f333939ca50574f617018cdfe88207b67513034888425e",
+    "etag": "W/\"job-board:b9d880e381c30ec02a08587ed3cd468ec1479dc8ab4a6742a405d01899269005\"",
     "last_modified": null,
     "error": null
   },
   "quality-group-greenhouse": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 110,
     "accepted_count": 3,
@@ -11210,24 +11119,24 @@
       "4930560101",
       "4955053101"
     ],
-    "processing_version": "cd606b8bb181e8747da488be4dd1dd6ee648f896c6ce3dd52a6afa9d11f42c7f",
+    "processing_version": "9e32bddd105f3461964afc4113079629ffe79d06d40c8b665edf962ec454f182",
     "etag": "W/\"13bae4951e764822195769aecadae6a5\"",
     "last_modified": null,
     "error": null
   },
   "raisin-greenhouse": {
     "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
-    "raw_count": 33,
+    "raw_count": 35,
     "accepted_count": 3,
     "observed_ids": [
       "4908804101",
       "4997564101",
       "4950903101",
-      "4950847101",
       "4953369101",
+      "4950847101",
       "4952241101",
       "5008476101",
       "4922825101",
@@ -11237,8 +11146,10 @@
       "4976824101",
       "4936971101",
       "4981597101",
+      "5017759101",
       "4952227101",
       "5014592101",
+      "4979557101",
       "4989828101",
       "4964227101",
       "4722893101",
@@ -11246,8 +11157,8 @@
       "4950873101",
       "4989844101",
       "4950899101",
-      "4949391101",
       "4940916101",
+      "4949391101",
       "4999592101",
       "5006757101",
       "4995618101",
@@ -11257,14 +11168,14 @@
       "4998476101",
       "4987560101"
     ],
-    "processing_version": "2f1eb78e131b2fedf5becdb64d37197bf9c17077e627b61bbc65924f3e1e3aa5",
-    "etag": "W/\"c37d9a58ed9a165659ce81e5ef2dd762\"",
+    "processing_version": "4da5e0255e83ef97033ceba5d35806090bba68dbdd92a9202da8347f992f42e0",
+    "etag": "W/\"e0b658706198521fed0ce2c200750421\"",
     "last_modified": null,
     "error": null
   },
   "re-cap-ashby": {
-    "status": "complete",
-    "last_attempt": "2026-10-27T10:36:36.633Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 1,
@@ -11275,7 +11186,7 @@
     "processing_version": "18190f49aa60ca56449673aef8c02087085f6273ef7e3379f0c33fe4b25c1fc9",
     "etag": "W/\"job-board:42852eca6478f1a53feb0de01c300a216098f267d303bb57fd834cb7c4d360bc\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "reishunger-personio": {
     "status": "complete",
@@ -11299,9 +11210,9 @@
     "error": null
   },
   "remazing-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 14,
     "accepted_count": 3,
@@ -11321,15 +11232,15 @@
       "2797792",
       "2852730"
     ],
-    "processing_version": "f61ec14b5fec633a921940abc22041786017d5f8420cc3e4afdde1525d128551",
+    "processing_version": "6084a0cc9f9781ae338e758f8287b5fc2db6218c5ba80ace75a5f82281b8427e",
     "etag": "\"5e9a21773bad37df35bd110039fabcf4\"",
     "last_modified": null,
     "error": null
   },
   "reonic-ashby": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 30,
     "accepted_count": 2,
@@ -11365,15 +11276,15 @@
       "a3930ad6-6ad6-4965-af51-1231d2d99715",
       "1c89673e-a0e0-4aed-831b-cdfe82afc39d"
     ],
-    "processing_version": "6460b9014b34acd54c7bc0e2abcf9883e0d2c323a302e6b0a5a2a9b974f0af4d",
+    "processing_version": "dcd684a964b1c7d629585cd53a693d3a30e02bbb63c86358d4bc783ea26b2131",
     "etag": "W/\"job-board:e998e301dad5fc7a8f611479d4e380a1b87dda767877eda9c50805b1263e3f59\"",
     "last_modified": null,
     "error": null
   },
   "revive-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
-    "last_success": "2026-10-28T09:38:20.028Z",
+    "status": "complete",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
+    "last_success": "2026-10-28T10:08:33.362Z",
     "complete_snapshot": true,
     "raw_count": 15,
     "accepted_count": 2,
@@ -11394,14 +11305,14 @@
       "2486984",
       "2230065"
     ],
-    "processing_version": "8b0e1aff523cbc80a3aa2de32ecde392f176ad2d6aa6a399c505f6c664dc967a",
+    "processing_version": "4836346bc483f7c29915712812b1a76cc6a9add39ecb9506cef6828eae187734",
     "etag": "\"569badf1f993b240327360a1d518f4eb\"",
     "last_modified": null,
     "error": null
   },
   "roma-regional": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T10:05:40.701Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T10:05:40.701Z",
     "complete_snapshot": true,
     "raw_count": 43,
@@ -11454,7 +11365,7 @@
     "processing_version": "cf45f9e3707b136fefdecd7abb4b6b148aa4b248e79c88568f1e26c748bc61bf",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "dae4f7327ad01ca251f5326a20341d4df8ea00a4": {
         "fingerprint": "a0089fb0291647cf1769e1f4b956f8f18f46d57d0943c5c012dc20d4b0a2c811",
@@ -11467,8 +11378,8 @@
     }
   },
   "rosental-organics-personio-html": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 15,
@@ -11493,7 +11404,7 @@
     "processing_version": "dfdcd73a56218bccda926854c960a48dc8cdfbe8eec9c7278123eb961778d03a",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "2571045": {
         "fingerprint": "d3ea8d0eeab7966633b1dfb03b3fe9db781901d389e26b6853649633fc5bdd1c",
@@ -11530,8 +11441,8 @@
     }
   },
   "saphirsolution-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 4,
@@ -11545,7 +11456,7 @@
     "processing_version": "5209fa2ed9c4dc3998cf4ba7f2c0391b526451be87659af5812a1ca36ab5792f",
     "etag": "\"8df957abe82911199891d40a2a555580\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "sastrify-personio": {
     "status": "complete",
@@ -11561,8 +11472,8 @@
     "error": null
   },
   "schoene-neue-kinder-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 4,
@@ -11576,11 +11487,11 @@
     "processing_version": "3b02955d031cb247ceb4542d966ed5e1b50323d65329348c5d739ce17fdac761",
     "etag": "\"74fc4f40344b092f50a59e7463947070\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "schwoererhaus-trade": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T10:05:14.923Z",
     "complete_snapshot": true,
     "raw_count": 46,
@@ -11636,7 +11547,7 @@
     "processing_version": "cde4e37b1c6d030ea7dac6f188f6f2c505fcdc7042a743bd6c0c46610374786c",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "75b1efab4bdc7ae0": {
         "fingerprint": "798dbf99135c8253fcba74671fb876cacf6af831246c26ef5cac5b732b18b27a",
@@ -11645,8 +11556,8 @@
     }
   },
   "seeberger-native": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T10:05:14.923Z",
     "complete_snapshot": true,
     "raw_count": 22,
@@ -11678,7 +11589,7 @@
     "processing_version": "e50a8eb4aef125f3e7572d272f34fd63715d75610b236152ebb92422b2505fae",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "61053": {
         "fingerprint": "7151805948ff79eadab40a8e8ce0fe46543f2db5a0c4fb15388b1c530b5c8d9c",
@@ -11691,8 +11602,8 @@
     }
   },
   "serviceplan-group-softgarden": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 107,
@@ -11809,7 +11720,7 @@
     "processing_version": "76608989a933791365064736ac50f4515eb6a8a3a149ec51b5b5531132682b9a",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "63612789": {
         "fingerprint": "a05807019cac8d4d5d7f0a160ae01aff38060e7e8be9f70ac443fd5dcda18fbf",
@@ -11950,8 +11861,8 @@
     }
   },
   "sfxonline-native": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 1,
@@ -11962,7 +11873,7 @@
     "processing_version": "8766d99e122355072b3334bc71b76df6de9242fcb8c5b5df445a2f62fc04a888",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "SEA-Manager": {
         "fingerprint": "a65db992593f3687e0b8042c31850055fd21f76379ba4d6129d01ebf9e4e1b67",
@@ -11971,8 +11882,8 @@
     }
   },
   "shopdirect-bohnacker-local": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T10:05:14.923Z",
     "complete_snapshot": true,
     "raw_count": 7,
@@ -11989,12 +11900,12 @@
     "processing_version": "8dec7f9abeb26d3c4a50b1d79920d7eba03a7533005479e567d5780d5d6f4741",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {}
   },
   "smarketer-group-smarketer-html": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 23,
@@ -12027,7 +11938,7 @@
     "processing_version": "be4b37af3a3ccc44654249c44df367fc1beb13c60ad3bd38bfe861403347afbb",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "webanalytics-tracking-consultant-w-m-d": {
         "fingerprint": "e44b032037fb4997edfb040547ab961eb2a54914195e3719e3b6f1ac3d18f54e",
@@ -12138,8 +12049,8 @@
     "error": null
   },
   "snocks-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 13,
@@ -12162,11 +12073,11 @@
     "processing_version": "0d97a4d6776b0b25688e6a38f939d5f7fe1eb17d3ef49f62228bc7f14272ba52",
     "etag": "\"853caa628508c093f8f1e98a74793dc9\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "sosafe-ashby": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 26,
@@ -12202,11 +12113,11 @@
     "processing_version": "bb1c94d84800d79a69efa9012d8deb5d5453d7eb7d4ff9984e46c0283e448cae",
     "etag": "W/\"job-board:ae95a9027b53467cb207b74f86dc791cacc9a1b91d27a310e9610426440ab326\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "stackfuel-ashby": {
-    "status": "complete",
-    "last_attempt": "2026-10-27T10:36:36.633Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 24,
@@ -12240,11 +12151,11 @@
     "processing_version": "99395fb50cb4393a17baa841d7ae70768173bcc491fd5ef3d64a26c335d91ebc",
     "etag": "W/\"job-board:273cb18a13579aa967e3935eb0f97372a53517bdd4446b0fca2255989bad0eb5\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "stihl-trade": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T10:05:14.923Z",
     "complete_snapshot": true,
     "raw_count": 144,
@@ -12398,12 +12309,12 @@
     "processing_version": "fe1a05ab302ff7151e38ce18bc24e1e134bd269a99243a1f0a27cebd74838197",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {}
   },
   "suchmeisterei-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 4,
@@ -12417,11 +12328,11 @@
     "processing_version": "8b040c9c487042de225ddb99876a8414e0b63dbabef6a86d81b1f954ce01b8b5",
     "etag": "\"d669f340437fd6105328c66b0809bcf9\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "sunday-natural-ashby": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 22,
@@ -12453,11 +12364,11 @@
     "processing_version": "5364e3daff2b33f8be5efeeed0e70d4632f56f45cb136af9d365a8a894f3c58f",
     "etag": "W/\"job-board:7c64a8c46d0ab572dc47037e39d7723bf03f7f276b76bb88c9528f9f996cbb37\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "supabase-ashby": {
-    "status": "complete",
-    "last_attempt": "2026-10-27T10:36:36.633Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 64,
@@ -12531,11 +12442,11 @@
     "processing_version": "4ff80c39c2a97ebd587f490330738fea7031d4789e4e743b98088e7f4f926502",
     "etag": "W/\"job-board:0bd293ae9a1ed34a2bd2af0e1785c1cfaaee6655fa07a25e9eff6b45d618289e\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "syzygy-performance-personio-html": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 2,
@@ -12547,7 +12458,7 @@
     "processing_version": "5e8df646e9e4d1c95fd47c6c686d44c284d128546d7a4cec3c4d144d17611871",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "2791187": {
         "fingerprint": "f38766bdeb5235f9bfe5ef6d844af3988d1bb47148eb1cdb4bea190ef71b773d",
@@ -12659,8 +12570,8 @@
     "error": null
   },
   "teveo-gmbh-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 25,
@@ -12695,11 +12606,11 @@
     "processing_version": "3a3444d1ba61037fc525696607ba171f19b44f6554870f6d2299e60e69e3c13b",
     "etag": "\"d65911c1a7404be824eac74c7689b735\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "touchpoint-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 4,
@@ -12713,11 +12624,11 @@
     "processing_version": "ce6a94e07cd05250e06d09e8ecc6792f7a2177c4d93a762291a59127a9703cfa",
     "etag": "\"1106c5578b49e084c6967a8fa19e0c49\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "tp-link-gmbh-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 13,
@@ -12740,11 +12651,11 @@
     "processing_version": "372e49cadd5b43da0652e77497b9a4024670412f658873bea3bacf67bba65f90",
     "etag": "\"d52cf642c0532a5c51226c30b7e01fd4\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "trawa-ashby": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 20,
@@ -12774,11 +12685,11 @@
     "processing_version": "be9fba3ac2aaf0b8e0957ede5b001ae6befc9ed63607d6ebc94ffebd15f766cd",
     "etag": "W/\"job-board:3024687c004902f1805219b0455e913a3e83eb5c272e3c7e79e98161addc4e0e\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "ujam-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 3,
@@ -12791,11 +12702,11 @@
     "processing_version": "a01d9ac9235a0b735dd301460ed4ca93dbe0792ef489fa12e99d3efcc5ed5a54",
     "etag": "\"23ead677cebbdd074545152b3da2f67b\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "united-internet-html": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 120,
@@ -12925,7 +12836,7 @@
     "processing_version": "f092e18b41cad41b9d5f40f5bf026045ea7b5aad539c917ed8869c3c1a20e787",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "I-1650": {
         "fingerprint": "8f0ea177f829dae98d175e820e1e7377a54bca76b2c9f746128c1360bb986e77",
@@ -12970,8 +12881,8 @@
     }
   },
   "unitex-native": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 6,
@@ -12987,12 +12898,12 @@
     "processing_version": "dc93221d939116b18ff01927fca66796e405895b84cdc548da5c6398bbfa4335",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {}
   },
   "userwerk-native": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 1,
@@ -13003,7 +12914,7 @@
     "processing_version": "76228d3cf776ac78b334e0f30da23de95dc9a59d47c870bdcad8fc36129b0cf6",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "senior-marketing-manager": {
         "fingerprint": "b3130ffa0646eabdf44d56b589bbbc67c83b9cc7ac50bb81844aec8454b4daae",
@@ -13012,8 +12923,8 @@
     }
   },
   "uzin-utz-native": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T10:05:14.923Z",
     "complete_snapshot": true,
     "raw_count": 16,
@@ -13039,7 +12950,7 @@
     "processing_version": "c0cf75180a14501e7d8599f6790a5e297aeca47490ef82fe4272c3d052dc3ac5",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "545": {
         "fingerprint": "12d695d197737e73e56b327e5401e102755f000ffefb8f08573715cc053986bd",
@@ -13048,8 +12959,8 @@
     }
   },
   "verbi-software-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 5,
@@ -13064,11 +12975,11 @@
     "processing_version": "83249f9361d9895eb23136757563ef1889e2060197a0ac38f04ba54d27d610c8",
     "etag": "\"8faeec2823938d8a19328e6954475b44\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "versandhaus-walz-trade": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T10:05:14.923Z",
     "complete_snapshot": true,
     "raw_count": 38,
@@ -13116,7 +13027,7 @@
     "processing_version": "6ffc7df3b054ce71510aebe66f377c6bcae49b1de663f59f729aa056a54c7472",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "2952": {
         "fingerprint": "7d10e8462ed53627777dd79cd8012713490234fc2110968e46ad02ad5c509117",
@@ -13129,8 +13040,8 @@
     }
   },
   "vodafone-public": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T09:35:31.333Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:35:31.333Z",
     "complete_snapshot": true,
     "raw_count": 108,
@@ -13248,7 +13159,7 @@
     "processing_version": "087c81ac7c64e62838c19ad87b0fff2cc169fd8c6ca1f5340c6a93080fac2d70",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "563018696773251": {
         "fingerprint": "fc51417f672b66972a84a3fc918bd5b21b3b621030be454aff33b6122cfc7056",
@@ -13419,8 +13330,8 @@
     "error": "Personio-Detail ohne JobPosting-Inhalt"
   },
   "westwing-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 61,
@@ -13491,11 +13402,11 @@
     "processing_version": "be5f2b377028b4b1d67e60d59abfb7b98837acba20e6df48a252e693c36aaba6",
     "etag": "\"3b2084ebd352032b7a63b7afe79f1301\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "yazio-ashby": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 6,
@@ -13511,11 +13422,11 @@
     "processing_version": "720932347167dfcbe6cf8076cf40ad5e5e4c4e97c6c4099874980a2629d47521",
     "etag": "W/\"job-board:7fd699908227baeb46fdcdb3e93e4ae1dbc50256df8867c19e6e896b7b693d98\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "yfood-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-10-28T09:38:20.028Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T09:38:20.028Z",
     "complete_snapshot": true,
     "raw_count": 9,
@@ -13534,11 +13445,11 @@
     "processing_version": "326452ba828680416523ec4e774b19333e82fd11ae54ecc82297a9e77696a055",
     "etag": "\"ed26358389cab89c8d6f084deaa7f082\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "yogi-tea-personio": {
-    "status": "complete",
-    "last_attempt": "2026-10-27T21:57:30.407Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-27T21:57:30.407Z",
     "complete_snapshot": true,
     "raw_count": 4,
@@ -13552,11 +13463,11 @@
     "processing_version": "a0607c1206d426467695b8d5a6db3344caa8139657c3ea62d06bfd9337c9b34a",
     "etag": "\"035e681faf08dd90ded37792d2d0865a\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "yoyaba-personio": {
-    "status": "complete",
-    "last_attempt": "2026-10-27T21:57:30.407Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-27T21:57:30.407Z",
     "complete_snapshot": true,
     "raw_count": 4,
@@ -13570,11 +13481,11 @@
     "processing_version": "4508885091c5a53f694ae69f337664bf7c12c83ef55de5d856d69575d904a7da",
     "etag": "\"7bfddb2e4bb8beb87978b05941ba72b1\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "zollsoft-personio": {
-    "status": "complete",
-    "last_attempt": "2026-10-27T21:57:30.407Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-27T21:57:30.407Z",
     "complete_snapshot": true,
     "raw_count": 66,
@@ -13650,11 +13561,11 @@
     "processing_version": "7be36532d460241e2f6b3e4c387d8a5383ae1b77793a7763487b6e94765dbcd9",
     "etag": "\"87e61c3374217687fc962b9a89e43313\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "zwickroell-local": {
-    "status": "complete",
-    "last_attempt": "2026-10-28T10:05:14.923Z",
+    "status": "partial",
+    "last_attempt": "2026-10-28T10:08:33.362Z",
     "last_success": "2026-10-28T10:05:14.923Z",
     "complete_snapshot": true,
     "raw_count": 41,
@@ -13705,7 +13616,7 @@
     "processing_version": "bbeede067f40a8b0624a526152f0070183645384caf45affd793146f08f20e79",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "991": {
         "fingerprint": "93128d735e0554f0c36182749b024747a20ad7ffab2d6b2635c5748dab9a1f71",
