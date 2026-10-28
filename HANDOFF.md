@@ -1,20 +1,21 @@
 # Current handoff
 
 Published: https://marketingjob-atlas-de.shuu9599.workers.dev/
-Cloudflare version: 6567ac51-af65-4505-b14a-e48408e39919
-Code commit: 28614e1; snapshot commit: a837ada.
+Cloudflare version: 1edcc012-33ac-4978-ac9b-dfb586d0ce7f
+Code and snapshot commit: 8030d74.
+Latest publication: https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40675390165
 Refresh: https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40670648041
 
-Verified: 661 unique active jobs / 289 hiring employers.
-350 specialist Performance/Growth and related; 311 broader marketing.
-Local region 77 unique jobs (38 specialist), previously75.
-Latest city counts: {"Ulm":14,"Neu-Ulm":7,"Stuttgart":30,"Biberach an der Riß":2,"Biberach":1,"Laupheim":1,"Bad Waldsee":4,"Bad Saulgau":3,"Merklingen":2,"Burgau":1}. Bare Biberach does NOT establish Biberach an der Riß.
+Verified: 664 unique active jobs / 292 hiring employers.
+351 specialist Performance/Growth and related; 313 broader marketing.
+Local region 79 unique jobs (39 specialist), previously77.
+Latest city counts: {"Ulm": 15, "Neu-Ulm": 7, "Stuttgart": 30, "Biberach an der Riß": 2, "Biberach": 1, "Laupheim": 1, "Bad Waldsee": 4, "Bad Saulgau": 3, "Merklingen": 2, "Burgau": 1, "Geislingen an der Steige": 1, "Ravensburg": 1}. Bare Biberach does NOT establish Biberach an der Riß.
 Carnegiea establishes two actual Biberach an der Riß jobs via JobPosting postal addresses.
 ShopDirect individual city remains null despite Blaubeuren HQ; not counted as local.
 
 Target 1000 remains unmet; no licensed API access supplied. Never pad with duplicate
 titles/translations, foreign jobs, test ads, courses, estimated or stale indexed ads.
-324 candidates, 161 enabled / 162 configured sources; WENKO disabled.
+336 candidates, 164 enabled / 165 configured sources; WENKO disabled.
 New regional commerce sources: {"decathlon":3,"lidl":18,"motor-presse":3,"metzler":1} (unique active job counts). Müller contributes
 zero matching marketing jobs despite a complete 890-entry German employer list.
 See docs/regional-commerce-expansion-2026-10-27.md and measurements.json for provenance.
@@ -32,7 +33,7 @@ pagination with offset/total/unique-ID checks. Same SSRF, TLS, rate, timeout, re
 8 MiB response and 300-request/eight-minute budgets. POST redirects rejected,
 request bodies capped at64KiB. No universal BITE customer crawler.
 
-Daily 03:17 UTC (04:17 MEZ / 05:17 MESZ). Latest CI: 300 requests,
+Daily 03:17 UTC (04:17 MEZ / 05:17 MESZ). Previous full refresh: 300 requests,
 127864ms; 134/135 attempted sources successful, 1 failed.
 Open lists daily; empty boards staggered weekly. New/changed details immediately,
 unchanged details staggered weekly. Jobicy older IDs batch active/closed/unknown;
@@ -45,7 +46,7 @@ stays compatible and includes Ehningen, Plochingen and documented Biberach-area 
 Exact municipalities precede city substrings (Neu-Ulm != Ulm), unknown coordinates
 stay null. Unitex only uses verified actual DOM sections; arbitrary fragments dedup.
 
-179 offline tests and 56 final live checks passed. Static JSON/HTML/browser
+186 offline tests and 60 final live checks passed. Static JSON/HTML/browser
 JS, no DB/KV/D1/R2 or paid service. Publish dist only; backlog/review/source-state
 and secrets private. Independent Worker/DNS unchanged. No Indeed/LinkedIn/SERP
 imports; no restricted-source ATS bypass. Raw HTML/PDFs/logs remain ignored work.
@@ -118,9 +119,31 @@ from tasks/profile only. Both actual towns added to the common regional preset.
 also blocked; no bypass, no zero claim. Rehm complete6, Axians complete243, both0
 marketing title candidates. KSK realBiberach job held due explicit personal-use/
 data/link restrictions; p-Beauty current membership contradictory. Wenzel/Buch bei
-Illertissen and Fahrradprofis/Ravensburg remain further source-review leads.
+Illertissen and Fahrradprofis/Ravensburg were further leads; round4 below resolves their current status.
 Daily scheduled run40665764329 succeeded and snapshot802dd06 was merged by most
 recent successful source snapshot, preserving newer local detail verifications.
 Fullrefresh40670648041:134/135 completed at300req; Vodafone then confirmed
 separately with12req/33273ms; all enabled source states currently confirmed.
 Final snapshot publication verified; no forcepush, new DB or paidfeed.
+
+
+Latest round 4: Betten-Scheel has one specialist role in Geislingen an der Steige;
+unimess has one broader mixed SEO/SEA project role in Ulm; Fahrradprofis has one
+broader role in Ravensburg (outside the common local preset). Complete native
+collections contain 6, 3 and 7 roles respectively.
+See docs/regional-employers-round4-2026-10-28.md / measurements.regional_employer_round4.
+Only actual roles/card badges establish workplaces/contracts. Scheel delivery-area
+Ulm links and Fahrradprofis Biberach branch are not these roles' workplace evidence.
+unimess 1140 exact inverted schema pair 2022-11-15 / 2022-11-14 manually reviewed
+against current visible collection/teaser/application. Both dates null; any unreviewed
+inversion fails and real coherent deadlines remain binding. No fresh date invented.
+New parser module included in processing hash; after final code, bounded sequential
+warmups 29/29 at 272 requests / 217850 ms and 26/26 at 109 requests / 30960 ms succeeded.
+No additional full refresh claimed; all 164 enabled states complete/not_modified.
+19 employer findings: Wenzel official current career link returns 404, no cached import;
+Bantleon complete 6 and robatherm actual filtered administration complete 3, zero
+marketing title candidates. Nilfisk exact Workday chain still dynamic/unresolved.
+Winkler/tuulzone and Volksbank held by explicit private/personal-use restrictions.
+p-Beauty old Content/CRO absent from current two roles; Fine Dine complete three has no matching role.
+Region remains unexhausted; no source bypass or count padding.
+Public hash: ad73b900fb942ca8c00dc219dc697ff4befe368a079906ccd45fba264dbe7e82

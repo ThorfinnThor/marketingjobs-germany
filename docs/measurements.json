@@ -1,5 +1,5 @@
 {
-  "recorded_at": "2026-10-28T10:25:13.663Z",
+  "recorded_at": "2026-10-28T10:53:39.669117+00:00",
   "repository": {
     "url": "https://github.com/ThorfinnThor/marketingjobs-germany",
     "visibility": "PRIVATE",
@@ -7,19 +7,19 @@
   },
   "deployment": {
     "url": "https://marketingjob-atlas-de.shuu9599.workers.dev",
-    "version_id": "6567ac51-af65-4505-b14a-e48408e39919",
-    "public_hash": "970f6296a8e2a528ef68ba1a1726dcca35f8b2edf64daf555d1b55a7112013e4",
+    "version_id": "1edcc012-33ac-4978-ac9b-dfb586d0ce7f",
+    "public_hash": "ad73b900fb942ca8c00dc219dc697ff4befe368a079906ccd45fba264dbe7e82",
     "live_checks": [
       {
         "path": "/",
         "status": 200,
-        "bytes": 19046,
+        "bytes": 19134,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/"
       },
       {
         "path": "/jobs/",
         "status": 200,
-        "bytes": 576985,
+        "bytes": 579550,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/"
       },
       {
@@ -37,7 +37,7 @@
       {
         "path": "/methodology/",
         "status": 200,
-        "bytes": 39091,
+        "bytes": 39638,
         "canonical": "https://marketingjob-atlas-de.shuu9599.workers.dev/methodology/"
       },
       {
@@ -74,12 +74,12 @@
         "path": "/build-hash.txt",
         "status": 200,
         "bytes": 65,
-        "hash": "970f6296a8e2a528ef68ba1a1726dcca35f8b2edf64daf555d1b55a7112013e4"
+        "hash": "ad73b900fb942ca8c00dc219dc697ff4befe368a079906ccd45fba264dbe7e82"
       },
       {
         "path": "/data/search-index.json",
         "status": 200,
-        "unique_jobs": 661,
+        "unique_jobs": 664,
         "skill_count": 50,
         "filter_results": [
           {
@@ -88,11 +88,11 @@
           },
           {
             "query": "skill=Projektmanagement",
-            "count": 71
+            "count": 72
           },
           {
             "query": "q=Project+Management",
-            "count": 71
+            "count": 72
           },
           {
             "query": "skill=Google+Ads&skill=GA4&skill=Projektmanagement&q=Berlin",
@@ -100,11 +100,11 @@
           },
           {
             "query": "region=Süddeutschland",
-            "count": 244
+            "count": 247
           },
           {
             "query": "city=Ulm",
-            "count": 14
+            "count": 15
           },
           {
             "query": "city=Stuttgart",
@@ -120,11 +120,11 @@
           },
           {
             "query": "region=Süddeutschland&focus=specialist",
-            "count": 121
+            "count": 122
           },
           {
             "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung",
-            "count": 77
+            "count": 79
           },
           {
             "query": "city=Neu-Ulm",
@@ -204,7 +204,7 @@
           },
           {
             "query": "region=Ulm%2C%20Stuttgart%20%26%20Umgebung&skill=SEO",
-            "count": 17
+            "count": 18
           }
         ]
       },
@@ -384,7 +384,7 @@
       },
       {
         "local_region": "Ulm, Stuttgart & Umgebung",
-        "jobs": 77,
+        "jobs": 79,
         "correct_unitex_city": true,
         "conservative_crm_alias": true
       },
@@ -437,19 +437,46 @@
         "actual_cities_preserved": true,
         "roma_ads_skills_and_alias": true,
         "held_sources_absent": true
+      },
+      {
+        "source_employer": "betten-scheel",
+        "jobs": 1,
+        "actual_workplace": "Geislingen an der Steige",
+        "live_detail_status": 200
+      },
+      {
+        "source_employer": "fahrradprofis",
+        "jobs": 1,
+        "actual_workplace": "Ravensburg",
+        "live_detail_status": 200
+      },
+      {
+        "source_employer": "unimess",
+        "jobs": 1,
+        "actual_workplace": "Ulm",
+        "live_detail_status": 200
+      },
+      {
+        "new_direct_jobs": 3,
+        "new_verified_local_jobs": 2,
+        "scheel_paid_and_skills": true,
+        "unimess_broader_campaign_role": true,
+        "exact_reviewed_inverted_dates_unknown": true,
+        "student_data_entry_absent": true,
+        "held_and_404_sources_absent": true
       }
     ],
-    "workflow_run": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40504139665"
+    "workflow_run": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40675390165"
   },
   "data": {
-    "researched_candidates": 324,
-    "configured_sources": 162,
-    "activated_sources": 161,
+    "researched_candidates": 336,
+    "configured_sources": 165,
+    "activated_sources": 164,
     "withheld_detail_sources": 1,
-    "active_unique_jobs": 661,
-    "specialist_jobs": 350,
-    "broader_marketing_jobs": 311,
-    "hiring_companies": 289,
+    "active_unique_jobs": 664,
+    "specialist_jobs": 351,
+    "broader_marketing_jobs": 313,
+    "hiring_companies": 292,
     "review_jobs": 338,
     "failed_enabled_sources": 0,
     "evidenced_skills_in_live_snapshot": 50
@@ -467,16 +494,17 @@
     "successful": 134,
     "failed": 1,
     "active": 694,
-    "review": 338
+    "review": 338,
+    "basis": "Previous full refresh40670648041; subsequent targeted Vodafone recovery confirmed remaining source. Historical metrics, not a new round4 full run."
   },
   "offline_tests": {
-    "passed": 179,
+    "passed": 186,
     "failed": 0
   },
   "assets": {
     "environment": "GitHub Actions Node24 gzip",
     "initial_js_gzip_bytes": 4947,
-    "search_index_gzip_bytes": 47355,
+    "search_index_gzip_bytes": 47628,
     "css_gzip_bytes": 5417,
     "js_limit_bytes": 80000,
     "index_limit_bytes": 500000
@@ -518,8 +546,8 @@
     "review": 327
   },
   "assets_local": {
-    "initial_js_gzip_bytes": 4318,
-    "search_index_gzip_bytes": 35770,
+    "initial_js_gzip_bytes": 4919,
+    "search_index_gzip_bytes": 48316,
     "css_gzip_bytes": 5424
   },
   "baseline_before_source_expansion": {
@@ -629,9 +657,9 @@
     }
   },
   "storage": {
-    "public_files": 1133,
-    "public_bytes": 6962961,
-    "private_data_json_bytes": 3750432
+    "public_files": 1172,
+    "public_bytes": 7124486,
+    "private_data_json_bytes": 3886627
   },
   "daily_expansion": {
     "status": "published; full refresh-and-publish run and 10 live checks passed",
@@ -1281,5 +1309,92 @@
       "p_beauty": "Contradictory current membership held"
     },
     "source_policy": "Factual metadata, task/profile-evidenced skills and own summaries only. Originals not republished; explicit data/automation/private-use restrictions held."
+  },
+  "regional_employer_round4": {
+    "status": "published-live-verified",
+    "baseline": {
+      "active_unique_jobs": 661,
+      "specialist_jobs": 350,
+      "hiring_companies": 289,
+      "local_region_jobs": 77,
+      "local_specialist_jobs": 38
+    },
+    "target": 1000,
+    "target_reached": false,
+    "net_new_unique_jobs": 3,
+    "new_employer_jobs": {
+      "betten-scheel": 1,
+      "unimess": 1,
+      "fahrradprofis": 1
+    },
+    "new_specialist_jobs": 1,
+    "new_broader_jobs": 2,
+    "new_verified_local_jobs": 2,
+    "local_region_jobs": 79,
+    "local_specialist_jobs": 39,
+    "city_jobs": {
+      "Ulm": 15,
+      "Neu-Ulm": 7,
+      "Stuttgart": 30,
+      "Biberach an der Riß": 2,
+      "Biberach": 1,
+      "Laupheim": 1,
+      "Bad Waldsee": 4,
+      "Bad Saulgau": 3,
+      "Merklingen": 2,
+      "Burgau": 1,
+      "Geislingen an der Steige": 1,
+      "Ravensburg": 1
+    },
+    "researched_employer_findings": 19,
+    "code_commit": "8030d74d0b7fd270f0cc4216af529a8ea466275d",
+    "snapshot_commit": "8030d74d0b7fd270f0cc4216af529a8ea466275d",
+    "publication_workflow": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40675390165",
+    "bounded_imports": [
+      {
+        "requests": 272,
+        "duration_ms": 217850,
+        "attempted": 29,
+        "successful": 29,
+        "failed": 0
+      },
+      {
+        "requests": 109,
+        "duration_ms": 30960,
+        "attempted": 26,
+        "successful": 26,
+        "failed": 0
+      }
+    ],
+    "complete_new_collections": {
+      "betten-scheel": 6,
+      "unimess": 3,
+      "fahrradprofis": 7
+    },
+    "daily_schedule_utc": "03:17",
+    "database_services_added": 0,
+    "browser_checks": {
+      "local_search": true,
+      "live_search": true,
+      "proof": "work/region-round4-live.png"
+    },
+    "unimess_dates": "Exact reviewed inverted2022-11-15/2022-11-14 schema pair unknown; coherent true deadlines remain binding; mixed project role broader.",
+    "additional_checks": {
+      "bantleon": {
+        "complete": true,
+        "raw_count": 6,
+        "marketing_title_candidates": 0
+      },
+      "robatherm_administration_actual_filters": {
+        "complete": true,
+        "raw_count": 3,
+        "marketing_title_candidates": 0
+      },
+      "wenzel": "Current official careers link HTTP404; no cache import.",
+      "nilfisk": "Exact official Workday chain verified; dynamic collection unresolved.",
+      "winkler": "Held explicit private/noncommercial restriction.",
+      "volksbank_ulm_biberach": "Held explicit personal-use restriction."
+    },
+    "source_policy": "Exact official chains, robots and full terms reviewed; metadata, own summaries and task/profile skills only. No ATS bypass."
   }
 }

@@ -4,18 +4,19 @@ Statischer Deutschland-Atlas für Marketing-Stellen aus geprüften Arbeitgeberqu
 Node 24 LTS für Import/Tests/Build, Vanilla JS/CSS im Browser. Keine Datenbank und
 kein Produktionsserver. Ein privates Repository macht die Website nicht privat.
 
-Aktuell veröffentlicht und geprüft (28.10.2026): **661 eindeutige aktive Jobs bei
-289 Arbeitgebern**, davon 350 Performance/Growth und verwandte Rollen.
-161 aktivierte Quellen, täglich 03:17 UTC, Ulm/Stuttgart-, Süddeutschland- und Skillfilter.
-179 Tests und 56 Live-Prüfungen bestanden; Quellenabgleich mit gezielten Nachprüfungen veröffentlicht.
+Aktuell veröffentlicht und geprüft (28.10.2026): **664 eindeutige aktive Jobs bei
+292 Arbeitgebern**, davon 351 Performance/Growth und verwandte Rollen.
+164 aktivierte Quellen, täglich 03:17 UTC, Ulm/Stuttgart-, Süddeutschland- und Skillfilter.
+186 Tests und 60 Live-Prüfungen bestanden; Quellenabgleich mit gezielten Nachprüfungen veröffentlicht.
 **Das neue Ziel von 1.000 echten Jobs ist noch nicht erreicht.**
 [Live-Jobs](https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/) ·
-[Verifizierte Veröffentlichung](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40671694391) ·
+[Verifizierte Veröffentlichung](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40675390165) ·
 [Quellenprüfung und offene Zugänge](docs/source-expansion-1000.md).
 
-Weitere lokale Arbeitgeber: ROMA mit Performance-Marketing in Burgau und falch
-mit zwei breiteren Marketingrollen in Merklingen. 77 bestätigte Jobs
-in der gemeinsamen Region. [Neue Quellen und offene Prüfungen](docs/regional-employers-round3-2026-10-28.md).
+Weitere Arbeitgeber: Betten-Scheel mit Performance-Marketing in Geislingen an der Steige,
+unimess mit einer gemischten SEO/SEA-Projektrolle in Ulm und Fahrradprofis mit breiterem
+Marketing in Ravensburg. 79 bestätigte Jobs in der gemeinsamen Region; Ravensburg
+liegt außerhalb dieses Filters. [Neue Quellen und offene Prüfungen](docs/regional-employers-round4-2026-10-28.md).
 
 ## Installation und Vorschau
 
@@ -46,7 +47,7 @@ npm run check:budget
 ```
 
 Registry und letzter guter Stand liegen unter `data/`; unsichere Treffer in
-`review.json`, 324 dokumentierte Kandidaten in `company-backlog.json`. Keine
+`review.json`, 336 dokumentierte Kandidaten in `company-backlog.json`. Keine
 Roh-HTML-Archive. Vollbeschreibungen werden nur vorübergehend verarbeitet;
 veröffentlicht werden Fakten und eigene Kurzfassungen. Unbekanntes bleibt null.
 
@@ -58,7 +59,7 @@ erfordert `approval: "metadata-only-approved"`, offizielle Verlinkung sowie
 Endpoint- und Bedingungs-Prüfdatum. Bei Unsicherheit zurückstellen. Öffentliche
 Erreichbarkeit ist keine Volltextlizenz und keine pauschale Rechtsfreigabe.
 
-Aktiv: 161 aktivierte Quellen über Personio XML, das beobachtete Personio-HTML-
+Aktiv: 164 aktivierte Quellen über Personio XML, das beobachtete Personio-HTML-
 Template, die öffentliche Ashby Posting API und die Greenhouse Job Board API.
 Dazu kommt die geprüfte eigene Stellenliste der Smarketer Group: vollständiges
 eingebettetes JSON wird gegen die sichtbare Stellenanzahl geprüft; relevante

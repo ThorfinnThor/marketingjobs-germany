@@ -86,3 +86,16 @@ zusätzlichen vollständigen Tageslauf.
 
 186 Offline-Tests und 60 lokale HTTP-/Datenprüfungen bestanden. Die neue
 Veröffentlichung wird nach dem tatsächlichen Live-Abgleich unten dokumentiert.
+
+
+## Veröffentlicht und live geprüft
+
+[Veröffentlichung](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/40675390165) erfolgreich: 664 eindeutige aktive Jobs bei 292
+Arbeitgebern, 351 spezialisiert und 313 breiteres Marketing. 79 im gemeinsamen
+Regionalfilter, davon 39 spezialisiert. Alle drei neuen Detailseiten und die
+Stadt-/Skillkombinationen wurden am tatsächlichen Live-System bestätigt.
+
+186 Offline-Tests und 60 abschließende Live-Prüfungen bestanden. Private Daten
+bleiben öffentlich unerreichbar; ein unbekannter Pfad liefert HTTP404.
+Cloudflare-Version: 1edcc012-33ac-4978-ac9b-dfb586d0ce7f. Öffentlicher Build-Hash:
+`ad73b900fb942ca8c00dc219dc697ff4befe368a079906ccd45fba264dbe7e82`. JSON und täglicher Zeitplan unverändert.
