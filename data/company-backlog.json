@@ -11850,9 +11850,9 @@
   {
     "company_id": "fahrradprofis",
     "name": "Fahrradprofis Fahrradvertriebs GmbH",
-    "status": "strong_broader_candidate_pending_parent_live_robots_and_inline_identity_review",
-    "publication_mode": "withheld",
-    "verified_at": "2026-10-28T09:31:55.892Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "verified_at": "2026-10-28T10:45:01.687Z",
     "latest_regional_research": {
       "name": "Fahrradprofis Fahrradvertriebs GmbH",
       "official_website": "https://www.fahrradprofis.de/",
@@ -11955,6 +11955,17 @@
       },
       "parser_notes": "Reviewed complete native collection with canonical page plus heading identity, as HAMMER/ShopDirect pattern if parent approves. No fabricated ATS or job URL; complete absence must close role.",
       "checked_at": "2026-10-28"
+    },
+    "source_id": "fahrradprofis-round4",
+    "latest_regional_round4_research": {
+      "complete_cards": 7,
+      "marketing_jobs": 1,
+      "actual_workplace": "Ravensburg",
+      "actual_section": "saHeading6",
+      "actual_employment": "Vollzeit / Teilzeit",
+      "terms": "Current full imprint and15-section goods AGB reviewed; no general metadata/automation/private-only restriction observed. Metadata and own summary only.",
+      "robots": "Safe HTTP current list allowed",
+      "non_matching_student": "Only product master-data/text/image upkeep, no own SEO/campaign/CRM tasks."
     }
   },
   {
@@ -12492,8 +12503,15 @@
       },
       "parser_notes": "Reviewed canonical complete native collection plus heading identity only if parent approves. Do not fabricate anchor/jobID. Three actual roles incl customer support/team assistance excluded."
     },
-    "verified_at": "2026-10-28T09:31:55.892Z",
-    "status": "pending_full_imprint_and_robots"
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "held_current_native_career_url_http404",
+    "latest_regional_round4_research": {
+      "url": "https://www.din-14675.de/karriere2026/",
+      "current_status": 404,
+      "official_home_nav_still_links_same_url": true,
+      "terms": "Current complete imprint reviewed, original-text/media copyright distinguished from factual metadata. No general private-only/data restriction observed.",
+      "decision": "Current original role/list unavailable. Search cache does not establish a current opening, no count."
+    }
   },
   {
     "company_id": "scheppach",
@@ -12561,8 +12579,27 @@
       "status": "current_dynamic_collection_unresolved_not_zero",
       "evidence": "Reader reveals corporate/initiative text with no genuine current marketing detail. bantleon.softgarden.io belongs to unrelated investment employer, cannot infer local source ownership."
     },
-    "verified_at": "2026-10-28T09:31:55.892Z",
-    "status": "current_dynamic_collection_unresolved_not_zero"
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "complete_verified_collection_no_marketing_candidates",
+    "latest_regional_round4_research": {
+      "name": "Hermann Bantleon GmbH",
+      "careers_url": "https://bantleon.de/de/karriere/aktuelle-stellenangebote/",
+      "official_link_verified": true,
+      "status": "complete_verified_collection_no_marketing_candidates",
+      "source_chain": {
+        "official_html": "https://bantleon.de/de/karriere/aktuelle-stellenangebote/",
+        "loader": "https://static.b-ite.com/jobs-api/loader-v1/api-loader-v1.min.js",
+        "literal_listing": "hermann-bantleon:main-listing"
+      },
+      "evidence_file": "outputs/marketingjobs-germany/work/nonagency-w4-bantleon.html",
+      "roles": [],
+      "terms_robots": "Runtime robots checks passed for exact collection. No activation or generic rights clearance asserted because no matching role. Client key kept in RAM only.",
+      "identity_warning": "Do not use unrelated bantleon.softgarden.io investment-company board.",
+      "complete": true,
+      "raw_count": 6,
+      "marketing_title_candidates": 0,
+      "evidence": "Exact own BITE loader/config/v5 SDK chain and runtime robots checked via bounded safe HTTP. Complete unique-ID/total checked collection: 6 rows, no marketing title candidates. robatherm count covers its actual administration filters, not all employer departments."
+    }
   },
   {
     "company_id": "robatherm",
@@ -12578,8 +12615,28 @@
       "status": "current_dynamic_collection_unresolved_not_zero",
       "evidence": "Exact own navigation links visited. Reader exposes section shells but no actual job rows, so cannot assert0 or onboard without shipped source evidence. Actual HQ Jettingen-Scheppach, not Ulm."
     },
-    "verified_at": "2026-10-28T09:31:55.892Z",
-    "status": "current_dynamic_collection_unresolved_not_zero"
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "complete_verified_collection_no_marketing_candidates",
+    "latest_regional_round4_research": {
+      "name": "robatherm",
+      "careers_url": "https://www.robatherm.com/de/unternehmen/karriere",
+      "board_url": "https://www.robatherm.com/de/unternehmen/karriere/stellenangebote/stellenangebote-verwaltung",
+      "official_link_verified": true,
+      "status": "complete_verified_collection_no_marketing_candidates",
+      "source_chain": {
+        "official_html": "https://www.robatherm.com/de/unternehmen/karriere/stellenangebote/stellenangebote-verwaltung",
+        "loader": "https://static.b-ite.com/jobs-api/loader-v1/api-loader-v1.min.js",
+        "literal_listing": "robatherm:verwaltung-listing"
+      },
+      "evidence_file": "outputs/marketingjobs-germany/work/nonagency-w4-robatherm.html",
+      "roles": [],
+      "terms_robots": "Runtime robots checks passed for exact collection. No activation or generic rights clearance asserted because no matching role. Client key kept in RAM only.",
+      "workplace_warning": "Actual employer HQ Jettingen-Scheppach; no Ulm job inferred.",
+      "complete": true,
+      "raw_count": 3,
+      "marketing_title_candidates": 0,
+      "evidence": "Exact own BITE loader/config/v5 SDK chain and runtime robots checked via bounded safe HTTP. Complete unique-ID/total checked collection: 3 rows, no marketing title candidates. robatherm count covers its actual administration filters, not all employer departments."
+    }
   },
   {
     "company_id": "nilfisk",
@@ -12590,8 +12647,50 @@
       "status": "unconfirmed_primary_current_role",
       "evidence": "Secondary older Bellenberg marketing roles discovered but no current original list/detail confirmed. Not counted."
     },
-    "verified_at": "2026-10-28T09:31:55.892Z",
-    "status": "unconfirmed_primary_current_role"
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "official_Workday_provenance_established_complete_current_DE_roles_unverified",
+    "latest_regional_round4_research": {
+      "name": "Nilfisk",
+      "official_website": "https://www.nilfisk.com/",
+      "careers_url": "https://www.nilfisk.com/global/professional/about-nilfisk/job-and-career/",
+      "board_url": "https://nilfisk.wd3.myworkdayjobs.com/Nilfisk",
+      "board_identifier": "Nilfisk",
+      "official_link_verified": true,
+      "official_link_evidence": {
+        "url": "https://www.nilfisk.com/global/professional/about-nilfisk/job-and-career/",
+        "target": "https://nilfisk.wd3.myworkdayjobs.com/Nilfisk",
+        "method": "Literal See all vacancies link followed from own current career page."
+      },
+      "status": "official_Workday_provenance_established_complete_current_DE_roles_unverified",
+      "roles": [],
+      "not_counted": [
+        {
+          "title": "Werkstudent B2B-Marketing Deutschland",
+          "workplace": "Bellenberg",
+          "reason": "Secondary discovery only, no current official list/detailID verified."
+        },
+        {
+          "title": "Marketing Manager Germany",
+          "reason": "Older secondary copy; not counted."
+        },
+        {
+          "title": "Global Marketing Project Manager R016219",
+          "reason": "Copenhagen, deadline5Aug2026, excluded geography and expired."
+        },
+        {
+          "title": "Student Digital Marketing Assistant R016998",
+          "reason": "Copenhagen, deadline14Jun2026, excluded."
+        }
+      ],
+      "terms": {
+        "urls": [
+          "https://www.nilfisk.com/global/professional/legal/legal-notice/",
+          "https://www.nilfisk.com/global/professional/legal/general-terms-and-conditions-nilfisk/"
+        ],
+        "review": "Complete website Legal Notice reviewed: ordinary liability and protection of original content/media/trademarks, no explicit private-only/commercial-automation prohibition observed. Terms page is country-specific product/service contract index; no API/ATS licence claimed. Original Workday footer-specific terms and robots plus full paginated board still pending."
+      },
+      "parser_notes": "Only own literal official Workday board proven; no guessed CXS endpoint written. Parent can inspect shipped public client if robots permits. German site-language alone does not establish DE workplace; old/foreign indexed marketing jobs not imported."
+    }
   },
   {
     "company_id": "ksk-biberach",
@@ -12728,8 +12827,46 @@
       "provenance": "JOIN company points official shop, reverse employer→exactboard link not established (shop web timeout). No guessed ATS token/feed.",
       "terms_robots": "Not reviewed further while source ownership/current status unresolved; no approved count."
     },
-    "verified_at": "2026-10-28T09:31:55.892Z",
-    "status": "hold-current-list-membership-and-official-forward-chain-unresolved"
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "one-bounded-recheck-keeps-current-membership-and-provenance-hold",
+    "latest_regional_round4_research": {
+      "id": "p-beauty",
+      "name": "p-Beauty",
+      "status": "one-bounded-recheck-keeps-current-membership-and-provenance-hold",
+      "official_shop": "https://p-beauty.shop/",
+      "shop_status": "Again webtimeout; no employer→exactboard outgoingchain verified.",
+      "company_list": {
+        "url": "https://join.com/companies/p-beauty",
+        "count": 2,
+        "actual_titles": [
+          "Grafikdesigner / Mediengestalter (m/w/d) mit Social-Media-Kenntnissen",
+          "Spontaneous application"
+        ],
+        "complete": "2of2results. ContentManager notlistmember."
+      },
+      "current_graphic_role": {
+        "id": "16859756",
+        "url": "https://join.com/companies/p-beauty/16859756-grafikdesigner-mediengestalter-m-w-d-mit-social-media-kenntnissen",
+        "actual_city": "Biberach an der Riß",
+        "postal_code": "88400",
+        "mode": "onsite",
+        "hours_per_week": 40,
+        "contract_months": 12,
+        "scope": "broader graphic/contentproduction, noownPerformance/CRM/SEO; no count withoutofficialchain+rights."
+      },
+      "unconfirmed_content_role": {
+        "path_id": "16846067",
+        "internal_displayed_id": "16737404",
+        "url": "https://join.com/companies/p-beauty/16846067-e-commerce-content-manager-und-amazon-und-marktplaetze",
+        "title": "E-Commerce Content Manager und Amazon & Marktplätze",
+        "finding": "Still sameIDconflict andabsent fromcurrent2entrycompanylist; do notpublish ortrustrelativeupdatedminutes."
+      },
+      "terms": {
+        "url": "https://join.com/en/terms",
+        "status": "Linked companyterms located; relevant fullintegrationrights stillnotestablished. Noautomaticdataaccessproposed while employerchain/currentstatusunresolved."
+      },
+      "robots": "Notrequested beyond boundedmanualdiscovery; noactivation."
+    }
   },
   {
     "company_id": "hensoldt-dex",
@@ -12752,7 +12889,369 @@
       "scope_reason": "Current primary duties introduce/administer Nexthink, employee IT experience and observability; software performance is not marketing performance. Do not qualify on Digital Experience/Performance words.",
       "full_board_terms": "Not pursued after clear scope exclusion."
     },
-    "verified_at": "2026-10-28T09:31:55.892Z",
-    "status": "exclude-current-IT-platform-role"
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "unconfirmed_old_enablement_role_not_core",
+    "latest_regional_round4_research": {
+      "name": "HENSOLDT",
+      "status": "unconfirmed_old_enablement_role_not_core",
+      "evidence": "GenAI Enablement Manager Communications&Marketing discovered secondary; another current secondary saysdeactivated. Primarily platform/training/knowledgeenablement, not paid/CRMcampaign delivery. No new original role/count asserted."
+    }
+  },
+  {
+    "company_id": "betten-scheel",
+    "name": "Betten-Scheel GmbH",
+    "latest_regional_round4_research": {
+      "name": "Betten-Scheel GmbH",
+      "official_website": "https://www.betten-scheel.de/",
+      "careers_url": "https://www.betten-scheel.de/karriere/",
+      "board_url": "https://www.betten-scheel.de/karriere/",
+      "board_identifier": "betten-scheel-native",
+      "endpoint": "https://www.betten-scheel.de/karriere/",
+      "official_link_verified": true,
+      "official_link_evidence": {
+        "url": "https://www.betten-scheel.de/karriere/",
+        "target": "https://www.betten-scheel.de/online-marketing-manager/",
+        "method": "Literal Job ansehen link from native complete own career list; global site navigation links own Karriere. Same legal operator from linked imprint."
+      },
+      "status": "strong_core_candidate_pending_parent_robots_and_native_identity_review",
+      "pagination": "Single complete native SSR list with6 linked role titles. No pager or ATS. Observe literal hrefs; do not count three operated shops as three jobs.",
+      "roles": [
+        {
+          "id": null,
+          "title": "Online-Marketing-Manager (m/w/d) – Performance & Creative",
+          "original_url": "https://www.betten-scheel.de/online-marketing-manager/",
+          "workplace": "Geislingen an der Steige",
+          "postal_address": "Überkinger Str.52,73312 Geislingen",
+          "country": "DE",
+          "employment_type": "full_time",
+          "published_at": null,
+          "work_model": null,
+          "core_fit": true,
+          "broader_fit": false,
+          "evidence_summary": "Owns Google/Meta advertising budgets and paid-campaign scaling for three shops plus retail. Develops/testing creatives, landingpages, customer journeys/funnels and tracking; measured with analytics/attribution. Actual paid responsibilities, not pure creative design.",
+          "location_warning": "Original title says fulltime Geislingen and detail gives exact73312 workplace. Ulm/Dornstadt are delivery-area SEO links and must not become job locations. Extended Ulm region only if parent explicitly accepts geographic fit."
+        }
+      ],
+      "terms": {
+        "urls": [
+          "https://www.betten-scheel.de/impressum/"
+        ],
+        "review": "Complete current linked imprint read: Betten-Scheel GmbH, Geislingen legal identity, directors/register and image-credit list; no automated-access/metadata/private-only page-copy prohibition observed. No separate website terms linked from career footer. Only factual metadata + own short summary; original descriptions/images not republished. Current legal entity GmbH overrides old secondary e.K. labels."
+      },
+      "robots": {
+        "url": "https://www.betten-scheel.de/robots.txt",
+        "status": "parent_safeHTTP_requested"
+      },
+      "parser_notes": "Current linked native role detail with canonical URL identity; no synthetic numericID. Derive workplace from detail before global delivery links/footer. Complete list absence must close old role; dates null unless reliable job-specific date. Application form displayed in content but no form requested/submitted."
+    },
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "source_id": "betten-scheel-round4"
+  },
+  {
+    "company_id": "fine-dine-verlags-gmbh",
+    "name": "Fine Dine Verlags GmbH",
+    "latest_regional_round4_research": {
+      "name": "Fine Dine Verlags GmbH",
+      "official_website": "https://fine-dine.de/",
+      "careers_url": "https://join.com/companies/fine-dine",
+      "official_link_verified": true,
+      "status": "verified_current_list_zero_marketing",
+      "marketing_jobs": 0,
+      "evidence": "Own site footer Karriere directly links this exact JOIN collection. Current complete3of3 results: Senior Key Account Manager,Senior Talent Partner,SpontaneousApplication. Neither previous CRM Lead nor Senior Performance Marketing role remains on current list. Older secondary copies cannot establish open jobs.",
+      "terms_review": "Own imprint and salesAGB inspected; no source onboarded because no current eligible role; JOIN fullterms/robots not approved."
+    },
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "verified_current_list_zero_marketing",
+    "publication_mode": "withheld"
+  },
+  {
+    "company_id": "josef-kr-nzle-gmbh-co-kg",
+    "name": "Josef Kränzle GmbH & Co. KG",
+    "latest_regional_round4_research": {
+      "name": "Josef Kränzle GmbH & Co. KG",
+      "careers_url": "https://www.kraenzle.com/unternehmen/karriere",
+      "status": "verified_current_list_zero_marketing",
+      "marketing_jobs": 0,
+      "evidence": "Complete own native current list: endassembly tester,plastic production,forklift and warehouse apprentice2027. No marketing; old sales PDFs excluded."
+    },
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "verified_current_list_zero_marketing",
+    "publication_mode": "withheld"
+  },
+  {
+    "company_id": "hauff-technik",
+    "name": "Hauff-Technik",
+    "latest_regional_round4_research": {
+      "name": "Hauff-Technik",
+      "careers_url": "https://www.hauff-technik.de/karriere",
+      "status": "verified_current_visible_list_zero_marketing",
+      "marketing_jobs": 0,
+      "evidence": "Own visible complete career section lists engineering/production/controller/sales and school/student programs; no actual marketing opening. Profile/testimonial mentions not counted."
+    },
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "verified_current_visible_list_zero_marketing",
+    "publication_mode": "withheld"
+  },
+  {
+    "company_id": "butzbach-gmbh-industrietore",
+    "name": "Butzbach GmbH Industrietore",
+    "latest_regional_round4_research": {
+      "name": "Butzbach GmbH Industrietore",
+      "careers_url": "https://www.butzbach.com/de/stellenangebote/",
+      "related_board": "https://karriere-butzbach.de/",
+      "status": "no_current_marketing_verified",
+      "evidence": "Own current career page and separate branded campaign site contain technical,service,disposition,production and sales positions. No genuine marketing current original details. Distinct city Butzbach marketing ads belong to unrelated SMS employer, not Kellmünz company."
+    },
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "no_current_marketing_verified",
+    "publication_mode": "withheld"
+  },
+  {
+    "company_id": "ulrich-medical",
+    "name": "ulrich medical",
+    "latest_regional_round4_research": {
+      "name": "ulrich medical",
+      "careers_url": "https://www.ulrichmedical.com/de/karriere/stellenangebote",
+      "status": "current_visible_list_no_standalone_marketing_match",
+      "evidence": "Current long native SSR list reviewed. Indexed req371Marketingstudent absent from current visible list, so not counted. Current productmanagement intern mainly technical documentation/usability with supporting product materials, not own Performance/CRM. No dates inferred from crawl or old trainingPDFs."
+    },
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "current_visible_list_no_standalone_marketing_match",
+    "publication_mode": "withheld"
+  },
+  {
+    "company_id": "zimmer-medizinsysteme",
+    "name": "Zimmer MedizinSysteme",
+    "latest_regional_round4_research": {
+      "name": "Zimmer MedizinSysteme",
+      "careers_url": "https://www.zimmer.de/karriere/",
+      "board_url": "https://karriere.zimmer.de/jobs/extern",
+      "official_link_verified": true,
+      "status": "dynamic_native_board_unresolved_no_zero_inferred",
+      "evidence": "Exact own Stellenausschreibungen link followed; target has no readable rows. No current marketing detail confirmed, no count inferred."
+    },
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "dynamic_native_board_unresolved_no_zero_inferred",
+    "publication_mode": "withheld"
+  },
+  {
+    "company_id": "prospitalia",
+    "name": "Prospitalia",
+    "latest_regional_round4_research": {
+      "name": "Prospitalia",
+      "careers_url": "https://www.prospitalia.de/karriere/",
+      "status": "old_marketing_detail_without_current_list_confirmation",
+      "not_counted_url": "https://www.prospitalia.de/stellen/event-manager-marketing-2/",
+      "evidence": "Marketing/event detail still loads but linked PDF originates2023/24. Current careers page delegates to Vivecti group list, no marketing list confirmation from reader. Not counted as open simply because old original page is200."
+    },
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "old_marketing_detail_without_current_list_confirmation",
+    "publication_mode": "withheld"
+  },
+  {
+    "company_id": "unimess",
+    "name": "unimess GmbH",
+    "latest_regional_round4_research": {
+      "id": "unimess",
+      "name": "unimess GmbH",
+      "status": "potential-broader-campaign-role-current-native-list-confirmed-date-conflict-review",
+      "official_url": "https://www.unimess.de/",
+      "list_url": "https://www.unimess.de/karriere/index.php",
+      "source_chain": [
+        {
+          "from": "https://www.unimess.de/",
+          "element": "native menu/footer Karriere",
+          "to": "https://www.unimess.de/karriere/index.php",
+          "raw": "outputs/marketingjobs-germany/work/nonagency-w4-unimess-home.html"
+        },
+        {
+          "from": "https://www.unimess.de/karriere/index.php",
+          "anchor": "Projektmanager / Projektassistenz (m/w/d)",
+          "to": "https://www.unimess.de/karriere/projektmanager-projektassistenz-(mwd)-1140.html"
+        },
+        {
+          "from": "https://www.unimess.de/karriere/projektmanager-projektassistenz-(mwd)-1140.html",
+          "anchor": "zur Übersicht",
+          "to": "https://www.unimess.de/karriere/index.php#StelleListe"
+        }
+      ],
+      "complete_list": {
+        "count": 3,
+        "pagination": "All three native cards, no pagination.",
+        "selector": "#StelleListe a[href] with numeric roleID at end; title first h4; native list contains only three role anchors.",
+        "roles": [
+          {
+            "id": "1140",
+            "title": "Projektmanager / Projektassistenz (m/w/d)",
+            "url": "https://www.unimess.de/karriere/projektmanager-projektassistenz-(mwd)-1140.html"
+          },
+          {
+            "id": "1007",
+            "title": "Programmierer (m/w/d)",
+            "url": "https://www.unimess.de/karriere/programmierer-inin-ulm-(mwd)-1007.html",
+            "scope": "exclude-software-development"
+          },
+          {
+            "id": "1019",
+            "title": "Webdesigner (m/w/d)",
+            "url": "https://www.unimess.de/karriere/webdesignerin-ulm-(mwd)-1019.html",
+            "scope": "list teaser webdesign and HTML/CSS implementation, no marketing task established; exclude pending any detail evidence"
+          }
+        ]
+      },
+      "candidate_role": {
+        "id": "1140",
+        "title": "Projektmanager / Projektassistenz (m/w/d)",
+        "actual_city": "Ulm",
+        "country": "DE",
+        "employment_type": [
+          "full-time",
+          "part-time"
+        ],
+        "workplace": "hybrid after onboarding, individual days remote",
+        "duties": "Manage customer websites/PWA and new web projects; explicitly manage SEO/SEA campaigns and advise social media topics. Mixed web-project/customer role; concrete marketing execution exists, but primary marketing share unclear; parent broader-scope review rather than automatic core.",
+        "short_task_evidence": "Betreuung von SEO / SEA Kampagnen",
+        "parser": "h1 title; visible role intro h4 explicitly says full-/part-time inUlm. #StelleDetail .description grouped under h4 Ihre Aufgaben / Ihr Profil / Das bieten wir; read each matching group's own ul li. Do not use entire employer site/service text as skills.",
+        "list_and_detail_membership": "Parent safeHTTP current native list and matching detail confirmed; no guessed URL or external board needed.",
+        "dates_conflict": {
+          "jsonld_datePosted": "2022-11-15",
+          "jsonld_validThrough": "2022-11-14",
+          "finding": "validThrough precedes publication, impossible interval; schema also retains older Judenhof10 address while visible application block saysRömerstraße26. Dates are invalid/stale metadata, not a fresh posting or silently trustworthy deadline. Current visible list still explicitly publishes this opening, detail saysabsofort. Parent decide source-specific review/date-null policy or withhold; do not infer freshness or overwrite generic deadline rules."
+        },
+        "location_quality": "Visible role teaser explicitlyUlm; both old schema and current application address alsoUlm. Do not publish street/postal from conflicting schema. Salary unknown; schema has empty numeric/currency fields."
+      },
+      "terms": [
+        {
+          "url": "https://www.unimess.de/kontakt/impressum.php",
+          "finding": "Complete official imprint read: operator identity, register,VAT, dispute settlement only. No explicit data/private-use/automation restriction seen."
+        },
+        {
+          "url": "https://www.unimess.de/kontakt/datenschutz.php",
+          "finding": "Complete privacy text read: personal-data handling andMatomo, no general metadata/automation restriction seen."
+        }
+      ],
+      "footer_review": "Current parentRaw home/list/detail consistently link imprint/privacy/accessibility/simplelanguage/sitemap; no AGB/use-terms link observed. No text/images republishing permission inferred.",
+      "robots": {
+        "url": "https://www.unimess.de/robots.txt",
+        "status": "Child web unavailable; parent safeHTTP pages fetched through robots-aware client. Parent owns final runtime verification."
+      },
+      "raw_files": [
+        "outputs/marketingjobs-germany/work/nonagency-w4-unimess-home.html",
+        "outputs/marketingjobs-germany/work/nonagency-w4-unimess-list.html",
+        "outputs/marketingjobs-germany/work/nonagency-w4-unimess-detail.html"
+      ]
+    },
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "active",
+    "publication_mode": "metadata-only-approved",
+    "source_id": "unimess-round4",
+    "metadata_conflict_review": {
+      "datePosted": "2022-11-15",
+      "validThrough": "2022-11-14",
+      "reviewed_at": "2026-10-28T10:45:01.687Z",
+      "current_native_list_count": 3,
+      "decision": "Reviewed exact inverted pair not meaningful dates; current visible list/role teaser/current application authoritative. Keep dates null, mixed campaign role broader; real coherent expiry remains effective."
+    }
+  },
+  {
+    "company_id": "winkler-tuulzone",
+    "name": "winkler / tuulzone GmbH",
+    "latest_regional_round4_research": {
+      "id": "winkler-tuulzone",
+      "name": "winkler / tuulzone GmbH",
+      "status": "hold-explicit-page-copy-private-noncommercial-restriction",
+      "source_chain": [
+        {
+          "from": "https://winkler.com/",
+          "redirect": "https://winkler.com/de/"
+        },
+        {
+          "from": "https://winkler.com/de/",
+          "anchor": "Karriere",
+          "to": "https://winkler.com/de/karriere/"
+        },
+        {
+          "from": "https://winkler.com/de/karriere/",
+          "anchor": "Stellenangebote",
+          "to": "https://winkler.com/de/karriere/stellenangebote/"
+        }
+      ],
+      "list": {
+        "url": "https://winkler.com/de/karriere/stellenangebote/",
+        "observed_total": 87,
+        "visible_page_size": 12,
+        "pages": 8,
+        "status": "Stopped after rights restriction; no fullcount of eligiblejobs asserted."
+      },
+      "discovery_role": {
+        "id": "66834200",
+        "title": "SEO-Contentmanager (m/w/d)",
+        "actual_city": "Ulm",
+        "official_url": "https://winkler.com/fr/carriere/offres-demploi/detail/66834200-seo-contentmanager-ulm/",
+        "duties": "Own SEO optimization measures to grow organic traffic, content activities at group e-commerce companytuulzone.",
+        "current_DE_list_membership": "Not fullyverified after explicit legalhold; no DE detail slug guessed."
+      },
+      "terms": {
+        "url": "https://winkler.com/de/unternehmen/rechtliche-hinweise/",
+        "section": "§3 Urheberrecht, complete lowerbody lines1393–1402",
+        "finding": "Expressly limits downloads/copies of these pages toprivate,noncommercialuse. Distinct from general originalprotectedtext clause. Do not activate through softgarden bypass.",
+        "additional_urls": [
+          "https://winkler.com/de/unternehmen/impressum/",
+          "https://winkler.com/de/unternehmen/allgemeine-geschaeftsbedingungen/"
+        ]
+      },
+      "robots": "Not further probed after explicit use hold."
+    },
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "hold-explicit-page-copy-private-noncommercial-restriction",
+    "publication_mode": "withheld"
+  },
+  {
+    "company_id": "volksbank-ulm-biberach",
+    "name": "Volksbank Immobilien Ulm Biberach Ravensburg GmbH / Volksbank Ulm-Biberach eG",
+    "latest_regional_round4_research": {
+      "id": "volksbank-ulm-biberach",
+      "name": "Volksbank Immobilien Ulm Biberach Ravensburg GmbH / Volksbank Ulm-Biberach eG",
+      "status": "hold-explicit-personal-only-commercial-use-ban",
+      "source_chain": [
+        {
+          "from": "https://www.volksbank-ulm-biberach.de/meine-bank/karriere/stellenangebote.html",
+          "anchor": "Referent (m/w/d) Marketing, Digitalisierung und Prozessoptimierung / Jetzt online bewerben",
+          "to": "https://www.volksbank-ulm-biberach.de/meine-bank/karriere/stellenangebote/referent-mwd-marketing-digitalisierung-und-prozessoptimierung.html"
+        }
+      ],
+      "role": {
+        "id": "2026/067",
+        "title": "Referent (m/w/d) Marketing, Digitalisierung und Prozessoptimierung",
+        "workplace_evidence": "Visible primary title saysRegionUlm; no exact cityaddress inferred fromcompanyHQ.",
+        "hours": "full-time or part-time at least60–70%",
+        "duties": "Own targeted content/website optimization, supportSEO/SEA/online marketing, socialchannels/campaigns, plusdigitalwork/backoffice/processprojects. Mixed actual marketing, could qualify broader ifrightsallowed."
+      },
+      "terms": {
+        "url": "https://www.volksbank-ulm-biberach.de/nutzungsbedingungen.html",
+        "section": "§1scope covers websiteinformation; §3lines39–41",
+        "finding": "Explicitly restricts contents to personaluse through websitefunctionality andprohibits further useespeciallycommercial. Fullpage69lines read. Hold, noATSworkaround."
+      },
+      "robots": "Not further probed afterexplicit restriction."
+    },
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "hold-explicit-personal-only-commercial-use-ban",
+    "publication_mode": "withheld"
+  },
+  {
+    "company_id": "telias",
+    "name": "TELiAS GmbH",
+    "latest_regional_round4_research": {
+      "id": "telias",
+      "name": "TELiAS GmbH",
+      "status": "reject-regional-inference-from-secondary-results",
+      "discovery_title": "Growth Marketing Manager (m/w/d) B2B Lead-Generierung",
+      "finding": "SecondaryjobsearchlabelsUlm but actualemployerappearsKöln/remotenationwide. NoofficialcurrentUlm/Neu-Ulm/Biberachworkplace/listestablished. Do notcountasnewlocaljob orspendmoreonthiscandidate."
+    },
+    "verified_at": "2026-10-28T10:45:01.687Z",
+    "status": "reject-regional-inference-from-secondary-results",
+    "publication_mode": "withheld"
   }
 ]

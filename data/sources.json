@@ -5087,5 +5087,105 @@
     "robots_url": "https://www.falch-careers.com/robots.txt",
     "robots_reviewed_at": "2026-10-28T09:29:07.971Z",
     "verified_at": "2026-10-28T09:29:07.971Z"
+  },
+  {
+    "id": "betten-scheel-round4",
+    "company_id": "betten-scheel",
+    "ats": "regional-commerce",
+    "detail_template": "scheel-native",
+    "board_identifier": "betten-scheel-native",
+    "board_url": "https://www.betten-scheel.de/karriere/",
+    "endpoint": "https://www.betten-scheel.de/karriere/",
+    "allowed_hosts": [
+      "www.betten-scheel.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.betten-scheel.de/",
+      "target": "https://www.betten-scheel.de/karriere/",
+      "method": "Official same-site careers navigation and complete6 native job-button/title pairs. Exact current canonical/h1, advertised73312 Geislingen workplace; full city Geislingen an der Steige stated on careers page. Delivery-area Ulm links ignored."
+    },
+    "endpoint_verified_at": "2026-10-28T10:38:39.480Z",
+    "terms_reviewed_at": "2026-10-28T10:38:39.480Z",
+    "terms_urls": [
+      "https://www.betten-scheel.de/impressum/"
+    ],
+    "terms_review_method": "Full linked imprint and relevant conditions reviewed. No specific public factual-metadata/automation/private-only restriction found. Goods-sale AGB scope distinguished from public careers data. Factual metadata, own summaries and task/profile-evidenced skills only; original protected descriptions/media/layout not republished; no open licence asserted.",
+    "robots_url": "https://www.betten-scheel.de/robots.txt",
+    "robots_reviewed_at": "2026-10-28T10:38:39.480Z",
+    "verified_at": "2026-10-28T10:38:39.480Z"
+  },
+  {
+    "id": "fahrradprofis-round4",
+    "company_id": "fahrradprofis",
+    "ats": "regional-commerce",
+    "detail_template": "fahrrad-inline",
+    "board_identifier": "fahrradprofis-native",
+    "board_url": "https://www.fahrradprofis.de/Karriere/",
+    "endpoint": "https://www.fahrradprofis.de/Karriere/",
+    "allowed_hosts": [
+      "www.fahrradprofis.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.fahrradprofis.de/Rechtliches/Impressum/",
+      "target": "https://www.fahrradprofis.de/Karriere/",
+      "method": "Official shop footer links exact careers collection. Complete7 actual CMS accordion cards and existing saHeading IDs, one marketing role; per-card preceding badges and actual Ravensburg intro checked. Shared company Biberach branch is not this workplace."
+    },
+    "endpoint_verified_at": "2026-10-28T10:38:39.480Z",
+    "terms_reviewed_at": "2026-10-28T10:38:39.480Z",
+    "terms_urls": [
+      "https://www.fahrradprofis.de/Rechtliches/Impressum/",
+      "https://www.fahrradprofis.de/Rechtliches/AGB/"
+    ],
+    "terms_review_method": "Full linked imprint and relevant conditions reviewed. No specific public factual-metadata/automation/private-only restriction found. Goods-sale AGB scope distinguished from public careers data. Factual metadata, own summaries and task/profile-evidenced skills only; original protected descriptions/media/layout not republished; no open licence asserted.",
+    "robots_url": "https://www.fahrradprofis.de/robots.txt",
+    "robots_reviewed_at": "2026-10-28T10:38:39.480Z",
+    "verified_at": "2026-10-28T10:38:39.480Z",
+    "allow_source_sections": true
+  },
+  {
+    "id": "unimess-round4",
+    "company_id": "unimess",
+    "ats": "regional-commerce",
+    "detail_template": "unimess-native",
+    "board_identifier": "unimess-native",
+    "board_url": "https://www.unimess.de/karriere/index.php",
+    "endpoint": "https://www.unimess.de/karriere/index.php",
+    "allowed_hosts": [
+      "www.unimess.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.unimess.de/",
+      "target": "https://www.unimess.de/karriere/index.php",
+      "method": "Official homepage/footer links exact careers collection; complete3 native visible cards. Exact1140 current list membership, h1 and visible full-/part-time Ulm teaser plus current application instructions checked. SEO/SEA campaigns are actual tasks. Exact inverted2022 schema dates manually reviewed; no publication/deadline inferred."
+    },
+    "endpoint_verified_at": "2026-10-28T10:38:39.480Z",
+    "terms_reviewed_at": "2026-10-28T10:38:39.480Z",
+    "terms_urls": [
+      "https://www.unimess.de/kontakt/impressum.php"
+    ],
+    "terms_review_method": "Full linked imprint and relevant conditions reviewed. No specific public factual-metadata/automation/private-only restriction found. Goods-sale AGB scope distinguished from public careers data. Factual metadata, own summaries and task/profile-evidenced skills only; original protected descriptions/media/layout not republished; no open licence asserted.",
+    "robots_url": "https://www.unimess.de/robots.txt",
+    "robots_reviewed_at": "2026-10-28T10:38:39.480Z",
+    "verified_at": "2026-10-28T10:38:39.480Z",
+    "metadata_conflicts": {
+      "1140": {
+        "date_posted": "2022-11-15",
+        "valid_through": "2022-11-14",
+        "reviewed_at": "2026-10-28T10:38:39.480Z",
+        "reason": "Exact inverted schema interval: expiry predates posting. Current own complete visible list explicitly advertises this role, with actual Ulm employment teaser and current application instructions. Ignore only this reviewed contradictory pair; dates remain null, coherent real deadlines remain effective."
+      }
+    }
   }
 ]
