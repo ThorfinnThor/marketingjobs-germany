@@ -1,10 +1,10 @@
 {
   "1komma5grad-personio": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 324,
+    "raw_count": 325,
     "accepted_count": 4,
     "observed_ids": [
       "2800938",
@@ -18,6 +18,7 @@
       "2857213",
       "2860114",
       "2351833",
+      "2619626",
       "2645786",
       "2634012",
       "2398031",
@@ -59,7 +60,6 @@
       "2286430",
       "1845204",
       "2667269",
-      "2380841",
       "1655893",
       "1866258",
       "1581784",
@@ -102,7 +102,9 @@
       "2864572",
       "2731704",
       "2473903",
+      "2875297",
       "2875476",
+      "2877542",
       "2807052",
       "2807076",
       "2578014",
@@ -142,7 +144,6 @@
       "2228265",
       "1772319",
       "1556005",
-      "2419155",
       "2645629",
       "2768969",
       "2795601",
@@ -152,7 +153,6 @@
       "2856030",
       "2791043",
       "2759680",
-      "2796285",
       "2823503",
       "2827649",
       "2871876",
@@ -171,11 +171,11 @@
       "2512536",
       "2512521",
       "1510964",
+      "2875276",
       "2627478",
       "2602858",
       "2216395",
       "2775899",
-      "2786084",
       "2862565",
       "2557255",
       "2864645",
@@ -220,6 +220,7 @@
       "1953724",
       "2598892",
       "2264175",
+      "1587775",
       "1991844",
       "2568824",
       "1940091",
@@ -333,13 +334,13 @@
       "2654776"
     ],
     "processing_version": "8c78ccc346d386871f66627793752ca52a0e4f7a02fb6de036ee0783421b393a",
-    "etag": "\"e31c40a037652adbd8acef3466743f27\"",
+    "etag": "\"670167c40a14cbf798df4b335d03ea8b\"",
     "last_modified": null,
     "error": null
   },
   "achtung-personio": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-28T10:13:04.956Z",
     "complete_snapshot": true,
     "raw_count": 1,
@@ -354,7 +355,7 @@
   },
   "ad-agents-personio": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-28T10:13:04.956Z",
     "complete_snapshot": true,
     "raw_count": 2,
@@ -370,8 +371,8 @@
   },
   "adbaker-personio": {
     "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 20,
     "accepted_count": 8,
@@ -404,10 +405,10 @@
   },
   "adjoe-ashby": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 46,
+    "raw_count": 47,
     "accepted_count": 2,
     "observed_ids": [
       "147d4798-84f3-4110-b7c4-3ffb2106bb51",
@@ -455,17 +456,18 @@
       "e0cf62f1-1fc3-4553-8996-c69894f0b12b",
       "f51fffe9-5057-4684-971c-a47256072dd4",
       "8220883e-b58a-419f-9ded-254fc0130c70",
-      "b87949fd-225f-42ff-adbf-24b34cda6177"
+      "b87949fd-225f-42ff-adbf-24b34cda6177",
+      "eafc53f1-a5ef-421f-b554-a861e55c0bed"
     ],
     "processing_version": "4b16362bbfb8fcb7d117045e12e24d29f1ec00b1cb3c3196902fc33e41c3ccb5",
-    "etag": "W/\"job-board:55c9ec7644a6be6a4b7c3f2c7628525c2c8b8a4eb5833632578681635a4e6251\"",
+    "etag": "W/\"job-board:70193fb7ce968bd5b1fdfd46786e6fef45013555a530e31f454f90df5592f4db\"",
     "last_modified": null,
     "error": null
   },
   "adstrive-personio": {
     "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -479,7 +481,7 @@
   },
   "advidera-personio": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 0,
@@ -492,8 +494,8 @@
   },
   "afilio-personio": {
     "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 3,
     "accepted_count": 2,
@@ -508,9 +510,9 @@
     "error": null
   },
   "allright-group-personio": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 8,
     "accepted_count": 1,
@@ -531,14 +533,14 @@
   },
   "almedia-ashby": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 30,
     "accepted_count": 2,
     "observed_ids": [
-      "ee0d5e28-4394-41e9-8a79-7972bb1eb631",
       "ec5e84ff-da11-4d21-96cd-ff73e9577d3c",
+      "8dbdf346-da77-4fd6-bf05-b3094bf62f2c",
       "1becea14-737a-4b3c-b34f-74f60bd00fbc",
       "bf3d7946-0fb9-4f8a-8d2e-11d747d3bc0a",
       "83936f61-954c-4599-a654-79fc55dd3323",
@@ -552,7 +554,6 @@
       "3434a835-f40c-4359-bec4-be9e172a822f",
       "353becd1-ebe8-4723-92b0-53790ed36c7b",
       "6c3dc27b-5205-42b8-9821-3697b42a6178",
-      "6530f186-dab1-4589-88ce-82c41a4c6380",
       "7b784069-e1d5-4c2b-81ea-175afdf92c9b",
       "1be842de-5c94-4e49-b2b4-3430f402f6c2",
       "7989213d-01c7-4e94-813a-f4527e783352",
@@ -566,17 +567,18 @@
       "5c514236-aac7-4ef0-86d6-5dd530fbb6c8",
       "5cb8381e-5ef9-4793-b85d-e3d4dc63802a",
       "cba2b04e-a7a5-4142-a77a-e816fc541b4f",
-      "a14b273c-801c-43e4-a6bf-84fb22651b12"
+      "a14b273c-801c-43e4-a6bf-84fb22651b12",
+      "3fae038c-d129-4e1a-9766-2dfda9cdf161"
     ],
     "processing_version": "aa350ff8941af441a57d6567934fb973536b6b1e34b2f7ab9b3e0ba9c0a3d6c2",
-    "etag": "W/\"job-board:7a21ba08af569987bde129c54af32cc292a7c731220eb3202823f3d5800a477d\"",
+    "etag": "W/\"job-board:fdd27abdbc50d937cd3e4dcb99312c49e2a9b435821bfe3f49df2e6186701d8f\"",
     "last_modified": null,
     "error": null
   },
   "alphapet-ventures-personio": {
     "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 5,
     "accepted_count": 1,
@@ -594,7 +596,7 @@
   },
   "amboss-ashby": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 21,
@@ -628,8 +630,8 @@
     "error": "Request-/Laufzeitbudget erreicht"
   },
   "arbeitnow-api": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 4660,
@@ -5299,11 +5301,11 @@
     "processing_version": "7311242d6ea868da30e0c0d320c54f67c04eba6b9f153f30da47e1d3424a80e1",
     "etag": null,
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "asellerate-gmbh-personio": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-30T09:58:49.054Z",
     "complete_snapshot": true,
     "raw_count": 7,
@@ -5324,8 +5326,8 @@
   },
   "attacke-native": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -5340,10 +5342,10 @@
   },
   "autoscout24-greenhouse": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 36,
+    "raw_count": 34,
     "accepted_count": 2,
     "observed_ids": [
       "8045998003",
@@ -5351,11 +5353,9 @@
       "8105863003",
       "7997910003",
       "7805784003",
-      "7918443003",
       "7834654003",
       "8045913003",
       "8007930003",
-      "7677331003",
       "7988786003",
       "7981571003",
       "7668016003",
@@ -5384,7 +5384,7 @@
       "7773011003"
     ],
     "processing_version": "3ce966d0e1642233c2f5d6919a1374a4120274113e6ab84c77c7cda82041d2cc",
-    "etag": "W/\"b6a03299e9c5cf5f14860c5016900fa8\"",
+    "etag": "W/\"8bb3a4e25647e721b386c107b60a4b9a\"",
     "last_modified": null,
     "error": null
   },
@@ -5404,8 +5404,8 @@
   },
   "bears-with-benefits-personio": {
     "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 9,
     "accepted_count": 7,
@@ -5427,8 +5427,8 @@
   },
   "bedrop-personio": {
     "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 11,
     "accepted_count": 4,
@@ -5451,33 +5451,36 @@
     "error": null
   },
   "beilmann-marketing-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 6,
+    "raw_count": 7,
     "accepted_count": 1,
     "observed_ids": [
       "1456019",
       "1401058",
       "2792541",
+      "2109230",
       "2798431",
       "2806940",
       "2478753"
     ],
     "processing_version": "080e164d89ae78c9b3d8a2d7d16ea0ff61e2c5600b3e258cfa8bfdb2ba2dcfd4",
-    "etag": "\"a7c4ef7e760fbd307b52e3fe32263e73\"",
+    "etag": "\"087334d6a92045a4c971e197ea4e5116\"",
     "last_modified": null,
     "error": null
   },
   "bergfreunde-native": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 15,
+    "raw_count": 16,
     "accepted_count": 1,
     "observed_ids": [
+      "teamlead_suppliermanagement_m_w_d",
+      "teamlead_produktdatenmanagement_pim_e_commerce_m_w_d",
       "customer_service_backoffice_agent_level_2_m_w_d",
       "teamlead_customer_service_aftersales_international_m_w_d",
       "ausbildung_zum_fachinformatiker_fuer_systemintegration_2027_m_w_d",
@@ -5491,8 +5494,7 @@
       "senior_full_stack_engineer_m_w_d",
       "system_engineer_m_w_d",
       "aushilfe_im_bereich_lager_und_logistik_m_w_d",
-      "lager_und_logistikmitarbeiter_qualitaetsmanagement_m_w_d",
-      "teamlead_produktdatenmanagement_pim_e_commerce_m_w_d"
+      "lager_und_logistikmitarbeiter_technik_team_m_w_d"
     ],
     "processing_version": "2da4878802d364ad6133a2a33a707cd48edc1f3dec2c7b4f1acfac750a2e115b",
     "etag": null,
@@ -5507,8 +5509,8 @@
   },
   "bergzeit-r6": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 20,
     "accepted_count": 3,
@@ -5535,14 +5537,14 @@
       "68494147"
     ],
     "processing_version": "4346183097413edcc9ddbb401bf1bbc84dccfdcd4c982c21bcd4c9b4fb88cca7",
-    "etag": "W/\"1cfc0-5uIBw13Zv73s5B9g0uKkXO70Ak0\"",
+    "etag": "W/\"1cfc0-3LpeQwL8yrEgOebeKZ8lTrtvA3o\"",
     "last_modified": null,
     "error": null
   },
   "betten-scheel-round4": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 6,
     "accepted_count": 1,
@@ -5567,7 +5569,7 @@
   },
   "bike-components-personio-html": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-28T10:40:27.313Z",
     "complete_snapshot": true,
     "raw_count": 9,
@@ -5596,8 +5598,8 @@
   },
   "bikeleasing-personio": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 14,
     "accepted_count": 1,
@@ -5618,14 +5620,14 @@
       "2805346"
     ],
     "processing_version": "3c4a2e70ac5ff8dc748a69d697facc56e1330de8d26ffdaac1c83b28d0dcbc5b",
-    "etag": "\"69da7e6b27a13e69a3be8eedd9bfb0b3\"",
+    "etag": "\"5c8e005cbc96f70a7d169a05384fadc6\"",
     "last_modified": null,
     "error": null
   },
   "bisonaire-personio": {
     "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -5639,8 +5641,8 @@
   },
   "bitop-personio": {
     "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 7,
     "accepted_count": 2,
@@ -5659,11 +5661,11 @@
     "error": null
   },
   "braineffect-greenhouse": {
-    "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 10,
+    "raw_count": 11,
     "accepted_count": 6,
     "observed_ids": [
       "6234230004",
@@ -5675,17 +5677,18 @@
       "6235934004",
       "6239668004",
       "5813754004",
+      "6250713004",
       "6240354004"
     ],
     "processing_version": "7102e009c1fe294b521f2b1334d9d2dc9f47b31d4b92ac34401f75956276d8ba",
-    "etag": "W/\"415b184f4a44a1e4d5f41b10dc562f9c\"",
+    "etag": "W/\"1ab01827c1ba1e8229b7a589009adbeb\"",
     "last_modified": null,
     "error": null
   },
   "buddybrand-personio": {
     "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 3,
@@ -5701,9 +5704,9 @@
     "error": null
   },
   "buhl-personio": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 15,
     "accepted_count": 4,
@@ -5731,7 +5734,7 @@
   },
   "burda-native": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-29T09:56:25.278Z",
     "complete_snapshot": true,
     "raw_count": 46,
@@ -5792,8 +5795,8 @@
   },
   "carnegiea-local": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 9,
     "accepted_count": 2,
@@ -5833,10 +5836,10 @@
   },
   "compassio-regional": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 807,
+    "raw_count": 806,
     "accepted_count": 1,
     "observed_ids": [
       "766-37-1386",
@@ -6374,7 +6377,6 @@
       "766-50-1143",
       "766-34-3127",
       "766-52-3130",
-      "766-405-3132",
       "766-200-3133",
       "766-1-330",
       "766-1-500",
@@ -6660,8 +6662,8 @@
   },
   "customlytics-personio-html": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 5,
     "accepted_count": 4,
@@ -6697,12 +6699,14 @@
   },
   "decathlon-commerce": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 40,
+    "raw_count": 42,
     "accepted_count": 5,
     "observed_ids": [
+      "2086057-34686659",
+      "2037777-34686659",
       "2037779-34686695",
       "2037901-34660661",
       "2431005-47578355",
@@ -6751,7 +6755,7 @@
     "detail_cache": {
       "4656881-78981175": {
         "fingerprint": "d3675f6de0d214b795d22dbeec799872d2a4ebb0e3677403d2e649e6304f378d",
-        "verified_at": "2026-10-30T09:58:49.054Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "4653141-78981175": {
         "fingerprint": "a1b3066fcea157fa8c115ca8b450a791f09e3d5f8424665707a8284b0ca7ca95",
@@ -6759,7 +6763,7 @@
       },
       "3906467-78976945": {
         "fingerprint": "9bb5132cab7cfc3b4c016156d17d06b29a2fb1547fbd453f0d117ca752fe6d52",
-        "verified_at": "2026-10-30T09:58:49.054Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "3906467-103861451": {
         "fingerprint": "e48753a0293bfba72d679cd924e53c4630ec6ebdd0850702d7f984123a4521de",
@@ -6777,10 +6781,10 @@
   },
   "deepl-ashby": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 9,
+    "raw_count": 8,
     "accepted_count": 1,
     "observed_ids": [
       "236d8651-c4c9-4bb8-a9ea-57d535cb76fb",
@@ -6790,18 +6794,17 @@
       "0c9d3b11-a6d1-49d5-ac6b-41cb3f6f2a6c",
       "a269d905-ae6a-4a20-8ed6-42904aee139f",
       "fb25de9d-3b6f-4c5f-8b33-41aba66ba997",
-      "76f247cf-bfd4-4025-b3c3-84d433e52510",
-      "c7054218-328f-4cbd-b3da-58884146f1e6"
+      "76f247cf-bfd4-4025-b3c3-84d433e52510"
     ],
     "processing_version": "2188410225b0e42b36932843432ae4fc49bc0c6622222c75df8cea70688ebcab",
-    "etag": "W/\"job-board:2b3faea3a33266fcff496e03817ab13fa76d748b800392cbdad47fbfd296c75b\"",
+    "etag": "W/\"job-board:4f165f328c859d74646864c745284056cc9fef101cd20e7802232e5f0f755c5d\"",
     "last_modified": null,
     "error": null
   },
   "deepset-ashby": {
     "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 1,
@@ -6818,8 +6821,8 @@
   },
   "deitron-native": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 12,
     "accepted_count": 5,
@@ -6852,7 +6855,7 @@
       },
       "digital-marketing-online-marketing-manager-m-w-d": {
         "fingerprint": "4f2d50e4314dc14c594dc1523e2419b42fba773a5f349fefacf34a7ffb4b7abd",
-        "verified_at": "2026-10-30T09:58:49.054Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "ausbildung-kauffrau-kaufmann-fuer-marketingkommunikation": {
         "fingerprint": "e10b521686e6ad2d4d77be552ec11a5c4dba728acfcf91c5b9917482edbb2fe9",
@@ -6870,24 +6873,25 @@
   },
   "dept-greenhouse": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 163,
-    "accepted_count": 2,
+    "raw_count": 162,
+    "accepted_count": 1,
     "observed_ids": [
       "8349645",
+      "8334523",
       "8286516",
       "8311121",
-      "8334523",
       "8056271",
       "8354596",
+      "8106397",
       "8259079",
       "8301594",
       "8337119",
       "8351455",
-      "8349697",
       "8324599",
+      "8349697",
       "8328887",
       "8282224",
       "8349670",
@@ -6897,29 +6901,28 @@
       "8232711",
       "8267357",
       "8023283",
-      "8188300",
       "8249168",
       "8256315",
       "8256302",
       "8015740",
       "8064405",
       "8095830",
-      "8245873",
       "8325846",
+      "8245873",
       "8331001",
       "8240193",
       "8353538",
-      "8205247",
       "8205290",
+      "8205247",
       "8141632",
       "8141172",
       "6332902",
+      "8337828",
       "8264339",
       "8287903",
       "8164257",
       "8164275",
       "8164306",
-      "8312517",
       "8230438",
       "8211066",
       "8336469",
@@ -6932,7 +6935,6 @@
       "8238231",
       "5681531",
       "8349392",
-      "8327791",
       "8300427",
       "5940981",
       "8146993",
@@ -6950,16 +6952,15 @@
       "7447248",
       "7823875",
       "8236524",
-      "8327778",
       "8335175",
       "7823888",
       "8286510",
+      "8355790",
       "8237968",
       "8353232",
       "8127008",
       "7757467",
       "8334028",
-      "8264566",
       "7653568",
       "8330914",
       "8280795",
@@ -6970,25 +6971,24 @@
       "8158643",
       "8108897",
       "7552629",
-      "8220285",
       "8173855",
+      "8220285",
       "7645904",
       "8220077",
       "8324116",
       "8237104",
       "8110118",
-      "8202052",
       "7983372",
       "8319405",
       "8242974",
       "8185576",
-      "8245374",
       "8337317",
       "5950144",
-      "8045214",
       "7715161",
       "7857537",
+      "8355826",
       "8351464",
+      "8355929",
       "8282107",
       "8196266",
       "8071579",
@@ -7003,9 +7003,10 @@
       "8352795",
       "8043323",
       "8197559",
-      "8287077",
       "8334991",
+      "8287077",
       "8350953",
+      "8302821",
       "8330820",
       "8335051",
       "8090714",
@@ -7013,10 +7014,11 @@
       "8220508",
       "8102928",
       "7832057",
-      "8233319",
       "8257802",
+      "8233319",
       "7965832",
       "8317563",
+      "8245374",
       "8076896",
       "7245445",
       "6956219",
@@ -7024,15 +7026,15 @@
       "7649508",
       "8214018",
       "8214019",
-      "8176202",
-      "8336607",
       "8336632",
+      "8336607",
+      "8176202",
       "8220480",
       "8141236",
       "8043098",
       "8239309",
-      "8164393",
       "8164352",
+      "8164393",
       "8164388",
       "8138794",
       "8112546",
@@ -7041,14 +7043,14 @@
       "8264174"
     ],
     "processing_version": "72ec6051ef124d9870f8c1a9afb8546ac477eac7114f188ce60889d5a4eecc6e",
-    "etag": "W/\"d47533713a558b693b8a34b62f8d2a9b\"",
+    "etag": "W/\"c991e9132b230822ea8cb49638716861\"",
     "last_modified": null,
     "error": null
   },
   "diehl-native": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 2,
     "accepted_count": 1,
@@ -7069,8 +7071,8 @@
   },
   "dymatrix-personio": {
     "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 12,
     "accepted_count": 2,
@@ -7095,7 +7097,7 @@
   },
   "e-dialog-personio": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 5,
@@ -7113,9 +7115,9 @@
     "error": "Request-/Laufzeitbudget erreicht"
   },
   "easygenerator-ashby": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 19,
     "accepted_count": 1,
@@ -7147,8 +7149,8 @@
   },
   "elephant-digital-recruitee": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 5,
     "accepted_count": 4,
@@ -7166,12 +7168,13 @@
   },
   "emetriq-recruitee": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 4,
+    "raw_count": 5,
     "accepted_count": 2,
     "observed_ids": [
+      "2818014",
       "2813243",
       "2793748",
       "2773587",
@@ -7184,10 +7187,10 @@
   },
   "emil-frey-trade": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 261,
+    "raw_count": 264,
     "accepted_count": 1,
     "observed_ids": [
       "33981079",
@@ -7450,7 +7453,10 @@
       "65599146",
       "68521502",
       "68559752",
-      "68565297"
+      "68565297",
+      "67939927",
+      "68584362",
+      "68587037"
     ],
     "processing_version": "1840af1b0b19205341e80d3a568cab2a02c6bdeac824e85dc07e7756190112c1",
     "etag": null,
@@ -7460,7 +7466,7 @@
   },
   "eminded-personio": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 1,
@@ -7474,28 +7480,26 @@
     "error": "Request-/Laufzeitbudget erreicht"
   },
   "entityx-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 5,
+    "raw_count": 3,
     "accepted_count": 2,
     "observed_ids": [
       "2788967",
       "2706804",
-      "2775032",
-      "2775006",
       "2715673"
     ],
     "processing_version": "a831d31cdbc7cd1353ecb5e86096a1fc0b92dd39960e23653a9e4ef10d0d424c",
-    "etag": "\"a8d47bc009a8e6c6ebdbd0e97d88ecb8\"",
+    "etag": "\"240b246d55f083e457d79d1be38b1322\"",
     "last_modified": null,
     "error": null
   },
   "erwin-hymer-group-native": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 67,
     "accepted_count": 1,
@@ -7509,12 +7513,12 @@
       "4554754",
       "4553704",
       "4547940",
-      "4390879",
       "4390934",
+      "4390818",
+      "4390879",
+      "4390750",
       "4390514",
       "4390627",
-      "4390750",
-      "4390818",
       "4547232",
       "265918",
       "264732",
@@ -7532,24 +7536,24 @@
       "4512302",
       "4508551",
       "4508488",
+      "4511587",
       "4508439",
       "4511623",
-      "4511587",
       "4498654",
-      "4498589",
       "4498621",
-      "4498547",
+      "4498589",
+      "4498520",
       "4498433",
       "4498469",
-      "4498520",
+      "4498547",
       "263",
       "296121",
       "4447541",
       "4438800",
       "4421798",
-      "1178209",
-      "2200906",
       "2200907",
+      "2200906",
+      "1178209",
       "4300151",
       "4252838",
       "4230028",
@@ -7574,42 +7578,42 @@
     "error": null,
     "detail_cache": {
       "3677294": {
-        "fingerprint": "43e7b3a83060b465d363a92f4b0b87948317f6b9501e4b34b65eef6fd6aaa53e",
-        "verified_at": "2026-10-31T09:37:10.900Z"
+        "fingerprint": "10bd42f7024e361b581f35d5189cf6d5008ff79ba8a80c3e11fb268ae95a6c41",
+        "verified_at": "2026-11-06T10:50:38.117Z"
       }
     }
   },
   "eucalyptus-greenhouse": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 95,
+    "raw_count": 97,
     "accepted_count": 4,
     "observed_ids": [
+      "4751733005",
       "4738329005",
       "4751434005",
       "4697377005",
       "4721018005",
+      "4728663005",
       "4711525005",
       "4632579005",
       "4747472005",
       "4643404005",
+      "4751729005",
       "4744108005",
       "4709044005",
       "4713473005",
       "4737100005",
       "4736508005",
       "4740301005",
-      "4736551005",
       "4641547005",
       "4739948005",
       "4750965005",
       "4685545005",
-      "4719018005",
       "4641546005",
       "4735422005",
-      "4723485005",
       "4743159005",
       "4733130005",
       "4737680005",
@@ -7639,7 +7643,6 @@
       "4745494005",
       "4724700005",
       "4616201005",
-      "4741824005",
       "4713467005",
       "4700686005",
       "4742409005",
@@ -7647,20 +7650,20 @@
       "4682568005",
       "4437019005",
       "4751443005",
-      "4627073005",
       "4749352005",
+      "4627073005",
       "4749344005",
       "4736913005",
       "4434997005",
       "4748771005",
       "4751451005",
-      "4738805005",
-      "4720217005",
+      "4751734005",
+      "4751738005",
+      "4728664005",
       "4442666005",
       "4442665005",
       "4747064005",
       "4747063005",
-      "4736914005",
       "4663691005",
       "4580282005",
       "4726093005",
@@ -7670,6 +7673,7 @@
       "4653021005",
       "4716847005",
       "4735384005",
+      "4715106005",
       "4750968005",
       "4731005005",
       "4740326005",
@@ -7679,19 +7683,21 @@
       "4709374005",
       "4442668005",
       "4725103005",
+      "4751740005",
       "4729936005",
       "4663594005",
-      "4685548005"
+      "4685548005",
+      "4751736005"
     ],
     "processing_version": "e4045eaeef3466825524f1ba9ca8e479f3f07e0e82f029ba8d8b8a306b2dbed6",
-    "etag": "W/\"3cd27153c667b120febfe394e8d277c0\"",
+    "etag": "W/\"650c12b04292886591ee6decdbca67ce\"",
     "last_modified": null,
     "error": null
   },
   "fahrradprofis-round4": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 7,
     "accepted_count": 1,
@@ -7712,8 +7718,8 @@
   },
   "falch-regional": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 23,
     "accepted_count": 2,
@@ -7753,13 +7759,13 @@
       },
       "tnew69e9e68874c46440620555": {
         "fingerprint": "3f23a68f4f4c36d1cb9b24fb6388bac75ed17340c1274b2c00e2abb3a69c7aa9",
-        "verified_at": "2026-10-30T09:58:49.054Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       }
     }
   },
   "finway-personio": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-28T10:13:04.956Z",
     "complete_snapshot": true,
     "raw_count": 1,
@@ -7774,8 +7780,8 @@
   },
   "flip-ashby": {
     "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 15,
     "accepted_count": 2,
@@ -7803,8 +7809,8 @@
   },
   "getpress-personio": {
     "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 7,
     "accepted_count": 1,
@@ -7824,7 +7830,7 @@
   },
   "getsafe-personio-html": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-28T10:13:04.956Z",
     "complete_snapshot": true,
     "raw_count": 5,
@@ -7843,8 +7849,8 @@
     "detail_cache": {}
   },
   "getyourguide-greenhouse": {
-    "status": "complete",
-    "last_attempt": "2026-10-31T09:37:10.900Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-31T09:37:10.900Z",
     "complete_snapshot": true,
     "raw_count": 71,
@@ -7925,14 +7931,14 @@
     "processing_version": "1754479da90bdd2f7e44e2c6d9e408985c41a3e5c0ceaf6ed8fb7a398d2cff63",
     "etag": "W/\"fcd6f849882621dee0d8986d6caeebea\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "hama-trade": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 22,
+    "raw_count": 23,
     "accepted_count": 1,
     "observed_ids": [
       "8a70ab82819b902a01821b8bffeb532e",
@@ -7955,8 +7961,9 @@
       "8a70ab829e21e80501a1307cb2b925b5",
       "8a70ab829e21e80501a1638f99e71acc",
       "8a70ab829cd81075019db1dfb9a35aa2",
+      "8a70ab829e21e80501a139b494cd2a43",
       "8a70ab829e21e80501a18251254144e2",
-      "8a70ab829e21e80501a139b494cd2a43"
+      "8a70ab829e21e80501a1a1aab8b20276"
     ],
     "processing_version": "00c9097875a0094f5940b7917dd5b97855ba67261dd3027b07577f71cf7983e7",
     "etag": null,
@@ -7966,8 +7973,8 @@
   },
   "hammer-sport-native": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 22,
     "accepted_count": 2,
@@ -8003,8 +8010,8 @@
   },
   "havas-media-havas-html": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 18,
     "accepted_count": 5,
@@ -8030,13 +8037,13 @@
     ],
     "processing_version": "7fbaf2c1c77c92b9dc46fc1d266f5cc7ea02647cf868c5d3f77909e63ada1590",
     "etag": null,
-    "last_modified": "Thu, 05 Nov 2026 10:54:10 GMT",
+    "last_modified": "Fri, 06 Nov 2026 10:05:42 GMT",
     "error": null
   },
   "hemro-personio": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 23,
     "accepted_count": 2,
@@ -8072,106 +8079,106 @@
   },
   "hirschen-public": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 39,
     "accepted_count": 10,
     "observed_ids": [
-      "14281",
-      "14280",
-      "14279",
-      "14278",
-      "14277",
-      "14276",
-      "14263",
-      "14262",
-      "14264",
-      "14265",
-      "14266",
-      "14267",
-      "14268",
-      "14269",
-      "14270",
-      "14271",
-      "14272",
-      "14273",
-      "14274",
-      "14275",
-      "14261",
-      "14253",
-      "14254",
-      "14255",
-      "14256",
-      "14257",
-      "14258",
-      "14259",
-      "14260",
-      "14243",
-      "14252",
-      "14251",
-      "14250",
-      "14249",
-      "14248",
-      "14247",
-      "14246",
-      "14245",
-      "14244"
+      "14320",
+      "14319",
+      "14318",
+      "14317",
+      "14316",
+      "14315",
+      "14314",
+      "14313",
+      "14302",
+      "14301",
+      "14303",
+      "14304",
+      "14305",
+      "14306",
+      "14307",
+      "14308",
+      "14309",
+      "14310",
+      "14311",
+      "14312",
+      "14300",
+      "14287",
+      "14288",
+      "14289",
+      "14290",
+      "14291",
+      "14292",
+      "14293",
+      "14294",
+      "14295",
+      "14296",
+      "14297",
+      "14298",
+      "14299",
+      "14282",
+      "14286",
+      "14285",
+      "14284",
+      "14283"
     ],
     "processing_version": "d6981e5bdb2897518906ddb959b117682f5ddb24de9fe7be062310bceac9e4d5",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
-      "14245": {
-        "fingerprint": "e511da79ac3a62129765830a9e9d2b7de02653716b5b3ad42ccc6b1e0bb19c68",
-        "verified_at": "2026-11-05T10:52:30.482Z"
+      "14284": {
+        "fingerprint": "7d6bb41099712c52f9c077a054484d55c1fcfefb6673fe9bebb4c4370ecd4fd8",
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
-      "14250": {
-        "fingerprint": "08251d60832f5961209c592b92911c34786958a8b91c6de8a8cad4c61a08e550",
-        "verified_at": "2026-11-05T10:52:30.482Z"
+      "14289": {
+        "fingerprint": "5bdbfb9941a42fd71fdaa14c33afc1bddd093878c0419fe737fd78f219c854eb",
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
-      "14254": {
-        "fingerprint": "14cedf7e9d248446e1bc0fdf2de13690f476e8fe39bfde75bec8db636427f3d4",
-        "verified_at": "2026-11-05T10:52:30.482Z"
+      "14293": {
+        "fingerprint": "a754e9e79614a5f9866bb33f0b17831e0748063c26ae0c8955ae6e805a8a4dd7",
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
-      "14263": {
-        "fingerprint": "0ff5b5b2d8fa16efd301fb1e99346129d1aa80fb9f9c022ef98cb9eb40f6eae7",
-        "verified_at": "2026-11-05T10:52:30.482Z"
+      "14302": {
+        "fingerprint": "5cf101247293fc72ad120186b555899a1112c595df1c66a07352074947b7f8cb",
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
-      "14264": {
-        "fingerprint": "ea3d6b18c2a529ab810e43585746c43e4563e98a4ee9457f4d1367512e8eb258",
-        "verified_at": "2026-11-05T10:52:30.482Z"
+      "14303": {
+        "fingerprint": "247dc16399b7f48ee0bdf082647d43e5c5af615235239dc97cdae5365f4fd2f4",
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
-      "14266": {
-        "fingerprint": "c61367a3cbb343094a3b9ef2f44f952d85709c597bd699be6cdd510388a2edef",
-        "verified_at": "2026-11-05T10:52:30.482Z"
+      "14305": {
+        "fingerprint": "c779748073bbc8fed97e21fc18619ed239c0da7053cfa81a4101dcb52498bded",
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
-      "14275": {
-        "fingerprint": "14ec101808a278729bd0a6e3166ebf52817c515b74b9b6d1285060de472df861",
-        "verified_at": "2026-11-05T10:52:30.482Z"
+      "14314": {
+        "fingerprint": "89b957c4c0a55a9eb5a0b13be54bf9fd4a5a4bda17cd36601f2dfc1f448fdbf4",
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
-      "14276": {
-        "fingerprint": "af71284a2bf07315e29e9f449950162b9837f5a3d8c4be9e883d045594bc2ea4",
-        "verified_at": "2026-11-05T10:52:30.482Z"
+      "14315": {
+        "fingerprint": "1adec2899526f87dc7f89bbf61e1816706d43833de8f70d97930262b8d564b26",
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
-      "14277": {
-        "fingerprint": "d243671085bc2083527db55e54c4902071125926028e4ed9e3ab7728169c5114",
-        "verified_at": "2026-11-05T10:52:30.482Z"
+      "14316": {
+        "fingerprint": "184e7597db55856e2157753abac6c6b19aac3419406321b0916a2c589c558869",
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
-      "14278": {
-        "fingerprint": "390ea3506a81a365772f2bc560646152e95166d0fe641852a7beadbbaa890522",
-        "verified_at": "2026-11-05T10:52:30.482Z"
+      "14317": {
+        "fingerprint": "2361505b1988a0f33e58a9913299a49b37cb895ae3b8a15f5055f3114a72bf02",
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
-      "14279": {
-        "fingerprint": "b3891dec19387cf91e55c42b15c061c6e5c0f91a13d53486663f95d608a236ad",
-        "verified_at": "2026-11-05T10:52:30.482Z"
+      "14318": {
+        "fingerprint": "ca852cfb4d4bab96afdf11dc91ced56c3b1eb0021ec988302d00bcfbfb6f6dcd",
+        "verified_at": "2026-11-06T10:50:38.117Z"
       }
     }
   },
   "hr-pioneers-personio": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-28T10:13:04.956Z",
     "complete_snapshot": true,
     "raw_count": 0,
@@ -8184,8 +8191,8 @@
   },
   "intersem-native": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 2,
     "accepted_count": 2,
@@ -8210,8 +8217,8 @@
   },
   "it-wings-personio": {
     "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 3,
     "accepted_count": 2,
@@ -8227,8 +8234,8 @@
   },
   "itlogware-native": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 2,
     "accepted_count": 1,
@@ -8318,12 +8325,16 @@
   },
   "jobicy-api": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 60,
+    "raw_count": 51,
     "accepted_count": 6,
     "observed_ids": [
+      "154750",
+      "159171",
+      "159165",
+      "159156",
       "154652",
       "154640",
       "159011",
@@ -8371,19 +8382,6 @@
       "154286",
       "154283",
       "158022",
-      "157949",
-      "157936",
-      "157932",
-      "157927",
-      "154189",
-      "151985",
-      "151998",
-      "151997",
-      "151996",
-      "151995",
-      "157896",
-      "157875",
-      "157832",
       "156454",
       "157289",
       "157329",
@@ -8404,10 +8402,10 @@
   },
   "jung-von-matt-personio": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 24,
+    "raw_count": 23,
     "accepted_count": 3,
     "observed_ids": [
       "2793264",
@@ -8426,7 +8424,6 @@
       "2649135",
       "2739182",
       "2806215",
-      "2650509",
       "1194952",
       "1195037",
       "1198735",
@@ -8436,14 +8433,14 @@
       "2787222"
     ],
     "processing_version": "d1c4c5c076d7a9e53037d3d001003730c84615ed8bf6b3154b8f4a6b17d727d2",
-    "etag": "\"991d798e6592f6d26367cde9d26c3751\"",
+    "etag": "\"d2f9dc29fe56796411a6d71dd0acc31a\"",
     "last_modified": null,
     "error": null
   },
   "junglueck-personio": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 11,
     "accepted_count": 3,
@@ -8467,22 +8464,33 @@
   },
   "justaddsugar-personio-html": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 4,
-    "accepted_count": 1,
+    "raw_count": 7,
+    "accepted_count": 3,
     "observed_ids": [
+      "2606862",
       "2434727",
       "2601911",
       "2876730",
-      "2784464"
+      "2777057",
+      "2784464",
+      "2764896"
     ],
     "processing_version": "3232b63ab25b791d1733c4814cff2e170b405b4320df1306fa62764a42738f57",
     "etag": null,
     "last_modified": null,
     "error": null,
     "detail_cache": {
+      "2764896": {
+        "fingerprint": "159e4fa246509db23743022c6a5e04fc9a8e5812278925cd47ccc3d22381af7f",
+        "verified_at": "2026-11-06T10:50:38.117Z"
+      },
+      "2777057": {
+        "fingerprint": "1cbd5fe9771e96c929f770fbf6d8f367b0a89da0c080966e04a2a25fd9f49e98",
+        "verified_at": "2026-11-06T10:50:38.117Z"
+      },
       "2784464": {
         "fingerprint": "195915bf74252a51358aec34ea12473797596e6ba868981286987590bac9d2ea",
         "verified_at": "2026-11-05T10:52:30.482Z"
@@ -8490,8 +8498,8 @@
     }
   },
   "justdice-ashby": {
-    "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "review",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 3,
@@ -8504,11 +8512,12 @@
     "processing_version": "3faa61a6dd1768de9739be898cdb78159d836dab7799d6c7c4f009a291537d2e",
     "etag": "W/\"job-board:5ff09f2b16457856a775fa04ae0d4be4e40c03802f6c7f0b65a0199f963a484f\"",
     "last_modified": null,
-    "error": null
+    "error": "Leeres/stark eingebrochenes Board zur Bestätigung zurückgestellt",
+    "pending_drop_count": 1
   },
   "kabs-service-logistik-gmbh-personio": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 17,
@@ -8539,7 +8548,7 @@
   },
   "kaercher-native": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-29T09:56:25.278Z",
     "complete_snapshot": true,
     "raw_count": 253,
@@ -8802,7 +8811,7 @@
     "processing_version": "362515379673a253ba34d4f37f331a529cce9d19f017bdeb46fc69f191afdad8",
     "etag": null,
     "last_modified": null,
-    "error": "Kärcher: geänderte/unvollständige Pagination",
+    "error": "Kärcher: Arbeitsort/Bewerbung fehlt",
     "detail_cache": {
       "1362537455": {
         "fingerprint": "fa47b4779f85f5658a7f0c05ff85c5bf8c14c52756a74c40d7c7e6f171b232d5",
@@ -8824,7 +8833,7 @@
   },
   "kayzen-greenhouse": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 10,
@@ -8847,9 +8856,9 @@
     "error": "Request-/Laufzeitbudget erreicht"
   },
   "kleineskraftwerk-personio": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 7,
     "accepted_count": 2,
@@ -8869,8 +8878,8 @@
   },
   "kosch-klink-performance-personio": {
     "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 2,
@@ -8887,8 +8896,8 @@
   },
   "landig-regional": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 21,
     "accepted_count": 3,
@@ -8922,9 +8931,9 @@
     "detail_cache": {}
   },
   "lemundo-personio": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 5,
     "accepted_count": 2,
@@ -8942,11 +8951,11 @@
   },
   "lidl-commerce": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 34,
-    "accepted_count": 20,
+    "raw_count": 32,
+    "accepted_count": 18,
     "observed_ids": [
       "760021",
       "743671",
@@ -8956,8 +8965,8 @@
       "752022",
       "742887",
       "763158",
-      "754320",
       "754307",
+      "754320",
       "754296",
       "750074",
       "749996",
@@ -8968,18 +8977,16 @@
       "749768",
       "749763",
       "749699",
-      "749176",
       "749158",
       "749026",
       "749016",
       "748811",
       "745173",
       "744539",
-      "749647",
       "757511",
       "762613",
-      "751174",
       "756301",
+      "751174",
       "768670",
       "750027"
     ],
@@ -8991,8 +8998,8 @@
   },
   "lobeco-personio": {
     "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 12,
     "accepted_count": 5,
@@ -9045,8 +9052,8 @@
     "detail_cache": {}
   },
   "lucent-studio-native": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 7,
@@ -9063,13 +9070,13 @@
     "processing_version": "1b00ad60a425cdcb5f4abf319c4cc4f2633c9da6e3b9cad236becc2ca8177c50",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {}
   },
   "magirus-personio": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 31,
     "accepted_count": 2,
@@ -9113,17 +9120,16 @@
   },
   "mai-group-personio": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 37,
-    "accepted_count": 10,
+    "raw_count": 35,
+    "accepted_count": 9,
     "observed_ids": [
       "2850394",
       "2798091",
       "2798095",
       "2798085",
-      "2794634",
       "2799758",
       "2797886",
       "2869666",
@@ -9133,14 +9139,13 @@
       "2797831",
       "2869705",
       "2874768",
-      "2842910",
       "2797983",
       "2842858",
       "2832155",
+      "2828646",
       "2832647",
       "2832622",
       "2799538",
-      "2828646",
       "2857064",
       "2864677",
       "2832634",
@@ -9158,35 +9163,35 @@
       "2869650"
     ],
     "processing_version": "476be86af043950304c897ba9b1aa78c0128e4fc3a627f5e1a4981beb7a37213",
-    "etag": "\"6db8968ec9d1c832b530006ab9ab02e7\"",
+    "etag": "\"3faef32762611a85674fdb057a160714\"",
     "last_modified": null,
     "error": null
   },
   "mammaly-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 7,
     "accepted_count": 3,
     "observed_ids": [
       "2790384",
       "2791530",
+      "2877613",
       "2617148",
-      "2827915",
       "2875061",
       "2750304",
       "2665190"
     ],
     "processing_version": "429b5af783fd97a1957d43d3b91a28d07874e26949e8c188dacb90454ea8b6d1",
-    "etag": "\"77050c1aab12cfc6174ea9bb995a2335\"",
+    "etag": "\"deb64e0a44767388e854f87a56d69d78\"",
     "last_modified": null,
     "error": null
   },
   "maniko-recruitee": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 8,
     "accepted_count": 4,
@@ -9207,8 +9212,8 @@
   },
   "matchandmake-native": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 22,
     "accepted_count": 6,
@@ -9240,11 +9245,11 @@
     "error": null
   },
   "mawave-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 17,
+    "raw_count": 18,
     "accepted_count": 8,
     "observed_ids": [
       "2865902",
@@ -9263,17 +9268,18 @@
       "2588902",
       "490840",
       "2588914",
+      "2789560",
       "2802048"
     ],
     "processing_version": "897203b369b75ecd593b538a4447c633ea3d2d874d562ba699a571f54f77d608",
-    "etag": "\"90ee898cb6e13517beceeccc236088ef\"",
+    "etag": "\"7418b2dbccea3dce55384dbaa9cf7cc0\"",
     "last_modified": null,
     "error": null
   },
   "metzler-commerce": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 1,
@@ -9296,8 +9302,8 @@
   },
   "mihalca-native": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 7,
     "accepted_count": 1,
@@ -9318,8 +9324,8 @@
   },
   "mindgruve-germany-personio-html": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -9339,8 +9345,8 @@
   },
   "motor-presse-commerce": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 13,
     "accepted_count": 2,
@@ -9376,7 +9382,7 @@
   },
   "mueller-bite": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-28T10:40:27.313Z",
     "complete_snapshot": true,
     "raw_count": 889,
@@ -10279,7 +10285,7 @@
   },
   "n8n-ashby": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 38,
@@ -10331,8 +10337,8 @@
   },
   "naturtreu-personio-html": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 6,
     "accepted_count": 4,
@@ -10355,7 +10361,7 @@
       },
       "2799158": {
         "fingerprint": "9d630f0b2e0e6992f70c8ccc87f87f3d37d823f78a0dbe39fd235eab9745b8ce",
-        "verified_at": "2026-10-28T16:41:28.667Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "2807689": {
         "fingerprint": "c16ba181489e8064e010a43ca17649b49bb92f460b17e761ab12a3768b8b329f",
@@ -10363,14 +10369,14 @@
       },
       "2825408": {
         "fingerprint": "811dcc87011ea6e807d1e0e932441d262e7b459aa061fb07eb38bde09ee7544a",
-        "verified_at": "2026-10-28T16:41:28.667Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       }
     }
   },
   "netzstrategen-personio": {
     "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 6,
     "accepted_count": 2,
@@ -10383,13 +10389,13 @@
       "446655"
     ],
     "processing_version": "f63fa4cc8cb6b7d18264c04f6e269bab181cb9b3fd3a6662564a758852ae0f74",
-    "etag": "\"4fc9190d49a9d284c1db0db9c52001ee\"",
+    "etag": "\"9b660fca73765fbc6f7513a9c26fc21c\"",
     "last_modified": null,
     "error": null
   },
   "newflag-r6": {
-    "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 14,
@@ -10413,11 +10419,11 @@
     "processing_version": "56eb7043f649ac2d9d3ef55909fee5e963653f69a3787028467973626289f539",
     "etag": "\"c5e201c90f067580056330cc3398125a\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "ogilvy-germany-greenhouse": {
-    "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 10,
@@ -10437,11 +10443,11 @@
     "processing_version": "be8f567a9132fe539916698f5c73dd2d56d83b9637a2ffb81d62f4b5ab53b87e",
     "etag": "W/\"c98cc27b001276be84103d7825d6d787\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "omnicom-media-germany-greenhouse": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 60,
@@ -10511,18 +10517,26 @@
     "processing_version": "74b070174849aaa279c68920f6a4e668b78b8f6b86eeec12bed91465cc09777c",
     "etag": "W/\"4704db7c4738a2b2f7cdff0b3cc5b270\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "omr-jobs-native": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 53,
-    "accepted_count": 25,
+    "raw_count": 56,
+    "accepted_count": 28,
     "observed_ids": [
+      "influencer-marketing-manager-m-w-d-creator-partnerships-social-commerce-metapic-berlin",
+      "marketingleitung-m-w-d-impulse-medien-gmbh-hamburg",
+      "performance-marketing-manager-sea-google-ads-m-w-d-blume2000-se-norderstedt-9a21202b-b583-44b9-894b-b2b16cb3691d",
+      "team-lead-social-media-m-w-d-doccheck-health-share-koeln",
+      "head-of-d2c-brand-management-m-w-d-queisser-pharma-gmbh-co-kg-flensburg",
+      "crm-lifecycle-manager-w-m-d-direktmarketing-kundenbindung-huk-coburg-versicherungsgruppe-coburg",
+      "crm-lifecycle-manager-w-m-d-strategie-technologie-huk-coburg-versicherungsgruppe-coburg",
+      "senior-projekt-manager-m-w-d-storymachine-gmbh-berlin",
+      "sea-manager-muenchen-m-w-d-netzeffekt-gmbh-muenchen",
       "creator-network-lead-m-w-d-media-force-berlin",
-      "vollzeit-marketing-m-w-d-paid-ads-creatives-boot1-gmbh-gruenwald",
       "senior-wirtschaftsinformatiker-ai-automation-engineer-m-w-d-kauri-cab-berlin",
       "content-marketing-manager-m-w-d-digital-website-zum-1-1-2027-vhw-bundesverband-fuer-wohnen-und-stdatentwicklung-e-v-berlin-leipzig",
       "werkstudent-ki-automatisierung-data-analytics-m-w-d-werkstudent-ki-automatisierung-data-analytics-m-w-d-dorsten",
@@ -10556,15 +10570,10 @@
       "content-performance-marketing-intern-m-w-d-lunary-hamburg",
       "senior-content-editorial-manager-m-w-d-dr-bernhard-burger-ag",
       "data-analyst-w-m-d-schwerpunkt-marketing-digitalisierung-moehlenhoff-gmbh-bereich-mitarbeiter-salzgitter",
-      "head-of-d2c-brand-management-m-w-d-queisser-pharma-gmbh-co-kg-flensburg",
-      "crm-lifecycle-manager-w-m-d-direktmarketing-kundenbindung-huk-coburg-versicherungsgruppe-coburg",
-      "crm-lifecycle-manager-w-m-d-strategie-technologie-huk-coburg-versicherungsgruppe-coburg",
-      "online-marketing-manager-in-in-teilzeit-20-std-woche-dapr-gmbh-duesseldorf",
       "growth-go-to-market-manager-m-w-d-linkvertise-gmbh-co-kg-itzehoe",
       "online-marketing-manager-m-w-d-25-30-stunden-i3-membrane-gmbh-hamburg",
       "senior-seo-manager-ai-search-geo-m-w-d-dalma-berlin",
       "online-marketing-manager-m-w-d-ewolff-gmbh-bielefeld-2ed3a59b-6fe2-448a-8421-b16cbdd42896",
-      "werkstudent-wirtschaftswissenschaften-bwl-m-w-d-ki-digitalisierung-a-menarini-research-business-service-gmbh-berlin",
       "senior-sales-manager-lizenzvertrieb-m-w-d-table-media-gmbh-berlin",
       "internship-founders-associate-m-w-d-lunary-hamburg",
       "content-performance-marketing-manager-m-w-d-lunary-hamburg",
@@ -10578,11 +10587,39 @@
     "processing_version": "ddf7c0b4c4d93b74ad2c7b867f56f611c1809b663ab8ab9088253b5f918dac5e",
     "etag": null,
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht",
+    "error": null,
     "detail_cache": {
-      "vollzeit-marketing-m-w-d-paid-ads-creatives-boot1-gmbh-gruenwald": {
-        "fingerprint": "61853a71881d9c8d84163a700a62acd7e8addcdb9949bb96168e02ea65903453",
-        "verified_at": "2026-10-28T16:41:28.667Z"
+      "influencer-marketing-manager-m-w-d-creator-partnerships-social-commerce-metapic-berlin": {
+        "fingerprint": "dd94c44f3f88d8f33b1442db443e4d0589a44a4be7e76738f5ebae5b66c3bc48",
+        "verified_at": "2026-11-06T10:50:38.117Z"
+      },
+      "marketingleitung-m-w-d-impulse-medien-gmbh-hamburg": {
+        "fingerprint": "e312e6c481db52e5832ac5a91ae4b6d3585ec5a8889650aeb63d57b1d3395ade",
+        "verified_at": "2026-11-06T10:50:38.117Z"
+      },
+      "performance-marketing-manager-sea-google-ads-m-w-d-blume2000-se-norderstedt-9a21202b-b583-44b9-894b-b2b16cb3691d": {
+        "fingerprint": "3564bcbf9edad01b90b2e9a650b559738c0a4f19ca16db42f6bec663756d24af",
+        "verified_at": "2026-11-06T10:50:38.117Z"
+      },
+      "team-lead-social-media-m-w-d-doccheck-health-share-koeln": {
+        "fingerprint": "3cb8e2ad800343f7106c1b11056bf7f519b6a750b03caa2ea1dbb03689bc2f5f",
+        "verified_at": "2026-11-06T10:50:38.117Z"
+      },
+      "head-of-d2c-brand-management-m-w-d-queisser-pharma-gmbh-co-kg-flensburg": {
+        "fingerprint": "2c3e4e9748d4ea2d8e97f1b87322f74115104474a97773c5f9f506e1e25d422c",
+        "verified_at": "2026-11-06T10:50:38.117Z"
+      },
+      "crm-lifecycle-manager-w-m-d-direktmarketing-kundenbindung-huk-coburg-versicherungsgruppe-coburg": {
+        "fingerprint": "36f305b20ec574feda0e921fc9d363a7cbdf1744fe8b419965719fb5dcf01564",
+        "verified_at": "2026-11-06T10:50:38.117Z"
+      },
+      "crm-lifecycle-manager-w-m-d-strategie-technologie-huk-coburg-versicherungsgruppe-coburg": {
+        "fingerprint": "d8efe940e192b3ce1f5d04dd9ef1c86fedac7daa9aad1708e4cd74f4dabccc4c",
+        "verified_at": "2026-11-03T10:50:04.539Z"
+      },
+      "sea-manager-muenchen-m-w-d-netzeffekt-gmbh-muenchen": {
+        "fingerprint": "5a58999fb1e03f6b13191c379444be5de64dc19c0b85f8d374b2031cfe19da55",
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "content-marketing-manager-m-w-d-digital-website-zum-1-1-2027-vhw-bundesverband-fuer-wohnen-und-stdatentwicklung-e-v-berlin-leipzig": {
         "fingerprint": "1bf9341f0770f660f965a3b266265bbeb2c41f25516e2d65dca6d9514b766d42",
@@ -10594,7 +10631,7 @@
       },
       "marketplace-marketing-manager-m-w-d-agaba-garten-und-landschaftsbaumaterial-gmbh-bornheim": {
         "fingerprint": "1938848cb58a1122e3f9fe5e8e42b2845ed4b807421e7439cd2c7e1d0d860936",
-        "verified_at": "2026-11-01T10:26:29.326Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "leitung-strategische-unternehmenskommunikation-und-marketing-w-m-d-barmherzige-brueder-trier-ggmbh-koblenz": {
         "fingerprint": "57c5e8611d89da506c95426a7fac9b68cf1f98d1c78d37a2b5e1779b76088c74",
@@ -10602,7 +10639,7 @@
       },
       "senior-manager-paid-media-performance-marketing-m-w-d-riese-mueller-muehltal": {
         "fingerprint": "79a43e3ccaf6b030df7e1655f5b9a267e0024bc5d42fd144e71d20f1ebde2848",
-        "verified_at": "2026-10-30T09:58:49.054Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "senior-implementation-consultant-marketing-technology-d-f-m-gateb-gmbh-hamburg": {
         "fingerprint": "30c94e52146af72617c4247f8ad6350fd226ad4afff25994fdd3016db0a7ce3b",
@@ -10610,7 +10647,7 @@
       },
       "digital-marketing-manager-m-w-d-hauraton-gmbh-co-kg-rastatt-054aa57d-d20e-4149-83f5-51fb2ec499c1": {
         "fingerprint": "230ef645e3a921600f9fdc03826c2acbd42594c5f8b6e1fa3e3a302fe24b84f0",
-        "verified_at": "2026-10-30T09:58:49.054Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "director-marketing-all-genders-armedangels-social-fashion-company-gmbh-koeln": {
         "fingerprint": "3085c4f197f224a524a95a775ceab2ddeb609723ee1798d763a6fd53a1b9b700",
@@ -10618,11 +10655,11 @@
       },
       "retail-media-manager-m-w-d-queisser-pharma-gmbh-co-kg-flensburg": {
         "fingerprint": "e54abebcda0504bc1f80c568af5c1b6293e8afc38448149e3fd33a960d119cf0",
-        "verified_at": "2026-10-28T16:41:28.667Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "referent-marketing-und-kommunikation-m-w-d-teilzeit-25-stunden-woche-elternzeitvertretung-auf-2-jahre-befristet-mindener-stadtwerke-gmbh-minden": {
         "fingerprint": "139e4ea4f9a8f63262dd6dfb62d6d64c658a17c2c44fc373ecc8f365dea1b38d",
-        "verified_at": "2026-10-30T09:58:49.054Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "teamlead-crm-und-customer-experience-m-w-d-hygi-de-gmbh-kg-telgte": {
         "fingerprint": "5a8fb2a55bbc412c50ea0b5dc5797cadb4f730d0a06874591cd43baaa3060639",
@@ -10630,11 +10667,11 @@
       },
       "performance-marketing-manager-w-m-d-logitel-gmbh-kiel-neumuenster": {
         "fingerprint": "b219c60403d794f4c59c4af8eae1ab4ca15d4bae2efdf7fb7a53df0ba5b63491",
-        "verified_at": "2026-10-28T16:41:28.667Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "senior-performance-consultant-m-w-d-paid-social-lobeco-gmbh-muenchen-berlin": {
         "fingerprint": "8b4f4d4c2838cd71a675a1055d1ddd9a7e64a9f44001218e118565fa31f47bc8",
-        "verified_at": "2026-10-28T16:41:28.667Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "marketing-manager-m-w-d-dorothee-schumacher-mannheim": {
         "fingerprint": "f81bd05fe3836651e4b2949023ac3076c09d55045a0691a3ced2db981c504adc",
@@ -10642,11 +10679,11 @@
       },
       "performance-marketing-manager-high-growth-start-up-lisbon-or-remote-planeco-buildiung-gmbh-hamburg-lisbon": {
         "fingerprint": "5c675ae2c706de1d4d2c752f687029bf8f775ab8a6e4200f5594bbb15d85fb48",
-        "verified_at": "2026-10-30T09:58:49.054Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "social-media-content-manager-m-w-d-schumacher-gmbh-mannheim": {
         "fingerprint": "a2ac53de75c8759d26f4f290a81edc6c4c58682d84652315128ee69874eb3f5a",
-        "verified_at": "2026-10-30T09:58:49.054Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "content-performance-marketing-intern-m-w-d-lunary-hamburg": {
         "fingerprint": "331191631c27a2ac3f757cc014ac49d35e56b8b1666e51e067715925d892b532",
@@ -10656,25 +10693,9 @@
         "fingerprint": "1e9752317272ee9957777ceb28a7be43d327ea75fd6bc2763302ab76ca21c385",
         "verified_at": "2026-11-01T10:26:29.326Z"
       },
-      "head-of-d2c-brand-management-m-w-d-queisser-pharma-gmbh-co-kg-flensburg": {
-        "fingerprint": "2c3e4e9748d4ea2d8e97f1b87322f74115104474a97773c5f9f506e1e25d422c",
-        "verified_at": "2026-10-28T16:41:28.667Z"
-      },
-      "crm-lifecycle-manager-w-m-d-direktmarketing-kundenbindung-huk-coburg-versicherungsgruppe-coburg": {
-        "fingerprint": "36f305b20ec574feda0e921fc9d363a7cbdf1744fe8b419965719fb5dcf01564",
-        "verified_at": "2026-10-28T16:41:28.667Z"
-      },
-      "crm-lifecycle-manager-w-m-d-strategie-technologie-huk-coburg-versicherungsgruppe-coburg": {
-        "fingerprint": "d8efe940e192b3ce1f5d04dd9ef1c86fedac7daa9aad1708e4cd74f4dabccc4c",
-        "verified_at": "2026-11-03T10:50:04.539Z"
-      },
-      "online-marketing-manager-in-in-teilzeit-20-std-woche-dapr-gmbh-duesseldorf": {
-        "fingerprint": "7df37b26d609c2b8df4921f85bdc5ee05c240f4c7f4c1f311f4585173b4673a5",
-        "verified_at": "2026-10-30T09:58:49.054Z"
-      },
       "online-marketing-manager-m-w-d-25-30-stunden-i3-membrane-gmbh-hamburg": {
         "fingerprint": "d60698dfc1816aeb495f62f046c2de7014f1ead281a9d3c03e37df78a1bec318",
-        "verified_at": "2026-10-28T16:41:28.667Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "senior-seo-manager-ai-search-geo-m-w-d-dalma-berlin": {
         "fingerprint": "f8f32722d655e3e2b32e835e5506915fd541b7b5725320a108f09081683c8ef0",
@@ -10682,15 +10703,15 @@
       },
       "online-marketing-manager-m-w-d-ewolff-gmbh-bielefeld-2ed3a59b-6fe2-448a-8421-b16cbdd42896": {
         "fingerprint": "b43d501c3aac1bd9642a6395d52169c8f230c7fe61c8fda9feac4687dde05185",
-        "verified_at": "2026-10-30T09:58:49.054Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "content-performance-marketing-manager-m-w-d-lunary-hamburg": {
         "fingerprint": "d04daaf916ad6f4be3830e1758bdd7d8bb00beb59d5c79d76e93fe3a45936498",
-        "verified_at": "2026-10-28T16:41:28.667Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "b2b-marketing-specialist-m-w-d-product-customer-value-dataforce-verlagsgesellschaft-fuer-business-informationen-mbh-frankfurt-am-main": {
         "fingerprint": "1aa39717367f6466959a3e632199be9663982f2e1419d9a4df43602e7c7726fd",
-        "verified_at": "2026-10-30T09:58:49.054Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "senior-international-growth-manager-m-w-d-novafon-elektromedizinische-geraete-gmbh-weinstadt": {
         "fingerprint": "6fab8093be41995d03c01083df0905f87c2e9037299316015b2555c28a0c6e34",
@@ -10698,17 +10719,17 @@
       },
       "senior-crm-manager-in-m-w-d-strategy-campaigns-omr-hamburg": {
         "fingerprint": "71702a14f64b8adc4093aa3717319d19f43a36ae0f24bad7dfd1d367368f2fa9",
-        "verified_at": "2026-10-28T16:41:28.667Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       },
       "crm-automation-operations-manager-in-m-w-d-omr-hamburg": {
         "fingerprint": "fbb0e715295bdbd1f2d6b14a1adbc2cd1dc3841f3a52c0b2050fb3ad32c576a0",
-        "verified_at": "2026-10-30T09:58:49.054Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       }
     }
   },
   "omr-personio": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 23,
@@ -10741,11 +10762,11 @@
     "processing_version": "8130a0ccd80aacdab1774f7f80b3a4cc26d558da559a21c5093019df4acec089",
     "etag": "\"ef9fad960e761a45627e22c3900025a8\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "oviva-ashby": {
-    "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 31,
@@ -10786,11 +10807,11 @@
     "processing_version": "b6913e3c7ec79ab9c26b159672c4519008ede74e9084ff8322ada4560e7f332f",
     "etag": "W/\"job-board:09a37a70cef1acf83c06331970313372736f1580d2cf4e1859ff588b8f70a241\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "paperandtea-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 8,
@@ -10808,11 +10829,11 @@
     "processing_version": "e1e9a12f35f8c95207b1800a17bf1c3a712dc04934c31b592ccdce2548e3675e",
     "etag": "\"1ce2974ab68b46f4afe92152e5b19a75\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "peakace-personio": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 3,
@@ -10825,11 +10846,11 @@
     "processing_version": "3fda8e44cfba5cc4a5bcb08567a260a87f8351c3626763b9d8968e6b54c6ede0",
     "etag": "\"f6b4ad3b599c1e47afa10a67658e6c74\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "pergolux-ashby": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 41,
@@ -10880,11 +10901,11 @@
     "processing_version": "445edae8be1d3539b95a816166f3c1d9c166070887f942968f111c763c432b03",
     "etag": "W/\"job-board:a7248d92adf368639e96f78c42a3526b5a9cbca783d0d5ac3d8b4da78d2501f0\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "peter-park-personio": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 38,
@@ -10932,11 +10953,11 @@
     "processing_version": "a85ac76038edddad1ca20a8fece6c78b2118b0fdc6f993836cc1a5bf7d2b92ab",
     "etag": "\"14df0d2ad5031c9275ea89093dfefb5e\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "pilot-native": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-28T10:40:27.313Z",
     "complete_snapshot": true,
     "raw_count": 19,
@@ -10999,7 +11020,7 @@
   },
   "plancraft-ashby": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 14,
@@ -11026,25 +11047,26 @@
     "error": "Request-/Laufzeitbudget erreicht"
   },
   "plantura-personio": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 3,
+    "raw_count": 4,
     "accepted_count": 1,
     "observed_ids": [
+      "748107",
       "347937",
       "161001",
       "2840351"
     ],
     "processing_version": "cc4db3b6a7eb16db588e26539cee31da928144caa2cd8cb33f1a1b4cf40a4781",
-    "etag": "\"bbf223495c8d5d9e275bd250c955a4bf\"",
+    "etag": "\"2faf494874c30982dc18b7efbdd85f7f\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "planus-media-personio": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 1,
@@ -11058,8 +11080,8 @@
     "error": "Request-/Laufzeitbudget erreicht"
   },
   "pleo-ashby": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 43,
@@ -11112,12 +11134,12 @@
     "processing_version": "606f95802fe4aa9053457c1ef885409459e7f72d61ea42ba78339090829d5628",
     "etag": "W/\"job-board:85451970cb13770d729a2ffcb06ae1f81a76aabb2af2c4634a2d02fcb3845e11\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "pn21-native": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 3,
     "accepted_count": 1,
@@ -11129,18 +11151,18 @@
     "processing_version": "6efb3da69ec802b8e70c9dd96e725b45ad9e61444f18b71ef81c9e00e1ee3ed9",
     "etag": null,
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht",
+    "error": null,
     "detail_cache": {
       "online-marketing-managerin-mwd": {
         "fingerprint": "398507537a283f32873e569bc7106efc8d58869be1e9506688d5dbc8d3c4581d",
-        "verified_at": "2026-10-28T16:41:28.667Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       }
     }
   },
   "pomelo-co-personio": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -11150,11 +11172,11 @@
     "processing_version": "00cc160324123dd8bf69b894c961bb2760f6297d6e376f47ad28d521dc9e60de",
     "etag": "\"18e58d29b7075a3095a67b95959364d6\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "port-neo-regional": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 3,
@@ -11167,7 +11189,7 @@
     "processing_version": "8567d43acab35565dd324ab541993d5158084c02ac33c270981cbc8ae3d4f784",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "67453112": {
         "fingerprint": "99556ddcb36ba92943ded1d8d7a2fc5873c1c7595cce993d8fda46924177aacb",
@@ -11180,8 +11202,8 @@
     }
   },
   "projecter-personio-html": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 6,
@@ -11197,7 +11219,7 @@
     "processing_version": "bb1387bfaf94df8c59193877f1e46d38e0916360a887cb15fcae4a94decaab04",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "2658713": {
         "fingerprint": "6856ab6a174e3c9b66af29a1741dedc7347f75bd940e249a05831d2d275f9270",
@@ -11226,8 +11248,8 @@
     }
   },
   "provitex-native": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 1,
@@ -11238,7 +11260,7 @@
     "processing_version": "73fe52f8334928e6f27adbc1390d5751cab4fe939eb4db686ac58d955af6d2b0",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "karriere-sem-manager-m-w-d-schwerpunkt-seo-konzeption": {
         "fingerprint": "f3f1494dc7acb428fee6df6e4c80d3fc822fa2147f39ecab56b3db5779e2ea3a",
@@ -11247,8 +11269,8 @@
     }
   },
   "qonto-ashby": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 51,
@@ -11309,11 +11331,11 @@
     "processing_version": "8ab0093d81e705ccfc8bcdbfd0e177e8e4e66ecdbf547fb7e715c310dd7617ef",
     "etag": "W/\"job-board:26d144359c0054f5f778255afd6c8ed917334644c340db267f9f3a79df72a75a\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "quality-group-greenhouse": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 105,
@@ -11428,11 +11450,11 @@
     "processing_version": "8dc49458bc69dafa6299e4c52431e473393ceeb5f9045457186d7bd0e800379b",
     "etag": "W/\"f211976ba0752582df0931bfc79adf25\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "raisin-greenhouse": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 31,
@@ -11473,11 +11495,11 @@
     "processing_version": "5c889486416b7d50dc549439b0968472eb91efbb562a799e116773584b35dfbe",
     "etag": "W/\"4d44daf36498ad7299445ca0e90c771a\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "re-cap-ashby": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-28T10:13:04.956Z",
     "complete_snapshot": true,
     "raw_count": 1,
@@ -11492,7 +11514,7 @@
   },
   "reishunger-personio": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 7,
@@ -11512,8 +11534,8 @@
     "error": "Request-/Laufzeitbudget erreicht"
   },
   "remazing-personio": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 16,
@@ -11539,11 +11561,11 @@
     "processing_version": "e40dd2fda4c8561e5dd1e119dc4bfff6fdc54e25156fbd145b17eae70b2e818b",
     "etag": "\"7dbc2ad88a95c5d1086ffcfe6017477b\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "reonic-ashby": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 32,
@@ -11585,11 +11607,11 @@
     "processing_version": "9c65720ad6824b72bf4fd5cafb130e15bc288e77d8ad2997b70a73bb30f1bbc2",
     "etag": "W/\"job-board:7f97da0418728d70dc9ffed63a4b15c5a0d59b3e475165bc2fd3949d89f136b6\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "revive-personio": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 15,
@@ -11614,11 +11636,11 @@
     "processing_version": "bfa0dfc4fe54364ef2c06a772ca6523bb6fac8aeb83f65e0a585ce30f579dd08",
     "etag": "\"a435f32df503992d25d6f635af0f7d65\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "roma-regional": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 43,
@@ -11671,7 +11693,7 @@
     "processing_version": "8da725a387300d1f807f07d288147abf29ddac7a9fa16a848058c2636ea6f6f3",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "dae4f7327ad01ca251f5326a20341d4df8ea00a4": {
         "fingerprint": "a0089fb0291647cf1769e1f4b956f8f18f46d57d0943c5c012dc20d4b0a2c811",
@@ -11680,8 +11702,8 @@
     }
   },
   "rosental-organics-personio-html": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 18,
@@ -11709,7 +11731,7 @@
     "processing_version": "0c5b13f22fb9288db804d8dc786d2bdc8ed7a53ced3073bc484c815f4d32e5cc",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "2571045": {
         "fingerprint": "fe081634f5ed2748ea3b76f5696b4377ef21cb2d433cbc37d3d97601617eb967",
@@ -11746,9 +11768,9 @@
     }
   },
   "saphirsolution-personio": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 2,
@@ -11761,11 +11783,11 @@
     "processing_version": "739d1a91de735be9903e79a6e77af1dbc50b318af24675d5fc8beb09a0447b7f",
     "etag": "\"8df957abe82911199891d40a2a555580\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "sastrify-personio": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 0,
@@ -11777,8 +11799,8 @@
     "error": "Request-/Laufzeitbudget erreicht"
   },
   "schoene-neue-kinder-personio": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 5,
@@ -11793,12 +11815,12 @@
     "processing_version": "b0dd33c24edc01ba33368caa34bcd1b8e09465e4ff016f5a1ec4e723ab500a7a",
     "etag": "\"34c77122f991eb81791d4fd84ecdd344\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "schwoererhaus-trade": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 45,
     "accepted_count": 1,
@@ -11852,18 +11874,18 @@
     "processing_version": "1fdbe2fdd248354bd1de5ee57646634726657e36fc38afbb63d3ed6a02a036b0",
     "etag": null,
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht",
+    "error": null,
     "detail_cache": {
       "75b1efab4bdc7ae0": {
         "fingerprint": "798dbf99135c8253fcba74671fb876cacf6af831246c26ef5cac5b732b18b27a",
-        "verified_at": "2026-10-28T16:39:43.822Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       }
     }
   },
   "scompler-r6": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -11873,20 +11895,19 @@
     "processing_version": "dc973712a28068f2455f7adc1f13ff308118c967cc9b1fb31acc346551a62e30",
     "etag": "\"2c91d0b5ee590d43151066dd51bb8c9b\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "seeberger-native": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 19,
+    "raw_count": 18,
     "accepted_count": 1,
     "observed_ids": [
       "60955",
       "60964",
       "60999",
-      "61003",
       "61019",
       "61027",
       "61029",
@@ -11906,17 +11927,17 @@
     "processing_version": "99aa71f60bbdac6650f614488b7b8ede37e0b18bbdbaa0a670afbf25cafc1563",
     "etag": null,
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht",
+    "error": null,
     "detail_cache": {
       "61053": {
         "fingerprint": "7151805948ff79eadab40a8e8ce0fe46543f2db5a0c4fb15388b1c530b5c8d9c",
-        "verified_at": "2026-10-28T16:39:43.822Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       }
     }
   },
   "serviceplan-group-softgarden": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 121,
@@ -12047,7 +12068,7 @@
     "processing_version": "ecfebc191a9d9d0ec3366abc07bff137b6cd951b8ecdca3a14a59c5d781058c5",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "63612789": {
         "fingerprint": "a05807019cac8d4d5d7f0a160ae01aff38060e7e8be9f70ac443fd5dcda18fbf",
@@ -12188,8 +12209,8 @@
     }
   },
   "sfxonline-native": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 1,
@@ -12200,7 +12221,7 @@
     "processing_version": "70d904fc3e27ac27c8a597a0872f267667b10372559a08c363715669689effce",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "SEA-Manager": {
         "fingerprint": "a65db992593f3687e0b8042c31850055fd21f76379ba4d6129d01ebf9e4e1b67",
@@ -12209,9 +12230,9 @@
     }
   },
   "shopdirect-bohnacker-local": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 7,
     "accepted_count": 2,
@@ -12227,12 +12248,12 @@
     "processing_version": "c3fd94d937fa69cb30e4a4f8304c870c879b6a4c014c4905c62e8969d2cc09a1",
     "etag": null,
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht",
+    "error": null,
     "detail_cache": {}
   },
   "smarketer-group-smarketer-html": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 22,
@@ -12264,7 +12285,7 @@
     "processing_version": "ee1497cf193dd10582be57bcb3f5956663669d4e4f305eede132e713ba9cdd00",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "team-lead-performance-marketing-w-m-d": {
         "fingerprint": "d6be402fe8cc66b23914bf4a4b0757f5d8fb337074c0a2485c40dbed91fafdef",
@@ -12306,7 +12327,7 @@
   },
   "smartly-greenhouse": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 60,
@@ -12379,9 +12400,9 @@
     "error": "Request-/Laufzeitbudget erreicht"
   },
   "snocks-personio": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 10,
     "accepted_count": 1,
@@ -12400,12 +12421,12 @@
     "processing_version": "1e0d18b7f4b0b569dba2a97e5bdfb2aa66e9c7c5822c407e2761f9496b14e04c",
     "etag": "\"0631791635eb54191960c970bf1d47b7\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "sosafe-ashby": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 28,
     "accepted_count": 2,
@@ -12440,14 +12461,14 @@
       "30c4194d-1779-4b61-ab19-f42680b0e2f8"
     ],
     "processing_version": "84a92539c153086021d2c714f19711e3fdee420a8e11a27968467ae36444fe25",
-    "etag": "W/\"job-board:e43ede4ad7dfb1af46dcf6c46e9e08f653fc29eca51d977faa9f120ec7f59a29\"",
+    "etag": "W/\"job-board:62dc7b5e3d7302f4300789c2df578d0ed7d4bfbdc5d025ed9ea1c2c307c31d74\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "stackfuel-ashby": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 25,
     "accepted_count": 1,
@@ -12479,9 +12500,9 @@
       "abb42ca0-6444-4284-9a94-aa39cc587b7c"
     ],
     "processing_version": "840e230611ac95af1d6c02d093a0087df924918b3730a9dd0ab92f133843cb08",
-    "etag": "W/\"job-board:fd129e0ac77a662d5c74f1ef939f9b6a4e8f404026ea6f7e5e6943216a008019\"",
+    "etag": "W/\"job-board:5093a579318d5441c3655ad6fb0ef098f64d9fc0c2497949527dd13e8ed37541\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "stihl-trade": {
     "status": "complete",
@@ -12647,9 +12668,9 @@
     "detail_cache": {}
   },
   "suchmeisterei-personio": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 3,
@@ -12662,12 +12683,12 @@
     "processing_version": "f4059630f44ec0bfea9a4447e253ef7e9102ec06c26727851a37ce3514e1d63c",
     "etag": "\"d669f340437fd6105328c66b0809bcf9\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "sunday-natural-ashby": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 19,
     "accepted_count": 3,
@@ -12695,11 +12716,11 @@
     "processing_version": "f6f173dfe700c78e98e90cf57c3af8811223d36caa4c43bf6acbd26ed2c1c5a6",
     "etag": "W/\"job-board:d4232ee9113045b6f8aac46373cd90b8bef833a663ae00cc05c18ead63c0d391\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "supabase-ashby": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-28T10:13:04.956Z",
     "complete_snapshot": true,
     "raw_count": 64,
@@ -12776,8 +12797,8 @@
     "error": "Request-/Laufzeitbudget erreicht"
   },
   "syzygy-performance-personio-html": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 2,
@@ -12789,7 +12810,7 @@
     "processing_version": "238630224cd9121b2e73303b9030da20109377a74a4ff783a18f13ecb7aa3e01",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "2791187": {
         "fingerprint": "f38766bdeb5235f9bfe5ef6d844af3988d1bb47148eb1cdb4bea190ef71b773d",
@@ -12799,7 +12820,7 @@
   },
   "syzygy-personio-html": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-27T12:21:06.742Z",
     "complete_snapshot": true,
     "raw_count": 3,
@@ -12817,7 +12838,7 @@
   },
   "tacto-ashby": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 23,
@@ -12854,7 +12875,7 @@
   },
   "taktile-ashby": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 34,
@@ -12901,9 +12922,9 @@
     "error": "Request-/Laufzeitbudget erreicht"
   },
   "teamviewer-r6": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -12913,7 +12934,7 @@
     "processing_version": "d0159137a14f9e16d5d60d39900739c97b9766319cc43e2675defc98735abd2f",
     "etag": null,
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht",
+    "error": null,
     "detail_cache": {
       "8126360": {
         "fingerprint": "22efc3b6f98e2fa058fb57a5ffb15ee73d36d1cf0525070c8c9d0bc9cdd65272",
@@ -12922,23 +12943,23 @@
     }
   },
   "teveo-gmbh-personio": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 24,
+    "raw_count": 25,
     "accepted_count": 6,
     "observed_ids": [
       "2810513",
       "2869798",
       "2860431",
       "2860017",
+      "2876905",
       "2851528",
       "2867398",
       "2659449",
       "1895958",
       "2831758",
-      "2849526",
       "1953555",
       "2839324",
       "2315923",
@@ -12947,6 +12968,7 @@
       "2846685",
       "2832131",
       "2799956",
+      "2875754",
       "2721020",
       "2799970",
       "2035695",
@@ -12955,14 +12977,14 @@
       "2835619"
     ],
     "processing_version": "173cf438cdd17ced314fe1a6e203defea693f36b21ad721d1374cefe0405e75a",
-    "etag": "\"259736321f430da62a44f16519f5b644\"",
+    "etag": "\"1f248da65b6db39790e6eb7173ddb049\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "touchpoint-personio": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 4,
@@ -12975,12 +12997,12 @@
     "processing_version": "cfdbc4912690a6b4bb50b51032eda9f7184caadfced3c153023ccde6717427f1",
     "etag": "\"1106c5578b49e084c6967a8fa19e0c49\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "tp-link-gmbh-personio": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 17,
     "accepted_count": 3,
@@ -13006,41 +13028,39 @@
     "processing_version": "a07bde8f4a8f596d9eb81454ce4686b89434c47251be74c1707b179a20a35d10",
     "etag": "\"e88e3fede9199c93bf5f68c985b12b3a\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "trawa-ashby": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 16,
+    "raw_count": 14,
     "accepted_count": 1,
     "observed_ids": [
       "ae420c57-f9df-43ef-862d-b449b9b9a327",
       "7e63ba85-ccc6-400f-8ad0-e0683200ea40",
       "a8b53ceb-0503-4031-93cd-78f35f6404e8",
-      "8dd66f59-94fb-4b9f-8593-d512f9f64800",
+      "b0c5c58c-fa44-45e2-8d88-f91957a9f9e8",
       "b54dbc9b-2889-4416-a987-1c6028b182d0",
       "e0ea3185-9939-4a9e-ba21-e17a3cdaec82",
       "d5b6a2ad-a4ec-4693-ad06-63f77dad6248",
       "60c147b4-ee4b-4d0b-aeef-57f2b018bf84",
-      "c8b15b19-984f-43e7-9fb3-ff28a1d970f3",
       "0bad5ca2-95a8-4f5a-8a37-cd7892f97bd7",
       "2fd49ff1-1efd-4e64-b06b-1b370345e2a6",
       "ac641d5c-a0f0-44a9-a7de-b3add416f975",
       "98be1c10-878e-43f9-be58-7201394b0159",
       "a73ab076-5464-4105-b540-e64b237ee953",
-      "86ddcab5-078f-4155-b51f-ba0a53c74e86",
       "c1468f87-f5f8-4acc-9c66-1ac74ec462ab"
     ],
     "processing_version": "b401868c7d3b763ff8ca986ad2add7e122fa4ee2b35e3649b7c2e62553f8b4b9",
-    "etag": "W/\"job-board:fb4de3cf989adfbde05bc6204fb4c47e7bd5e69cc693ac2184a337f9a8449165\"",
+    "etag": "W/\"job-board:7b9be56e4ddce84dff7d8321ebe1fe557f392eb5bac40993f92f9aae6e15267a\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "ujam-personio": {
-    "status": "not_modified",
-    "last_attempt": "2026-11-03T10:50:04.539Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-03T10:50:04.539Z",
     "complete_snapshot": true,
     "raw_count": 1,
@@ -13051,12 +13071,12 @@
     "processing_version": "653d53cafd7c5cb11f7acb15278ff3c70fcda1712fd265136882ad5c2bd88228",
     "etag": "\"9944af997ad0f5e818e5899a430b7558\"",
     "last_modified": null,
-    "error": null
+    "error": "Request-/Laufzeitbudget erreicht"
   },
   "unimess-round4": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 3,
     "accepted_count": 1,
@@ -13068,17 +13088,17 @@
     "processing_version": "8ddf207a45d5653b741beed32b61108651a595a8be79145c1df37a4424cc1f9e",
     "etag": null,
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht",
+    "error": null,
     "detail_cache": {
       "1140": {
         "fingerprint": "af8278d1c98a6e0931f83544a4be256681c593ccfb3f317c638cb1bfb680f17f",
-        "verified_at": "2026-10-28T16:39:43.822Z"
+        "verified_at": "2026-11-06T10:50:38.117Z"
       }
     }
   },
   "united-internet-html": {
     "status": "error",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-28T16:41:28.667Z",
     "complete_snapshot": true,
     "raw_count": 120,
@@ -13253,8 +13273,8 @@
     }
   },
   "unitex-native": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 6,
@@ -13270,12 +13290,12 @@
     "processing_version": "4425cce4b2a9b6bf5f40c937bdade86466e20623ae8b82cdfab6f029a8b148f4",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {}
   },
   "userwerk-native": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 1,
@@ -13286,7 +13306,7 @@
     "processing_version": "b2fc60d231dbbc6d4a99a74e444b8508dd435668aade1a02ad16dccc489716a5",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "senior-marketing-manager": {
         "fingerprint": "a925fc1e35247f10109e1cc7bd56e50bdf23ec198824c34253918a3265ece4d7",
@@ -13296,7 +13316,7 @@
   },
   "uzin-utz-native": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-04T10:53:02.059Z",
     "complete_snapshot": true,
     "raw_count": 16,
@@ -13322,7 +13342,7 @@
     "processing_version": "c272689b278e8b81b34e6b3b41954d5ba412207b4253725978b9f5f5f5bdf7d8",
     "etag": null,
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht",
+    "error": "Arbeitgeber: Profilabschnitt fehlt",
     "detail_cache": {
       "545": {
         "fingerprint": "12d695d197737e73e56b327e5401e102755f000ffefb8f08573715cc053986bd",
@@ -13331,9 +13351,9 @@
     }
   },
   "verbi-software-personio": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 3,
     "accepted_count": 1,
@@ -13345,14 +13365,14 @@
     "processing_version": "180f39de653b34b7cdc18b9775a9cbf72179fd39017476fab89988099f32ecff",
     "etag": "\"98ed26fad7edf7a193c6023968500bc0\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "versandhaus-walz-trade": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 38,
+    "raw_count": 36,
     "accepted_count": 2,
     "observed_ids": [
       "2954",
@@ -13366,8 +13386,6 @@
       "2969",
       "2970",
       "2985",
-      "2989",
-      "2990",
       "2980",
       "2986",
       "2983",
@@ -13397,7 +13415,7 @@
     "processing_version": "337b7a1cf6022d0fd37b13699f1da035b3a5810f67c3bd3ab99045e6ef7f5dbc",
     "etag": null,
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht",
+    "error": null,
     "detail_cache": {
       "2952": {
         "fingerprint": "7d10e8462ed53627777dd79cd8012713490234fc2110968e46ad02ad5c509117",
@@ -13410,9 +13428,9 @@
     }
   },
   "vitafy-r6": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 8,
     "accepted_count": 1,
@@ -13429,11 +13447,11 @@
     "processing_version": "5ef7bdc47d6c43db3f5e177a835d916527c1eb80e127f2a917a6c443de5c14a6",
     "etag": "\"0032d9fbfd5ac92ab767e1eece5d8ff9\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "vodafone-public": {
-    "status": "complete",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-05T10:52:30.482Z",
     "complete_snapshot": true,
     "raw_count": 110,
@@ -13553,7 +13571,7 @@
     "processing_version": "e88ca14aed2d0659784f6cce987aa7c070dfb2b904c44a5ca9fad0881ffe2306",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {
       "563018675567027": {
         "fingerprint": "3f05ebfc08a756ba65436083c8829b8a9ad8b0cfac01444b9ad140aaa1857004",
@@ -13707,7 +13725,7 @@
   },
   "wecreate-germany-personio": {
     "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-10-27T10:36:36.633Z",
     "complete_snapshot": true,
     "raw_count": 3,
@@ -13728,12 +13746,12 @@
     "error": "Personio-Detail ohne JobPosting-Inhalt"
   },
   "westwing-personio": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 66,
-    "accepted_count": 3,
+    "raw_count": 67,
+    "accepted_count": 4,
     "observed_ids": [
       "2814781",
       "2789834",
@@ -13758,7 +13776,6 @@
       "2851084",
       "2604954",
       "2864876",
-      "2831321",
       "2869228",
       "2855793",
       "2858063",
@@ -13773,6 +13790,7 @@
       "2309636",
       "2720316",
       "2702093",
+      "2877241",
       "2732402",
       "2753928",
       "2101269",
@@ -13800,17 +13818,18 @@
       "2079274",
       "1845054",
       "1971769",
-      "1665195"
+      "1665195",
+      "2831321"
     ],
     "processing_version": "bf96bd22c0226b92f66d2706532ac42206e40a6d80f0e3bd21117dd8f60c6579",
-    "etag": "\"0c9aa750e82e6473f6e5798c51eac253\"",
+    "etag": "\"3e32929cafcb33f48ce28c804abd4aea\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "yazio-ashby": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "not_modified",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 3,
     "accepted_count": 1,
@@ -13822,12 +13841,12 @@
     "processing_version": "d2cd80b3a0aacae2d6c6cf4d69d8b7aacba3b469efda66e7ce067552fb4cb9db",
     "etag": "W/\"job-board:278122dd0734bd78da2825ab164580a913ed958954a61e377722c0b19eae1db6\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "yfood-personio": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
     "raw_count": 10,
     "accepted_count": 4,
@@ -13844,52 +13863,55 @@
       "2855993"
     ],
     "processing_version": "769cbd50ca050bbadeb91cc72d0a7e5ef1d5ab9c0867d26559a0ef23517fa53f",
-    "etag": "\"9adcfb2971d2843694495466a076c7b2\"",
+    "etag": "\"28a4fafa4a1bd572ef78c1a0d4ec82b3\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "yogi-tea-personio": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 3,
+    "raw_count": 4,
     "accepted_count": 1,
     "observed_ids": [
       "2840663",
       "2840738",
-      "2821224"
+      "2821224",
+      "2876814"
     ],
     "processing_version": "8203d1ae0699ff959b41a01a5580622dd52c6be54fbd0b11a40889afac47aca3",
-    "etag": "\"c9258db120f02221736ec71d2a9559c5\"",
+    "etag": "\"e422008a9efdfa04e056ab6147e8a3c7\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "yoyaba-personio": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 4,
-    "accepted_count": 2,
+    "raw_count": 6,
+    "accepted_count": 3,
     "observed_ids": [
+      "2000644",
       "2000664",
+      "2715704",
       "2685812",
       "2419351",
       "2857013"
     ],
     "processing_version": "07228a59992a99fe69e7649ee3d7af23b3ee9bbfecb2db44ffdba2f4f0149544",
-    "etag": "\"c9460223cfb383e3ffaf9ddde93515c9\"",
+    "etag": "\"0758ca1182302308cdb6d60b8b20bb17\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "zollsoft-personio": {
-    "status": "partial",
-    "last_attempt": "2026-11-05T10:52:30.482Z",
-    "last_success": "2026-11-04T10:53:02.059Z",
+    "status": "complete",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
+    "last_success": "2026-11-06T10:50:38.117Z",
     "complete_snapshot": true,
-    "raw_count": 67,
-    "accepted_count": 3,
+    "raw_count": 69,
+    "accepted_count": 4,
     "observed_ids": [
       "2234627",
       "2844733",
@@ -13905,6 +13927,7 @@
       "406957",
       "2243373",
       "2700747",
+      "2821574",
       "2821768",
       "2767325",
       "2844993",
@@ -13924,6 +13947,7 @@
       "824323",
       "911361",
       "2792407",
+      "2699739",
       "2849418",
       "2821596",
       "2633458",
@@ -13960,13 +13984,13 @@
       "2825305"
     ],
     "processing_version": "02c62190693c7db5785498c4430de9f47fd0f6ae775a882b17534ea9f7523844",
-    "etag": "\"afc6a09ef662d8584075538b6ef5daca\"",
+    "etag": "\"fd77425f21e1f513b043da56b0aa994e\"",
     "last_modified": null,
-    "error": "Request-/Laufzeitbudget erreicht"
+    "error": null
   },
   "zwickroell-local": {
-    "status": "complete",
-    "last_attempt": "2026-11-04T10:53:02.059Z",
+    "status": "partial",
+    "last_attempt": "2026-11-06T10:50:38.117Z",
     "last_success": "2026-11-04T10:53:02.059Z",
     "complete_snapshot": true,
     "raw_count": 38,
@@ -14014,7 +14038,7 @@
     "processing_version": "6c7400e660dc6af1e4b79bf84653702742b77af3e9a98104c13e02ea9ce9f077",
     "etag": null,
     "last_modified": null,
-    "error": null,
+    "error": "Request-/Laufzeitbudget erreicht",
     "detail_cache": {}
   }
 }
