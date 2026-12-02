@@ -382,6 +382,29 @@
     "last_modified": null,
     "error": "Request-/Laufzeitbudget erreicht"
   },
+  "acture-dec02": {
+    "status": "complete",
+    "last_attempt": "2026-12-02T17:25:59.571Z",
+    "last_success": "2026-12-02T17:25:59.571Z",
+    "complete_snapshot": true,
+    "raw_count": 9,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2703043",
+      "2703078",
+      "2759751",
+      "2828562",
+      "2765114",
+      "2591445",
+      "2829268",
+      "2681741",
+      "2889857"
+    ],
+    "processing_version": "ef847bb91967ee9c39b6bfbca160d42093954685747933cae700cebc3622e94e",
+    "etag": "\"8512c59530c91f1d1ad415895d35f78a\"",
+    "last_modified": null,
+    "error": null
+  },
   "ad-agents-personio": {
     "status": "partial",
     "last_attempt": "2026-12-01T20:59:26.545Z",
@@ -8648,6 +8671,29 @@
     "last_modified": null,
     "error": null
   },
+  "evofitness-dec02": {
+    "status": "complete",
+    "last_attempt": "2026-12-02T17:25:59.571Z",
+    "last_success": "2026-12-02T17:25:59.571Z",
+    "complete_snapshot": true,
+    "raw_count": 9,
+    "accepted_count": 3,
+    "observed_ids": [
+      "2185634",
+      "2551538",
+      "2668176",
+      "2901092",
+      "2896459",
+      "2146232",
+      "2529139",
+      "2525059",
+      "2905033"
+    ],
+    "processing_version": "3dcaec7f976124a0decdc2d93a8efc016c30d79bbb92575a1fde6f47ec32cd6f",
+    "etag": "\"1a1787fb9de5d0df3e350024b551c2e2\"",
+    "last_modified": null,
+    "error": null
+  },
   "fahrradprofis-round4": {
     "status": "complete",
     "last_attempt": "2026-12-01T20:59:26.545Z",
@@ -11749,6 +11795,43 @@
     "etag": "W/\"job-board:661cf247909812c31fd7c8ef0ff618425ba4b12494b0106c0ef81680f09ba3f0\"",
     "last_modified": null,
     "error": null
+  },
+  "pafory-dec02": {
+    "status": "complete",
+    "last_attempt": "2026-12-02T17:25:59.571Z",
+    "last_success": "2026-12-02T17:25:59.571Z",
+    "complete_snapshot": true,
+    "raw_count": 5,
+    "accepted_count": 4,
+    "observed_ids": [
+      "1851517",
+      "1915161",
+      "1603372",
+      "657388",
+      "491323"
+    ],
+    "processing_version": "0f9a05e2a3f922f020eff2da6ab8e50a5abf213811c2adfe994086d0f6bc7779",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {
+      "657388": {
+        "fingerprint": "c8931f95b5a1347eb6b57bc508737c9fe56b38eda7ebd25ca4efdd8264a04366",
+        "verified_at": "2026-12-02T17:25:59.571Z"
+      },
+      "1603372": {
+        "fingerprint": "5b8671ec81801d8b837ca77b807dea73709f3dc2491363b8f89933dd7d14e44d",
+        "verified_at": "2026-12-02T17:25:59.571Z"
+      },
+      "1851517": {
+        "fingerprint": "fae26bf0487c55ca3563ff043b5c642566f69f0f3248f9643882cd726417ad75",
+        "verified_at": "2026-12-02T17:25:59.571Z"
+      },
+      "1915161": {
+        "fingerprint": "0b2ebeab86aed0bf2e2388fb17b975e8947da62706367c615fd4b11bc934148c",
+        "verified_at": "2026-12-02T17:25:59.571Z"
+      }
+    }
   },
   "paperandtea-personio": {
     "status": "not_modified",

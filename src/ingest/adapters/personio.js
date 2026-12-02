@@ -21,7 +21,9 @@ export function parsePersonio(xml,source) {
     const office=field(block,'office');
     const others=[...field(block,'additionalOffices').matchAll(/<office>([\s\S]*?)<\/office>/gi)].map(([,v])=>plain(v));
     const employment=field(block,'employmentType'),schedule=field(block,'schedule');
-    const employment_type=/intern/i.test(employment)?'Praktikum':/working.?student|werkstudent/i.test(employment)?'Werkstudent':/part.?time/i.test(schedule)?'Teilzeit':/full.?time/i.test(schedule)?'Vollzeit':/freelanc/i.test(employment)?'Freelance':null;
+    const student=/werkstudent|working.?student/i.test(title),intern=/praktikum|internship|\bintern\b/i.test(title);
+    const mixedSchedule=/full/i.test(schedule)&&/part/i.test(schedule);
+    const employment_type=student&&intern?null:student?'Werkstudent':/intern/i.test(employment)?'Praktikum':/working.?student|werkstudent/i.test(employment)?'Werkstudent':mixedSchedule?null:/part.?time/i.test(schedule)?'Teilzeit':/full.?time/i.test(schedule)?'Vollzeit':/freelanc/i.test(employment)?'Freelance':null;
     const roleOffices=[office,...others].filter(Boolean);
     if(sections?.remote_type==='Hybrid'&&!roleOffices.some(p=>!/^(?:remote|home ?office)$/i.test(p)))throw new Error('Personio: Hybrid ohne konkreten Arbeitsort');
     const hybrid=sections?.remote_type==='Hybrid'&&sections.hybrid_evidence&&parts.some(p=>p.value.includes(sections.hybrid_evidence));

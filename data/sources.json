@@ -5531,5 +5531,136 @@
       ],
       "reason": "Exact current XML jobDescription task/profile headings reviewed; benefits/company text excluded. No unverified work model override."
     }
+  },
+  {
+    "id": "evofitness-dec02",
+    "company_id": "evofitness",
+    "ats": "personio",
+    "board_identifier": "evofitness",
+    "board_url": "https://evofitness.jobs.personio.de/",
+    "endpoint": "https://evofitness.jobs.personio.de/xml?language=de",
+    "allowed_hosts": [
+      "evofitness.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://evofitness.de/jobs",
+      "target": "https://evofitness.jobs.personio.de/",
+      "method": "Exact Personio iframe src in official jobs-page serialized code block, no code executed. Complete current XML9: three actual Munich Marketing roles."
+    },
+    "endpoint_verified_at": "2026-12-02T17:25:10.282Z",
+    "terms_reviewed_at": "2026-12-02T17:25:10.282Z",
+    "terms_urls": [
+      "https://evofitness.de/impressum",
+      "https://evofitness.de/agb"
+    ],
+    "terms_review_method": "Current official imprint and applicable linked conditions/scope reviewed. EVO gym-membership contracts, PAFORY consumer scent sales/subscriptions, Acture customer-platform contract documentation; no observed general career factual-metadata/automation prohibition. Copyright retained, only facts and own summaries published; no open full-text license asserted.",
+    "robots_url": "https://evofitness.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-02T17:25:10.282Z",
+    "verified_at": "2026-12-02T17:25:10.282Z",
+    "language": "de",
+    "role_sections": {
+      "2525059": {
+        "tasks": "Ihre Aufgaben",
+        "profile": "Ihr Profil"
+      },
+      "2896459": {
+        "tasks": "Ihre Aufgaben",
+        "profile": "Ihr Profil"
+      },
+      "2905033": {
+        "tasks": "Ihre Aufgaben",
+        "profile": "Ihr Profil"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-02T17:25:10.282Z",
+      "urls": [
+        "https://evofitness.jobs.personio.de/job/2525059",
+        "https://evofitness.jobs.personio.de/job/2896459",
+        "https://evofitness.jobs.personio.de/job/2905033"
+      ],
+      "reason": "Exact current tasks/profile sections checked; company/benefit text excluded from skills. Hybrid only with actual physical office and current exact Home Office evidence."
+    }
+  },
+  {
+    "id": "acture-dec02",
+    "company_id": "acture",
+    "ats": "personio",
+    "board_identifier": "acture-germany",
+    "board_url": "https://acture-germany.jobs.personio.de/",
+    "endpoint": "https://acture-germany.jobs.personio.de/xml?language=de",
+    "allowed_hosts": [
+      "acture-germany.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://acture.de/karriere/",
+      "target": "https://acture-germany.jobs.personio.de/",
+      "method": "Official career-page exact iframe to acture-germany.jobs.personio.de. Full XML9; current Performance Marketing Manager explicitly Munich, Home Office allowed."
+    },
+    "endpoint_verified_at": "2026-12-02T17:25:10.282Z",
+    "terms_reviewed_at": "2026-12-02T17:25:10.282Z",
+    "terms_urls": [
+      "https://acture.de/impressum/",
+      "https://acture.de/legal/"
+    ],
+    "terms_review_method": "Current official imprint and applicable linked conditions/scope reviewed. EVO gym-membership contracts, PAFORY consumer scent sales/subscriptions, Acture customer-platform contract documentation; no observed general career factual-metadata/automation prohibition. Copyright retained, only facts and own summaries published; no open full-text license asserted.",
+    "robots_url": "https://acture-germany.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-02T17:25:10.282Z",
+    "verified_at": "2026-12-02T17:25:10.282Z",
+    "language": "de",
+    "role_sections": {
+      "2829268": {
+        "tasks": "Deine Rolle bei Acture",
+        "profile": "Dein Profil",
+        "remote_type": "Hybrid",
+        "hybrid_evidence": "Home Office"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-02T17:25:10.282Z",
+      "urls": [
+        "https://acture-germany.jobs.personio.de/job/2829268"
+      ],
+      "reason": "Exact current tasks/profile sections checked; company/benefit text excluded from skills. Hybrid only with actual physical office and current exact Home Office evidence."
+    }
+  },
+  {
+    "id": "pafory-dec02",
+    "company_id": "pafory",
+    "ats": "personio-html",
+    "board_identifier": "pafory",
+    "board_url": "https://pafory.jobs.personio.de/",
+    "endpoint": "https://pafory.jobs.personio.de/",
+    "allowed_hosts": [
+      "pafory.jobs.personio.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://pafory.com/de/contacts",
+      "target": "https://pafory.jobs.personio.de/",
+      "method": "Official contacts and imprint footer Karriere links exact pafory.jobs.personio.de. Historical contact-body yuniqu link not substituted. XML404; existing full counted native Personio HTML5 plus matching JobPosting details4, actual Stuttgart."
+    },
+    "endpoint_verified_at": "2026-12-02T17:25:10.282Z",
+    "terms_reviewed_at": "2026-12-02T17:25:10.282Z",
+    "terms_urls": [
+      "https://pafory.com/de/imprint",
+      "https://pafory.com/de/general-terms-and-conditions"
+    ],
+    "terms_review_method": "Current official imprint and applicable linked conditions/scope reviewed. EVO gym-membership contracts, PAFORY consumer scent sales/subscriptions, Acture customer-platform contract documentation; no observed general career factual-metadata/automation prohibition. Copyright retained, only facts and own summaries published; no open full-text license asserted.",
+    "robots_url": "https://pafory.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-02T17:25:10.282Z",
+    "verified_at": "2026-12-02T17:25:10.282Z",
+    "language": "de"
   }
 ]

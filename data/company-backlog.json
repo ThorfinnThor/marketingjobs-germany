@@ -84,7 +84,7 @@
   },
   {
     "company_id": "acture",
-    "name": "Acture Germany",
+    "name": "Acture Germany GmbH",
     "employer_type": "digital_services",
     "official_website": null,
     "careers_url": null,
@@ -105,10 +105,10 @@
       "evidence_url": "https://acture-germany.jobs.personio.de/job/2829268?language=de",
       "status": "observed_on_public_source; needs live feed confirmation"
     },
-    "verified_at": "2026-10-26T21:58:23.953053Z",
+    "verified_at": "2026-12-02T17:25:10.282Z",
     "verification_scope": "manual research; not import/republication approval",
-    "status": "pending",
-    "publication_mode": "metadata-only-proposed",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
     "robots": {
       "url": "https://acture-germany.jobs.personio.de/robots.txt",
       "status": "unverified"
@@ -118,10 +118,21 @@
       "reuse_permission": null,
       "full_description_republication": false
     },
-    "blockers": [
-      "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
-      "Official company-to-ATS link not yet established from accessible page content."
-    ]
+    "blockers": [],
+    "latest_dec02_research": {
+      "source_id": "acture-dec02",
+      "official_link_evidence": {
+        "url": "https://acture.de/karriere/",
+        "target": "https://acture-germany.jobs.personio.de/",
+        "method": "Official career-page exact iframe to acture-germany.jobs.personio.de. Full XML9; current Performance Marketing Manager explicitly Munich, Home Office allowed."
+      },
+      "terms_urls": [
+        "https://acture.de/impressum/",
+        "https://acture.de/legal/"
+      ],
+      "endpoint": "https://acture-germany.jobs.personio.de/xml?language=de",
+      "notes": "Official career-page exact iframe to acture-germany.jobs.personio.de. Full XML9; current Performance Marketing Manager explicitly Munich, Home Office allowed."
+    }
   },
   {
     "company_id": "ad-agents",
@@ -277,8 +288,8 @@
     },
     "verified_at": "2026-10-26T21:58:23.953053Z",
     "verification_scope": "manual research; not import/republication approval",
-    "status": "pending",
-    "publication_mode": "metadata-only-proposed",
+    "status": "held_explicit_private_noncommercial_copy",
+    "publication_mode": "withheld",
     "robots": {
       "url": "https://admkrs-gmbh.jobs.personio.de/robots.txt",
       "status": "unverified"
@@ -291,7 +302,12 @@
     "blockers": [
       "Robots, endpoint response and reuse terms still require direct technical verification before scheduled import.",
       "Official company-to-ATS link not yet established from accessible page content."
-    ]
+    ],
+    "latest_dec02_research": {
+      "verified_at": "2026-12-02T17:25:10.282Z",
+      "url": "https://admkrs.com/legal/impressum",
+      "reason": "Current imprint explicitly restricts page downloads/copies to private noncommercial use; no direct ATS workaround."
+    }
   },
   {
     "company_id": "adstrive",
@@ -16157,6 +16173,48 @@
       "status": "pending_dynamic_current_collection_no_verified_role",
       "evidence": "Official careers and marketing-team pages reached. Department/personal marketing introductions are not vacancies. Current complete own role collection/ATS chain unresolved; no zero count or activation asserted.",
       "id": "dataguard"
+    }
+  },
+  {
+    "company_id": "evofitness",
+    "name": "EVO Fitness / Lifestyle Clubs Concepts GmbH",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "verified_at": "2026-12-02T17:25:10.282Z",
+    "latest_dec02_research": {
+      "source_id": "evofitness-dec02",
+      "official_link_evidence": {
+        "url": "https://evofitness.de/jobs",
+        "target": "https://evofitness.jobs.personio.de/",
+        "method": "Exact Personio iframe src in official jobs-page serialized code block, no code executed. Complete current XML9: three actual Munich Marketing roles."
+      },
+      "terms_urls": [
+        "https://evofitness.de/impressum",
+        "https://evofitness.de/agb"
+      ],
+      "endpoint": "https://evofitness.jobs.personio.de/xml?language=de",
+      "notes": "Exact Personio iframe src in official jobs-page serialized code block, no code executed. Complete current XML9: three actual Munich Marketing roles."
+    }
+  },
+  {
+    "company_id": "pafory",
+    "name": "PAFORY / YUNIQU GmbH",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "verified_at": "2026-12-02T17:25:10.282Z",
+    "latest_dec02_research": {
+      "source_id": "pafory-dec02",
+      "official_link_evidence": {
+        "url": "https://pafory.com/de/contacts",
+        "target": "https://pafory.jobs.personio.de/",
+        "method": "Official contacts and imprint footer Karriere links exact pafory.jobs.personio.de. Historical contact-body yuniqu link not substituted. XML404; existing full counted native Personio HTML5 plus matching JobPosting details4, actual Stuttgart."
+      },
+      "terms_urls": [
+        "https://pafory.com/de/imprint",
+        "https://pafory.com/de/general-terms-and-conditions"
+      ],
+      "endpoint": "https://pafory.jobs.personio.de/",
+      "notes": "Official contacts and imprint footer Karriere links exact pafory.jobs.personio.de. Historical contact-body yuniqu link not substituted. XML404; existing full counted native Personio HTML5 plus matching JobPosting details4, actual Stuttgart."
     }
   }
 ]

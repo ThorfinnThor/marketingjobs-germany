@@ -19,7 +19,7 @@ export const categories = [
   ['brand-marketing','Brand / Markenmarketing', /brand[ -]?(?:marketing|manager|management|strateg|communication|partnerships?)|marken(?:marketing|manager|management|strategie)/i, false, true],
   ['content-marketing','Content Marketing', /content[ -]?(?:marketing|manager|management|strateg|creator|erstellung|optimierung)|content writer/i, false, true],
   ['social-media-marketing','Social Media / Community Marketing', /social[ -]?media|social[ -]?strategy|social[ -]?marketing|social[ -]?commerce|community[ -]?marketing/i, false, true],
-  ['influencer-marketing','Influencer / Creator Marketing', /influencer[ -]?(?:marketing|manager|management|expert)|creator[ -]?marketing/i, false, true],
+  ['influencer-marketing','Influencer / Creator Marketing', /influencer[ -]?(?:marketing|manager|management|expert)|influencer\s*(?:und|&)\s*creator[ -]?management|creator[ -]?marketing/i, false, true],
   ['media-campaign-strategy','Mediaplanung / Kampagnenstrategie', /media(?:[ -]| & client )?(?:plann|consult|strateg|management|manager|investment)|mediaplan|mediastrateg|kampagnenmanage|campaign (?:manage|operations)/i, false, true],
   ['marketing-management','Marketing Management / Strategie', /\bmarketing\b|\bCMO\b|chief marketing officer/i, false, true]
 ].map(([id,label,pattern,core,broader=false]) => ({id,label,pattern,core,broader}));
