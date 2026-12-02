@@ -1,5 +1,11 @@
 # MarketingJob Atlas
 
+## Aktueller Nachtrag: süddeutsche Arbeitgeber, 02.12.2026
+
+Drei neue direkte Quellen: EVO Fitness3 und Acture1 in München, PAFORY4 in Stuttgart. Acht zusätzliche eindeutige Stellen, davon zwei Performance-Marketing und sechs breitere Marketingrollen. Live-Bestand 763 bei393 Arbeitgebern;175 aktivierte/176 konfigurierte Quellen,412 dokumentierte Kandidaten. 204 Offline-Tests und19 gezielte Live-Prüfungen bestanden. Täglich03:17UTC, JSON ohne zusätzliche Datenbank.
+
+[Audit](docs/south-expansion-2026-12-02.md) · [Veröffentlichung](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/46933369285)
+
 ## Aktueller Nachtrag: Müller, 02.12.2026
 
 Zwei aktuelle direkte Müller-Marketingstellen in Ulm ergänzt: stellvertretende Teamleitung Marketing/Kampagnenmanagement und Junior Trade Marketing/Printmedien. Vollständige aktuelle deutsche BITE-Liste822, passende2. Alter Nullstand vom Oktober ist überholt. Alte leere Quellen konnten wegen Bevorzugung offener Quellen im globalen Budget verhungern; Sortierung jetzt ältester erfolgreicher Abruf zuerst, offene Quellen nur bei Gleichstand. Unveränderte Auswahl-/Rate-/Budget-/Fristen-/Dublettenregeln. 202 Tests und 11 gezielte Live-Prüfungen bestanden. Insgesamt 755 aktuelle eindeutige Stellen im verifizierten Live-Index.
