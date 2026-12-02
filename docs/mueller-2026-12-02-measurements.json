@@ -1,0 +1,74 @@
+{
+  "recorded_at": "2026-12-02T16:49:40.009Z",
+  "code_commit": "cb4fcc98a72b3ad7ed410a01907520c90d9a15dc",
+  "workflow": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/46928751472",
+  "offline_tests": {
+    "passed": 202,
+    "failed": 0
+  },
+  "ingest": {
+    "requests": 5,
+    "duration_ms": 4787,
+    "max_requests": 300,
+    "max_duration_ms": 480000,
+    "configured": 1,
+    "skipped_empty": 0,
+    "attempted": 1,
+    "successful": 1,
+    "failed": 0,
+    "active": 827,
+    "review": 379
+  },
+  "scope": "Targeted mueller-bite refresh; other daily snapshots preserved",
+  "verified_at": "2026-12-02T16:49:40.009Z",
+  "hash": "2a7bd62214b55ff0594472c73f4f8308a764872615e94b1d3144704a1c098f91",
+  "checks": [
+    {
+      "path": "/build-hash.txt",
+      "status": 200
+    },
+    {
+      "path": "/data/search-index.json",
+      "status": 200
+    },
+    {
+      "path": "/jobs/stellvertretende-teamleitung-marketing-kampagnenmanagement-m-w-d-ce78601cfd/",
+      "status": 200
+    },
+    {
+      "path": "/jobs/junior-trade-marketing-manager-printmedien-d3cdccc8be/",
+      "status": 200
+    },
+    {
+      "path": "/companies/muller-handels-gmbh-co-kg/",
+      "status": 200
+    },
+    {
+      "path": "/jobs/?city=Ulm&q=M%C3%BCller",
+      "status": 200
+    },
+    {
+      "path": "/data/source-state.json",
+      "status": 404
+    },
+    {
+      "path": "/data/review.json",
+      "status": 404
+    },
+    {
+      "path": "/data/company-backlog.json",
+      "status": 404
+    },
+    {
+      "path": "/.env",
+      "status": 404
+    },
+    {
+      "path": "/this-page-must-not-exist-404/",
+      "status": 404
+    }
+  ],
+  "mueller_jobs": 2,
+  "total_unique": 755,
+  "location_and_skill_filters": true
+}

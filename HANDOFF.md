@@ -1,5 +1,13 @@
 # Current handoff
 
+## Aktueller Nachtrag: Müller, 02.12.2026
+
+Zwei aktuelle direkte Müller-Marketingstellen in Ulm ergänzt: stellvertretende Teamleitung Marketing/Kampagnenmanagement und Junior Trade Marketing/Printmedien. Vollständige aktuelle deutsche BITE-Liste822, passende2. Alter Nullstand vom Oktober ist überholt. Alte leere Quellen konnten wegen Bevorzugung offener Quellen im globalen Budget verhungern; Sortierung jetzt ältester erfolgreicher Abruf zuerst, offene Quellen nur bei Gleichstand. Unveränderte Auswahl-/Rate-/Budget-/Fristen-/Dublettenregeln. 202 Tests und 11 gezielte Live-Prüfungen bestanden. Insgesamt 755 aktuelle eindeutige Stellen im verifizierten Live-Index.
+
+[Audit](docs/mueller-2026-12-02.md) · [Veröffentlichung](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/46928751472)
+
+## Frühere Veröffentlichung vom Oktober (historisch)
+
 Published: https://marketingjob-atlas-de.shuu9599.workers.dev/
 Cloudflare version: aeb24820-ad9d-4be9-8fa5-cdb906c8ae02
 Code and snapshot commit: 984414f.
