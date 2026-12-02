@@ -14,3 +14,7 @@ Gezielte aktuelle Nachprüfung auf Nachfrage nach weiteren Stellen. **Keine zus�
 Gezielter Import Carnegiea/Diehl:10 Requests,5.276ms,1 erfolgreich/1 zur Prüfung zurückgestellt. Nur Aktualitäts-/Prüfzeitpunkte und bestehende zwei Review-Zeilen erneuert; keine künstliche Erhöhung der Jobzahl. Live-Suchindex zusätzlich gelesen: vorhandene Ulmer Performance-Rollen bei userwerk und Deitron sowie beide aktuellen Müller-Stellen vorhanden. Region nicht ausgeschöpft; fehlender verifizierter Import ist kein Beleg fehlender Arbeitgeber.
 
 Veröffentlicht werden Metadaten/eigene Kurzfassungen, keine Originaltexte oder Roharchive. Täglicher Workflow und Budgets unverändert. Tests, Datenvalidierung und tatsächliche Veröffentlichung werden vor Abschluss geprüft.
+
+## Verifiziert veröffentlicht
+
+[Workflow46971937305](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/46971937305) erfolgreich; Code/Snapshot `3d6eca5c5f97af34205d17442d6825a59ec147fe`, Live-Hash `4184d176c83485b830a9d4d67e527fc0a6d8bc6fb36f0f589100406780101c4a`. 204 Offline-Tests sowie sechs gezielte Live-Prüfungen bestanden: Build-Hash, öffentlicher Suchindex, zwei Biberacher Detailseiten, privater Zustand404 und Fantasie-URL404. Jobzahl weiterhin763, **null neue Stellen** in dieser lokalen Nachprüfung. Bestätigungsstand aktualisiert, keine Neuaufnahme behauptet.

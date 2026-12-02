@@ -1,0 +1,53 @@
+{
+  "code_commit": "3d6eca5c5f97af34205d17442d6825a59ec147fe",
+  "workflow": "https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/46971937305",
+  "offline_tests": {
+    "passed": 204,
+    "failed": 0
+  },
+  "targeted_ingest": {
+    "requests": 10,
+    "duration_ms": 5276,
+    "max_requests": 300,
+    "max_duration_ms": 480000,
+    "configured": 2,
+    "skipped_empty": 0,
+    "attempted": 2,
+    "successful": 1,
+    "failed": 1,
+    "active": 835,
+    "review": 381
+  },
+  "scope": "Targeted existing source confirmation; no new employer/source activated, no new jobs, no full-source run",
+  "verified_at": "2026-12-02T21:14:29.369Z",
+  "hash": "4184d176c83485b830a9d4d67e527fc0a6d8bc6fb36f0f589100406780101c4a",
+  "checks": [
+    {
+      "path": "/build-hash.txt",
+      "status": 200
+    },
+    {
+      "path": "/data/search-index.json",
+      "status": 200
+    },
+    {
+      "path": "/jobs/amazon-ads-performance-marketer-m-w-d-98ec67d6dd/",
+      "status": 200
+    },
+    {
+      "path": "/jobs/marketing-manager-m-w-d-e271ab9be3/",
+      "status": 200
+    },
+    {
+      "path": "/data/source-state.json",
+      "status": 404
+    },
+    {
+      "path": "/this-page-must-not-exist-404/",
+      "status": 404
+    }
+  ],
+  "carnegiea_open_jobs": 2,
+  "new_unique_jobs": 0,
+  "total_unique": 763
+}
