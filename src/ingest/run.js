@@ -40,8 +40,8 @@ export async function ingest({rootDir=root,client=new HttpClient(),now=new Date(
     return emptyAge>=8*86400000||emptyAge>=20*3600000&&new Date(now).getUTCDay()===day;
   // When a bounded run ends early, retry the oldest open snapshots first.
   // Alphabetical order alone can repeatedly starve the same later employers.
-  }).sort((a,b)=>Number(hasOpen(b.id))-Number(hasOpen(a.id))
-    ||(Date.parse(oldState[a.id]?.last_success)||0)-(Date.parse(oldState[b.id]?.last_success)||0)
+  }).sort((a,b)=>(Date.parse(oldState[a.id]?.last_success)||0)-(Date.parse(oldState[b.id]?.last_success)||0)
+    ||Number(hasOpen(b.id))-Number(hasOpen(a.id))
     ||a.id.localeCompare(b.id));
   const skipped=new Set(configured.filter(s=>!enabled.includes(s)).map(s=>s.id));
   review.push(...oldReview.filter(j=>skipped.has(j.source_id)));

@@ -2740,17 +2740,17 @@
     "official_link_evidence": {
       "url": "https://www.mueller.de/unternehmen/karriere/stellenangebote/",
       "target": "https://cs-assets.b-ite.com/mueller/jobs-api/main-listing-2.min.js",
-      "method": "Official page embeds data-bite-jobs-api-listing=mueller:main-listing-2 and official BITE loader. Loader derives exact cs-assets config. Public SDK declares POST jobs.b-ite.com/api/v1/postings/search; config supplies publicly embedded client key at runtime. Full Germany list 897 current entries verified; 0 matching marketing jobs, no padding."
+      "method": "Official Müller career page embeds the exact BITE widget/config. Runtime public key; complete Germany pagination and unique IDs verified. 822 current postings, 2 matching Marketing jobs, both actual Ulm-Jungingen; direct current detail pages cross-checked 2026-12-02."
     },
-    "endpoint_verified_at": "2026-10-27T14:11:16.193Z",
-    "terms_reviewed_at": "2026-10-27T14:11:16.193Z",
+    "endpoint_verified_at": "2026-12-02T16:47:54.204Z",
+    "terms_reviewed_at": "2026-12-02T16:47:54.204Z",
     "terms_urls": [
       "https://www.mueller.de/unternehmen/impressum/"
     ],
     "terms_review_method": "Operator imprint and linked relevant conditions reviewed; no specific public factual-metadata/automation prohibition observed. Metadata + own summaries only, original descriptions/graphics not republished; no open licence asserted.",
     "robots_url": "https://cs-assets.b-ite.com/robots.txt",
-    "robots_reviewed_at": "2026-10-27T14:11:16.193Z",
-    "verified_at": "2026-10-27T14:11:16.193Z"
+    "robots_reviewed_at": "2026-12-02T16:47:54.204Z",
+    "verified_at": "2026-12-02T16:47:54.204Z"
   },
   {
     "id": "n8n-ashby",

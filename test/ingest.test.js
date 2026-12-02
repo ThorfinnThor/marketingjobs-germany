@@ -14,6 +14,22 @@ const xml=await readFile(new URL('./fixtures/personio.xml',import.meta.url),'utf
 const ashby=JSON.parse(await readFile(new URL('./fixtures/ashby.json',import.meta.url)));
 const source={id:'fixture-personio',company_id:'fixture',board_url:'https://example.com',endpoint:'https://example.com/xml',allowed_hosts:['example.com'],ats:'personio',enabled:true,approval:'metadata-only-approved',official_link_verified:true,endpoint_verified_at:'2026-10-26',terms_reviewed_at:'2026-10-26'};
 
+test('bounded daily ingestion reaches an overdue empty employer before recently refreshed open boards',async()=>{
+  const root=await mkdtemp(join(tmpdir(),'atlas-fair-refresh-'));await mkdir(join(root,'data'));
+  const overdue={...source,id:'old-empty',endpoint:'https://example.com/old.xml'},recent={...source,id:'recent-open',endpoint:'https://example.com/recent.xml'};
+  const j=normalizeJob(parsePersonio(xml,recent)[0],recent,'2026-12-01T00:00:00Z');
+  const values={sources:[recent,overdue],companies:[{id:'fixture',name:'Fixture',slug:'fixture'}],jobs:[j],review:[],'source-state':{'old-empty':{status:'complete',complete_snapshot:true,accepted_count:0,raw_count:1,last_success:'2026-10-28T00:00:00Z'},'recent-open':{status:'complete',complete_snapshot:true,accepted_count:1,raw_count:1,last_success:'2026-12-01T00:00:00Z'}}};
+  for(const [name,data] of Object.entries(values))await writeFile(join(root,`data/${name}.json`),JSON.stringify(data));
+  let boards=0;const calls=[];
+  const client={get:async url=>{if(url.endsWith('robots.txt'))return{status:200,body:'User-agent: *\nAllow: /',headers:{}};calls.push(url);if(++boards>1)throw new PartialError('Request-/Laufzeitbudget erreicht');return{status:200,body:xml,headers:{}};},metrics:()=>({requests:boards+1,duration_ms:1})};
+  try{
+    await ingest({rootDir:root,client,now:'2026-12-02T00:00:00Z'});
+    const state=JSON.parse(await readFile(join(root,'data/source-state.json'))),jobs=JSON.parse(await readFile(join(root,'data/jobs.json')));
+    assert.equal(calls[0],overdue.endpoint);assert.equal(state['old-empty'].status,'complete');assert.ok(state['old-empty'].accepted_count>0);
+    assert.equal(state['recent-open'].status,'partial');assert.ok(jobs.some(row=>row.id===j.id),'recent open snapshot survives bounded failure');
+  }finally{await rm(root,{recursive:true,force:true});}
+});
+
 test('Personio fixture preserves multi-location and avoids createdAt as datePosted',()=>{
   const rows=parsePersonio(xml,source);assert.equal(rows.length,1);assert.equal(rows[0].date_posted,null);assert.equal(rows[0].locations.length,2);
   assert.ok(rows[0].description.includes('Google Ads'));assert.equal(rows[0].employment_type,'Vollzeit');
