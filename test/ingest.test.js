@@ -14,6 +14,14 @@ const xml=await readFile(new URL('./fixtures/personio.xml',import.meta.url),'utf
 const ashby=JSON.parse(await readFile(new URL('./fixtures/ashby.json',import.meta.url)));
 const source={id:'fixture-personio',company_id:'fixture',board_url:'https://example.com',endpoint:'https://example.com/xml',allowed_hosts:['example.com'],ats:'personio',enabled:true,approval:'metadata-only-approved',official_link_verified:true,endpoint_verified_at:'2026-10-26',terms_reviewed_at:'2026-10-26'};
 
+test('daily empty-employer watch discovers new roles without waiting for weekly rediscovery',async()=>{
+ const root=await mkdtemp(join(tmpdir(),'atlas-empty-daily-'));await mkdir(join(root,'data'));
+ const watched={...source,check_empty_daily:true},values={sources:[watched],companies:[{id:'fixture',name:'Fixture',slug:'fixture'}],jobs:[],review:[],'source-state':{[source.id]:{status:'complete',complete_snapshot:true,raw_count:1,accepted_count:0,last_success:'2026-12-05T16:00:00Z'}}};
+ for(const[n,v]of Object.entries(values))await writeFile(join(root,`data/${n}.json`),JSON.stringify(v));let requests=0;
+ const client={get:async u=>{requests++;return{status:200,body:u.endsWith('robots.txt')?'User-agent: *\nAllow: /':xml,headers:{}};},metrics:()=>({requests})};
+ try{const r=await ingest({rootDir:root,client,now:'2026-12-06T00:00:00Z'});assert.equal(r.attempted,1);assert.equal(r.successful,1);const jobs=JSON.parse(await readFile(join(root,'data/jobs.json')));assert.ok(jobs.some(j=>j.source_id===source.id));}finally{await rm(root,{recursive:true,force:true});}
+});
+
 test('bounded daily ingestion reaches an overdue empty employer before recently refreshed open boards',async()=>{
   const root=await mkdtemp(join(tmpdir(),'atlas-fair-refresh-'));await mkdir(join(root,'data'));
   const overdue={...source,id:'old-empty',endpoint:'https://example.com/old.xml'},recent={...source,id:'recent-open',endpoint:'https://example.com/recent.xml'};

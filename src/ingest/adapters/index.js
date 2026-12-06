@@ -1,4 +1,5 @@
 import { parsePersonio } from './personio.js';
+import {fetchWatch} from './employer-watch.js';
 import { parseAshby } from './ashby.js';
 import { parseGreenhouse } from './greenhouse.js';
 import { parsePersonioBoard,parsePersonioDetail } from './personio-html.js';
@@ -39,7 +40,7 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   if(source.ats==='regional-commerce')return ['scheel-native','fahrrad-inline','unimess-native'].includes(source.detail_template)?fetchLocalRetail(source,client,response,checkRobots,previous,now):source.detail_template==='falch-native'?fetchFalch(source,client,response,checkRobots,previous,now):fetchCommerce(source,client,response,checkRobots,previous,now);
   if(source.ats==='trade-industry')return fetchTrade(source,client,response,checkRobots,previous,now);
   if(source.ats==='regional-native')return fetchRegional(source,client,response,checkRobots,previous,now);
-  if(source.ats==='native-approved')return ['bergzeit-feed','lodenfrey-native','teamviewer-native'].includes(source.detail_template)?fetchSouthern(source,client,response,checkRobots,previous,now):fetchNative(source,client,response,checkRobots,previous,now);
+  if(source.ats==='native-approved')return ['wiedenmann-watch','centrotherm-watch','suedpack-watch'].includes(source.detail_template)?fetchWatch(source,client,response,checkRobots,previous,now):['bergzeit-feed','lodenfrey-native','teamviewer-native'].includes(source.detail_template)?fetchSouthern(source,client,response,checkRobots,previous,now):fetchNative(source,client,response,checkRobots,previous,now);
   if(source.ats==='jobicy-api')return fetchJobicy(source,client,response,checkRobots,previous);
   if(source.ats==='arbeitnow-api')return fetchArbeitnow(source,client,response,checkRobots);
   if(source.ats==='vodafone-public')return fetchVodafone(source,client,response,checkRobots,previous,now);

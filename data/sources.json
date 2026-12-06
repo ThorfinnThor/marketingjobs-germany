@@ -5662,5 +5662,111 @@
     "robots_reviewed_at": "2026-12-02T17:25:10.282Z",
     "verified_at": "2026-12-02T17:25:10.282Z",
     "language": "de"
+  },
+  {
+    "id": "wiedenmann-watch",
+    "company_id": "wiedenmann",
+    "ats": "native-approved",
+    "detail_template": "wiedenmann-watch",
+    "board_identifier": "wiedenmann",
+    "board_url": "https://wiedenmann.com/karriere/",
+    "endpoint": "https://wiedenmann.com/karriere/",
+    "allowed_hosts": [
+      "wiedenmann.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://wiedenmann.com/karriere/",
+      "target": "https://wiedenmann.com/karriere/",
+      "method": "Official complete first career accordion4 actual vacancies, exact unique PDF identities. Remaining accordions training/study excluded. No current marketing role required. PDF-only marketing discoveries raise explicit manual-detail review rather than infer workplace/tasks."
+    },
+    "endpoint_verified_at": "2026-12-06T13:14:43.043Z",
+    "terms_reviewed_at": "2026-12-06T13:14:43.043Z",
+    "terms_urls": [
+      "https://wiedenmann.com/impressum/",
+      "https://wiedenmann.com/agbs/"
+    ],
+    "terms_review_method": "Current full imprint and linked applicable terms scope reviewed. Wiedenmann shopping/security-reporting, centrotherm privacy plus supply/service documents, SÜDPACK sales contracts and protected original media/text. No observed explicit general metadata/data/automation/private-only restriction. Facts and own summaries only; no original descriptions or media republished.",
+    "robots_url": "https://wiedenmann.com/robots.txt",
+    "robots_reviewed_at": "2026-12-06T13:14:43.043Z",
+    "verified_at": "2026-12-06T13:14:43.043Z",
+    "language": "de",
+    "check_empty_daily": true
+  },
+  {
+    "id": "centrotherm-watch",
+    "company_id": "centrotherm",
+    "ats": "native-approved",
+    "detail_template": "centrotherm-watch",
+    "board_identifier": "centrotherm",
+    "board_url": "https://www.centrotherm.de/de/karriere/offene-stellen",
+    "endpoint": "https://www.centrotherm.de/de/karriere/offene-stellen",
+    "allowed_hosts": [
+      "www.centrotherm.de",
+      "jobdb.softgarden.de"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.centrotherm.de/de/karriere",
+      "target": "https://www.centrotherm.de/de/karriere/offene-stellen",
+      "method": "Official career page exact full Stellenangebote link; full SSR unfiltered23 cards, no pager. Actual workplace from each card; direct canonical H1/tasks/profile and Softgarden application jp identity checked. Homepage preview9 is not complete."
+    },
+    "endpoint_verified_at": "2026-12-06T13:14:43.043Z",
+    "terms_reviewed_at": "2026-12-06T13:14:43.043Z",
+    "terms_urls": [
+      "https://www.centrotherm.de/de/impressum",
+      "https://www.centrotherm.de/de/datenschutz-agb"
+    ],
+    "terms_review_method": "Current full imprint and linked applicable terms scope reviewed. Wiedenmann shopping/security-reporting, centrotherm privacy plus supply/service documents, SÜDPACK sales contracts and protected original media/text. No observed explicit general metadata/data/automation/private-only restriction. Facts and own summaries only; no original descriptions or media republished.",
+    "robots_url": "https://www.centrotherm.de/robots.txt",
+    "robots_reviewed_at": "2026-12-06T13:14:43.043Z",
+    "verified_at": "2026-12-06T13:14:43.043Z",
+    "language": "de",
+    "withheld_job_ids": [
+      "68803055"
+    ],
+    "withheld_job_reasons": {
+      "68803055": "ERP/CRM/Salesforce Inhouse Consultant: IT-System-/Business-Applications-Rolle; keine belegte eigene Marketingkampagne. Nicht als CRM-Marketing veröffentlichen."
+    },
+    "check_empty_daily": true
+  },
+  {
+    "id": "suedpack-watch",
+    "company_id": "suedpack",
+    "ats": "native-approved",
+    "detail_template": "suedpack-watch",
+    "board_identifier": "suedpack",
+    "board_url": "https://career.suedpack.com/de?reset_search=1",
+    "endpoint": "https://career.suedpack.com/de?reset_search=1",
+    "allowed_hosts": [
+      "career.suedpack.com"
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.suedpack.com/de/karriere",
+      "target": "https://career.suedpack.com/de?reset_search=1",
+      "method": "Exact official career outbound link to career.suedpack.com/de?reset_search=1. Current full42 Rexx articles agree with data-count/data-all-count42, load-more hidden. Role-specific JobPosting responsibilities/qualifications, canonical, native application identity and actual country required for future publishing."
+    },
+    "endpoint_verified_at": "2026-12-06T13:14:43.043Z",
+    "terms_reviewed_at": "2026-12-06T13:14:43.043Z",
+    "terms_urls": [
+      "https://www.suedpack.com/de/impressum",
+      "https://www.suedpack.com/de/agbs"
+    ],
+    "terms_review_method": "Current full imprint and linked applicable terms scope reviewed. Wiedenmann shopping/security-reporting, centrotherm privacy plus supply/service documents, SÜDPACK sales contracts and protected original media/text. No observed explicit general metadata/data/automation/private-only restriction. Facts and own summaries only; no original descriptions or media republished.",
+    "robots_url": "https://career.suedpack.com/robots.txt",
+    "robots_reviewed_at": "2026-12-06T13:14:43.043Z",
+    "verified_at": "2026-12-06T13:14:43.043Z",
+    "language": "de",
+    "check_empty_daily": true
   }
 ]

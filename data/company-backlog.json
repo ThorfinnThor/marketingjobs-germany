@@ -8752,9 +8752,29 @@
     "company_id": "jermi",
     "name": "JERMI",
     "careers_url": "https://www.jermi.de/karriere/",
-    "status": "researched-no-current-match",
-    "verified_at": "2026-10-27T15:20:42.725Z",
-    "reason": "Productmanagement204 is documentation/packaging regulation, no demonstrated marketing work."
+    "status": "held_explicit_reuse_restriction",
+    "verified_at": "2026-12-06T13:14:43.043Z",
+    "reason": "Productmanagement204 is documentation/packaging regulation, no demonstrated marketing work.",
+    "publication_mode": "withheld",
+    "requires_current_marketing_job": false,
+    "blockers": [
+      "Private/noncommercial page-download/copy restriction."
+    ],
+    "latest_dec06_onboarding": {
+      "company_id": "jermi",
+      "name": "JERMI",
+      "status": "held_explicit_reuse_restriction",
+      "verified_at": "2026-12-06T13:14:43.043Z",
+      "publication_mode": "withheld",
+      "requires_current_marketing_job": false,
+      "terms_urls": [
+        "https://www.jermi.de/impressum/"
+      ],
+      "blockers": [
+        "Private/noncommercial page-download/copy restriction."
+      ],
+      "next_action": "Written employer/rights-holder reuse permission or expressly licensed source required; no ATS workaround."
+    }
   },
   {
     "company_id": "liqui-moly",
@@ -8995,14 +9015,10 @@
     "official_website": "https://www.wieland.com",
     "careers_url": "https://www.wieland.com/de/karriere",
     "board_url": "https://jobs.wieland.com/de/p/ulm-jobs/jobs",
-    "status": "researched-pending",
-    "verified_at": "2026-10-27T18:32:16.733Z",
+    "status": "blocked_technical_source_unverified",
+    "verified_at": "2026-12-06T13:14:43.043Z",
     "blockers": [
-      "robots_unverified",
-      "terms_unresolved",
-      "exact_regional_board_embed_unverified",
-      "pagination_technical_validation",
-      "no_confirmed_eligible_core_role"
+      "Exact official d.vinci jobWidgetLoader currently returns an error-renderer only, no collection/endpoint. No alternate unverified regional board activated."
     ],
     "terms": {
       "urls": [],
@@ -9076,6 +9092,20 @@
         "no_confirmed_eligible_core_role"
       ],
       "verified_at": "2026-10-27T17:57:15Z"
+    },
+    "requires_current_marketing_job": false,
+    "latest_dec06_onboarding": {
+      "company_id": "wieland",
+      "name": "Wieland-Werke AG",
+      "status": "blocked_technical_source_unverified",
+      "verified_at": "2026-12-06T13:14:43.043Z",
+      "publication_mode": "withheld",
+      "careers_url": "https://www.wieland.com/de/karriere/stellenangebote/jobs",
+      "requires_current_marketing_job": false,
+      "blockers": [
+        "Exact official d.vinci jobWidgetLoader currently returns an error-renderer only, no collection/endpoint. No alternate unverified regional board activated."
+      ],
+      "next_action": "Resolve exact original current source and completeness within existing access/host/TLS/robots budgets."
     }
   },
   {
@@ -10585,9 +10615,9 @@
   {
     "company_id": "handtmann",
     "name": "Handtmann",
-    "status": "researched-pending",
+    "status": "blocked_technical_source_unverified",
     "publication_mode": "withheld",
-    "verified_at": "2026-10-27T21:10:54.528Z",
+    "verified_at": "2026-12-06T13:14:43.043Z",
     "latest_local_research": {
       "name": "Handtmann",
       "official_website": "https://www.handtmann.com/",
@@ -10602,20 +10632,56 @@
       },
       "pagination": "Current complete primary list unavailable in reader; no estimated jobs or old26-row2025 list imported.",
       "terms_robots": "Prior primary-access/rights status remains unresolved; no alternate ATS requested."
+    },
+    "requires_current_marketing_job": false,
+    "blockers": [
+      "Safe direct HTTP406; web reader only shell/navigation, no complete collection. No blocked access bypass or old PDF import."
+    ],
+    "latest_dec06_onboarding": {
+      "company_id": "handtmann",
+      "name": "Handtmann",
+      "status": "blocked_technical_source_unverified",
+      "verified_at": "2026-12-06T13:14:43.043Z",
+      "publication_mode": "withheld",
+      "careers_url": "https://www.handtmann.com/karriere",
+      "requires_current_marketing_job": false,
+      "blockers": [
+        "Safe direct HTTP406; web reader only shell/navigation, no complete collection. No blocked access bypass or old PDF import."
+      ],
+      "next_action": "Resolve exact original current source and completeness within existing access/host/TLS/robots budgets."
     }
   },
   {
     "company_id": "rentschler-biopharma",
     "name": "Rentschler Biopharma",
-    "status": "researched-pending",
+    "status": "held_explicit_reuse_restriction",
     "publication_mode": "withheld",
-    "verified_at": "2026-10-27T21:10:54.528Z",
+    "verified_at": "2026-12-06T13:14:43.043Z",
     "latest_local_research": {
       "name": "Rentschler Biopharma",
       "official_website": "https://www.rentschler-biopharma.com/",
       "status": "preserved_explicit_personal_noncommercial_hold",
       "terms_url": "https://www.rentschler-biopharma.com/de-de/metaseiten/nutzungsbedingungen/",
       "evidence": "Prior reviewed personal/noncommercial-copy restriction remains held. No new access or ATS workaround; no current job count asserted."
+    },
+    "requires_current_marketing_job": false,
+    "blockers": [
+      "Use of information/documents limited to personal noncommercial use; written permission otherwise."
+    ],
+    "latest_dec06_onboarding": {
+      "company_id": "rentschler-biopharma",
+      "name": "Rentschler Biopharma",
+      "status": "held_explicit_reuse_restriction",
+      "verified_at": "2026-12-06T13:14:43.043Z",
+      "publication_mode": "withheld",
+      "requires_current_marketing_job": false,
+      "terms_urls": [
+        "https://www.rentschler-biopharma.com/de-de/metaseiten/nutzungsbedingungen/"
+      ],
+      "blockers": [
+        "Use of information/documents limited to personal noncommercial use; written permission otherwise."
+      ],
+      "next_action": "Written employer/rights-holder reuse permission or expressly licensed source required; no ATS workaround."
     }
   },
   {
@@ -11711,9 +11777,9 @@
   {
     "company_id": "prolux",
     "name": "ProLux Systemtechnik GmbH & Co. KG",
-    "status": "backlog_no_matching_role",
+    "status": "held_explicit_reuse_restriction",
     "publication_mode": "withheld",
-    "verified_at": "2026-10-27T21:50:46.139Z",
+    "verified_at": "2026-12-06T13:14:43.043Z",
     "latest_regional_research": {
       "id": "prolux",
       "priority": 5,
@@ -11746,14 +11812,33 @@
       "next_action": "Aktuell keine passende Rolle; keine Aktivierung für die allgemeine Aussage Marketing/SEO als Abteilung.",
       "recommendation": "backlog_no_matching_role",
       "verified_at": "2026-10-27T21:37:11Z"
+    },
+    "requires_current_marketing_job": false,
+    "blockers": [
+      "Commercial storage/use/redistribution requires explicit approval; any website-content use requires consent."
+    ],
+    "latest_dec06_onboarding": {
+      "company_id": "prolux",
+      "name": "ProLux Systemtechnik GmbH & Co. KG",
+      "status": "held_explicit_reuse_restriction",
+      "verified_at": "2026-12-06T13:14:43.043Z",
+      "publication_mode": "withheld",
+      "requires_current_marketing_job": false,
+      "terms_urls": [
+        "https://www.prolux.de/impressum"
+      ],
+      "blockers": [
+        "Commercial storage/use/redistribution requires explicit approval; any website-content use requires consent."
+      ],
+      "next_action": "Written employer/rights-holder reuse permission or expressly licensed source required; no ATS workaround."
     }
   },
   {
     "company_id": "griffwerk",
     "name": "Griffwerk GmbH",
-    "status": "held-policy",
+    "status": "held_explicit_reuse_restriction",
     "publication_mode": "withheld",
-    "verified_at": "2026-10-27T21:50:46.139Z",
+    "verified_at": "2026-12-06T13:14:43.043Z",
     "latest_regional_research": {
       "id": "griffwerk",
       "priority": 6,
@@ -11802,8 +11887,24 @@
       "verified_at": "2026-10-27T21:37:11Z"
     },
     "blockers": [
-      "Explicit private/noncommercial page download/copy restriction; no ATS bypass."
-    ]
+      "Downloads/copies restricted to private noncommercial use."
+    ],
+    "requires_current_marketing_job": false,
+    "latest_dec06_onboarding": {
+      "company_id": "griffwerk",
+      "name": "Griffwerk GmbH",
+      "status": "held_explicit_reuse_restriction",
+      "verified_at": "2026-12-06T13:14:43.043Z",
+      "publication_mode": "withheld",
+      "requires_current_marketing_job": false,
+      "terms_urls": [
+        "https://www.griffwerk.de/impressum/"
+      ],
+      "blockers": [
+        "Downloads/copies restricted to private noncommercial use."
+      ],
+      "next_action": "Written employer/rights-holder reuse permission or expressly licensed source required; no ATS workaround."
+    }
   },
   {
     "company_id": "gaiser",
@@ -12592,7 +12693,7 @@
   },
   {
     "company_id": "noerpel",
-    "name": "Noerpel",
+    "name": "Noerpel SE",
     "publication_mode": "withheld",
     "latest_regional_round3_research": {
       "name": "Noerpel",
@@ -12601,8 +12702,27 @@
       "marketing_jobs": 0,
       "evidence": "Own complete current table reviewed, logistics/IT/sales/training. Older secondary Internal Communications Manager Ulm vacancy absent from original collection, excluded."
     },
-    "verified_at": "2026-10-28T09:31:55.892Z",
-    "status": "verified_current_zero_marketing"
+    "verified_at": "2026-12-06T13:14:43.043Z",
+    "status": "held_explicit_reuse_restriction",
+    "requires_current_marketing_job": false,
+    "blockers": [
+      "Information/data reproduction requires prior approval; private/noncommercial page-copy restriction."
+    ],
+    "latest_dec06_onboarding": {
+      "company_id": "noerpel",
+      "name": "Noerpel SE",
+      "status": "held_explicit_reuse_restriction",
+      "verified_at": "2026-12-06T13:14:43.043Z",
+      "publication_mode": "withheld",
+      "requires_current_marketing_job": false,
+      "terms_urls": [
+        "https://noerpel.de/metanavi/impressum-datenschutz/"
+      ],
+      "blockers": [
+        "Information/data reproduction requires prior approval; private/noncommercial page-copy restriction."
+      ],
+      "next_action": "Written employer/rights-holder reuse permission or expressly licensed source required; no ATS workaround."
+    }
   },
   {
     "company_id": "hermann-bantleon-gmbh",
@@ -13370,8 +13490,8 @@
   {
     "company_id": "mayser",
     "name": "Mayser GmbH & Co. KG",
-    "status": "two_nonmarketing_rows_seen_then503_no_definitive_global_zero",
-    "verified_at": "2026-10-28T14:05:10.173Z",
+    "status": "held_explicit_reuse_restriction",
+    "verified_at": "2026-12-06T13:14:43.043Z",
     "publication_mode": "withheld",
     "latest_regional_round5_research": {
       "name": "Mayser GmbH & Co. KG",
@@ -13387,14 +13507,33 @@
       ],
       "regional_context": "Ulm actual SAP job is IT rather than marketing.",
       "id": "mayser"
+    },
+    "requires_current_marketing_job": false,
+    "blockers": [
+      "Redistribution, reproduction and exploitation/communication of website contents expressly forbidden without permission."
+    ],
+    "latest_dec06_onboarding": {
+      "company_id": "mayser",
+      "name": "Mayser GmbH & Co. KG",
+      "status": "held_explicit_reuse_restriction",
+      "verified_at": "2026-12-06T13:14:43.043Z",
+      "publication_mode": "withheld",
+      "requires_current_marketing_job": false,
+      "terms_urls": [
+        "https://www.mayser.com/de/impressum"
+      ],
+      "blockers": [
+        "Redistribution, reproduction and exploitation/communication of website contents expressly forbidden without permission."
+      ],
+      "next_action": "Written employer/rights-holder reuse permission or expressly licensed source required; no ATS workaround."
     }
   },
   {
     "company_id": "wiedenmann",
     "name": "Wiedenmann GmbH",
-    "status": "verified_current_native_list_no_marketing",
-    "verified_at": "2026-10-28T14:05:10.173Z",
-    "publication_mode": "withheld",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-06T13:14:43.043Z",
+    "publication_mode": "metadata-only-approved",
     "latest_regional_round5_research": {
       "name": "Wiedenmann GmbH",
       "official_website": "https://wiedenmann.com/",
@@ -13413,14 +13552,32 @@
         "runtime_robots_before_future_activation"
       ],
       "id": "wiedenmann"
+    },
+    "requires_current_marketing_job": false,
+    "blockers": [],
+    "latest_dec06_onboarding": {
+      "company_id": "wiedenmann",
+      "name": "Wiedenmann GmbH",
+      "status": "active_metadata_only",
+      "source_id": "wiedenmann-watch",
+      "verified_at": "2026-12-06T13:14:43.043Z",
+      "official_website": "https://wiedenmann.com/",
+      "careers_url": "https://wiedenmann.com/karriere/",
+      "publication_mode": "metadata-only-approved",
+      "requires_current_marketing_job": false,
+      "evidence": "Official complete first career accordion4 actual vacancies, exact unique PDF identities. Remaining accordions training/study excluded. No current marketing role required. PDF-only marketing discoveries raise explicit manual-detail review rather than infer workplace/tasks.",
+      "terms_urls": [
+        "https://wiedenmann.com/impressum/",
+        "https://wiedenmann.com/agbs/"
+      ]
     }
   },
   {
     "company_id": "centrotherm",
     "name": "centrotherm international AG",
-    "status": "current_visible_nonmarketing_list_no_verified_match",
-    "verified_at": "2026-10-28T14:05:10.173Z",
-    "publication_mode": "withheld",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-06T13:14:43.043Z",
+    "publication_mode": "metadata-only-approved",
     "latest_regional_round5_research": {
       "name": "centrotherm international AG",
       "official_website": "https://www.centrotherm.de/",
@@ -13439,6 +13596,24 @@
         "full_linked_terms_pending"
       ],
       "id": "centrotherm"
+    },
+    "requires_current_marketing_job": false,
+    "blockers": [],
+    "latest_dec06_onboarding": {
+      "company_id": "centrotherm",
+      "name": "centrotherm international AG",
+      "status": "active_metadata_only",
+      "source_id": "centrotherm-watch",
+      "verified_at": "2026-12-06T13:14:43.043Z",
+      "official_website": "https://www.centrotherm.de/",
+      "careers_url": "https://www.centrotherm.de/de/karriere",
+      "publication_mode": "metadata-only-approved",
+      "requires_current_marketing_job": false,
+      "evidence": "Official career page exact full Stellenangebote link; full SSR unfiltered23 cards, no pager. Actual workplace from each card; direct canonical H1/tasks/profile and Softgarden application jp identity checked. Homepage preview9 is not complete.",
+      "terms_urls": [
+        "https://www.centrotherm.de/de/impressum",
+        "https://www.centrotherm.de/de/datenschutz-agb"
+      ]
     }
   },
   {
@@ -14028,15 +14203,33 @@
   {
     "company_id": "suedpack",
     "name": "SÜDPACK Verpackungen SE & Co. KG",
-    "status": "current_native_list_no_confirmed_marketing_role",
-    "verified_at": "2026-10-28T14:05:10.173Z",
-    "publication_mode": "withheld",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-06T13:14:43.043Z",
+    "publication_mode": "metadata-only-approved",
     "latest_regional_round5_research": {
       "name": "SÜDPACK Verpackungen SE & Co. KG",
       "careers_url": "https://career.suedpack.com/job-offers.html",
       "evidence": "Current native list reviewed; marketing navigation/filter alone not a vacancy. Native media design apprenticeship lacks own marketing-campaign tasks; digital-business study not an actual marketing job. No matching role imported.",
       "status": "current_native_list_no_confirmed_marketing_role",
       "id": "suedpack"
+    },
+    "requires_current_marketing_job": false,
+    "blockers": [],
+    "latest_dec06_onboarding": {
+      "company_id": "suedpack",
+      "name": "SÜDPACK Verpackungen SE & Co. KG",
+      "status": "active_metadata_only",
+      "source_id": "suedpack-watch",
+      "verified_at": "2026-12-06T13:14:43.043Z",
+      "official_website": "https://www.suedpack.com/",
+      "careers_url": "https://www.suedpack.com/de/karriere",
+      "publication_mode": "metadata-only-approved",
+      "requires_current_marketing_job": false,
+      "evidence": "Exact official career outbound link to career.suedpack.com/de?reset_search=1. Current full42 Rexx articles agree with data-count/data-all-count42, load-more hidden. Role-specific JobPosting responsibilities/qualifications, canonical, native application identity and actual country required for future publishing.",
+      "terms_urls": [
+        "https://www.suedpack.com/de/impressum",
+        "https://www.suedpack.com/de/agbs"
+      ]
     }
   },
   {
@@ -16215,6 +16408,56 @@
       ],
       "endpoint": "https://pafory.jobs.personio.de/",
       "notes": "Official contacts and imprint footer Karriere links exact pafory.jobs.personio.de. Historical contact-body yuniqu link not substituted. XML404; existing full counted native Personio HTML5 plus matching JobPosting details4, actual Stuttgart."
+    }
+  },
+  {
+    "company_id": "schwenk",
+    "name": "SCHWENK",
+    "status": "held_explicit_reuse_restriction",
+    "publication_mode": "withheld",
+    "verified_at": "2026-12-06T13:14:43.043Z",
+    "requires_current_marketing_job": false,
+    "blockers": [
+      "Website content copying/forwarding/other use expressly private-only unless otherwise stated."
+    ],
+    "latest_dec06_onboarding": {
+      "company_id": "schwenk",
+      "name": "SCHWENK",
+      "status": "held_explicit_reuse_restriction",
+      "verified_at": "2026-12-06T13:14:43.043Z",
+      "publication_mode": "withheld",
+      "requires_current_marketing_job": false,
+      "terms_urls": [
+        "https://www.schwenk.de/impressum/"
+      ],
+      "blockers": [
+        "Website content copying/forwarding/other use expressly private-only unless otherwise stated."
+      ],
+      "next_action": "Written employer/rights-holder reuse permission or expressly licensed source required; no ATS workaround."
+    }
+  },
+  {
+    "company_id": "bosch-rexroth",
+    "name": "Bosch Rexroth AG",
+    "status": "blocked_technical_source_unverified",
+    "publication_mode": "withheld",
+    "verified_at": "2026-12-06T13:14:43.043Z",
+    "requires_current_marketing_job": false,
+    "blockers": [
+      "Safe direct source exceeds four-redirect limit; web reader does not establish concrete complete source endpoint. German legal page links9-page digital-service conditions; no applicability inferred from Swiss or marketplace sites."
+    ],
+    "latest_dec06_onboarding": {
+      "company_id": "bosch-rexroth",
+      "name": "Bosch Rexroth AG",
+      "status": "blocked_technical_source_unverified",
+      "verified_at": "2026-12-06T13:14:43.043Z",
+      "publication_mode": "withheld",
+      "careers_url": "https://www.boschrexroth.com/de/de/jobs-und-karriere/",
+      "requires_current_marketing_job": false,
+      "blockers": [
+        "Safe direct source exceeds four-redirect limit; web reader does not establish concrete complete source endpoint. German legal page links9-page digital-service conditions; no applicability inferred from Swiss or marketplace sites."
+      ],
+      "next_action": "Resolve exact original current source and completeness within existing access/host/TLS/robots budgets."
     }
   }
 ]
