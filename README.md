@@ -1,5 +1,11 @@
 # MarketingJob Atlas
 
+## Arbeitgeber-Onboarding, 06.12.2026
+
+13 zuletzt genannte Arbeitgeber geprüft: Wiedenmann, centrotherm und SÜDPACK als Quellen aktiviert, auch ohne aktuelle Marketingtreffer. Sieben ausdrückliche Nutzungsbeschränkungen, drei technische Blocker bleiben dokumentiert. Rentschler ist weiterhin nicht aktiv. Neue Social-Media-/E-Learning-Stelle in Blaubeuren; aktueller geprüfter Gesamtbestand692. Keine aktuelle Marketingstelle als Onboarding-Voraussetzung. Für die drei neuen Quellen tägliche leere Wiederentdeckung markiert, unveränderte Budgets. Wiedenmann PDF-Entdeckung meldet neue Marketing-PDFs zur Detailprüfung; keine automatische ungeprüfte Veröffentlichung.
+
+213 Tests und11 Live-Prüfungen bestanden. [Audit](docs/employer-onboarding-2026-12-06.md) · [Veröffentlichung](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/47654183158)
+
 ## Aktueller Nachtrag: süddeutsche Arbeitgeber, 02.12.2026
 
 Drei neue direkte Quellen: EVO Fitness3 und Acture1 in München, PAFORY4 in Stuttgart. Acht zusätzliche eindeutige Stellen, davon zwei Performance-Marketing und sechs breitere Marketingrollen. Live-Bestand 763 bei393 Arbeitgebern;175 aktivierte/176 konfigurierte Quellen,412 dokumentierte Kandidaten. 204 Offline-Tests und19 gezielte Live-Prüfungen bestanden. Täglich03:17UTC, JSON ohne zusätzliche Datenbank.

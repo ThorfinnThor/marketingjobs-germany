@@ -1,5 +1,11 @@
 # Current handoff
 
+## Arbeitgeber-Onboarding, 06.12.2026
+
+13 zuletzt genannte Arbeitgeber geprüft: Wiedenmann, centrotherm und SÜDPACK als Quellen aktiviert, auch ohne aktuelle Marketingtreffer. Sieben ausdrückliche Nutzungsbeschränkungen, drei technische Blocker bleiben dokumentiert. Rentschler ist weiterhin nicht aktiv. Neue Social-Media-/E-Learning-Stelle in Blaubeuren; aktueller geprüfter Gesamtbestand692. Keine aktuelle Marketingstelle als Onboarding-Voraussetzung. Für die drei neuen Quellen tägliche leere Wiederentdeckung markiert, unveränderte Budgets. Wiedenmann PDF-Entdeckung meldet neue Marketing-PDFs zur Detailprüfung; keine automatische ungeprüfte Veröffentlichung.
+
+213 Tests und11 Live-Prüfungen bestanden. [Audit](docs/employer-onboarding-2026-12-06.md) · [Veröffentlichung](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/47654183158)
+
 Latest local recheck 02Dec2026: Carnegiea complete9 confirms existing2 Biberach jobs; no new unique jobs. Current publication https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/46971937305, code/snapshot 3d6eca5c5f97af34205d17442d6825a59ec147fe, hash 4184d176c83485b830a9d4d67e527fc0a6d8bc6fb36f0f589100406780101c4a. 204 tests/6 focused live checks. See docs/ulm-local-check-2026-12-02.md. Griffwerk has dynamic BITE widget, empty reader is not zero; explicit private/noncommercial page-copy restriction held. Diehl current DE-marketing collection2 contains other titles, old Laupheim role not a current list member; existing narrow detail parser partial retained lastgood. Do not inflate regional counts from PVS Neckarsulm->Blaustein secondary relabel or old Uhlmann2061. Region not exhausted.
 
 ## Aktueller Nachtrag: süddeutsche Arbeitgeber, 02.12.2026
