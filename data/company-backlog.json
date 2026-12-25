@@ -1443,37 +1443,53 @@
     "employer_type": "agency",
     "official_website": "https://construktiv.de/",
     "careers_url": "https://construktiv.de/jobs/",
-    "ats": "personio",
-    "board_identifier": "construktiv-gmbh",
-    "board_url": "https://construktiv-gmbh.jobs.personio.com/",
-    "endpoint": null,
-    "endpoint_verified": false,
-    "official_link_verified": false,
+    "ats": "native-approved",
+    "board_identifier": "construktiv",
+    "board_url": "https://construktiv.de/jobs/",
+    "endpoint": "https://construktiv.de/jobs/",
+    "endpoint_verified": true,
+    "official_link_verified": true,
     "official_link_evidence": {
       "url": "https://construktiv.de/jobs/",
-      "target": "https://construktiv-gmbh.jobs.personio.com/",
-      "method": "Exact ATS board observed in web research, but official-site to ATS link requires raw HTML/iframe verification before activation. Do not treat as approved."
+      "target": "https://construktiv.de/jobs/",
+      "method": "Native employer listing and direct detail pages verified against title, application link/form and assigned workplace. Department overlays, anchors and individual JobPostings with direct employer application. No training pools."
     },
-    "de_connection": null,
-    "example_role": null,
-    "verified_at": "2026-10-26T22:45:05.962Z",
+    "de_connection": {
+      "evidence": "Bremen",
+      "url": "https://construktiv.de/jobs/"
+    },
+    "example_role": {
+      "title": "Trainee Social Media Marketing (m/w/d)",
+      "evidence_url": "https://construktiv.de/jobs/2619756-trainee-social-media-marketing-m-w-d/",
+      "status": "verified current marketing vacancy"
+    },
+    "verified_at": "2026-12-25T12:26:06.228Z",
     "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
-    "status": "pending",
-    "publication_mode": "metadata-only-proposed",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
     "robots": {
-      "url": null,
-      "status": "unverified",
-      "policy": null
+      "url": "https://construktiv.de/robots.txt",
+      "policy": "checked_at_import"
     },
     "terms": {
-      "status": "unverified-or-restricted",
-      "urls": [],
-      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:26:06.228Z",
+      "urls": [
+        "https://construktiv.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
       "full_description_republication": false
     },
-    "blockers": [
-      "Official provenance missing"
-    ]
+    "blockers": [],
+    "source_id": "construktiv-direct",
+    "requires_current_marketing_job": false,
+    "latest_dec25_onboarding": {
+      "source_id": "construktiv-direct",
+      "registry_company_id": "construktiv",
+      "checked_at": "2026-12-25T12:26:06.228Z",
+      "board_size": 12,
+      "eligible_before_dedup": 7
+    }
   },
   {
     "company_id": "contentful",
@@ -5455,37 +5471,54 @@
     "employer_type": "agency",
     "official_website": "https://www.s-f.family/",
     "careers_url": "https://www.s-f.family/jobs",
-    "ats": "personio",
+    "ats": "native-approved",
     "board_identifier": "scholz-friends",
-    "board_url": "https://scholz-friends.jobs.personio.com/",
-    "endpoint": null,
-    "endpoint_verified": false,
-    "official_link_verified": false,
+    "board_url": "https://www.s-f.family/jobs",
+    "endpoint": "https://www.s-f.family/jobs",
+    "endpoint_verified": true,
+    "official_link_verified": true,
     "official_link_evidence": {
       "url": "https://www.s-f.family/jobs",
-      "target": "https://scholz-friends.jobs.personio.com/",
-      "method": "Exact ATS board observed in web research, but official-site to ATS link requires raw HTML/iframe verification before activation. Do not treat as approved."
+      "target": "https://www.s-f.family/jobs",
+      "method": "Native employer listing and direct detail pages verified against title, application link/form and assigned workplace. All linked result pages, no speculative or freelance pools."
     },
-    "de_connection": null,
-    "example_role": null,
-    "verified_at": "2026-10-26T22:45:05.962Z",
+    "de_connection": {
+      "evidence": "Hamburg, Berlin, Stuttgart",
+      "url": "https://www.s-f.family/jobs"
+    },
+    "example_role": {
+      "title": "(Junior) Content Creator – Circus by Scholz & Friends (all genders)",
+      "evidence_url": "https://www.s-f.family/jobs/junior-content-creator-circus-by-scholz-friends-all-genders-2898569",
+      "status": "verified current marketing vacancy"
+    },
+    "verified_at": "2026-12-25T12:26:06.228Z",
     "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
-    "status": "pending",
-    "publication_mode": "metadata-only-proposed",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
     "robots": {
-      "url": null,
-      "status": "unverified",
-      "policy": null
+      "url": "https://www.s-f.family/robots.txt",
+      "policy": "checked_at_import"
     },
     "terms": {
-      "status": "unverified-or-restricted",
-      "urls": [],
-      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:26:06.228Z",
+      "urls": [
+        "https://www.s-f.family/impressum",
+        "https://www.s-f.family/agb"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
       "full_description_republication": false
     },
-    "blockers": [
-      "Official provenance missing"
-    ]
+    "blockers": [],
+    "source_id": "scholz-friends-direct",
+    "requires_current_marketing_job": false,
+    "latest_dec25_onboarding": {
+      "source_id": "scholz-friends-direct",
+      "registry_company_id": "scholz-friends",
+      "checked_at": "2026-12-25T12:26:06.228Z",
+      "board_size": 20,
+      "eligible_before_dedup": 3
+    }
   },
   {
     "company_id": "seokratie",
@@ -7423,22 +7456,54 @@
     "company_id": "ommax",
     "name": "OMMAX GmbH",
     "official_website": "https://www.ommax.com/",
-    "careers_url": "https://www.ommax.com/en_en/career/jobs-at-ommax",
-    "ats": "native-ommax",
-    "status": "pending",
-    "verified_at": "2026-10-27T12:26:01.971038+00:00",
-    "publication_mode": "not-approved",
+    "careers_url": "https://www.ommax.com/de_de/karriere",
+    "ats": "native-approved",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T12:26:06.228Z",
+    "publication_mode": "metadata-only-approved",
     "official_link_verified": true,
     "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:26:06.228Z",
       "urls": [
-        "https://www.ommax.com/en_en/terms-of-use"
+        "https://www.ommax.com/de_de/impressum"
       ],
-      "review_method": "Official terms of use link opened; substantive restriction review by parent pending. No full-text license inferred.",
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
       "full_description_republication": false
     },
-    "blockers": [
-      "pending_policy_or_runtime_verification"
-    ]
+    "blockers": [],
+    "employer_type": "agency",
+    "board_identifier": "ommax",
+    "board_url": "https://www.ommax.com/de_de/karriere/stellenangebote-bei-ommax",
+    "endpoint": "https://www.ommax.com/de_de/karriere/stellenangebote-bei-ommax",
+    "source_id": "ommax-direct",
+    "official_link_evidence": {
+      "url": "https://www.ommax.com/de_de/karriere",
+      "target": "https://www.ommax.com/de_de/karriere/stellenangebote-bei-ommax",
+      "method": "Native employer listing and direct detail pages verified against title, application link/form and assigned workplace. Checked specific jobs table and visible employer application form. German work sites from job rows only."
+    },
+    "endpoint_verified": true,
+    "requires_current_marketing_job": false,
+    "robots": {
+      "url": "https://www.ommax.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München, Berlin",
+      "url": "https://www.ommax.com/de_de/karriere"
+    },
+    "example_role": {
+      "title": "Manager Marketing Technology & E-Commerce (m/w/d)",
+      "evidence_url": "https://www.ommax.com/de_de/karriere/stellenangebote-bei-ommax/manager-marketing-technology-e-commerce-m-w-d",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "ommax-direct",
+      "registry_company_id": "ommax",
+      "checked_at": "2026-12-25T12:26:06.228Z",
+      "board_size": 56,
+      "eligible_before_dedup": 2
+    }
   },
   {
     "company_id": "efly",
@@ -19109,6 +19174,380 @@
       "checked_at": "2026-12-25T12:12:19.159Z",
       "board_size": 1,
       "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "amberra",
+    "name": "amberra GmbH",
+    "employer_type": "fintech",
+    "official_website": "https://amberra.de/",
+    "careers_url": "https://amberra.de/de/stellenanzeigen/senior-marketing-managerin/",
+    "ats": "personio",
+    "board_identifier": "amberra",
+    "board_url": "https://amberra.jobs.personio.de/",
+    "endpoint": "https://amberra.jobs.personio.de/xml",
+    "source_id": "amberra-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://amberra.de/de/stellenanzeigen/senior-marketing-managerin/",
+      "target": "https://amberra.jobs.personio.de/job/2602918?apply",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:22:22.137Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:22:22.137Z",
+      "urls": [
+        "https://amberra.de/de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://amberra.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin, Hamburg",
+      "url": "https://amberra.de/de/stellenanzeigen/senior-marketing-managerin/"
+    },
+    "example_role": {
+      "title": "Senior Growth Manager:in - all genders welcome",
+      "evidence_url": "https://amberra.jobs.personio.de/job/2602918",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "amberra-direct",
+      "registry_company_id": "amberra",
+      "checked_at": "2026-12-25T12:22:22.137Z",
+      "board_size": 2,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "feed-1734892c409e8523",
+    "name": "LogiTel GmbH",
+    "employer_type": "ecommerce",
+    "official_website": "https://www.logitel.de/",
+    "careers_url": "https://www.logitel.de/ueber-uns/karriere/",
+    "ats": "personio",
+    "board_identifier": "logitel",
+    "board_url": "https://logitel.jobs.personio.de/",
+    "endpoint": "https://logitel.jobs.personio.de/xml",
+    "source_id": "logitel-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.logitel.de/ueber-uns/karriere/",
+      "target": "https://logitel.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:22:22.137Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:22:22.137Z",
+      "urls": [
+        "https://www.logitel.de/agb.html",
+        "https://www.logitel.de/impressum.html"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://logitel.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Neumünster",
+      "url": "https://www.logitel.de/ueber-uns/karriere/"
+    },
+    "example_role": {
+      "title": "Leitung Kundenservice - Digitalisierung & Prozessoptimierung (m/w/d)",
+      "evidence_url": "https://logitel.jobs.personio.de/job/2945657",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "logitel-direct",
+      "registry_company_id": "feed-1734892c409e8523",
+      "checked_at": "2026-12-25T12:22:22.137Z",
+      "board_size": 1,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "travelworks",
+    "name": "TravelWorks (Travelplus Group GmbH)",
+    "employer_type": "digital_services",
+    "official_website": "https://www.travelworks.de/",
+    "careers_url": "https://www.travelworks.de/",
+    "ats": "personio-html",
+    "board_identifier": "travelworks",
+    "board_url": "https://travelworks.jobs.personio.de/",
+    "endpoint": "https://travelworks.jobs.personio.de/",
+    "source_id": "travelworks-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.travelworks.de/",
+      "target": "https://travelworks.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:22:22.137Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:22:22.137Z",
+      "urls": [
+        "https://www.travelworks.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://travelworks.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Münster",
+      "url": "https://www.travelworks.de/"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager (m/w/d)",
+      "evidence_url": "https://travelworks.jobs.personio.de/job/2724101",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "travelworks-direct",
+      "registry_company_id": "travelworks",
+      "checked_at": "2026-12-25T12:22:22.137Z",
+      "board_size": 2,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "bonnier-media",
+    "name": "Bonnier Media Deutschland GmbH",
+    "employer_type": "publishing",
+    "official_website": "https://www.bonnier.de/",
+    "careers_url": "https://www.bonnier.de/karriere",
+    "ats": "softgarden",
+    "board_identifier": "bonnier",
+    "board_url": "https://bonnier.softgarden.io/",
+    "endpoint": "https://bonnier.softgarden.io/",
+    "source_id": "bonnier-media-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.bonnier.de/karriere",
+      "target": "https://bonnier.softgarden.io/",
+      "method": "Bonnier Germany links its shared Softgarden board. Count and IDs checked. Named publishing houses matched between group page, card and JobPosting, one board for all firms."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:22:22.137Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:22:22.137Z",
+      "urls": [
+        "https://www.bonnier.de/impressum",
+        "https://bonnier.softgarden.io/imprint"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://bonnier.softgarden.io/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München, Hamburg und Stuttgart",
+      "url": "https://www.bonnier.de/karriere"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager*in (m/w/d) bei der Münchner Verlagsgruppe",
+      "evidence_url": "https://bonnier.softgarden.io/job/68841195/Performance-Marketing-Manager-in-m-w-d-bei-der-M%C3%BCnchner-Verlagsgruppe?jobDbPVId=294181083&l=en",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "bonnier-media-direct",
+      "registry_company_id": "bonnier-media",
+      "checked_at": "2026-12-25T12:22:22.137Z",
+      "board_size": 14,
+      "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "futrue-neurosciences",
+    "name": "FUTRUE Neurosciences",
+    "employer_type": "healthtech",
+    "official_website": "https://futrue-neurosciences.com/",
+    "careers_url": "https://futrue-neurosciences.com/",
+    "ats": "ashby",
+    "board_identifier": "futrue-neuroscience",
+    "board_url": "https://jobs.ashbyhq.com/futrue-neuroscience",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/futrue-neuroscience",
+    "source_id": "futrue-neurosciences-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://futrue-neurosciences.com/",
+      "target": "https://jobs.ashbyhq.com/futrue-neuroscience?utm_source=0GOKmgdOpd",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:29:05.205Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:29:05.205Z",
+      "urls": [
+        "https://futrue-neurosciences.com/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Gräfelfing und Garching bei München",
+      "url": "https://futrue-neurosciences.com/"
+    },
+    "example_role": {
+      "title": "Analog / Mixed-Signal IC Design Engineer Brain-Computer Interfaces",
+      "evidence_url": "https://jobs.ashbyhq.com/futrue-neuroscience/b63d431a-cc76-4e63-9116-b32aa2629c9e",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "futrue-neurosciences-direct",
+      "registry_company_id": "futrue-neurosciences",
+      "checked_at": "2026-12-25T12:29:05.205Z",
+      "board_size": 15,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "feed-7dcf17944e8c265a",
+    "name": "SE3",
+    "employer_type": "technology",
+    "official_website": "https://se3.ai/",
+    "careers_url": "https://se3.ai/careers/",
+    "ats": "ashby",
+    "board_identifier": "se3",
+    "board_url": "https://jobs.ashbyhq.com/se3",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/se3",
+    "source_id": "se3-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://se3.ai/careers/",
+      "target": "https://jobs.ashbyhq.com/se3",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:29:05.205Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:29:05.205Z",
+      "urls": [
+        "https://se3.ai/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München, Berlin",
+      "url": "https://se3.ai/careers/"
+    },
+    "example_role": {
+      "title": "Head of Marketing",
+      "evidence_url": "https://jobs.ashbyhq.com/se3/69824dfb-aaf6-4d62-9ced-198a8242ae83",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "se3-direct",
+      "registry_company_id": "feed-7dcf17944e8c265a",
+      "checked_at": "2026-12-25T12:29:05.205Z",
+      "board_size": 33,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "feed-8a28929ac7f9a17e",
+    "name": "Tide",
+    "employer_type": "fintech",
+    "official_website": "https://www.tide.co/",
+    "careers_url": "https://www.tide.co/de-DE/about/",
+    "ats": "greenhouse",
+    "board_identifier": "tide",
+    "board_url": "https://job-boards.greenhouse.io/tide",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/tide/jobs?content=true",
+    "source_id": "tide-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.tide.co/de-DE/about/",
+      "target": "https://job-boards.greenhouse.io/tide?offices%5B%5D=4052073003",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:29:05.205Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:29:05.205Z",
+      "urls": [
+        "https://www.tide.co/de-DE/terms/imprint/",
+        "https://www.tide.co/de-DE/terms/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://boards-api.greenhouse.io/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://www.tide.co/de-DE/about/"
+    },
+    "example_role": {
+      "title": "SEO Manager",
+      "evidence_url": "https://job-boards.greenhouse.io/tide/jobs/8223199003",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "tide-direct",
+      "registry_company_id": "feed-8a28929ac7f9a17e",
+      "checked_at": "2026-12-25T12:29:05.205Z",
+      "board_size": 81,
+      "eligible_before_dedup": 1
     }
   }
 ]

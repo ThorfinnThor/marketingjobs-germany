@@ -7853,5 +7853,338 @@
     "robots_reviewed_at": "2026-12-25T12:12:19.159Z",
     "verified_at": "2026-12-25T12:12:19.159Z",
     "discovery_only": true
+  },
+  {
+    "id": "amberra-direct",
+    "company_id": "amberra",
+    "ats": "personio",
+    "board_identifier": "amberra",
+    "board_url": "https://amberra.jobs.personio.de/",
+    "endpoint": "https://amberra.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "amberra.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://amberra.de/de/stellenanzeigen/senior-marketing-managerin/",
+      "target": "https://amberra.jobs.personio.de/job/2602918?apply",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:22:22.137Z",
+    "terms_reviewed_at": "2026-12-25T12:22:22.137Z",
+    "terms_urls": [
+      "https://amberra.de/de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://amberra.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:22:22.137Z",
+    "verified_at": "2026-12-25T12:22:22.137Z",
+    "role_sections": {
+      "2602918": {
+        "tasks": "Deine mission",
+        "profile": "Deine Skills"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-25T12:22:22.137Z",
+      "urls": [
+        "https://amberra.jobs.personio.de/job/2602918"
+      ],
+      "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
+    }
+  },
+  {
+    "id": "logitel-direct",
+    "company_id": "feed-1734892c409e8523",
+    "ats": "personio",
+    "board_identifier": "logitel",
+    "board_url": "https://logitel.jobs.personio.de/",
+    "endpoint": "https://logitel.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "logitel.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.logitel.de/ueber-uns/karriere/",
+      "target": "https://logitel.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:22:22.137Z",
+    "terms_reviewed_at": "2026-12-25T12:22:22.137Z",
+    "terms_urls": [
+      "https://www.logitel.de/agb.html",
+      "https://www.logitel.de/impressum.html"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://logitel.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:22:22.137Z",
+    "verified_at": "2026-12-25T12:22:22.137Z"
+  },
+  {
+    "id": "travelworks-direct",
+    "company_id": "travelworks",
+    "ats": "personio-html",
+    "board_identifier": "travelworks",
+    "board_url": "https://travelworks.jobs.personio.de/",
+    "endpoint": "https://travelworks.jobs.personio.de/",
+    "allowed_hosts": [
+      "travelworks.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.travelworks.de/",
+      "target": "https://travelworks.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "detail_template": "travelworks-html",
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:22:22.137Z",
+    "terms_reviewed_at": "2026-12-25T12:22:22.137Z",
+    "terms_urls": [
+      "https://www.travelworks.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://travelworks.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:22:22.137Z",
+    "verified_at": "2026-12-25T12:22:22.137Z"
+  },
+  {
+    "id": "bonnier-media-direct",
+    "company_id": "bonnier-media",
+    "ats": "softgarden",
+    "detail_template": "bonnier-publishers",
+    "publisher_companies": {
+      "CARLSEN Verlag GmbH": "carlsen-verlag",
+      "Münchner Verlagsgruppe": "muenchner-verlagsgruppe"
+    },
+    "board_identifier": "bonnier",
+    "board_url": "https://bonnier.softgarden.io/",
+    "endpoint": "https://bonnier.softgarden.io/",
+    "allowed_hosts": [
+      "bonnier.softgarden.io"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.bonnier.de/karriere",
+      "target": "https://bonnier.softgarden.io/",
+      "method": "Bonnier Germany links its shared Softgarden board. Count and IDs checked. Named publishing houses matched between group page, card and JobPosting, one board for all firms."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:22:22.137Z",
+    "terms_reviewed_at": "2026-12-25T12:22:22.137Z",
+    "terms_urls": [
+      "https://www.bonnier.de/impressum",
+      "https://bonnier.softgarden.io/imprint"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://bonnier.softgarden.io/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:22:22.137Z",
+    "verified_at": "2026-12-25T12:22:22.137Z"
+  },
+  {
+    "id": "construktiv-direct",
+    "company_id": "construktiv",
+    "ats": "native-approved",
+    "board_url": "https://construktiv.de/jobs/",
+    "endpoint": "https://construktiv.de/jobs/",
+    "board_identifier": "construktiv",
+    "detail_template": "construktiv-jobs",
+    "allowed_hosts": [
+      "construktiv.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://construktiv.de/jobs/",
+      "target": "https://construktiv.de/jobs/",
+      "method": "Native employer listing and direct detail pages verified against title, application link/form and assigned workplace. Department overlays, anchors and individual JobPostings with direct employer application. No training pools."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:26:06.228Z",
+    "terms_reviewed_at": "2026-12-25T12:26:06.228Z",
+    "terms_urls": [
+      "https://construktiv.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://construktiv.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:26:06.228Z",
+    "verified_at": "2026-12-25T12:26:06.228Z",
+    "withheld_job_ids": [
+      "2869494"
+    ],
+    "withheld_job_reasons": {
+      "2869494": "Sehr ähnliche Messenger-Aufgaben, gleicher Standort wie bei 2869363. Bis zur Klärung nur die spezifischere Anzeige veröffentlichen."
+    }
+  },
+  {
+    "id": "scholz-friends-direct",
+    "company_id": "scholz-friends",
+    "ats": "native-approved",
+    "board_url": "https://www.s-f.family/jobs",
+    "endpoint": "https://www.s-f.family/jobs",
+    "board_identifier": "scholz-friends",
+    "detail_template": "sf-jobs",
+    "allowed_hosts": [
+      "www.s-f.family"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.s-f.family/jobs",
+      "target": "https://www.s-f.family/jobs",
+      "method": "Native employer listing and direct detail pages verified against title, application link/form and assigned workplace. All linked result pages, no speculative or freelance pools."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:26:06.228Z",
+    "terms_reviewed_at": "2026-12-25T12:26:06.228Z",
+    "terms_urls": [
+      "https://www.s-f.family/impressum",
+      "https://www.s-f.family/agb"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.s-f.family/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:26:06.228Z",
+    "verified_at": "2026-12-25T12:26:06.228Z"
+  },
+  {
+    "id": "ommax-direct",
+    "company_id": "ommax",
+    "ats": "native-approved",
+    "board_url": "https://www.ommax.com/de_de/karriere/stellenangebote-bei-ommax",
+    "endpoint": "https://www.ommax.com/de_de/karriere/stellenangebote-bei-ommax",
+    "board_identifier": "ommax",
+    "detail_template": "ommax-jobs",
+    "allowed_hosts": [
+      "www.ommax.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.ommax.com/de_de/karriere",
+      "target": "https://www.ommax.com/de_de/karriere/stellenangebote-bei-ommax",
+      "method": "Native employer listing and direct detail pages verified against title, application link/form and assigned workplace. Checked specific jobs table and visible employer application form. German work sites from job rows only."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:26:06.228Z",
+    "terms_reviewed_at": "2026-12-25T12:26:06.228Z",
+    "terms_urls": [
+      "https://www.ommax.com/de_de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.ommax.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:26:06.228Z",
+    "verified_at": "2026-12-25T12:26:06.228Z"
+  },
+  {
+    "id": "futrue-neurosciences-direct",
+    "company_id": "futrue-neurosciences",
+    "ats": "ashby",
+    "board_identifier": "futrue-neuroscience",
+    "board_url": "https://jobs.ashbyhq.com/futrue-neuroscience",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/futrue-neuroscience",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://futrue-neurosciences.com/",
+      "target": "https://jobs.ashbyhq.com/futrue-neuroscience?utm_source=0GOKmgdOpd",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:29:05.205Z",
+    "terms_reviewed_at": "2026-12-25T12:29:05.205Z",
+    "terms_urls": [
+      "https://futrue-neurosciences.com/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:29:05.205Z",
+    "verified_at": "2026-12-25T12:29:05.205Z",
+    "withheld_job_ids": [
+      "d504e89e-0973-4b27-9d51-4e8d15b7dea8"
+    ],
+    "withheld_job_reasons": {
+      "d504e89e-0973-4b27-9d51-4e8d15b7dea8": "Schwerpunkt Personalgewinnung und Employer Branding. Keine klare eigenständige Produktmarketingrolle."
+    }
+  },
+  {
+    "id": "se3-direct",
+    "company_id": "feed-7dcf17944e8c265a",
+    "ats": "ashby",
+    "board_identifier": "se3",
+    "board_url": "https://jobs.ashbyhq.com/se3",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/se3",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://se3.ai/careers/",
+      "target": "https://jobs.ashbyhq.com/se3",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:29:05.205Z",
+    "terms_reviewed_at": "2026-12-25T12:29:05.205Z",
+    "terms_urls": [
+      "https://se3.ai/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:29:05.205Z",
+    "verified_at": "2026-12-25T12:29:05.205Z"
+  },
+  {
+    "id": "tide-direct",
+    "company_id": "feed-8a28929ac7f9a17e",
+    "ats": "greenhouse",
+    "board_identifier": "tide",
+    "board_url": "https://job-boards.greenhouse.io/tide",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/tide/jobs?content=true",
+    "allowed_hosts": [
+      "boards-api.greenhouse.io",
+      "job-boards.greenhouse.io"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.tide.co/de-DE/about/",
+      "target": "https://job-boards.greenhouse.io/tide?offices%5B%5D=4052073003",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:29:05.205Z",
+    "terms_reviewed_at": "2026-12-25T12:29:05.205Z",
+    "terms_urls": [
+      "https://www.tide.co/de-DE/terms/imprint/",
+      "https://www.tide.co/de-DE/terms/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://boards-api.greenhouse.io/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:29:05.205Z",
+    "verified_at": "2026-12-25T12:29:05.205Z"
   }
 ]

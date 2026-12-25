@@ -3,6 +3,11 @@ import { classify, extractSkills, seniority, categories } from './taxonomy.js';
 import { locations, germanyEligible, explicitGermanRemote } from './geo.js';
 
 export function normalizeJob(raw, source, now = new Date().toISOString()) {
+  if(raw.verified_publisher){
+    const company_id=source.publisher_companies?.[raw.verified_publisher];
+    if(source.detail_template!=='bonnier-publishers'||!company_id)throw new Error('Ungeprüfte Verlagszuordnung');
+    source={...source,company_id};
+  }
   if (!raw.id || !plain(raw.title) || !httpUrl(raw.url) || !httpUrl(raw.apply_url || raw.url)) throw new Error('Job-Pflichtfelder/URL ungültig');
   const title = plain(raw.title), description = plain(raw.description), classification = classify(title, description);
   const partner=source.multi_employer||source.ats==='arbeitnow-api',partnerLabel=source.partner_label||'Arbeitnow',partnerHome=source.partner_home||'https://www.arbeitnow.com/';

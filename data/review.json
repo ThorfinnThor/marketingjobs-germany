@@ -8561,6 +8561,74 @@
     "content_hash": "dc9eea2737c8e970cf3895f3e62b9442b36d143f324075e965f85f897c414ca8"
   },
   {
+    "id": "construktiv-direct:2869494",
+    "source_job_id": "2869494",
+    "company_id": "construktiv",
+    "source_id": "construktiv-direct",
+    "title": "Messenger Marketing Manager (m/w/d)",
+    "slug": "messenger-marketing-manager-m-w-d-77ca21193c",
+    "category": "marketing-management",
+    "focus": "broader",
+    "tags": [
+      "CRM",
+      "Marketing Automation",
+      "Zielgruppensegmentierung"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "CRM",
+        "evidence": "CRM"
+      },
+      {
+        "tag": "Marketing Automation",
+        "evidence": "Marketing Automation"
+      },
+      {
+        "tag": "Zielgruppensegmentierung",
+        "evidence": "Zielgruppensegmentierung"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Bremen",
+        "region": "Bremen",
+        "country": "DE",
+        "lon": 8.802,
+        "lat": 53.079
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "Messenger Marketing Manager (m/w/d). Angegebener Standort: Bremen. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://construktiv.de/jobs/2869494-messenger-marketing-manager-m-w-d/",
+    "apply_url": "https://construktiv.de/jobs/2869494-messenger-marketing-manager-m-w-d/bewerben/",
+    "date_posted": "2026-10-30T00:00:00.000Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T12:29:23.179Z",
+    "last_seen": "2026-12-25T12:29:23.179Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "marketing-management",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: Marketing Management / Strategie",
+        "Sehr ähnliche Messenger-Aufgaben, gleicher Standort wie bei 2869363. Bis zur Klärung nur die spezifischere Anzeige veröffentlichen."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "ad0ef939bb79484364afc52790fa4aa84fe10d4110b45915033b0d428e2e8315"
+  },
+  {
     "id": "dept-greenhouse:8420561",
     "source_job_id": "8420561",
     "company_id": "dept",
@@ -9373,6 +9441,57 @@
       "version": "marketing-de-en-v5"
     },
     "content_hash": "88acf0a387703d17feb9c2528faf75ea7b4bc64dd73b22ea738df301c57ec7a9"
+  },
+  {
+    "id": "futrue-neurosciences-direct:d504e89e-0973-4b27-9d51-4e8d15b7dea8",
+    "source_job_id": "d504e89e-0973-4b27-9d51-4e8d15b7dea8",
+    "company_id": "futrue-neurosciences",
+    "source_id": "futrue-neurosciences-direct",
+    "title": "(Junior) Employer Branding & Marketing Manager Brain-Computer Interfaces",
+    "slug": "junior-employer-branding-marketing-manager-brain-computer-interfaces-e6e609e57a",
+    "category": "marketing-management",
+    "focus": "broader",
+    "tags": [],
+    "skill_evidence": [],
+    "seniority": "Junior",
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Gräfelfing",
+        "region": "Bavaria",
+        "country": "DE",
+        "lon": null,
+        "lat": null
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "(Junior) Employer Branding & Marketing Manager Brain-Computer Interfaces. Angegebener Standort: Gräfelfing. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/futrue-neuroscience/d504e89e-0973-4b27-9d51-4e8d15b7dea8",
+    "apply_url": "https://jobs.ashbyhq.com/futrue-neuroscience/d504e89e-0973-4b27-9d51-4e8d15b7dea8/application",
+    "date_posted": "2026-12-17T07:29:51.472Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T12:29:05.441Z",
+    "last_seen": "2026-12-25T12:29:05.441Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "marketing-management",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: Marketing Management / Strategie",
+        "Schwerpunkt Personalgewinnung und Employer Branding. Keine klare eigenständige Produktmarketingrolle."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "d5aeeba7074e04aa7ec2771e1f08f46ad4f0a7b4eb2a31ecc763311a4ebd76c8"
   },
   {
     "id": "getyourguide-greenhouse:8016369",
@@ -11019,6 +11138,63 @@
       "version": "marketing-de-en-v5"
     },
     "content_hash": "20d2dcaf8aa5ab0ee0a8c5c451b6797d2cc5f45c2bd8c3a5470b9669944d7ce9"
+  },
+  {
+    "id": "logitel-direct:2945657",
+    "source_job_id": "2945657",
+    "company_id": "feed-1734892c409e8523",
+    "source_id": "logitel-direct",
+    "title": "Leitung Kundenservice - Digitalisierung & Prozessoptimierung (m/w/d)",
+    "slug": "leitung-kundenservice-digitalisierung-prozessoptimierung-m-w-d-6dfff0e1f6",
+    "category": null,
+    "focus": "specialist",
+    "tags": [
+      "CRM"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "CRM",
+        "evidence": "CRM"
+      }
+    ],
+    "seniority": "Leitung",
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Neumünster",
+        "region": "Schleswig-Holstein",
+        "country": "DE",
+        "lon": null,
+        "lat": null
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "Leitung Kundenservice - Digitalisierung & Prozessoptimierung (m/w/d). Angegebener Standort: Neumünster. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://logitel.jobs.personio.de/job/2945657",
+    "apply_url": "https://logitel.jobs.personio.de/job/2945657",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-12-25T12:22:22.278Z",
+    "last_seen": "2026-12-25T12:22:22.278Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "8fe545db8e10e169653ddfa3b7030ef0d2c3e918b8994a9199e339b0ae588946"
   },
   {
     "id": "lucent-studio-native:webdesigner-webentwickler-ulm",

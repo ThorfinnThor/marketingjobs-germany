@@ -33,6 +33,23 @@ export function parsePersonioDetail(html,raw,source={}) {
     throw new Error('Personio-Detail ohne JobPosting-Inhalt');
   }
   if(plain(job.title)!==raw.title)throw new Error('Titelkonflikt Personio-Board/Detail');
+  if(source.detail_template==='travelworks-html'){
+    const canonical=html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+    const visible=plain(html.match(/<h1\b[^>]*class="[^"]*job-position-title[^"]*"[^>]*>([\s\S]*?)<\/h1>/)?.[1]);
+    if(source.board_url!=='https://travelworks.jobs.personio.de/'||job.hiringOrganization?.name!=='TravelWorks'||
+       !String(job.identifier?.value).startsWith(raw.id+'-')||canonical?.split('?')[0]!==raw.url||
+       visible!==raw.title||!html.includes('href="/job/'+raw.id+'/apply"'))throw new Error('TravelWorks: abweichende Detailidentität');
+    const real=[job.jobLocation].flat().map(l=>l?.address).filter(a=>a?.addressCountry==='DE'&&
+      a.addressLocality&&!/^(remote|home office)$/i.test(a.addressLocality));
+    const body=plain(job.description),role=body.match(/Deine Aufgaben([\s\S]{30,}?)Dein Profil([\s\S]{30,}?)Was erwartet dich bei TravelWorks/i);
+    if(!real.length||!role)throw new Error('TravelWorks: Arbeitgebervorlage oder Arbeitsort prüfen');
+    // The remote placeholder address is artificial. Fully remote work is
+    // conditional on experience, whereas the hybrid option is explicit.
+    return {...raw,description:'Deine Aufgaben:\n'+role[1]+'\nDein Profil:\n'+role[2],
+      locations:real.map(a=>({city:a.addressLocality,region:a.addressRegion,country:'DE'})),
+      date_posted:job.datePosted||null,valid_through:job.validThrough||null,
+      remote_type:body.includes('Hybrid-Option')?'Hybrid':null};
+  }
   const locations=(Array.isArray(job.jobLocation)?job.jobLocation:[job.jobLocation]).filter(Boolean).map(l=>({label:l.address?.addressLocality,city:l.address?.addressLocality,region:l.address?.addressRegion,country:typeof l.address?.addressCountry==='string'?l.address.addressCountry:l.address?.addressCountry?.name}));
   const eligible=(Array.isArray(job.applicantLocationRequirements)?job.applicantLocationRequirements:[job.applicantLocationRequirements]).filter(Boolean).some(l=>/^(de|deu|germany|deutschland)$/i.test(l.name||''));
   return {...raw,title:plain(job.title),description:job.description,locations,remote_type:job.jobLocationType==='TELECOMMUTE'?'Remote':null,eligible_countries:eligible?['DE']:[],

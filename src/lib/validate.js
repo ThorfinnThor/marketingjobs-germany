@@ -13,6 +13,9 @@ export function validateData({jobs,sources,companies,state={},review=[]}) {
   assert(new Set(sources.filter(s=>s.enabled).map(s=>s.endpoint)).size===sources.filter(s=>s.enabled).length,'Doppelter aktivierter Quellenendpoint');
   for(const s of sources) {
     assert(companyIds.has(s.company_id),'Quelle ohne Firma');
+    if(s.publisher_companies)assert(s.ats==='softgarden'&&s.detail_template==='bonnier-publishers'&&
+      Object.entries(s.publisher_companies).every(([name,id])=>companies.some(c=>c.id===id&&c.name===name)),
+      'Ungültige Verlagszuordnung');
     assert(['personio','personio-html','ashby','greenhouse','smarketer-html','recruitee','softgarden','havas-html','arbeitnow-api','vodafone-public','united-internet-html','hirschen-public','native-approved','jobicy-api','regional-native','bite-public','employer-native','trade-industry','regional-commerce'].includes(s.ats),'Nicht unterstützter aktiver Adapter');
     if(s.inline_positions)assert(s.ats==='employer-native'&&s.detail_template==='hammer-inline'&&s.inline_position_evidence?.reviewed_at&&httpUrl(s.inline_position_evidence.url)&&Object.entries(s.inline_positions).every(([id,p])=>/^[A-Z0-9]{7}$/.test(id)&&p.title&&Array.isArray(p.cities)), 'Inline-Positionen ohne geprüfte CMS-Identität');
     if(s.allow_source_sections)assert(s.ats==='regional-native'&&s.detail_template==='unitex-accordion'||s.ats==='regional-commerce'&&['shopdirect-inline','fahrrad-inline'].includes(s.detail_template),'Quellabschnitte nur für geprüftes Inline-Template');

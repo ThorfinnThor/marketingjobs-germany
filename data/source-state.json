@@ -823,6 +823,22 @@
     "last_modified": null,
     "error": null
   },
+  "amberra-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:22:22.278Z",
+    "last_success": "2026-12-25T12:22:22.278Z",
+    "complete_snapshot": true,
+    "raw_count": 2,
+    "accepted_count": 1,
+    "observed_ids": [
+      "1091572",
+      "2602918"
+    ],
+    "processing_version": "5a2c6cb11fbe20dc131a4666970a801c9d1295e3b87964f6a05786ca603e4b89",
+    "etag": "\"532a4258c54c9d18b37687b9f42cd496\"",
+    "last_modified": null,
+    "error": null
+  },
   "amboss-ashby": {
     "status": "not_modified",
     "last_attempt": "2026-12-25T10:27:04.535Z",
@@ -5368,6 +5384,48 @@
     "last_modified": null,
     "error": null
   },
+  "bonnier-media-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:22:22.278Z",
+    "last_success": "2026-12-25T12:22:22.278Z",
+    "complete_snapshot": true,
+    "raw_count": 14,
+    "accepted_count": 3,
+    "observed_ids": [
+      "68878250",
+      "69562128",
+      "68159856",
+      "68841195",
+      "68706093",
+      "69322842",
+      "69317717",
+      "68783700",
+      "67946047",
+      "22631536",
+      "69237182",
+      "67762542",
+      "69008741",
+      "67702087"
+    ],
+    "processing_version": "5e7467539babfaf6917fb7f5f35b58e01ff1d4ba114c2a5271254e49bda8c633",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {
+      "68841195": {
+        "fingerprint": "a032354ff6a98261f2fa6a2b05bcf86cd16376af0553ff3acfa7c4a2bf589455",
+        "verified_at": "2026-12-25T12:22:22.278Z"
+      },
+      "69317717": {
+        "fingerprint": "b1716276f549ce41dc36a0deddba0aa440065c22e564478c23126827153f5965",
+        "verified_at": "2026-12-25T12:22:22.278Z"
+      },
+      "69322842": {
+        "fingerprint": "ef3197d6733180823713ade30a1b6099b3012eedc5b1c0cb8e4868f8d448457a",
+        "verified_at": "2026-12-25T12:22:22.278Z"
+      }
+    }
+  },
   "braineffect-greenhouse": {
     "status": "not_modified",
     "last_attempt": "2026-12-25T10:27:04.535Z",
@@ -6514,6 +6572,62 @@
       "766-200-127": {
         "fingerprint": "65121fdfb035b6979a1ecc237cddaf3fb52e05840a5118741e4304bdb27e08a1",
         "verified_at": "2026-12-25T11:43:29.481Z"
+      }
+    }
+  },
+  "construktiv-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:29:23.179Z",
+    "last_success": "2026-12-25T12:29:23.179Z",
+    "complete_snapshot": true,
+    "raw_count": 12,
+    "accepted_count": 6,
+    "observed_ids": [
+      "2619756",
+      "2869363",
+      "2869494",
+      "2869518",
+      "2942676",
+      "2802136",
+      "2502053",
+      "2502261",
+      "2502293",
+      "2706464",
+      "2434598",
+      "2624388"
+    ],
+    "processing_version": "87596d6ad49bb7af921c5a9c926f505617383d2680c8c5a0d58f77245eaedab3",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {
+      "2434598": {
+        "fingerprint": "d08570494175ae82ac257c5d6c3d0e1ffd841e6e73a848d65c3913dd2bb825e4",
+        "verified_at": "2026-12-25T12:29:23.179Z"
+      },
+      "2619756": {
+        "fingerprint": "fd23ad13b36d26c9a16bb2c94a4bc48573ec7a9add6ba615d1983a082891f36a",
+        "verified_at": "2026-12-25T12:29:23.179Z"
+      },
+      "2624388": {
+        "fingerprint": "1a6b64dc2c17737d2598c97dff972311a2d23b1502df7966ab7f5c92952452a2",
+        "verified_at": "2026-12-25T12:29:23.179Z"
+      },
+      "2869363": {
+        "fingerprint": "15afe167e3994ee739e6840a665843f62e499382dde645ed422aa9347998ae54",
+        "verified_at": "2026-12-25T12:29:23.179Z"
+      },
+      "2869494": {
+        "fingerprint": "12d36bd924974fa166af83b0acf335080ab9ea234e1393f665222642764c2166",
+        "verified_at": "2026-12-25T12:29:23.179Z"
+      },
+      "2869518": {
+        "fingerprint": "c29750e6c1ec2269d0efa4e41915942e8db12f095ba392b6be157e5d1cd65a2c",
+        "verified_at": "2026-12-25T12:29:23.179Z"
+      },
+      "2942676": {
+        "fingerprint": "d008038d492f7fcae25e99d304691de378562f0c8ef5f6ef0178602caca54f72",
+        "verified_at": "2026-12-25T12:29:23.179Z"
       }
     }
   },
@@ -8048,6 +8162,35 @@
     ],
     "processing_version": "f7ddeebeb302b4ddda2484d8f2979b676767e8e60c03a01d74cc240061613645",
     "etag": "W/\"job-board:da095f9e6256a0c94b97ea177499c5c68a9c27d1381039d54f01025b9654a319\"",
+    "last_modified": null,
+    "error": null
+  },
+  "futrue-neurosciences-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:29:05.441Z",
+    "last_success": "2026-12-25T12:29:05.441Z",
+    "complete_snapshot": true,
+    "raw_count": 15,
+    "accepted_count": 0,
+    "observed_ids": [
+      "b63d431a-cc76-4e63-9116-b32aa2629c9e",
+      "1342088c-54a2-4753-b36d-306c4af6e4f0",
+      "d0f36c70-51fe-48f4-90e0-82b79321bb95",
+      "a0c59661-cfe2-49e4-b952-bd54112a8393",
+      "27915bac-596d-436b-bd1a-9f88ec24ac35",
+      "c0ec399b-a7ae-4b51-810c-c4b2ac008851",
+      "ce742645-5c51-49ba-9410-30f450d8cb8f",
+      "f51df899-520b-4394-b687-6a1d5d4b3386",
+      "e39b0830-606a-4ba6-898d-e6f499fb9eb9",
+      "465bed29-5b09-4fab-bfb3-00de8f3f60b6",
+      "8279c9b1-e89c-4a24-8cb8-9e3b1597ad80",
+      "062c6836-f407-49fc-a4e9-7d278dfc80df",
+      "7ec39d44-0d06-45b7-874d-aee751990739",
+      "dcfbd62f-0cfe-412e-882e-dec8807daa70",
+      "d504e89e-0973-4b27-9d51-4e8d15b7dea8"
+    ],
+    "processing_version": "03cdd074cff9c0d20477fd2faf54a97fd55d462faebaa2899662488dc62c5c38",
+    "etag": "W/\"job-board:2d64082701905db420aca6c1c1040121c2ad81cd23685f35181c43cc4a2c07c9\"",
     "last_modified": null,
     "error": null
   },
@@ -9662,6 +9805,21 @@
     "last_modified": null,
     "error": null,
     "detail_cache": {}
+  },
+  "logitel-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:22:22.278Z",
+    "last_success": "2026-12-25T12:22:22.278Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 0,
+    "observed_ids": [
+      "2945657"
+    ],
+    "processing_version": "3a055629016390c8e3a7bc7d103e19feda30b024624956ca9da94c255d8cdddf",
+    "etag": "\"b5a360a723d27c8e0c2c5d4345aa71fb\"",
+    "last_modified": null,
+    "error": null
   },
   "lucent-studio-native": {
     "status": "complete",
@@ -11524,6 +11682,86 @@
     "last_modified": null,
     "error": null
   },
+  "ommax-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:26:06.406Z",
+    "last_success": "2026-12-25T12:26:06.406Z",
+    "complete_snapshot": true,
+    "raw_count": 56,
+    "accepted_count": 2,
+    "observed_ids": [
+      "forward-deployed-ai-engineer-m-w-d",
+      "forward-deployed-ai-strategist-m-f-d",
+      "senior-backend-engineer-agentic-systems-m-f-d",
+      "vice-president-tech-transaction-advisory-strategy-m-w-d",
+      "vice-president-technology-ai-value-creation-m-w-d",
+      "senior-ai-engineer-m-w-d",
+      "senior-azure-devops-engineer-m-w-d",
+      "senior-consultant-ai-governance-due-diligence-m-w-d",
+      "senior-consultant-data-ai-strategy-m-w-d",
+      "senior-data-scientist-m-w-d",
+      "ai-platform-mlops-engineer-m-f-d",
+      "ai-solution-architect-m-w-d",
+      "consultant-ai-governance-m-w-d",
+      "data-engineer-m-w-d",
+      "director-data-ai-engineering-m-w-d",
+      "manager-ai-delivery-m-w-d",
+      "vice-president-data-ai-engineering-m-w-d",
+      "senior-consultant-tech-strategy-m-w-d",
+      "consultant-tech-transaction-advisory-strategy-m-w-d",
+      "director-tech-transaction-advisory-strategy-m-w-d",
+      "manager-digital-supply-chain-technology-transformation-m-w-d",
+      "manager-erp-strategy-transformation-m-w-d",
+      "manager-marketing-technology-e-commerce-m-w-d",
+      "manager-tech-transaction-advisory-strategy-m-w-d",
+      "senior-consultant-cyber-security-m-w-d",
+      "senior-consultant-tech-transaction-advisory-strategy-m-w-d",
+      "associate-consultant-transaction-advisory-strategy-m-w-d",
+      "consultant-due-diligence-growth-strategy-private-equity-m-w-d",
+      "consultant-transaction-advisory-strategy-m-w-d",
+      "director-transaction-advisory-strategy-m-w-d",
+      "manager-transaction-advisory-strategy-m-w-d",
+      "senior-consultant-transaction-advisory-m-w-d",
+      "vice-president-transanction-advisory-strategy-m-w-d",
+      "consultant-digital-strategy-m-w-d",
+      "director-digital-strategy-m-w-d",
+      "manager-digital-ai-strategy-automotive-m-w-d",
+      "manager-digital-ai-strategy-pharma-healthcare-m-w-d",
+      "manager-digital-strategy-m-w-d",
+      "senior-consultant-digital-strategy-m-w-d",
+      "vice-president-digital-strategy-m-w-d",
+      "associate-legal-operations-m-w-d",
+      "group-accountant-m-w-d",
+      "initiativbewerbung-m-w-d",
+      "senior-accountant-m-w-d",
+      "applied-ai-hackathon-with-ommax-and-hubert-burda-media",
+      "intern-ai-data-engineering-m-f-d",
+      "intern-data-governance-strategy-analytics-m-f-d",
+      "intern-technology-ai-due-diligence-m-f-d",
+      "intern-strategy-transactions-amsterdam-m-w-d",
+      "intern-transaction-advisory-strategy-m-w-d",
+      "intern-digital-strategy-m-w-d",
+      "ommaxperience-gap-year-program-m-w-d",
+      "intern-digital-marketing-m-w-d-2027",
+      "intern-finance-accounting-m-w-d",
+      "intern-hr-consulting-executive-search-m-w-d",
+      "intern-talent-acquisition-m-w-d"
+    ],
+    "processing_version": "1f6cc60752045be60ddf0a96d70b28b7ad9e0728c9acd2eea21ec4d02599b1be",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {
+      "manager-marketing-technology-e-commerce-m-w-d": {
+        "fingerprint": "2c510963cca42c04b35810ad40315795ffd0f737f1616259e645c8bf35c8f7d1",
+        "verified_at": "2026-12-25T12:26:06.406Z"
+      },
+      "intern-digital-marketing-m-w-d-2027": {
+        "fingerprint": "06a45341149451bd6d11b2befb2b99bbb78de9dfc394401ea175d84e659d8885",
+        "verified_at": "2026-12-25T12:26:06.406Z"
+      }
+    }
+  },
   "omnicom-media-germany-greenhouse": {
     "status": "not_modified",
     "last_attempt": "2026-12-23T09:55:38.167Z",
@@ -12954,6 +13192,54 @@
     "last_modified": null,
     "error": null
   },
+  "scholz-friends-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:26:06.406Z",
+    "last_success": "2026-12-25T12:26:06.406Z",
+    "complete_snapshot": true,
+    "raw_count": 20,
+    "accepted_count": 3,
+    "observed_ids": [
+      "2929955",
+      "2913479",
+      "2696633",
+      "2898569",
+      "2506344",
+      "2895545",
+      "2898595",
+      "2937157",
+      "2942482",
+      "2464981",
+      "2724254",
+      "2942430",
+      "2526883",
+      "2940917",
+      "2708061",
+      "2913651",
+      "2624522",
+      "2898315",
+      "2941393",
+      "2941395"
+    ],
+    "processing_version": "e63cd80d6566c19501568f50e17a80d1a029de7406ab2db49ae39851aaed1a86",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {
+      "2898315": {
+        "fingerprint": "e70ee635fe271d684d145072f9e18710f69bd78cd4c62e2f8174ca6c8e875caf",
+        "verified_at": "2026-12-25T12:26:06.406Z"
+      },
+      "2898569": {
+        "fingerprint": "c0476df9f3fa3d8ff8b8add47c48367ce593853d740795df444bf88746a8dfeb",
+        "verified_at": "2026-12-25T12:26:06.406Z"
+      },
+      "2898595": {
+        "fingerprint": "b486ff69b30b8070df38829c17c73a8d2a0aec51c2c200ab59f3498eb524256e",
+        "verified_at": "2026-12-25T12:26:06.406Z"
+      }
+    }
+  },
   "schwoererhaus-trade": {
     "status": "complete",
     "last_attempt": "2026-12-21T10:29:55.161Z",
@@ -13021,6 +13307,53 @@
     "observed_ids": [],
     "processing_version": "b38b42b587b2cfe056981839799821f3e9b7b71bad6f7ef208b003ec436d7f22",
     "etag": "\"679e30294f297eac3cd813895d0a31d4\"",
+    "last_modified": null,
+    "error": null
+  },
+  "se3-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:29:05.441Z",
+    "last_success": "2026-12-25T12:29:05.441Z",
+    "complete_snapshot": true,
+    "raw_count": 33,
+    "accepted_count": 2,
+    "observed_ids": [
+      "2dc3fcfd-be59-49f7-b99d-ff4edf00977c",
+      "848460f1-28c7-4648-ac68-0b7c616d44dd",
+      "b7fe50ea-f896-4fd1-9e3c-cc73d6fc5530",
+      "f0a2b523-2195-44da-892e-074e8ea49400",
+      "1c7105fb-26f1-4b1e-bc62-aea0af2ce690",
+      "8a7db105-55c4-493c-b51b-96b81a8db7d0",
+      "5caf102c-1615-4794-a500-21c9ce7d0422",
+      "abe0036b-a42b-4e06-84fe-f3f7796879bf",
+      "18061fba-690f-4053-b086-e755db6293ad",
+      "74cb8f22-ab2c-4300-afb9-3ecaaf3d9934",
+      "1a038a2a-1f1f-4c43-a2a1-8147205ac6dd",
+      "41b91a93-c0a4-4be8-b5f8-beba5bc0f78b",
+      "81e83ebc-2762-4eba-8f75-8a24772e1c34",
+      "a3215ad0-91a5-4260-a086-727ec979e25d",
+      "000c1c4f-00ac-400c-9a35-83b974d1dc3e",
+      "cf577025-2e9e-4ecc-b254-758f5a3e44a1",
+      "02e3217b-3c06-4e7d-be03-dc52658484d4",
+      "56cbc4ad-d73d-4839-b82a-caae1068bf4a",
+      "69824dfb-aaf6-4d62-9ced-198a8242ae83",
+      "806c54dd-74af-40e0-9474-98c17f1d3289",
+      "4697c980-e47f-4003-bcf5-ad9561a9ca6c",
+      "015c78e7-7097-49fa-9f10-72cbdfcc8b74",
+      "ac1ba0ad-2ff1-414a-aacb-484fe00b8c42",
+      "6e8bb35e-4205-4f26-885d-d74a8a173212",
+      "c25324ac-7834-4bbb-a830-6969bfb43288",
+      "8a56a52a-b67f-4e3b-893a-9964e9e6c943",
+      "e3d4061e-609b-4fb3-b364-b8abb292fa07",
+      "424af43f-3a7c-47d3-9a68-eac4e0229b3e",
+      "0409c5c4-75fd-48c0-8a46-7de7bcee8f95",
+      "93d95605-8c43-44c1-98e7-30d2143aab7a",
+      "ec3cdffe-3f5f-42df-9241-d9a0556d6e04",
+      "fe2b2ba5-0a10-4790-ba0c-d0a58cef5a84",
+      "cf1e123f-98af-47f0-9793-8dbe6b05249a"
+    ],
+    "processing_version": "6276b2615c282d83271615210fe7a2a1446756f874d86953591d2d74f11697d7",
+    "etag": "W/\"job-board:e7120069743c5dd23845d3a90b5d2b9cf62094e6376e5bfe02b87c815f9b0159\"",
     "last_modified": null,
     "error": null
   },
@@ -14348,6 +14681,101 @@
     "last_modified": null,
     "error": "Request-/Laufzeitbudget erreicht"
   },
+  "tide-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:29:05.441Z",
+    "last_success": "2026-12-25T12:29:05.441Z",
+    "complete_snapshot": true,
+    "raw_count": 81,
+    "accepted_count": 1,
+    "observed_ids": [
+      "8223366003",
+      "8231411003",
+      "8220720003",
+      "8220732003",
+      "8218239003",
+      "8219205003",
+      "8218250003",
+      "8042667003",
+      "8229543003",
+      "8213969003",
+      "8215174003",
+      "7569898003",
+      "7570173003",
+      "7570167003",
+      "8033020003",
+      "8033016003",
+      "8036679003",
+      "8034380003",
+      "8036676003",
+      "8217817003",
+      "8216874003",
+      "7734331003",
+      "8206917003",
+      "8032824003",
+      "8046430003",
+      "8040114003",
+      "8046423003",
+      "8047176003",
+      "8035213003",
+      "8047177003",
+      "8006397003",
+      "8237747003",
+      "7993817003",
+      "8096229003",
+      "8216965003",
+      "8203048003",
+      "8217821003",
+      "8034357003",
+      "7834726003",
+      "8213860003",
+      "8204668003",
+      "8006407003",
+      "8178946003",
+      "8005373003",
+      "8207964003",
+      "8216847003",
+      "7630894003",
+      "8229502003",
+      "8213949003",
+      "8234075003",
+      "7817071003",
+      "8237888003",
+      "8204623003",
+      "8236939003",
+      "8045851003",
+      "7775820003",
+      "8201236003",
+      "8229886003",
+      "8223199003",
+      "8044286003",
+      "8044346003",
+      "8044352003",
+      "8217518003",
+      "8210388003",
+      "8207993003",
+      "8215099003",
+      "8215097003",
+      "8036817003",
+      "8039814003",
+      "8039813003",
+      "8032941003",
+      "8229893003",
+      "8215096003",
+      "8215098003",
+      "8235623003",
+      "8229191003",
+      "8216959003",
+      "8229636003",
+      "7993908003",
+      "7993879003",
+      "7993896003"
+    ],
+    "processing_version": "ab3d3aa83808609f784f5d0db3a1f82d76280e899bc6a2d1f1c29d6b4cedfd95",
+    "etag": "W/\"31ad0f2711c8307c65865f7f74eaf548\"",
+    "last_modified": null,
+    "error": null
+  },
   "touchpoint-personio": {
     "status": "partial",
     "last_attempt": "2026-12-25T10:27:04.535Z",
@@ -14391,6 +14819,28 @@
     "etag": "\"13b3da72fdc25e8315feee5dd13f17df\"",
     "last_modified": null,
     "error": null
+  },
+  "travelworks-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:22:22.278Z",
+    "last_success": "2026-12-25T12:22:22.278Z",
+    "complete_snapshot": true,
+    "raw_count": 2,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2724101",
+      "2620212"
+    ],
+    "processing_version": "b9bf30e042d48dc77fe98362033a68b622ccc69db6ee2df39f66a8f568bb99ca",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {
+      "2724101": {
+        "fingerprint": "7cfbca3d2b7ade51fb927e43d2dbd5f8cdb6ade82e026212722f457efd568f9a",
+        "verified_at": "2026-12-25T12:22:22.278Z"
+      }
+    }
   },
   "trawa-ashby": {
     "status": "not_modified",

@@ -128,6 +128,14 @@
     "careers_url": "https://www.alpha.pet/de/karriere/jobs-und-bewerbung"
   },
   {
+    "id": "amberra",
+    "slug": "amberra",
+    "name": "amberra GmbH",
+    "website": "https://amberra.de/",
+    "careers_url": "https://amberra.de/de/stellenanzeigen/senior-marketing-managerin/",
+    "employer_type": "fintech"
+  },
+  {
     "id": "amboss",
     "name": "AMBOSS",
     "slug": "amboss",
@@ -271,6 +279,14 @@
     "careers_url": "https://bitop.de/career"
   },
   {
+    "id": "bonnier-media",
+    "slug": "bonnier-media",
+    "name": "Bonnier Media Deutschland GmbH",
+    "website": "https://www.bonnier.de/",
+    "careers_url": "https://www.bonnier.de/karriere",
+    "employer_type": "publishing"
+  },
+  {
     "id": "braineffect",
     "name": "BRAINEFFECT",
     "slug": "braineffect",
@@ -319,6 +335,14 @@
     "employer_type": "manufacturing"
   },
   {
+    "id": "carlsen-verlag",
+    "slug": "carlsen-verlag",
+    "name": "CARLSEN Verlag GmbH",
+    "website": "https://www.bonnier.de/unsere-verlage/carlsen-verlag",
+    "careers_url": "https://bonnier.softgarden.io/",
+    "employer_type": "publishing"
+  },
+  {
     "id": "carnegiea",
     "name": "Carnegiea GmbH",
     "slug": "carnegiea-gmbh",
@@ -357,6 +381,14 @@
     "employer_type": "healthcare",
     "website": "https://www.compassio.de/",
     "careers_url": "https://karriere.compassio.de/stellen/"
+  },
+  {
+    "id": "construktiv",
+    "slug": "construktiv",
+    "name": "construktiv GmbH",
+    "website": "https://construktiv.de/",
+    "careers_url": "https://construktiv.de/jobs/",
+    "employer_type": "agency"
   },
   {
     "id": "customlytics",
@@ -1761,9 +1793,9 @@
     "id": "feed-1734892c409e8523",
     "name": "LogiTel GmbH",
     "slug": "logitel-gmbh-b98290",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "ecommerce",
+    "website": "https://www.logitel.de/",
+    "careers_url": "https://www.logitel.de/ueber-uns/karriere/",
     "discovered_via": "omr-jobs-native"
   },
   {
@@ -7042,11 +7074,11 @@
   },
   {
     "id": "feed-7dcf17944e8c265a",
-    "name": "Se3",
+    "name": "SE3",
     "slug": "se3-64acbe",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "technology",
+    "website": "https://se3.ai/",
+    "careers_url": "https://se3.ai/careers/",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -7699,11 +7731,11 @@
   },
   {
     "id": "feed-8a28929ac7f9a17e",
-    "name": "tide",
+    "name": "Tide",
     "slug": "tide-1271e8",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "fintech",
+    "website": "https://www.tide.co/",
+    "careers_url": "https://www.tide.co/de-DE/about/",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -13674,6 +13706,14 @@
     "employer_type": "saas"
   },
   {
+    "id": "futrue-neurosciences",
+    "slug": "futrue-neurosciences",
+    "name": "FUTRUE Neurosciences",
+    "website": "https://futrue-neurosciences.com/",
+    "careers_url": "https://futrue-neurosciences.com/",
+    "employer_type": "healthtech"
+  },
+  {
     "id": "getpress",
     "name": "getpress",
     "slug": "getpress",
@@ -14121,6 +14161,14 @@
     "careers_url": "https://www.mueller.de/unternehmen/karriere/stellenangebote/"
   },
   {
+    "id": "muenchner-verlagsgruppe",
+    "slug": "muenchner-verlagsgruppe",
+    "name": "Münchner Verlagsgruppe",
+    "website": "https://www.bonnier.de/unsere-verlage/muenchner-verlagsgruppe",
+    "careers_url": "https://bonnier.softgarden.io/",
+    "employer_type": "publishing"
+  },
+  {
     "id": "n26",
     "slug": "n26",
     "name": "N26",
@@ -14167,6 +14215,14 @@
     "employer_type": "agency",
     "website": "https://www.ogilvy.com/de",
     "careers_url": "https://www.ogilvy.com/de/careers"
+  },
+  {
+    "id": "ommax",
+    "slug": "ommax",
+    "name": "OMMAX GmbH",
+    "website": "https://www.ommax.com/",
+    "careers_url": "https://www.ommax.com/de_de/karriere",
+    "employer_type": "agency"
   },
   {
     "id": "omnicom-media-germany",
@@ -14473,6 +14529,14 @@
     "careers_url": "https://www.snk.de/karriere/"
   },
   {
+    "id": "scholz-friends",
+    "slug": "scholz-friends",
+    "name": "Scholz & Friends",
+    "website": "https://www.s-f.family/",
+    "careers_url": "https://www.s-f.family/jobs",
+    "employer_type": "agency"
+  },
+  {
     "id": "schwoererhaus",
     "name": "SchwörerHaus KG",
     "slug": "schworerhaus-kg",
@@ -14702,6 +14766,14 @@
     "employer_type": "ecommerce",
     "website": "https://www.tp-link.com/",
     "careers_url": "https://www.tp-link.com/de/about-us/career/"
+  },
+  {
+    "id": "travelworks",
+    "slug": "travelworks",
+    "name": "TravelWorks (Travelplus Group GmbH)",
+    "website": "https://www.travelworks.de/",
+    "careers_url": "https://www.travelworks.de/",
+    "employer_type": "digital_services"
   },
   {
     "id": "trawa",
