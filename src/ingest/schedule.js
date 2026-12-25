@@ -8,13 +8,15 @@ const regional=new Set(['native-approved','bite-public']);
 const schedules=new Map([
   ['17 3 * * *','platforms'],['17 6 * * *','platforms-mz'],
   ['17 9 * * *','networks'],
+  ['17 12 * * *','discovery'],
   ['17 15 * * *','employers'],['17 21 * * *','regional']
 ]);
 export function dailyGroup({ats,detail_template,board_identifier}){
   if(ats==='personio')return /^[m-z]/i.test(board_identifier||'')?'platforms-mz':'platforms';
   if(networks.has(ats))return 'networks';
+  if(ats==='yubhub-api'||ats==='native-approved'&&['agency-south','retail-media-de'].includes(detail_template))return 'discovery';
   // Keep the small independent HTML lists away from detail-heavy widgets.
-  if(ats==='native-approved'&&['iller-positions','aplantis-positions','swabia-watch','rewe-marketing','tchibo-list','dfa-jobs','hensoldt-de','agency-south'].includes(detail_template))return 'employers';
+  if(ats==='native-approved'&&['iller-positions','aplantis-positions','swabia-watch','rewe-marketing','tchibo-list','dfa-jobs','hensoldt-de'].includes(detail_template))return 'employers';
   if(regional.has(ats))return 'regional';
   return 'employers';
 }

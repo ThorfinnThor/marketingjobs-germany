@@ -383,7 +383,15 @@
     "robots_url": "https://www.arbeitnow.com/robots.txt",
     "robots_reviewed_at": "2026-10-27T10:45:53.634Z",
     "verified_at": "2026-10-27T10:45:53.634Z",
-    "max_pages": 40
+    "max_pages": 40,
+    "withheld_job_reasons": {
+      "crm-content-assistant-working-student-berlin-220019": "Zweite Firmenbezeichnung Wolt - English für dieselbe Berliner CRM-Stelle. Arbeitgeber-ID 8500719.",
+      "ppc-managerin-berlin-386743": "Enpal Berlin. Gleiche operative Growth-Aufgaben wie Paid Advertising Manager:in, abweichender Titel. Separaten Stellenbedarf überprüfen."
+    },
+    "withheld_job_ids": [
+      "crm-content-assistant-working-student-berlin-220019",
+      "ppc-managerin-berlin-386743"
+    ]
   },
   {
     "id": "asellerate-gmbh-personio",
@@ -17186,5 +17194,80 @@
     "robots_url": "https://gus.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T17:11:06.938Z",
     "verified_at": "2026-12-25T17:11:06.938Z"
+  },
+  {
+    "id": "yubhub-de",
+    "company_id": "yubhub",
+    "ats": "yubhub-api",
+    "multi_employer": true,
+    "partner_home": "https://yubhub.co",
+    "partner_label": "Data by YubHub",
+    "board_url": "https://yubhub.co/jobs/country/germany/",
+    "board_identifier": "marketing-de",
+    "endpoint": "https://api.yubhub.co/stats/by-facet/category/marketing?country=DE&perPage=100",
+    "allowed_hosts": [
+      "api.yubhub.co"
+    ],
+    "public_api_documentation": "https://yubhub.co/developers/api-reference/",
+    "withheld_job_ids": [
+      "job_1cfac218-52a",
+      "job_2e76f74d-ba7",
+      "job_36531319-889",
+      "job_6f32ee42-f60",
+      "job_ff4c854c-0e9",
+      "job_533e8918-73a",
+      "job_d25fe083-ef8",
+      "job_c427ad91-7aa",
+      "job_c6f6c52b-0f5",
+      "job_db6724bd-a37",
+      "job_f0cfe3a7-c83",
+      "job_b5d17e55-eb4",
+      "job_6116eac2-5a4",
+      "job_23dd972f-c1e",
+      "job_085cfea2-d59",
+      "job_9e4d1913-ed7",
+      "job_3278b469-1d9"
+    ],
+    "withheld_job_reasons": {
+      "job_1cfac218-52a": "USA im Titel, Deutschland im Adressfeld. Die separate Ausschreibung für Europa ist maßgeblich.",
+      "job_2e76f74d-ba7": "Titel inzwischen vom Arbeitgeber auf dem offiziellen Greenhouse-Board geändert. Direkte Quelle maßgeblich.",
+      "job_36531319-889": "Aufgaben betreffen dieselbe Growth-Development-Position unter mehreren Anzeigen. Keine neue eindeutige Stelle.",
+      "job_6f32ee42-f60": "Aufgaben betreffen dieselbe Growth-Development-Position unter mehreren Anzeigen. Keine neue eindeutige Stelle.",
+      "job_ff4c854c-0e9": "Aufgaben betreffen dieselbe Growth-Development-Position unter mehreren Anzeigen. Keine neue eindeutige Stelle.",
+      "job_533e8918-73a": "Drei Varianten der gleichen Tracking-Rolle, bereits über Arbeitnow erfasst. Aufgaben und Anforderungsprofil beim Arbeitgeber gegenprüfen.",
+      "job_d25fe083-ef8": "Drei Varianten der gleichen Tracking-Rolle, bereits über Arbeitnow erfasst. Aufgaben und Anforderungsprofil beim Arbeitgeber gegenprüfen.",
+      "job_c427ad91-7aa": "Drei Varianten der gleichen Tracking-Rolle, bereits über Arbeitnow erfasst. Aufgaben und Anforderungsprofil beim Arbeitgeber gegenprüfen.",
+      "job_c6f6c52b-0f5": "Gleiche SEA-Strategie, Budgetsteuerung und Projektverantwortung wie bei Senior SEA Manager. Abweichende Titel zurückstellen.",
+      "job_db6724bd-a37": "Gleiche SEA-Strategie, Budgetsteuerung und Projektverantwortung wie bei Senior SEA Manager. Abweichende Titel zurückstellen.",
+      "job_f0cfe3a7-c83": "Gleiche SEA-Strategie, Budgetsteuerung und Projektverantwortung wie bei Senior SEA Manager. Abweichende Titel zurückstellen.",
+      "job_b5d17e55-eb4": "Gleiche SEA-Strategie, Budgetsteuerung und Projektverantwortung wie bei Senior SEA Manager. Abweichende Titel zurückstellen.",
+      "job_6116eac2-5a4": "Gleiche SEA-Strategie, Budgetsteuerung und Projektverantwortung wie bei Senior SEA Manager. Abweichende Titel zurückstellen.",
+      "job_23dd972f-c1e": "Gleiche SEA-Strategie, Budgetsteuerung und Projektverantwortung wie bei Senior SEA Manager. Abweichende Titel zurückstellen.",
+      "job_085cfea2-d59": "Gleiche SEA-Strategie, Budgetsteuerung und Projektverantwortung wie bei Senior SEA Manager. Abweichende Titel zurückstellen.",
+      "job_9e4d1913-ed7": "Identische Leitung des SEO-Teams und SEO-Roadmap. Nur Technical SEO Lead freigeben.",
+      "job_3278b469-1d9": "Identische Leitung des SEO-Teams und SEO-Roadmap. Nur Technical SEO Lead freigeben."
+    },
+    "official_link_evidence": {
+      "url": "https://yubhub.co/developers/api-reference/",
+      "target": "https://api.yubhub.co/stats/by-facet/category/marketing?country=DE&perPage=100",
+      "method": "Public REST API /stats/by-facet/category/marketing with country=DE, documented filter and /stats/job/{id} detail. Publisher-confirmed live facts only. Link straight to original employer posting. Not a direct employer source."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T17:21:33.746Z",
+    "terms_reviewed_at": "2026-12-25T17:21:33.746Z",
+    "terms_urls": [
+      "https://yubhub.co/terms/",
+      "https://yubhub.co/developers/api-reference/",
+      "https://yubhub.co/.well-known/openapi.yaml",
+      "https://creativecommons.org/licenses/by/4.0/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Data by YubHub (https://yubhub.co). Section 6 and OpenAPI permit commercial redistribution of public API facts under CC BY 4.0 with a linked credit. Filtered to explicit DE, marketing, fresh enriched and non-stale status. Normalized metadata and original short summaries only. Do not copy employer advert or logo. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://api.yubhub.co/robots.txt",
+    "robots_reviewed_at": "2026-12-25T17:21:33.746Z",
+    "verified_at": "2026-12-25T17:21:33.746Z"
   }
 ]

@@ -54,6 +54,14 @@ export function classify(title, description = '') {
   if(/\bcontent\s*&\s*pr\b/i.test(t)&&/social media/i.test(tasks)&&/newsletter/i.test(tasks)&&/website/i.test(tasks))
     titleHits.push(categories.find(c=>c.id==='content-marketing'));
   const editorialPerformance=/Redaktionspl[aä]n/i.test(tasks)&&/Auswertung der Performance/i.test(tasks)&&/social media/i.test(tasks);
+  if(/\bdigital growth\b/i.test(t)&&/\bSEA\b/i.test(tasks)&&/paid social/i.test(tasks)&&/acquisition channels/i.test(tasks)&&/budget/i.test(tasks))
+    titleHits.push(categories.find(c=>c.id==='growth-marketing'));
+  if(/\bbrand lead\b/i.test(t)&&/brand and launch plans/i.test(tasks)&&/budget/i.test(tasks))
+    titleHits.push(categories.find(c=>c.id==='brand-marketing'));
+  if(/\bstudent marketeer\b/i.test(t)&&/\bcampus\b/i.test(tasks)&&/\bbrand\b/i.test(tasks)&&/campus plan|marketing (?:strategies|plans)/i.test(tasks))
+    titleHits.push(categories.find(c=>c.id==='brand-marketing'));
+  if(/\badobe journey optimizer lead\b/i.test(t)&&/customer engagement/i.test(tasks)&&/personali[sz]ation/i.test(tasks)&&/omnichannel/i.test(tasks)&&/customer journey/i.test(tasks))
+    titleHits.push(categories.find(c=>c.id==='crm-lifecycle'));
   if(/\bsocial content producer\b/i.test(t)&&/social.media/i.test(tasks)&&/performance.agentur/i.test(tasks)&&
       /\bCTR\b/i.test(tasks)&&/conversion/i.test(tasks))
     titleHits.push(categories.find(c=>c.id==='content-marketing'));

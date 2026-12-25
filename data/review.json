@@ -2359,6 +2359,67 @@
     "content_hash": "693f7a09480b15163799ea1afdaa9db5e6bf3f1b3c1b62b7d72bd534767d5bf0"
   },
   {
+    "id": "arbeitnow-api:crm-content-assistant-working-student-berlin-220019",
+    "source_job_id": "crm-content-assistant-working-student-berlin-220019",
+    "company_id": "feed-d830679358fff8bb",
+    "source_id": "arbeitnow-api",
+    "source_type": "partner-feed",
+    "source_label": "Arbeitnow",
+    "source_home": "https://www.arbeitnow.com/",
+    "title": "CRM Content Assistant – Working Student",
+    "slug": "crm-content-assistant-working-student-0382d87b64",
+    "category": "crm-lifecycle",
+    "focus": "specialist",
+    "tags": [
+      "CRM"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "CRM",
+        "evidence": "CRM"
+      }
+    ],
+    "seniority": "Werkstudent",
+    "employment_type": null,
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "CRM Content Assistant – Working Student. Angegebener Standort: Berlin. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der verlinkten Anzeige bei Arbeitnow.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://www.arbeitnow.com/jobs/companies/wolt-english/crm-content-assistant-working-student-berlin-220019",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/wolt-english/crm-content-assistant-working-student-berlin-220019",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-12-19T09:10:07.523Z",
+    "last_seen": "2026-12-25T12:51:08.910Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "crm-lifecycle",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: CRM / Lifecycle / Retention",
+        "Zweite Firmenbezeichnung Wolt - English für dieselbe Berliner CRM-Stelle. Arbeitgeber-ID 8500719."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "6a27868039fbaf014eb857fbef0b7aa5d29a0bd4aaa7dd35cf861ea3b45fc5ee"
+  },
+  {
     "id": "arbeitnow-api:data-analyst-mensch-mit-dem-schwerpunkt-go-to-market-insights-hamburg-427172",
     "source_job_id": "data-analyst-mensch-mit-dem-schwerpunkt-go-to-market-insights-hamburg-427172",
     "company_id": "feed-a456c6c8c2435d43",
@@ -4606,6 +4667,60 @@
       "version": "marketing-de-en-v5"
     },
     "content_hash": "dea9590570153b1bde39c83392e7bae8b69a14bd58e760b0fb6e3aad9d0da0c0"
+  },
+  {
+    "id": "arbeitnow-api:ppc-managerin-berlin-386743",
+    "source_job_id": "ppc-managerin-berlin-386743",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "arbeitnow-api",
+    "source_type": "partner-feed",
+    "source_label": "Arbeitnow",
+    "source_home": "https://www.arbeitnow.com/",
+    "title": "PPC Manager:in (w/m/d)",
+    "slug": "ppc-manager-in-w-m-d-6d73c08d3d",
+    "category": "paid-search",
+    "focus": "specialist",
+    "tags": [],
+    "skill_evidence": [],
+    "seniority": null,
+    "employment_type": null,
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "PPC Manager:in (w/m/d). Angegebener Standort: Berlin. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der verlinkten Anzeige bei Arbeitnow.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://www.arbeitnow.com/jobs/companies/enpal/ppc-managerin-berlin-386743",
+    "apply_url": "https://www.arbeitnow.com/jobs/companies/enpal/ppc-managerin-berlin-386743",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-12-19T09:10:07.523Z",
+    "last_seen": "2026-12-25T10:27:04.535Z",
+    "status": "active",
+    "missing_count": 1,
+    "classification": {
+      "decision": "review",
+      "category": "paid-search",
+      "confidence": 0.97,
+      "reasons": [
+        "Titel: Paid Search / SEA / PPC",
+        "Enpal Berlin. Gleiche operative Growth-Aufgaben wie Paid Advertising Manager:in, abweichender Titel. Separaten Stellenbedarf überprüfen."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "6ceeefcbe2880f5745594e5d6a8945246d264e6323d38b279b2a896ec2e074ae"
   },
   {
     "id": "arbeitnow-api:praktikant-im-bereich-touristische-medien-projekte-konstanz-296173",
@@ -26670,6 +26785,2025 @@
       "version": "marketing-de-en-v5"
     },
     "content_hash": "1a89aa36f4c76985b9c535370ccca3d192ee5f71f9c6c373d5982de0fd013262"
+  },
+  {
+    "id": "yubhub-de:job_085cfea2-d59",
+    "source_job_id": "job_085cfea2-d59",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Paid Social & Growth Development Manager:in (w/m/d)",
+    "slug": "paid-social-growth-development-manager-in-w-m-d-a5c3f04617",
+    "category": "paid-social",
+    "focus": "specialist",
+    "tags": [
+      "Budgetsteuerung",
+      "Google Ads",
+      "Kampagnenmanagement",
+      "Paid Social",
+      "SEA / Paid Search"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Google Ads",
+        "evidence": "Google Ads"
+      },
+      {
+        "tag": "SEA / Paid Search",
+        "evidence": "SEA"
+      },
+      {
+        "tag": "Paid Social",
+        "evidence": "Paid Social"
+      },
+      {
+        "tag": "Budgetsteuerung",
+        "evidence": "budget planning"
+      },
+      {
+        "tag": "Kampagnenmanagement",
+        "evidence": "campaign management"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Paid Social & Growth Development Manager:in (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/f2bf38ca-6199-416e-9f9b-653ea6c9353d",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/f2bf38ca-6199-416e-9f9b-653ea6c9353d",
+    "date_posted": "2026-12-09T09:06:08.498Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "paid-social",
+      "confidence": 0.97,
+      "reasons": [
+        "Titel: Paid Social",
+        "Gleiche SEA-Strategie, Budgetsteuerung und Projektverantwortung wie bei Senior SEA Manager. Abweichende Titel zurückstellen."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "a3e35d16dd02f0cd7a4e3edb811b63c21c64d186dbcb5008270bc14cc037bebe"
+  },
+  {
+    "id": "yubhub-de:job_1cfac218-52a",
+    "source_job_id": "job_1cfac218-52a",
+    "company_id": "n8n",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Head of Field & Partner Marketing (Remote East Coast / Central)",
+    "slug": "head-of-field-partner-marketing-remote-east-coast-central-a8bb4cb37b",
+    "category": "marketing-management",
+    "focus": "broader",
+    "tags": [
+      "Reporting"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Reporting",
+        "evidence": "reporting"
+      }
+    ],
+    "seniority": "Leitung",
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": null,
+        "region": null,
+        "country": "DE",
+        "lon": null,
+        "lat": null
+      }
+    ],
+    "remote_type": "Remote",
+    "eligible_countries": [
+      "DE"
+    ],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Head of Field & Partner Marketing (Remote East Coast / Central). Angegebener Standort: Deutschland. Arbeitsmodell laut Quelle: Remote. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/n8n/421bf1be-60d2-4ba5-bff7-0fa48a3d9161",
+    "apply_url": "https://jobs.ashbyhq.com/n8n/421bf1be-60d2-4ba5-bff7-0fa48a3d9161",
+    "date_posted": "2026-12-02T12:56:15.642Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "marketing-management",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: Marketing Management / Strategie",
+        "USA im Titel, Deutschland im Adressfeld. Die separate Ausschreibung für Europa ist maßgeblich."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "bddf22c501ff3ecc14144739ca8b568013542d115488b49a473df0fb5026db3e"
+  },
+  {
+    "id": "yubhub-de:job_1e9e1470-199",
+    "source_job_id": "job_1e9e1470-199",
+    "company_id": "feed-b4f989fabcee34c1",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Red Bull Student Marketeer",
+    "slug": "red-bull-student-marketeer-29fc068579",
+    "category": null,
+    "focus": "specialist",
+    "tags": [],
+    "skill_evidence": [],
+    "seniority": null,
+    "employment_type": "Teilzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Braunschweig",
+        "region": "Niedersachsen",
+        "country": "DE",
+        "lon": 10.527,
+        "lat": 52.269
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Red Bull Student Marketeer. Angegebener Standort: Braunschweig. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.redbull.com/de/braunschweig-red-bull-student-marketeer-braunschweig-ref10121z",
+    "apply_url": "https://jobs.redbull.com/de/braunschweig-red-bull-student-marketeer-braunschweig-ref10121z",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "c2724e6a8c939c244e50b04bfd0b6375564515a8f4444d871155e36687e5dcde"
+  },
+  {
+    "id": "yubhub-de:job_23dd972f-c1e",
+    "source_job_id": "job_23dd972f-c1e",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Google Ads Manager:in (w/m/d)",
+    "slug": "google-ads-manager-in-w-m-d-27913f0456",
+    "category": "paid-search",
+    "focus": "specialist",
+    "tags": [
+      "Budgetsteuerung",
+      "Google Ads",
+      "SEA / Paid Search"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Google Ads",
+        "evidence": "Google Ads"
+      },
+      {
+        "tag": "SEA / Paid Search",
+        "evidence": "SEA"
+      },
+      {
+        "tag": "Budgetsteuerung",
+        "evidence": "manage budget"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Google Ads Manager:in (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/c738c852-b96e-4831-9f70-4dc2cf3beede",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/c738c852-b96e-4831-9f70-4dc2cf3beede",
+    "date_posted": "2026-12-09T09:04:07.802Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "paid-search",
+      "confidence": 0.97,
+      "reasons": [
+        "Titel: Paid Search / SEA / PPC",
+        "Gleiche SEA-Strategie, Budgetsteuerung und Projektverantwortung wie bei Senior SEA Manager. Abweichende Titel zurückstellen."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "b528b95dc75b768a59cb4a192f9c7e469d29c9d82599eebfa2c865ed6ae7aae1"
+  },
+  {
+    "id": "yubhub-de:job_2e76f74d-ba7",
+    "source_job_id": "job_2e76f74d-ba7",
+    "company_id": "n26",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Senior CRM Specialist",
+    "slug": "senior-crm-specialist-be4434a3df",
+    "category": "crm-lifecycle",
+    "focus": "specialist",
+    "tags": [
+      "A/B-Testing",
+      "CRM",
+      "Reporting",
+      "Zielgruppensegmentierung"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "A/B-Testing",
+        "evidence": "A/B test"
+      },
+      {
+        "tag": "Reporting",
+        "evidence": "reporting"
+      },
+      {
+        "tag": "CRM",
+        "evidence": "CRM"
+      },
+      {
+        "tag": "Zielgruppensegmentierung",
+        "evidence": "customer segmentation"
+      }
+    ],
+    "seniority": "Senior",
+    "employment_type": null,
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Senior CRM Specialist. Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://job-boards.greenhouse.io/n26/jobs/8034981",
+    "apply_url": "https://job-boards.greenhouse.io/n26/jobs/8034981",
+    "date_posted": "2026-07-10T15:51:44.000Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "crm-lifecycle",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: CRM / Lifecycle / Retention",
+        "Titel inzwischen vom Arbeitgeber auf dem offiziellen Greenhouse-Board geändert. Direkte Quelle maßgeblich."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "f123a1afb485eb829946527c81cdcebb078e0011b04acab8924e63eb9210bf55"
+  },
+  {
+    "id": "yubhub-de:job_3278b469-1d9",
+    "source_job_id": "job_3278b469-1d9",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "SEO & GEO Lead (w/m/d)",
+    "slug": "seo-geo-lead-w-m-d-0584fe08e1",
+    "category": "seo-organic",
+    "focus": "specialist",
+    "tags": [
+      "SEO"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "SEO",
+        "evidence": "SEO"
+      }
+    ],
+    "seniority": "Lead",
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "SEO & GEO Lead (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/0eb6d07d-31da-4c3d-bf8f-91d661d65b28",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/0eb6d07d-31da-4c3d-bf8f-91d661d65b28",
+    "date_posted": "2026-10-30T08:28:20.284Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "seo-organic",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: SEO / Organic Growth",
+        "Identische Leitung des SEO-Teams und SEO-Roadmap. Nur Technical SEO Lead freigeben."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "2c591a5c8008913a2e812ca35c818f9ea99cf4624551797118b27a2b3d4aba3c"
+  },
+  {
+    "id": "yubhub-de:job_36531319-889",
+    "source_job_id": "job_36531319-889",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Paid Advertising Manager:in (w/m/d)",
+    "slug": "paid-advertising-manager-in-w-m-d-209b27d931",
+    "category": "paid-media",
+    "focus": "specialist",
+    "tags": [],
+    "skill_evidence": [],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Paid Advertising Manager:in (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/bd61bddb-a9d0-4aea-95dc-e1d8a156e975",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/bd61bddb-a9d0-4aea-95dc-e1d8a156e975",
+    "date_posted": "2026-12-17T13:47:56.518Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "paid-media",
+      "confidence": 0.97,
+      "reasons": [
+        "Titel: Paid Media / Media Buying",
+        "Aufgaben betreffen dieselbe Growth-Development-Position unter mehreren Anzeigen. Keine neue eindeutige Stelle."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "d8ca9146b766556c88740a534c037788a33649b50a1532a81a54dd86bb09d672"
+  },
+  {
+    "id": "yubhub-de:job_416dee60-762",
+    "source_job_id": "job_416dee60-762",
+    "company_id": "dept",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Project Manager (m/f/div)",
+    "slug": "project-manager-m-f-div-c3b20d0e23",
+    "category": null,
+    "focus": "specialist",
+    "tags": [
+      "Projektmanagement",
+      "Tracking"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Tracking",
+        "evidence": "tracking"
+      },
+      {
+        "tag": "Projektmanagement",
+        "evidence": "project management"
+      }
+    ],
+    "seniority": null,
+    "employment_type": null,
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Project Manager (m/f/div). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://job-boards.greenhouse.io/dept/jobs/8494840",
+    "apply_url": "https://job-boards.greenhouse.io/dept/jobs/8494840",
+    "date_posted": "2026-12-16T15:59:30.000Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "2b87b7e488c6e32ca052e5c14b82d5b5f5603e993cf631aefbe8d93a3e8b0e50"
+  },
+  {
+    "id": "yubhub-de:job_480bf321-124",
+    "source_job_id": "job_480bf321-124",
+    "company_id": "feed-578d179a488febf4",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Praktikum Go-To-Market-Strategy & Product Strategy (x/f/m)",
+    "slug": "praktikum-go-to-market-strategy-product-strategy-x-f-m-9c7a29a77c",
+    "category": null,
+    "focus": "specialist",
+    "tags": [
+      "Marketingstrategie"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Marketingstrategie",
+        "evidence": "Go-To-Market-Strateg"
+      }
+    ],
+    "seniority": "Praktikum",
+    "employment_type": "Praktikum",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Praktikum Go-To-Market-Strategy & Product Strategy (x/f/m). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/doctolib/53516e09-8f7e-4aeb-a2d7-fe6b6d99b354",
+    "apply_url": "https://jobs.ashbyhq.com/doctolib/53516e09-8f7e-4aeb-a2d7-fe6b6d99b354",
+    "date_posted": "2026-12-04T09:10:17.757Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "c4e6571f15c192547f4ff75a1c5a4272f86c1eb1a2067032626df4b357de7979"
+  },
+  {
+    "id": "yubhub-de:job_533e8918-73a",
+    "source_job_id": "job_533e8918-73a",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Marketing Technology Manager (w/m/d)",
+    "slug": "marketing-technology-manager-w-m-d-37a1f04f61",
+    "category": "marketing-management",
+    "focus": "broader",
+    "tags": [
+      "Attribution",
+      "CRM",
+      "Conversion-Optimierung",
+      "Tracking"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Conversion-Optimierung",
+        "evidence": "CRO"
+      },
+      {
+        "tag": "Attribution",
+        "evidence": "attribution"
+      },
+      {
+        "tag": "Tracking",
+        "evidence": "tracking"
+      },
+      {
+        "tag": "CRM",
+        "evidence": "CRM"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Marketing Technology Manager (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/c3ef601a-5c59-48c3-b32a-60e864eb29bd",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/c3ef601a-5c59-48c3-b32a-60e864eb29bd",
+    "date_posted": "2026-12-21T13:24:39.733Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "marketing-management",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: Marketing Management / Strategie",
+        "Drei Varianten der gleichen Tracking-Rolle, bereits über Arbeitnow erfasst. Aufgaben und Anforderungsprofil beim Arbeitgeber gegenprüfen."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "2fe69c7a98d5f7278b8e120301d3461581f5d244f2b929cac078df5b1d5ce3a0"
+  },
+  {
+    "id": "yubhub-de:job_5e562d28-667",
+    "source_job_id": "job_5e562d28-667",
+    "company_id": "feed-b4f989fabcee34c1",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Red Bull Student Marketeer",
+    "slug": "red-bull-student-marketeer-929a201500",
+    "category": null,
+    "focus": "specialist",
+    "tags": [],
+    "skill_evidence": [],
+    "seniority": null,
+    "employment_type": "Teilzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Braunschweig",
+        "region": "Niedersachsen",
+        "country": "DE",
+        "lon": 10.527,
+        "lat": 52.269
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Red Bull Student Marketeer. Angegebener Standort: Braunschweig. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.redbull.com/de/braunschweig-red-bull-student-marketeer-braunschweig-ref10121z",
+    "apply_url": "https://jobs.redbull.com/de/braunschweig-red-bull-student-marketeer-braunschweig-ref10121z",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "1e46bb13fdabc26de41e32c637944173e86dad58e05404f6574c65183414f8f4"
+  },
+  {
+    "id": "yubhub-de:job_6116eac2-5a4",
+    "source_job_id": "job_6116eac2-5a4",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Performance Marketing Manager:in (w/m/d)",
+    "slug": "performance-marketing-manager-in-w-m-d-4a275269b6",
+    "category": "performance-marketing",
+    "focus": "specialist",
+    "tags": [
+      "Budgetsteuerung",
+      "Google Ads",
+      "SEA / Paid Search"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Google Ads",
+        "evidence": "Google Ads"
+      },
+      {
+        "tag": "SEA / Paid Search",
+        "evidence": "SEA"
+      },
+      {
+        "tag": "Budgetsteuerung",
+        "evidence": "manage budget"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Performance Marketing Manager:in (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/5e1f8820-596b-4548-837e-29a5ebcd5dca",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/5e1f8820-596b-4548-837e-29a5ebcd5dca",
+    "date_posted": "2026-12-09T09:04:34.583Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "performance-marketing",
+      "confidence": 0.97,
+      "reasons": [
+        "Titel: Performance Marketing",
+        "Gleiche SEA-Strategie, Budgetsteuerung und Projektverantwortung wie bei Senior SEA Manager. Abweichende Titel zurückstellen."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "256d5e917e5ded072bd9d3f47c2c4bdaf64ab729958534e13b33b281d858ca1c"
+  },
+  {
+    "id": "yubhub-de:job_6cb31527-5c7",
+    "source_job_id": "job_6cb31527-5c7",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Analyst CGO Office (w/m/d)",
+    "slug": "analyst-cgo-office-w-m-d-dbcf087a11",
+    "category": null,
+    "focus": "specialist",
+    "tags": [
+      "Funnel-Analyse",
+      "Marketingstrategie"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Funnel-Analyse",
+        "evidence": "analyse the sales funnel"
+      },
+      {
+        "tag": "Marketingstrategie",
+        "evidence": "go-to-market strateg"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Analyst CGO Office (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/f2defc7b-21a1-4454-97cc-cb15903112a0",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/f2defc7b-21a1-4454-97cc-cb15903112a0",
+    "date_posted": "2026-11-06T16:31:43.605Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "0436d6ca50d70e32c564cca7db4be128aba308de2a4a96235d7cb64251922a9e"
+  },
+  {
+    "id": "yubhub-de:job_6f32ee42-f60",
+    "source_job_id": "job_6f32ee42-f60",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "PPC Manager:in (w/m/d)",
+    "slug": "ppc-manager-in-w-m-d-e6524e055e",
+    "category": "paid-search",
+    "focus": "specialist",
+    "tags": [],
+    "skill_evidence": [],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "PPC Manager:in (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/4a737742-3dcf-4463-a0af-784f5aa469a3",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/4a737742-3dcf-4463-a0af-784f5aa469a3",
+    "date_posted": "2026-12-17T13:47:25.304Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "paid-search",
+      "confidence": 0.97,
+      "reasons": [
+        "Titel: Paid Search / SEA / PPC",
+        "Aufgaben betreffen dieselbe Growth-Development-Position unter mehreren Anzeigen. Keine neue eindeutige Stelle."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "dcaad977495372800281f646361484152d18c723e545eb5f88297d10ca1e7437"
+  },
+  {
+    "id": "yubhub-de:job_7f33f2cf-10f",
+    "source_job_id": "job_7f33f2cf-10f",
+    "company_id": "feed-ce37c0e0a0281596",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Category Manager – Lifestyle and Content Creation",
+    "slug": "category-manager-lifestyle-and-content-creation-0815b6eb18",
+    "category": null,
+    "focus": "specialist",
+    "tags": [
+      "GTM"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "GTM",
+        "evidence": "GTM"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Hamburg",
+        "region": "Hamburg",
+        "country": "DE",
+        "lon": 9.994,
+        "lat": 53.551
+      }
+    ],
+    "remote_type": "Vor Ort",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Category Manager – Lifestyle and Content Creation. Angegebener Standort: Hamburg. Arbeitsmodell laut Quelle: Vor Ort. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://razer.wd3.myworkdayjobs.com/en-US/Careers/job/Hamburg/Category-Manager---Lifestyle-and-Content-Creation_JR2026007505",
+    "apply_url": "https://razer.wd3.myworkdayjobs.com/en-US/Careers/job/Hamburg/Category-Manager---Lifestyle-and-Content-Creation_JR2026007505",
+    "date_posted": "2026-09-22T00:00:00.000Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "f46ac839189bba6a3f9183655749eac19b6f36d7c9989c7041ed46afa889dfea"
+  },
+  {
+    "id": "yubhub-de:job_946a9978-d5b",
+    "source_job_id": "job_946a9978-d5b",
+    "company_id": "feed-b4f989fabcee34c1",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Red Bull Student Marketeer",
+    "slug": "red-bull-student-marketeer-18d3883f1b",
+    "category": null,
+    "focus": "specialist",
+    "tags": [
+      "Marketingstrategie"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Marketingstrategie",
+        "evidence": "marketing strategies"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Teilzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Kiel",
+        "region": "Schleswig-Holstein",
+        "country": "DE",
+        "lon": 10.122,
+        "lat": 54.323
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Red Bull Student Marketeer. Angegebener Standort: Kiel. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.redbull.com/de/kiel-red-bull-student-marketeer-kiel-ref11322y",
+    "apply_url": "https://jobs.redbull.com/de/kiel-red-bull-student-marketeer-kiel-ref11322y",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "77d63d3853d4fb4a07b7dbf87491fa772fdc6cee4903ad8efd1a003650e9933e"
+  },
+  {
+    "id": "yubhub-de:job_9e4d1913-ed7",
+    "source_job_id": "job_9e4d1913-ed7",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Head of SEO (w/m/d)",
+    "slug": "head-of-seo-w-m-d-fe2caec9f8",
+    "category": "seo-organic",
+    "focus": "specialist",
+    "tags": [
+      "SEO"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "SEO",
+        "evidence": "SEO"
+      }
+    ],
+    "seniority": "Leitung",
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Head of SEO (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/582558e4-d040-4d0a-9a7b-a3095667b087",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/582558e4-d040-4d0a-9a7b-a3095667b087",
+    "date_posted": "2026-11-17T14:58:14.963Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "seo-organic",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: SEO / Organic Growth",
+        "Identische Leitung des SEO-Teams und SEO-Roadmap. Nur Technical SEO Lead freigeben."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "c61f0d1f5bfe3b62b25da0365c83338b43b0bd59f0b2a7ba7fbb0b26b4d5f8b2"
+  },
+  {
+    "id": "yubhub-de:job_a7df7b97-f27",
+    "source_job_id": "job_a7df7b97-f27",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "New Venture Strategy Manager:in (w/m/d)",
+    "slug": "new-venture-strategy-manager-in-w-m-d-2ae2acaadf",
+    "category": null,
+    "focus": "specialist",
+    "tags": [
+      "Funnel-Analyse",
+      "Marketingstrategie"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Funnel-Analyse",
+        "evidence": "analyse sales funnels"
+      },
+      {
+        "tag": "Marketingstrategie",
+        "evidence": "go-to-market strateg"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "New Venture Strategy Manager:in (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/ca730b9f-871c-4b68-95a0-bcf9ef737fbe",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/ca730b9f-871c-4b68-95a0-bcf9ef737fbe",
+    "date_posted": "2026-11-11T15:03:11.863Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "c296acec1bac9caee14d904a4ad7082ac1bdfb7f0352d3e56afc8a219e0836ac"
+  },
+  {
+    "id": "yubhub-de:job_b5d17e55-eb4",
+    "source_job_id": "job_b5d17e55-eb4",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "SEA Marketing Manager:in (w/m/d)",
+    "slug": "sea-marketing-manager-in-w-m-d-e6e82a7a55",
+    "category": "paid-search",
+    "focus": "specialist",
+    "tags": [
+      "Budgetsteuerung",
+      "Google Ads",
+      "SEA / Paid Search"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Google Ads",
+        "evidence": "Google Ads"
+      },
+      {
+        "tag": "SEA / Paid Search",
+        "evidence": "SEA"
+      },
+      {
+        "tag": "Budgetsteuerung",
+        "evidence": "manage budget"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "SEA Marketing Manager:in (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/4cd96979-87fd-4975-9c5c-5ec66be2cba1",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/4cd96979-87fd-4975-9c5c-5ec66be2cba1",
+    "date_posted": "2026-12-09T09:05:33.066Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "paid-search",
+      "confidence": 0.97,
+      "reasons": [
+        "Titel: Paid Search / SEA / PPC",
+        "Gleiche SEA-Strategie, Budgetsteuerung und Projektverantwortung wie bei Senior SEA Manager. Abweichende Titel zurückstellen."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "54080cd1867656a5f8f1603f4f22b2eb0af0e0840cf50b3445dec1f45e90d013"
+  },
+  {
+    "id": "yubhub-de:job_bc3ba100-e51",
+    "source_job_id": "job_bc3ba100-e51",
+    "company_id": "feed-4de4a07ad031569c",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Evangelist",
+    "slug": "evangelist-1fc234357a",
+    "category": null,
+    "focus": "specialist",
+    "tags": [],
+    "skill_evidence": [],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": null,
+        "region": null,
+        "country": "DE",
+        "lon": null,
+        "lat": null
+      }
+    ],
+    "remote_type": "Remote",
+    "eligible_countries": [
+      "DE"
+    ],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Evangelist. Angegebener Standort: Deutschland. Arbeitsmodell laut Quelle: Remote. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://job-boards.greenhouse.io/asana/jobs/8512417",
+    "apply_url": "https://job-boards.greenhouse.io/asana/jobs/8512417",
+    "date_posted": "2026-12-23T22:05:16.000Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "52c44800cbc0362fe1e99a4f1fe7d3730718dcef021cad0f4a394dc7078a9636"
+  },
+  {
+    "id": "yubhub-de:job_c427ad91-7aa",
+    "source_job_id": "job_c427ad91-7aa",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Web Analytics & Marketing Technology Lead (w/m/d)",
+    "slug": "web-analytics-marketing-technology-lead-w-m-d-d63d66bcfb",
+    "category": "analytics-tracking",
+    "focus": "specialist",
+    "tags": [
+      "Attribution",
+      "CRM",
+      "Conversion-Optimierung",
+      "Leadgenerierung",
+      "Tracking"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Conversion-Optimierung",
+        "evidence": "CRO"
+      },
+      {
+        "tag": "Attribution",
+        "evidence": "attribution"
+      },
+      {
+        "tag": "Tracking",
+        "evidence": "tracking"
+      },
+      {
+        "tag": "CRM",
+        "evidence": "CRM"
+      },
+      {
+        "tag": "Leadgenerierung",
+        "evidence": "lead generation"
+      }
+    ],
+    "seniority": "Lead",
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Web Analytics & Marketing Technology Lead (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/3ff3820b-f049-4784-a855-a38f6928e48d",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/3ff3820b-f049-4784-a855-a38f6928e48d",
+    "date_posted": "2026-10-30T12:29:47.397Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "analytics-tracking",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: Marketing Analytics / Tracking",
+        "Drei Varianten der gleichen Tracking-Rolle, bereits über Arbeitnow erfasst. Aufgaben und Anforderungsprofil beim Arbeitgeber gegenprüfen."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "029b45138f66e2a936d207eddab2e97d8737f578aa8a668be0e5bda005c84134"
+  },
+  {
+    "id": "yubhub-de:job_c4a7c310-555",
+    "source_job_id": "job_c4a7c310-555",
+    "company_id": "n8n",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Digital Programs and Webinar Manager",
+    "slug": "digital-programs-and-webinar-manager-b224b18716",
+    "category": null,
+    "focus": "specialist",
+    "tags": [
+      "Budgetsteuerung",
+      "Reporting"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Reporting",
+        "evidence": "reporting"
+      },
+      {
+        "tag": "Budgetsteuerung",
+        "evidence": "Manage event budgets"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": null,
+        "region": null,
+        "country": "DE",
+        "lon": null,
+        "lat": null
+      }
+    ],
+    "remote_type": "Remote",
+    "eligible_countries": [
+      "DE"
+    ],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Digital Programs and Webinar Manager. Angegebener Standort: Deutschland. Arbeitsmodell laut Quelle: Remote. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/n8n/6f3802ee-d01f-4009-8076-12e266d49ccf",
+    "apply_url": "https://jobs.ashbyhq.com/n8n/6f3802ee-d01f-4009-8076-12e266d49ccf",
+    "date_posted": "2026-11-30T18:24:36.155Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "bbd2e6ce9e4d7c22586b23ecd516193a16b6d6ee351697c09affd1db388c9dae"
+  },
+  {
+    "id": "yubhub-de:job_c6f6c52b-0f5",
+    "source_job_id": "job_c6f6c52b-0f5",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Senior Paid Social Manager:in (w/m/d)",
+    "slug": "senior-paid-social-manager-in-w-m-d-4dc30e180b",
+    "category": "paid-social",
+    "focus": "specialist",
+    "tags": [
+      "Budgetsteuerung",
+      "Google Ads",
+      "Paid Social",
+      "SEA / Paid Search"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Google Ads",
+        "evidence": "Google Ads"
+      },
+      {
+        "tag": "SEA / Paid Search",
+        "evidence": "SEA"
+      },
+      {
+        "tag": "Paid Social",
+        "evidence": "Paid Social"
+      },
+      {
+        "tag": "Budgetsteuerung",
+        "evidence": "manage budget"
+      }
+    ],
+    "seniority": "Senior",
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Senior Paid Social Manager:in (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/53b54f25-84fb-4b89-b237-0dc7d216b08f",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/53b54f25-84fb-4b89-b237-0dc7d216b08f",
+    "date_posted": "2026-12-09T09:03:18.364Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "paid-social",
+      "confidence": 0.97,
+      "reasons": [
+        "Titel: Paid Social",
+        "Gleiche SEA-Strategie, Budgetsteuerung und Projektverantwortung wie bei Senior SEA Manager. Abweichende Titel zurückstellen."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "3568cf7d3da57cf1e1a9f5a989bf9980f6dadc21d109716698bfc818ce80aa4c"
+  },
+  {
+    "id": "yubhub-de:job_c804f6ec-6dd",
+    "source_job_id": "job_c804f6ec-6dd",
+    "company_id": "feed-b4f989fabcee34c1",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Red Bull Student Marketeer",
+    "slug": "red-bull-student-marketeer-fa7a07ff83",
+    "category": "brand-marketing",
+    "focus": "broader",
+    "tags": [
+      "Marketingstrategie"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Marketingstrategie",
+        "evidence": "marketing strategies"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Teilzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Magdeburg",
+        "region": "Sachsen-Anhalt",
+        "country": "DE",
+        "lon": 11.628,
+        "lat": 52.12
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Red Bull Student Marketeer. Angegebener Standort: Magdeburg. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.redbull.com/de/jena-student-jobsred-bull-student-marketeer-ref23035h",
+    "apply_url": "https://jobs.redbull.com/de/jena-student-jobsred-bull-student-marketeer-ref23035h",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "brand-marketing",
+      "confidence": 0.9,
+      "reasons": [
+        "Stellenkarte mit möglichem Marketingbezug. Aufgaben, Arbeitsort und Bewerbungsstatus vor Veröffentlichung prüfen."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "536bd9df5589323f48254ccf6798b01da0554558896a48029ed5990737bee5ad"
+  },
+  {
+    "id": "yubhub-de:job_d1d072db-627",
+    "source_job_id": "job_d1d072db-627",
+    "company_id": "feed-b4f989fabcee34c1",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Red Bull Student Marketeer",
+    "slug": "red-bull-student-marketeer-8e1c077334",
+    "category": "brand-marketing",
+    "focus": "broader",
+    "tags": [
+      "Marketingstrategie"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Marketingstrategie",
+        "evidence": "marketing strategies"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Teilzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Magdeburg",
+        "region": "Sachsen-Anhalt",
+        "country": "DE",
+        "lon": 11.628,
+        "lat": 52.12
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Red Bull Student Marketeer. Angegebener Standort: Magdeburg. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.redbull.com/de/red-bull-student-marketeer-leipzig-ref34646x",
+    "apply_url": "https://jobs.redbull.com/de/red-bull-student-marketeer-leipzig-ref34646x",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "brand-marketing",
+      "confidence": 0.9,
+      "reasons": [
+        "Stellenkarte mit möglichem Marketingbezug. Aufgaben, Arbeitsort und Bewerbungsstatus vor Veröffentlichung prüfen."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "a233305c998af1b3537c67ad2c4f09aa1f6b0d15bb2135df3cfeb9974ce69900"
+  },
+  {
+    "id": "yubhub-de:job_d25fe083-ef8",
+    "source_job_id": "job_d25fe083-ef8",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Digital Marketing Manager (w/m/d)",
+    "slug": "digital-marketing-manager-w-m-d-669f8bd61f",
+    "category": "digital-marketing",
+    "focus": "specialist",
+    "tags": [
+      "Attribution",
+      "CRM",
+      "Conversion-Optimierung",
+      "Tracking"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Conversion-Optimierung",
+        "evidence": "CRO"
+      },
+      {
+        "tag": "Attribution",
+        "evidence": "attribution"
+      },
+      {
+        "tag": "Tracking",
+        "evidence": "tracking"
+      },
+      {
+        "tag": "CRM",
+        "evidence": "CRM"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Digital Marketing Manager (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/e19f19f8-ef00-4426-bf97-0827feffa1ad",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/e19f19f8-ef00-4426-bf97-0827feffa1ad",
+    "date_posted": "2026-12-21T13:19:51.059Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "digital-marketing",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: Digital / Product Marketing",
+        "Drei Varianten der gleichen Tracking-Rolle, bereits über Arbeitnow erfasst. Aufgaben und Anforderungsprofil beim Arbeitgeber gegenprüfen."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "8618b884e967bba1664758bc60b666acb0dabd5bb9ae9e52ee1183eb840375ad"
+  },
+  {
+    "id": "yubhub-de:job_db6724bd-a37",
+    "source_job_id": "job_db6724bd-a37",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Growth Marketing Manager:in (w/m/d)",
+    "slug": "growth-marketing-manager-in-w-m-d-163ba47726",
+    "category": "growth-marketing",
+    "focus": "specialist",
+    "tags": [
+      "Budgetsteuerung",
+      "Google Ads",
+      "Kampagnenmanagement",
+      "SEA / Paid Search"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Google Ads",
+        "evidence": "Google Ads"
+      },
+      {
+        "tag": "SEA / Paid Search",
+        "evidence": "SEA"
+      },
+      {
+        "tag": "Budgetsteuerung",
+        "evidence": "budget planning"
+      },
+      {
+        "tag": "Kampagnenmanagement",
+        "evidence": "campaign management"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Growth Marketing Manager:in (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/322e46c5-7cda-4ff5-953b-d37aac15e65f",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/322e46c5-7cda-4ff5-953b-d37aac15e65f",
+    "date_posted": "2026-12-09T09:04:52.573Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "growth-marketing",
+      "confidence": 0.97,
+      "reasons": [
+        "Titel: Growth Marketing",
+        "Gleiche SEA-Strategie, Budgetsteuerung und Projektverantwortung wie bei Senior SEA Manager. Abweichende Titel zurückstellen."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "17d541d8244eddcf90447dcf4dda056de3c7c0eb85776c20547afb3c1842cdd5"
+  },
+  {
+    "id": "yubhub-de:job_e1340d16-255",
+    "source_job_id": "job_e1340d16-255",
+    "company_id": "dept",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Program Manager (m/f/div)",
+    "slug": "program-manager-m-f-div-1a9e94c4fd",
+    "category": null,
+    "focus": "specialist",
+    "tags": [],
+    "skill_evidence": [],
+    "seniority": null,
+    "employment_type": null,
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Program Manager (m/f/div). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://job-boards.greenhouse.io/dept/jobs/8476496",
+    "apply_url": "https://job-boards.greenhouse.io/dept/jobs/8476496",
+    "date_posted": "2026-12-11T15:34:36.000Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "99503f830d9e06c772a1a9a5415cb8c4c19f142e86f5f1b04269224015ced376"
+  },
+  {
+    "id": "yubhub-de:job_e31bf248-028",
+    "source_job_id": "job_e31bf248-028",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Growth Development Manager - New Venture (w/m/d)",
+    "slug": "growth-development-manager-new-venture-w-m-d-5585c455b8",
+    "category": null,
+    "focus": "specialist",
+    "tags": [
+      "Funnel-Analyse",
+      "Marketingstrategie"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Funnel-Analyse",
+        "evidence": "analyse the sales funnel"
+      },
+      {
+        "tag": "Marketingstrategie",
+        "evidence": "go-to-market strateg"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Growth Development Manager - New Venture (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/39f5bf3d-25c9-4a16-a0f0-00ded93339ec",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/39f5bf3d-25c9-4a16-a0f0-00ded93339ec",
+    "date_posted": "2026-10-23T08:51:08.932Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "594c43a32f0df5e55fe76fdf4d6ec72d241940ea454ce9fc61e87e233da43c36"
+  },
+  {
+    "id": "yubhub-de:job_f0cfe3a7-c83",
+    "source_job_id": "job_f0cfe3a7-c83",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Paid Search Manager:in (w/m/d)",
+    "slug": "paid-search-manager-in-w-m-d-dbc740ea80",
+    "category": "paid-search",
+    "focus": "specialist",
+    "tags": [
+      "Budgetsteuerung",
+      "Google Ads",
+      "Kampagnenmanagement",
+      "SEA / Paid Search"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Google Ads",
+        "evidence": "Google Ads"
+      },
+      {
+        "tag": "SEA / Paid Search",
+        "evidence": "Paid Search"
+      },
+      {
+        "tag": "Budgetsteuerung",
+        "evidence": "budget planning"
+      },
+      {
+        "tag": "Kampagnenmanagement",
+        "evidence": "campaign management"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Paid Search Manager:in (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/2ade8a74-a136-4506-b6c5-0141bf834559",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/2ade8a74-a136-4506-b6c5-0141bf834559",
+    "date_posted": "2026-12-09T09:05:14.058Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": "paid-search",
+      "confidence": 0.97,
+      "reasons": [
+        "Titel: Paid Search / SEA / PPC",
+        "Gleiche SEA-Strategie, Budgetsteuerung und Projektverantwortung wie bei Senior SEA Manager. Abweichende Titel zurückstellen."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "3f7363ff34fa95ac6bdd13299f00858b95a75ae4415bf6bd1788a6640559b4b2"
+  },
+  {
+    "id": "yubhub-de:job_ff4c854c-0e9",
+    "source_job_id": "job_ff4c854c-0e9",
+    "company_id": "feed-9ef9f8c371c51f1f",
+    "source_id": "yubhub-de",
+    "source_type": "partner-feed",
+    "source_label": "Data by YubHub",
+    "source_home": "https://yubhub.co",
+    "title": "Senior Growth Development Manager:in (w/m/d)",
+    "slug": "senior-growth-development-manager-in-w-m-d-1c17df5c2a",
+    "category": null,
+    "focus": "specialist",
+    "tags": [],
+    "skill_evidence": [],
+    "seniority": "Senior",
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Senior Growth Development Manager:in (w/m/d). Angegebener Standort: Berlin. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/enpal/a76f6683-3718-4473-81f1-85efa0175fdb",
+    "apply_url": "https://jobs.ashbyhq.com/enpal/a76f6683-3718-4473-81f1-85efa0175fdb",
+    "date_posted": "2026-10-30T18:13:01.005Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T17:21:34.360Z",
+    "last_seen": "2026-12-25T17:21:34.360Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel",
+        "Aufgaben betreffen dieselbe Growth-Development-Position unter mehreren Anzeigen. Keine neue eindeutige Stelle."
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "4f59a9207a48f6fac575f7178e1869cb0b9363fe9fed111c6ed1687c03e22df0"
   },
   {
     "id": "zollsoft-personio:2665646",

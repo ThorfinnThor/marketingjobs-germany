@@ -59,7 +59,7 @@ export function normalizeJob(raw, source, now = new Date().toISOString()) {
   };
   const label = locationRows.map(l=>l.city||l.region||'Deutschland').join(', ');
   // Original, factual summary; source descriptions are processed transiently, never republished by default.
-  job.description_or_summary = `${title}. ${label ? `Angegebener Standort: ${label}. ` : ''}${remote ? `Arbeitsmodell laut Quelle: ${remote}. ` : ''}Aufgaben, Anforderungen und Bewerbungsbedingungen stehen ${partner?`in der verlinkten Anzeige bei ${partnerLabel}`:'in der Originalanzeige des Arbeitgebers'}.`;
+  job.description_or_summary = `${title}. ${label ? `Angegebener Standort: ${label}. ` : ''}${remote ? `Arbeitsmodell laut Quelle: ${remote}. ` : ''}Aufgaben, Anforderungen und Bewerbungsbedingungen stehen ${partner&&source.ats!=='yubhub-api'?`in der verlinkten Anzeige bei ${partnerLabel}`:'in der Originalanzeige des Arbeitgebers'}.`;
   if (raw.description_reuse_allowed === true && source.reuse === 'full-description') {
     job.description_or_summary = description; job.description_kind='authorized_description'; job.description_reuse_allowed=true;
   }

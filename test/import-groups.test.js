@@ -11,7 +11,8 @@ import {normalizeJob} from '../src/lib/normalize.js';
 test('daily workflow crons partition enabled sources exactly once and use one bounded refresh step',async()=>{
  const workflow=await readFile(new URL('../.github/workflows/publish.yml',import.meta.url),'utf8');
  const times=[...workflow.matchAll(/- cron: '([^']+)'/g)].map(m=>m[1]);
- assert.deepEqual(times.map(t=>resolveGroup(t)),['platforms','platforms-mz','networks','employers','regional']);
+ assert.deepEqual(times.map(t=>resolveGroup(t)),['platforms','platforms-mz','networks','discovery','employers','regional']);
+ assert.equal(dailyGroup({ats:'yubhub-api'}),'discovery');
  for(const t of times){
    const group=resolveGroup(t);
    assert.ok(workflow.includes('          - '+group+'\n'));

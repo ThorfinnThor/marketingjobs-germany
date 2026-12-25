@@ -28,6 +28,7 @@ on:
           - platforms
           - platforms-mz
           - networks
+          - discovery
           - employers
           - regional
       force_deploy:
@@ -38,6 +39,7 @@ on:
     - cron: '17 3 * * *'
     - cron: '17 6 * * *'
     - cron: '17 9 * * *'
+    - cron: '17 12 * * *'
     - cron: '17 15 * * *'
     - cron: '17 21 * * *'
 permissions:
