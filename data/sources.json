@@ -10448,5 +10448,362 @@
     "robots_url": "https://karriere.gruma.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
     "verified_at": "2026-12-25T14:30:19.509Z"
+  },
+  {
+    "id": "reisenthel-direct",
+    "company_id": "reisenthel",
+    "ats": "personio",
+    "board_identifier": "reisenthel",
+    "board_url": "https://reisenthel.jobs.personio.de/",
+    "endpoint": "https://reisenthel.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "reisenthel.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.reisenthel.com/",
+      "target": "https://reisenthel.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:44:34.385Z",
+    "terms_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "terms_urls": [
+      "https://www.reisenthel.com/policies/terms-of-service",
+      "https://www.reisenthel.com/policies/legal-notice"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Shop terms concern purchases, payments and deliveries. Only use individual facts from the separate recruitment feed linked on the company site. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://reisenthel.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "verified_at": "2026-12-25T14:44:34.385Z",
+    "role_sections": {
+      "2703054": {
+        "tasks": "Was du bei uns bewegst",
+        "profile": "Was du mitbringst"
+      },
+      "2754113": {
+        "tasks": "Was du bei uns bewegst",
+        "profile": "Was du mitbringst"
+      },
+      "2791101": {
+        "tasks": "Was du bei uns bewegst",
+        "profile": "Dein Profil"
+      },
+      "2944593": {
+        "tasks": "Was du bei uns bewegst",
+        "profile": "Was du mitbringst"
+      }
+    },
+    "location_evidence": [
+      {
+        "label": "Gilching HQ",
+        "city": "Gilching",
+        "region": "Bayern",
+        "country": "DE",
+        "verified_at": "2026-12-25T14:44:34.393Z",
+        "evidence_url": "https://reisenthel.jobs.personio.de/job/2944593",
+        "reason": "Personio lists Gilching HQ as the office on the job and the corporate imprint gives 82205 Gilching. Only this exact location maps to Gilching."
+      }
+    ],
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-25T14:44:34.385Z",
+      "urls": [
+        "https://reisenthel.jobs.personio.de/job/2944593",
+        "https://reisenthel.jobs.personio.de/job/2875074",
+        "https://reisenthel.jobs.personio.de/job/2909079",
+        "https://reisenthel.jobs.personio.de/job/2924631",
+        "https://reisenthel.jobs.personio.de/job/245282",
+        "https://reisenthel.jobs.personio.de/job/2859532",
+        "https://reisenthel.jobs.personio.de/job/2888522",
+        "https://reisenthel.jobs.personio.de/job/2703054",
+        "https://reisenthel.jobs.personio.de/job/2922547",
+        "https://reisenthel.jobs.personio.de/job/2886978",
+        "https://reisenthel.jobs.personio.de/job/843805",
+        "https://reisenthel.jobs.personio.de/job/2823662",
+        "https://reisenthel.jobs.personio.de/job/2823658",
+        "https://reisenthel.jobs.personio.de/job/2821889",
+        "https://reisenthel.jobs.personio.de/job/2791101",
+        "https://reisenthel.jobs.personio.de/job/2889893",
+        "https://reisenthel.jobs.personio.de/job/2707589",
+        "https://reisenthel.jobs.personio.de/job/2754113",
+        "https://reisenthel.jobs.personio.de/job/1417650"
+      ],
+      "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
+    }
+  },
+  {
+    "id": "new-soul-gmbh-direct",
+    "company_id": "new-soul-gmbh",
+    "ats": "personio",
+    "board_identifier": "new-soul-gmbh",
+    "board_url": "https://new-soul-gmbh.jobs.personio.de/",
+    "endpoint": "https://new-soul-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "new-soul-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://newsoul.de/careers",
+      "target": "https://new-soul-gmbh.jobs.personio.de/job/2946332?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:44:34.385Z",
+    "terms_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "terms_urls": [
+      "https://newsoul.de/legal-notice",
+      "https://newsoul.de/terms-and-conditions"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No prohibition specific to job metadata identified. Consumer terms cover wellness studio contracts and bookings. No studio promotional copy. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://new-soul-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "verified_at": "2026-12-25T14:44:34.385Z"
+  },
+  {
+    "id": "m-asam-gmbh-direct",
+    "company_id": "m-asam-gmbh",
+    "ats": "personio",
+    "board_identifier": "m-asam-gmbh",
+    "board_url": "https://m-asam-gmbh.jobs.personio.de/",
+    "endpoint": "https://m-asam-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "m-asam-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.asambeauty.com/de-de/karriere",
+      "target": "https://m-asam-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:44:34.385Z",
+    "terms_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "terms_urls": [
+      "https://www.asambeauty.com/de-de/service/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Shop terms reserve use of all shop components and images. No shop content. Use only individual job facts in the separate linked public Personio feed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://m-asam-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "verified_at": "2026-12-25T14:44:34.385Z"
+  },
+  {
+    "id": "msr-family-office-direct",
+    "company_id": "msr-family-office",
+    "ats": "personio",
+    "board_identifier": "msr-family-office",
+    "board_url": "https://msr-family-office.jobs.personio.de/",
+    "endpoint": "https://msr-family-office.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "msr-family-office.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.msr-familyoffice.de/de/menschen/karriere",
+      "target": "https://msr-family-office.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:44:34.385Z",
+    "terms_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "terms_urls": [
+      "https://www.msr-familyoffice.de/de/meta/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://msr-family-office.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "verified_at": "2026-12-25T14:44:34.385Z"
+  },
+  {
+    "id": "pixxio-direct",
+    "company_id": "pixxio",
+    "ats": "personio",
+    "board_identifier": "pixxio",
+    "board_url": "https://pixxio.jobs.personio.de/",
+    "endpoint": "https://pixxio.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "pixxio.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.pixx.io/karriere",
+      "target": "https://pixxio.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:44:34.385Z",
+    "terms_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "terms_urls": [
+      "https://www.pixx.io/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://pixxio.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "verified_at": "2026-12-25T14:44:34.385Z"
+  },
+  {
+    "id": "iffland-hoeren-direct",
+    "company_id": "iffland-hoeren",
+    "ats": "softgarden",
+    "board_url": "https://iffland-hoeren.softgarden.io/de/vacancies",
+    "endpoint": "https://iffland-hoeren.softgarden.io/de/vacancies",
+    "board_identifier": "iffland-hoeren",
+    "allowed_hosts": [
+      "iffland-hoeren.softgarden.io"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.iffland-hoeren.de/ueber-uns/jobs.html",
+      "target": "https://iffland-hoeren.softgarden.io/de/vacancies",
+      "method": "Career page links the Softgarden tenant and full vacancies list, with location and unique posting counts checked."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:44:34.385Z",
+    "terms_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "terms_urls": [
+      "https://www.iffland-hoeren.de/impressum.html",
+      "https://iffland-hoeren.softgarden.io/de/imprint"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://iffland-hoeren.softgarden.io/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "verified_at": "2026-12-25T14:44:34.385Z"
+  },
+  {
+    "id": "pfeiffer-may-direct",
+    "company_id": "pfeiffer-may",
+    "ats": "native-approved",
+    "detail_template": "pfeiffer-feed",
+    "board_url": "https://pfeiffer-may-gruppe.career.softgarden.de/",
+    "endpoint": "https://pfeiffer-may-gruppe.career.softgarden.de/jobs.feed.json",
+    "board_identifier": "pfeiffer-may",
+    "allowed_hosts": [
+      "pfeiffer-may-gruppe.career.softgarden.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.pfeiffer-may.de/",
+      "target": "https://pfeiffer-may-gruppe.career.softgarden.de/",
+      "method": "Corporate career link, which explicitly advertises its alternate JSON feed. Verified full count, 101 jobs including six local job locations, employer, IDs and headings."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:44:34.385Z",
+    "terms_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "terms_urls": [
+      "https://www.pfeiffer-may.de/rechtliches/impressum",
+      "https://www.pfeiffer-may.de/rechtliches/agbs",
+      "https://www.pfeiffer-may.de/rechtliches/barrierefreiheitserklaerung",
+      "https://companypfeifferundmayse.softgarden.io/imprint"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Reviewed group imprint, business conditions and employer imprint. No copying of shop, product or recruitment texts. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://pfeiffer-may-gruppe.career.softgarden.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "verified_at": "2026-12-25T14:44:34.385Z"
+  },
+  {
+    "id": "sixt-direct",
+    "company_id": "sixt",
+    "ats": "native-approved",
+    "detail_template": "sixt-marketing",
+    "board_url": "https://www.sixt.jobs/de/jobs?country=DE&role=3310111",
+    "endpoint": "https://www.sixt.jobs/de/jobs?country=DE&role=3310111",
+    "board_identifier": "sixt",
+    "allowed_hosts": [
+      "www.sixt.jobs"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.sixt.jobs/de/jobs",
+      "target": "https://www.sixt.jobs/de/jobs?country=DE&role=3310111",
+      "method": "Employer careers filter for country DE and Marketing & Communications role 3310111. Four cards with matching JobPosting and direct apply link, three distinct requisition IDs. Do not query external recruiting services."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:44:34.385Z",
+    "terms_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "terms_urls": [
+      "https://www.sixt.jobs/de/imprint"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.sixt.jobs/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "verified_at": "2026-12-25T14:44:34.385Z"
+  },
+  {
+    "id": "e-ventis-direct",
+    "company_id": "e-ventis",
+    "ats": "native-approved",
+    "detail_template": "ventis-list",
+    "board_url": "https://jobs.e-ventis.de/",
+    "endpoint": "https://jobs.e-ventis.de/",
+    "board_identifier": "e-ventis",
+    "allowed_hosts": [
+      "jobs.e-ventis.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.e-ventis.de/de/unternehmen/karriere/karriere.html",
+      "target": "https://jobs.e-ventis.de/",
+      "method": "Corporate career listing and first-party jobs subdomain show the same cards, internal IDs 76 and 79 and titles. Structured JobPosting records confirm the parent site, location, employment terms and current expiry dates."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:44:34.385Z",
+    "terms_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "terms_urls": [
+      "https://www.e-ventis.de/de/kontakt/impressum.html"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Original works and shop components reserved. No text reproduction. Only isolated facts from the dedicated jobs portal and original summaries. Published dates are old but the current listings, applications and 2027 deadlines are verified. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://jobs.e-ventis.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "verified_at": "2026-12-25T14:44:34.385Z"
+  },
+  {
+    "id": "schapfenmuehle-direct",
+    "company_id": "schapfenmuehle",
+    "ats": "native-approved",
+    "detail_template": "schapfenmuehle-posting",
+    "board_url": "https://schapfenmuehle.de/karriere/stellenangebote/offene-stellen-1/einkaeufer-fuer-getreide-m-w-d-1-1",
+    "endpoint": "https://bewerbermanagement.net/jobposting/0cf4a7dd37b8672f55b18ad35d2e9e56007e7ebf",
+    "board_identifier": "schapfenmuehle",
+    "allowed_hosts": [
+      "schapfenmuehle.de",
+      "bewerbermanagement.net"
+    ],
+    "official_link_evidence": {
+      "url": "https://schapfenmuehle.de/karriere/stellenangebote",
+      "target": "https://schapfenmuehle.de/karriere/stellenangebote/offene-stellen-1/einkaeufer-fuer-getreide-m-w-d-1-1",
+      "method": "Official employer job list currently links to the specific product marketing detail (historical purchasing slug). Manual web check of both company pages and imprint. This verifies the actual employer listing, not a general BITE tenant. Separate public BITE job for daily confirmation matches the legal name, street, city, job title, seven concrete responsibilities and employer contact. No direct outbound link to BITE established. One job only, no automatic discovery of other openings."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:44:34.385Z",
+    "terms_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "terms_urls": [
+      "https://schapfenmuehle.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Employer web notice and job-specific structured posting checked. No indicated restriction on independent vacancy facts. Main job list returns 406 in the scheduled client, so do not crawl that website. Daily verification of this one named position against its public job-specific posting only. Keep original date, current deadline and link to employer. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://bewerbermanagement.net/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "verified_at": "2026-12-25T14:44:34.385Z"
   }
 ]
