@@ -45,6 +45,9 @@ export function classify(title, description = '') {
   if (excluded.test(t)&&!marketingSupportLead || /\b(?:engineer|developer|entwickler|product manager|decision scientist|data scientist|business development|new business|account executive|customer success|finance|financial|accounting|procurement|sourcing|FP&A|commercial media|IT inhouse|ERP|system administrator)\b/i.test(t)) return { decision:'reject', category:null, confidence:0.99, reasons:['Ausgeschlossene Rollenfamilie im Titel'], version:'marketing-de-en-v5' };
   const titleHits = categories.filter(c => c.pattern.test(t) && (c.id!=='crm-lifecycle'||/\bCRM\b|(?:customer|user|marketing|email) lifecycle|lifecycle marketing|retention marketing/i.test(t)));
   const taskHits = categories.filter(c => c.pattern.test(tasks) && (c.id!=='crm-lifecycle'||/\bCRM\b|(?:customer|user|marketing|email) lifecycle|lifecycle marketing|retention marketing/i.test(tasks)));
+  // A channel owner may be titled Growth Strategist without the word marketing.
+  if(/\bgrowth strategist\b/i.test(t)&&/acquisition channels/i.test(tasks)&&/\bROAS\b/i.test(tasks)&&/budgets?/i.test(tasks))
+    taskHits.unshift(categories.find(c=>c.id==='user-acquisition'));
   const commerce=/\be[ -]?commerce\b/i.test(t)&&/\b(?:manager|specialist|lead|head)\b/i.test(t);
   if(commerce&&/\bA\s*\/\s*B[ -]*Tests?\b/i.test(tasks)&&/\bCR\b|conversion[ -]?rate/i.test(tasks)&&!taskHits.some(c=>c.id==='cro-experimentation'))taskHits.push(categories.find(c=>c.id==='cro-experimentation'));
   const commerceMarketing=commerce&&taskHits.some(c=>['seo-organic','cro-experimentation','email-automation','analytics-tracking','paid-search','paid-social','performance-marketing'].includes(c.id));

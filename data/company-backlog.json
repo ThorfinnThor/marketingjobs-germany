@@ -1386,7 +1386,7 @@
   {
     "company_id": "commercetools",
     "name": "commercetools",
-    "employer_type": "digital_services",
+    "employer_type": "saas",
     "careers_url": "https://commercetools.com/careers",
     "ats": "greenhouse",
     "board_identifier": "commercetools",
@@ -1396,31 +1396,46 @@
     "official_link_verified": true,
     "official_link_evidence": {
       "url": "https://commercetools.com/careers",
-      "target": "https://job-boards.greenhouse.io/commercetools",
-      "method": "Official career HTML work/research-commercetools.txt declares const BOARD = 'commercetools'; fetch('https://boards-api.greenhouse.io/v1/boards/' + BOARD + '/jobs?content=true')"
+      "target": "https://boards-api.greenhouse.io/v1/boards/commercetools/jobs?content=true",
+      "method": "Company careers script explicitly sets BOARD to commercetools and requests the indicated Greenhouse content endpoint."
     },
-    "de_connection": null,
-    "example_role": null,
-    "verified_at": "2026-10-27T09:56:02.180Z",
+    "de_connection": {
+      "evidence": "München, Berlin",
+      "url": "https://commercetools.com/careers"
+    },
+    "example_role": {
+      "title": "Data Protection and Compliance Consultant (m/f/d)",
+      "evidence_url": "https://job-boards.greenhouse.io/commercetools/jobs/8206823003",
+      "status": "board example only, not counted as marketing"
+    },
+    "verified_at": "2026-12-25T11:34:39.609Z",
     "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
-    "status": "verified-inactive",
-    "publication_mode": "metadata-only-proposed",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
     "robots": {
       "url": "https://boards-api.greenhouse.io/robots.txt",
-      "status": 200,
-      "policy": "parsed"
+      "policy": "checked_at_import"
     },
     "terms": {
-      "status": "unverified-or-restricted",
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
       "urls": [
-        "https://commercetools.com/careers"
+        "https://commercetools.com/imprint"
       ],
-      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
       "full_description_republication": false
     },
-    "blockers": [
-      "No currently eligible German marketing job confirmed; not activated to preserve the daily import budget."
-    ]
+    "blockers": [],
+    "official_website": "https://commercetools.com/",
+    "source_id": "commercetools-direct",
+    "requires_current_marketing_job": false,
+    "latest_dec25_onboarding": {
+      "source_id": "commercetools-direct",
+      "registry_company_id": "commercetools",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 17,
+      "eligible_before_dedup": 0
+    }
   },
   {
     "company_id": "construktiv",
@@ -1788,31 +1803,46 @@
     "official_link_verified": true,
     "official_link_evidence": {
       "url": "https://digital-loop.com/karriere",
-      "target": "https://digital-loop.jobs.personio.de/",
-      "method": "Official career https://digital-loop.com/karriere anchor6 links exact digital-loop.jobs.personio.de job application. Current target URL not clicked because only technical product role."
+      "target": "https://digital-loop.jobs.personio.de/job/2875621?display=de#apply",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
     },
-    "de_connection": null,
-    "example_role": null,
-    "verified_at": "2026-10-27T10:00:00.151Z",
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://digital-loop.com/karriere"
+    },
+    "example_role": {
+      "title": "Senior GEO/ SEO Consultant",
+      "evidence_url": "https://digital-loop.jobs.personio.de/job/2875621",
+      "status": "verified current marketing vacancy"
+    },
+    "verified_at": "2026-12-25T11:34:39.609Z",
     "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
-    "status": "verified-inactive",
-    "publication_mode": "metadata-only-proposed",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
     "robots": {
       "url": "https://digital-loop.jobs.personio.de/robots.txt",
-      "status": 200,
-      "policy": "parsed"
+      "policy": "checked_at_import"
     },
     "terms": {
-      "status": "unverified-or-restricted",
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
       "urls": [
+        "https://digital-loop.com/impressum",
         "https://digital-loop.com/agb"
       ],
-      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
       "full_description_republication": false
     },
-    "blockers": [
-      "No currently eligible German marketing job confirmed; not activated to preserve the daily import budget."
-    ]
+    "blockers": [],
+    "source_id": "digital-loop-direct",
+    "requires_current_marketing_job": false,
+    "latest_dec25_onboarding": {
+      "source_id": "digital-loop-direct",
+      "registry_company_id": "feed-dd64a9c405091252",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 1,
+      "eligible_before_dedup": 1
+    }
   },
   {
     "company_id": "doctolib",
@@ -3071,30 +3101,45 @@
     "official_link_evidence": {
       "url": "https://www.justplayengine.com/careers",
       "target": "https://jobs.ashbyhq.com/justplay-gmbh",
-      "method": "Official career Exploreopenpositions anchor0 direct https://jobs.ashbyhq.com/justplay-gmbh"
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
     },
-    "de_connection": null,
-    "example_role": null,
-    "verified_at": "2026-10-27T10:00:00.151Z",
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://www.justplayengine.com/careers"
+    },
+    "example_role": {
+      "title": "Growth Strategist – Rewarded, CTV & New Channels (all genders)",
+      "evidence_url": "https://jobs.ashbyhq.com/justplay-gmbh/4bb55423-a393-4793-a1d6-57df94d7da51",
+      "status": "verified current marketing vacancy"
+    },
+    "verified_at": "2026-12-25T11:34:39.609Z",
     "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
-    "status": "verified-inactive",
-    "publication_mode": "metadata-only-proposed",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
     "robots": {
       "url": "https://api.ashbyhq.com/robots.txt",
-      "status": 401,
-      "policy": "RFC9309-unavailable-public-api"
+      "policy": "checked_at_import"
     },
     "terms": {
-      "status": "unverified-or-restricted",
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
       "urls": [
-        "https://www.justplayengine.com/careers"
+        "https://www.justplayengine.com/imprint"
       ],
-      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
       "full_description_republication": false
     },
-    "blockers": [
-      "No currently eligible German marketing job confirmed; not activated to preserve the daily import budget."
-    ]
+    "blockers": [],
+    "official_website": "https://www.justplayengine.com/",
+    "source_id": "justplay-direct",
+    "requires_current_marketing_job": false,
+    "latest_dec25_onboarding": {
+      "source_id": "justplay-direct",
+      "registry_company_id": "justplay",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 6,
+      "eligible_before_dedup": 1
+    }
   },
   {
     "company_id": "kabs-service-logistik-gmbh",
@@ -5826,7 +5871,7 @@
   {
     "company_id": "staffbase",
     "name": "Staffbase",
-    "employer_type": "digital_services",
+    "employer_type": "saas",
     "careers_url": "https://staffbase.com/careers/jobs",
     "ats": "greenhouse",
     "board_identifier": "staffbase",
@@ -5836,31 +5881,48 @@
     "official_link_verified": true,
     "official_link_evidence": {
       "url": "https://staffbase.com/careers/jobs",
-      "target": "https://job-boards.greenhouse.io/staffbase",
-      "method": "Official career HTML work/research-staffbase.txt embeds script src https://boards.greenhouse.io/embed/job_board/js?for=staffbase"
+      "target": "https://boards.greenhouse.io/embed/job_board/js?for=staffbase",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
     },
-    "de_connection": null,
-    "example_role": null,
-    "verified_at": "2026-10-27T09:56:02.180Z",
+    "de_connection": {
+      "evidence": "Chemnitz, Berlin, Dresden",
+      "url": "https://staffbase.com/careers/jobs"
+    },
+    "example_role": {
+      "title": "Corporate Account Executive (Mid-Market, DACH & European Markets)",
+      "evidence_url": "https://job-boards.greenhouse.io/staffbase/jobs/8986401002",
+      "status": "board example only, not counted as marketing"
+    },
+    "verified_at": "2026-12-25T11:34:39.609Z",
     "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
-    "status": "verified-inactive",
-    "publication_mode": "metadata-only-proposed",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
     "robots": {
       "url": "https://boards-api.greenhouse.io/robots.txt",
-      "status": 200,
-      "policy": "parsed"
+      "policy": "checked_at_import"
     },
     "terms": {
-      "status": "unverified-or-restricted",
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
       "urls": [
-        "https://staffbase.com/careers/jobs"
+        "https://staffbase.com/legal/site-notice",
+        "https://staffbase.com/legal",
+        "https://staffbase.com/legal/terms"
       ],
-      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Subscription and service agreements cover the customer platform. Employer identifies the public jobs widget. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
       "full_description_republication": false
     },
-    "blockers": [
-      "No currently eligible German marketing job confirmed; not activated to preserve the daily import budget."
-    ]
+    "blockers": [],
+    "official_website": "https://staffbase.com/",
+    "source_id": "staffbase-direct",
+    "requires_current_marketing_job": false,
+    "latest_dec25_onboarding": {
+      "source_id": "staffbase-direct",
+      "registry_company_id": "feed-dc8fa1a4e6a03e64",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 27,
+      "eligible_before_dedup": 0
+    }
   },
   {
     "company_id": "suchmeisterei",
@@ -8779,21 +8841,21 @@
   {
     "company_id": "liqui-moly",
     "name": "LIQUI MOLY GmbH",
-    "official_website": "https://www.liqui-moly.com",
+    "official_website": "https://www.liqui-moly.com/",
     "careers_url": "https://www.liqui-moly.com/de/de/unternehmen/karriere/ulm.html",
     "board_url": "https://liqui-moly-gmbh.jobs.personio.com/",
-    "status": "researched-pending",
-    "verified_at": "2026-10-27T18:32:16.732Z",
-    "blockers": [
-      "ats_robots_unverified",
-      "full_terms_review",
-      "no_confirmed_eligible_core_role"
-    ],
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "blockers": [],
     "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
       "urls": [
-        "https://www.liqui-moly.com/de/de/service/impressum.html"
+        "https://www.liqui-moly.com/de/de/service/impressum.html",
+        "https://www.liqui-moly.com/de/de/agb.html"
       ],
-      "reviewed_at": null
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
     },
     "reference_jobs": [
       {
@@ -8803,7 +8865,7 @@
         "status": "unapproved-candidate-not-counted"
       }
     ],
-    "publication_mode": "withheld",
+    "publication_mode": "metadata-only-approved",
     "latest_research": {
       "id": "liqui-moly",
       "name": "LIQUI MOLY GmbH",
@@ -8869,6 +8931,39 @@
         "no_confirmed_eligible_core_role"
       ],
       "verified_at": "2026-10-27T17:57:15Z"
+    },
+    "employer_type": "manufacturing",
+    "ats": "personio",
+    "board_identifier": "liqui-moly-gmbh",
+    "endpoint": "https://liqui-moly-gmbh.jobs.personio.com/xml",
+    "source_id": "liqui-moly-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.liqui-moly.com/de/de/unternehmen/karriere/ulm.html",
+      "target": "https://liqui-moly-gmbh.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "requires_current_marketing_job": false,
+    "robots": {
+      "url": "https://liqui-moly-gmbh.jobs.personio.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm",
+      "url": "https://www.liqui-moly.com/de/de/unternehmen/karriere/ulm.html"
+    },
+    "example_role": {
+      "title": "Anwendungstechniker (m/w/d) Ausland, R260503",
+      "evidence_url": "https://liqui-moly-gmbh.jobs.personio.com/job/2655939",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "liqui-moly-direct",
+      "registry_company_id": "liqui-moly",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 21,
+      "eligible_before_dedup": 0
     }
   },
   {
@@ -9756,13 +9851,11 @@
   {
     "company_id": "rapunzel-naturkost-gmbh-co-kg",
     "name": "Rapunzel Naturkost GmbH & Co. KG",
-    "careers_url": "https://jobs.rapunzel.de/",
-    "status": "no_current_marketing_jobs_in_published_feed",
-    "verified_at": "2026-10-27T18:32:16.733Z",
-    "publication_mode": "withheld",
-    "blockers": [
-      "No approved complete current source; evidence and blockers in latest research."
-    ],
+    "careers_url": "https://www.rapunzel.de/",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
     "latest_research": {
       "name": "Rapunzel Naturkost GmbH & Co. KG",
       "official_website": "https://www.rapunzel.de/",
@@ -9785,6 +9878,51 @@
         "followup": "Parent safe HTTP required only if an eligible role later appears."
       },
       "workplace_note": "Published feed jobs identify Legau, Allgäu; do not relabel as Biberach."
+    },
+    "employer_type": "manufacturing",
+    "official_website": "https://www.rapunzel.de/",
+    "ats": "native-approved",
+    "board_identifier": "rapunzel",
+    "board_url": "https://jobs.rapunzel.de/",
+    "endpoint": "https://jobs.rapunzel.de/jobs.feed.json",
+    "source_id": "rapunzel-naturkost-gmbh-co-kg-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.rapunzel.de/",
+      "target": "https://jobs.rapunzel.de/",
+      "method": "Corporate Jobs link, board footer links machine-readable JSON job feed. Full count, employer, IDs, direct URL, job address and task/profile sections verified."
+    },
+    "endpoint_verified": true,
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://rapunzel.softgarden.io/imprint",
+        "https://www.rapunzel.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://jobs.rapunzel.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Legau, Bayern",
+      "url": "https://www.rapunzel.de/"
+    },
+    "example_role": {
+      "title": "Mitarbeiter (m/w/d) Marketing Schwerpunkt: Performance Marketing & E-Commerce",
+      "evidence_url": "https://jobs.rapunzel.de/jobs/69211122/Mitarbeiter-m-w-d-Marketing-Schwerpunkt-Performance-Marketing-E-Commerce/",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "rapunzel-naturkost-gmbh-co-kg-direct",
+      "registry_company_id": "rapunzel-naturkost-gmbh-co-kg",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 15,
+      "eligible_before_dedup": 1
     }
   },
   {
@@ -14160,16 +14298,62 @@
   },
   {
     "company_id": "academia-genetikum",
-    "name": "Academia / genetikum",
-    "status": "verified_current_feed_no_marketing",
-    "verified_at": "2026-10-28T14:05:10.173Z",
-    "publication_mode": "withheld",
+    "name": "Academia Gruppe",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "publication_mode": "metadata-only-approved",
     "latest_regional_round5_research": {
       "name": "Academia / genetikum",
       "careers_url": "https://www.academia-gruppe.de/en/career",
       "evidence": "Current primary Personio XML35 unique positions, no marketing titles; stale corporate role2537297 returns404. No import of stale corporate list. Full official imprint identity only.",
       "status": "verified_current_feed_no_marketing",
       "id": "academia-genetikum"
+    },
+    "employer_type": "healthcare",
+    "official_website": "https://www.academia-gruppe.de/",
+    "careers_url": "https://www.academia-gruppe.de/en/career",
+    "ats": "personio",
+    "board_identifier": "academia-holding-gmbh",
+    "board_url": "https://academia-holding-gmbh.jobs.personio.de/",
+    "endpoint": "https://academia-holding-gmbh.jobs.personio.de/xml",
+    "source_id": "academia-genetikum-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.academia-gruppe.de/en/career",
+      "target": "https://academia-holding-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://www.academia-gruppe.de/en/imprint"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://academia-holding-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Neu-Ulm, München und weitere deutsche Standorte",
+      "url": "https://www.academia-gruppe.de/en/career"
+    },
+    "example_role": {
+      "title": "(Senior) IT-Manager (m/w/d)",
+      "evidence_url": "https://academia-holding-gmbh.jobs.personio.de/job/2942768",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "academia-genetikum-direct",
+      "registry_company_id": "academia-genetikum",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 40,
+      "eligible_before_dedup": 0
     }
   },
   {
@@ -15338,9 +15522,9 @@
   {
     "company_id": "apaleo",
     "name": "Apaleo GmbH",
-    "verified_at": "2026-10-28T16:42:57.003Z",
-    "status": "verified-current-board-no-marketing",
-    "publication_mode": "withheld",
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
     "latest_southern_round6_research": {
       "id": "apaleo",
       "name": "Apaleo GmbH",
@@ -15373,6 +15557,53 @@
         }
       ],
       "robots": "Not expanded for0eligible."
+    },
+    "employer_type": "saas",
+    "official_website": "https://apaleo.com/",
+    "careers_url": "https://apaleo.com/careers",
+    "ats": "greenhouse",
+    "board_identifier": "apaleo",
+    "board_url": "https://job-boards.greenhouse.io/apaleo",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/apaleo/jobs?content=true",
+    "source_id": "apaleo-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://apaleo.com/careers",
+      "target": "https://boards.greenhouse.io/apaleo",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://apaleo.com/imprint",
+        "https://apaleo.com/terms-conditions"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Platform customer, store and payment terms distinguished from public job metadata. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://boards-api.greenhouse.io/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://apaleo.com/careers"
+    },
+    "example_role": {
+      "title": "Marketing Working Student (f/m/d)",
+      "evidence_url": "https://job-boards.greenhouse.io/apaleo/jobs/8226554003",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "apaleo-direct",
+      "registry_company_id": "feed-72ad11826a93fce0",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 8,
+      "eligible_before_dedup": 1
     }
   },
   {
@@ -16458,6 +16689,1070 @@
         "Safe direct source exceeds four-redirect limit; web reader does not establish concrete complete source endpoint. German legal page links9-page digital-service conditions; no applicability inferred from Swiss or marketplace sites."
       ],
       "next_action": "Resolve exact original current source and completeness within existing access/host/TLS/robots budgets."
+    }
+  },
+  {
+    "company_id": "dreicad",
+    "name": "DREICAD GmbH",
+    "employer_type": "software",
+    "official_website": "https://dreicad.de/",
+    "careers_url": "https://dreicad.de/karriere/",
+    "ats": "personio",
+    "board_identifier": "dreicad-gmbh",
+    "board_url": "https://dreicad-gmbh.jobs.personio.de/",
+    "endpoint": "https://dreicad-gmbh.jobs.personio.de/xml",
+    "source_id": "dreicad-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://dreicad.de/karriere/",
+      "target": "https://dreicad-gmbh.jobs.personio.de/?filters=eyJlbXBsb3ltZW50X3R5cGUiOlsicGVybWFuZW50Il19",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://dreicad.de/agb/",
+        "https://dreicad.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Publication of original graphics and texts requires consent. The index uses factual fields from the designated XML, no original text or media. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://dreicad-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm",
+      "url": "https://dreicad.de/karriere/"
+    },
+    "example_role": {
+      "title": "Werkstudent Marketing (m/w/d)",
+      "evidence_url": "https://dreicad-gmbh.jobs.personio.de/job/1622624",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "dreicad-direct",
+      "registry_company_id": "dreicad",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 3,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "innolizer",
+    "name": "Innolizer GmbH",
+    "employer_type": "software",
+    "official_website": "https://www.innolizer.de/",
+    "careers_url": "https://www.innolizer.de/de/karriere/",
+    "ats": "personio",
+    "board_identifier": "innolizer-gmbh",
+    "board_url": "https://innolizer-gmbh.jobs.personio.de/",
+    "endpoint": "https://innolizer-gmbh.jobs.personio.de/xml",
+    "source_id": "innolizer-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.innolizer.de/de/karriere/",
+      "target": "https://innolizer-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://www.innolizer.de/de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://innolizer-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm",
+      "url": "https://www.innolizer.de/de/karriere/"
+    },
+    "example_role": {
+      "title": "Fullstack-Entwickler für KI-gestützte Kundenlösungen (m/w/d)",
+      "evidence_url": "https://innolizer-gmbh.jobs.personio.de/job/2615827",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "innolizer-direct",
+      "registry_company_id": "innolizer",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 5,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "suedwestmetall",
+    "name": "Südwestmetall",
+    "employer_type": null,
+    "official_website": "https://karriere-suedwestmetall.de/",
+    "careers_url": "https://karriere-suedwestmetall.de/",
+    "ats": "personio",
+    "board_identifier": "suedwestmetall",
+    "board_url": "https://suedwestmetall.jobs.personio.de/",
+    "endpoint": "https://suedwestmetall.jobs.personio.de/xml",
+    "source_id": "suedwestmetall-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://karriere-suedwestmetall.de/",
+      "target": "https://suedwestmetall.jobs.personio.de/xml",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://karriere-suedwestmetall.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://suedwestmetall.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Stuttgart und weitere Standorte in Baden-Württemberg",
+      "url": "https://karriere-suedwestmetall.de/"
+    },
+    "example_role": {
+      "title": "Initiativbewerbung",
+      "evidence_url": "https://suedwestmetall.jobs.personio.de/job/1297979",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "suedwestmetall-direct",
+      "registry_company_id": "suedwestmetall",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 6,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "iconic-sales",
+    "name": "ICONIC GmbH",
+    "employer_type": "agency",
+    "official_website": "https://iconic-sales.com/",
+    "careers_url": "https://iconic-sales.com/karriere/",
+    "ats": "personio",
+    "board_identifier": "iconic-sales",
+    "board_url": "https://iconic-sales.jobs.personio.de/",
+    "endpoint": "https://iconic-sales.jobs.personio.de/xml",
+    "source_id": "iconic-sales-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://iconic-sales.com/karriere/",
+      "target": "https://iconic-sales.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://iconic-sales.com/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://iconic-sales.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Schorndorf bei Stuttgart",
+      "url": "https://iconic-sales.com/karriere/"
+    },
+    "example_role": {
+      "title": "Junior Performance / Online Marketing Manager (m/w/d) - Amazon Advertising",
+      "evidence_url": "https://iconic-sales.jobs.personio.de/job/404625",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "iconic-sales-direct",
+      "registry_company_id": "iconic-sales",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 3,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "meinlschmidt",
+    "name": "Meinlschmidt Unternehmensgruppe",
+    "employer_type": "retail",
+    "official_website": "https://meinlschmidt.de/",
+    "careers_url": "https://meinlschmidt.de/karriere/",
+    "ats": "personio",
+    "board_identifier": "meinlschmidt",
+    "board_url": "https://meinlschmidt.jobs.personio.de/",
+    "endpoint": "https://meinlschmidt.jobs.personio.de/xml",
+    "source_id": "meinlschmidt-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://meinlschmidt.de/karriere/",
+      "target": "https://meinlschmidt.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://meinlschmidt.de/impressum/",
+        "https://meinlschmidt.de/agb/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://meinlschmidt.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Balingen und München",
+      "url": "https://meinlschmidt.de/karriere/"
+    },
+    "example_role": {
+      "title": "Marketing Mitarbeiter – Leadgenerierung & Online-Marketing (m/w/d) in Vollzeit",
+      "evidence_url": "https://meinlschmidt.jobs.personio.de/job/2784707",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "meinlschmidt-direct",
+      "registry_company_id": "meinlschmidt",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 4,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "tasko",
+    "name": "tasko Products GmbH",
+    "employer_type": "ecommerce",
+    "official_website": "https://www.tasko.de/",
+    "careers_url": "https://www.tasko.de/jobs/",
+    "ats": "personio",
+    "board_identifier": "tasko",
+    "board_url": "https://tasko.jobs.personio.de/",
+    "endpoint": "https://tasko.jobs.personio.de/xml",
+    "source_id": "tasko-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.tasko.de/jobs/",
+      "target": "https://tasko.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://www.tasko.de/legal-notice"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://tasko.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Backnang",
+      "url": "https://www.tasko.de/jobs/"
+    },
+    "example_role": {
+      "title": "Marketing Allrounder im E-Commerce (m/w/d)",
+      "evidence_url": "https://tasko.jobs.personio.de/job/1267023",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "tasko-direct",
+      "registry_company_id": "tasko",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 13,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "newboxes",
+    "name": "newboxes GmbH",
+    "employer_type": "consultancy",
+    "official_website": "https://newboxes.com/",
+    "careers_url": "https://newboxes.com/de/karriere",
+    "ats": "personio",
+    "board_identifier": "newboxes",
+    "board_url": "https://newboxes.jobs.personio.de/",
+    "endpoint": "https://newboxes.jobs.personio.de/xml",
+    "source_id": "newboxes-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://newboxes.com/de/karriere",
+      "target": "https://newboxes.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://newboxes.com/de/imprint"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://newboxes.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ravensburg und München",
+      "url": "https://newboxes.com/de/karriere"
+    },
+    "example_role": {
+      "title": "Head of Marketing - Industrial B2B (m/w/d)",
+      "evidence_url": "https://newboxes.jobs.personio.de/job/2885769",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "newboxes-direct",
+      "registry_company_id": "newboxes",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 8,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "feed-3da56e4eceed4f0e",
+    "name": "VÆRIDION GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://vaeridion.com/",
+    "careers_url": "https://vaeridion.com/careers/",
+    "ats": "ashby",
+    "board_identifier": "vaeridion",
+    "board_url": "https://jobs.ashbyhq.com/vaeridion",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/vaeridion",
+    "source_id": "vaeridion-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://vaeridion.com/careers/",
+      "target": "https://jobs.ashbyhq.com/vaeridion/a1bb065f-e41b-4f07-8c42-0184274fb876",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://vaeridion.com/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://vaeridion.com/careers/"
+    },
+    "example_role": {
+      "title": "Working Student Marketing and Communications (all genders)",
+      "evidence_url": "https://jobs.ashbyhq.com/vaeridion/138bb24f-21cb-43d6-90f4-85199bf0ef6a",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "vaeridion-direct",
+      "registry_company_id": "feed-3da56e4eceed4f0e",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 50,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "feed-62cea1684fe83833",
+    "name": "Luminovo GmbH",
+    "employer_type": "saas",
+    "official_website": "https://luminovo.com/",
+    "careers_url": "https://luminovo.com/careers",
+    "ats": "ashby",
+    "board_identifier": "luminovo",
+    "board_url": "https://jobs.ashbyhq.com/luminovo",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/luminovo",
+    "source_id": "luminovo-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://luminovo.com/careers",
+      "target": "https://jobs.ashbyhq.com/luminovo/b80fcfc1-9beb-4de4-bd5c-20f1594105e6/application?utm_source=website",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://luminovo.com/legal/imprint-privacy"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://luminovo.com/careers"
+    },
+    "example_role": {
+      "title": "Product Marketing Manager | AI-native (d/f/m)",
+      "evidence_url": "https://jobs.ashbyhq.com/luminovo/a94c768b-d07d-491f-a794-c37e05382322",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "luminovo-direct",
+      "registry_company_id": "feed-62cea1684fe83833",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 7,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "online-birds",
+    "name": "Online Birds GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.online-birds.com/",
+    "careers_url": "https://www.online-birds.com/karriere/stellenausschreibungen",
+    "ats": "greenhouse",
+    "board_identifier": "onlinebirdsgmbh",
+    "board_url": "https://job-boards.eu.greenhouse.io/onlinebirdsgmbh",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/onlinebirdsgmbh/jobs?content=true",
+    "source_id": "online-birds-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.online-birds.com/karriere/stellenausschreibungen",
+      "target": "https://job-boards.eu.greenhouse.io/onlinebirdsgmbh/jobs/4753384101",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://www.online-birds.com/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Copyright notice for original works. No reproduction of descriptions or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://boards-api.greenhouse.io/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München und Berlin",
+      "url": "https://www.online-birds.com/karriere/stellenausschreibungen"
+    },
+    "example_role": {
+      "title": "Tracking & Web Analytics Manager:in (m/w/d) - München",
+      "evidence_url": "https://job-boards.eu.greenhouse.io/onlinebirdsgmbh/jobs/5079025101",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "online-birds-direct",
+      "registry_company_id": "online-birds",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 5,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "fonio",
+    "name": "fonio GmbH",
+    "employer_type": "saas",
+    "official_website": "https://www.fonio.ai/",
+    "careers_url": "https://www.fonio.ai/de/karriere/",
+    "ats": "ashby",
+    "board_identifier": "fonio",
+    "board_url": "https://jobs.ashbyhq.com/fonio",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/fonio",
+    "source_id": "fonio-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.fonio.ai/de/karriere/",
+      "target": "https://jobs.ashbyhq.com/fonio",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://www.fonio.ai/de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München laut aktuellen konkreten Ashby-Standorten",
+      "url": "https://www.fonio.ai/de/karriere/"
+    },
+    "example_role": {
+      "title": "Head of Growth",
+      "evidence_url": "https://jobs.ashbyhq.com/fonio/cb317a2c-5e38-4d10-b407-ab5355c94e8d",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "fonio-direct",
+      "registry_company_id": "fonio",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 46,
+      "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "aampere",
+    "name": "Aampere GmbH",
+    "employer_type": "ecommerce",
+    "official_website": "https://www.aampere.com/",
+    "careers_url": "https://www.aampere.com/about/careers",
+    "ats": "personio",
+    "board_identifier": "aampere",
+    "board_url": "https://aampere.jobs.personio.de/",
+    "endpoint": "https://aampere.jobs.personio.de/xml",
+    "source_id": "aampere-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.aampere.com/about/careers",
+      "target": "https://aampere.jobs.personio.de/job/2934470?language=en",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://www.aampere.com/imprint"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://aampere.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://www.aampere.com/about/careers"
+    },
+    "example_role": {
+      "title": "(Senior) Operations Manager (m/w/d)",
+      "evidence_url": "https://aampere.jobs.personio.de/job/2878858",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "aampere-direct",
+      "registry_company_id": "aampere",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 11,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "online-rebellion",
+    "name": "Rebel GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.online-rebellion.de/",
+    "careers_url": "https://www.online-rebellion.de/jobs/",
+    "ats": "personio",
+    "board_identifier": "online-rebellion",
+    "board_url": "https://online-rebellion.jobs.personio.de/",
+    "endpoint": "https://online-rebellion.jobs.personio.de/xml",
+    "source_id": "online-rebellion-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.online-rebellion.de/jobs/",
+      "target": "https://online-rebellion.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://www.online-rebellion.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://online-rebellion.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Würzburg",
+      "url": "https://www.online-rebellion.de/jobs/"
+    },
+    "example_role": {
+      "title": "Senior Online Marketing Manager E-Mail Marketing/CRM (m/w/d)",
+      "evidence_url": "https://online-rebellion.jobs.personio.de/job/2704111",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "online-rebellion-direct",
+      "registry_company_id": "online-rebellion",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 5,
+      "eligible_before_dedup": 5
+    }
+  },
+  {
+    "company_id": "feed-e494f45cd36c6e71",
+    "name": "LIQID Investments GmbH",
+    "employer_type": "fintech",
+    "official_website": "https://www.liqid.de/",
+    "careers_url": "https://www.liqid.de/ueber-uns/karriere",
+    "ats": "ashby",
+    "board_identifier": "liqid-lig",
+    "board_url": "https://jobs.ashbyhq.com/liqid-lig",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/liqid-lig",
+    "source_id": "liqid-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.liqid.de/ueber-uns/karriere",
+      "target": "https://jobs.ashbyhq.com/liqid-lig/form/talent-pool",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://www.liqid.de/ueber-uns/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Registered mark protected. Only factual employer identification and position metadata included. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin und München",
+      "url": "https://www.liqid.de/ueber-uns/karriere"
+    },
+    "example_role": {
+      "title": "Senior CRM Manager (w/m/d)",
+      "evidence_url": "https://jobs.ashbyhq.com/liqid-lig/d5354b4b-c2e9-4ab8-aed2-8d0aa0ec2f09",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "liqid-direct",
+      "registry_company_id": "feed-e494f45cd36c6e71",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 12,
+      "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "leitwerk",
+    "name": "LeitWerk AG",
+    "employer_type": "consultancy",
+    "official_website": "https://leitwerk-ag.de/",
+    "careers_url": "https://leitwerk-ag.de/karriere/",
+    "ats": "personio",
+    "board_identifier": "leitwerk-ag",
+    "board_url": "https://leitwerk-ag.jobs.personio.de/",
+    "endpoint": "https://leitwerk-ag.jobs.personio.de/xml",
+    "source_id": "leitwerk-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://leitwerk-ag.de/karriere/",
+      "target": "https://leitwerk-ag.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://leitwerk-ag.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://leitwerk-ag.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Augsburg",
+      "url": "https://leitwerk-ag.de/karriere/"
+    },
+    "example_role": {
+      "title": "Praktikant im Bereich Marketing (m/w/d) in Augsburg",
+      "evidence_url": "https://leitwerk-ag.jobs.personio.de/job/2808031",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "leitwerk-direct",
+      "registry_company_id": "leitwerk",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 87,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "reviderm",
+    "name": "REVIDERM AG",
+    "employer_type": "consumer_brand",
+    "official_website": "https://www.reviderm.com/",
+    "careers_url": "https://www.reviderm.com/jobs/",
+    "ats": "personio",
+    "board_identifier": "reviderm-ag",
+    "board_url": "https://reviderm-ag.jobs.personio.com/",
+    "endpoint": "https://reviderm-ag.jobs.personio.com/xml",
+    "source_id": "reviderm-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.reviderm.com/jobs/",
+      "target": "https://reviderm-ag.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://www.reviderm.com/impressum.html",
+        "https://www.reviderm.com/agb.html"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://reviderm-ag.jobs.personio.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Sauerlach",
+      "url": "https://www.reviderm.com/jobs/"
+    },
+    "example_role": {
+      "title": "Head of Digital Marketing & E-Commerce (m/w/d)",
+      "evidence_url": "https://reviderm-ag.jobs.personio.com/job/2888358",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "reviderm-direct",
+      "registry_company_id": "reviderm",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 15,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "marketconsultive",
+    "name": "Marketconsultive GmbH",
+    "employer_type": "agency",
+    "official_website": "https://marketconsultive.de/",
+    "careers_url": "https://marketconsultive.de/karriere/",
+    "ats": "personio",
+    "board_identifier": "marketconsultive",
+    "board_url": "https://marketconsultive.jobs.personio.de/",
+    "endpoint": "https://marketconsultive.jobs.personio.de/xml",
+    "source_id": "marketconsultive-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://marketconsultive.de/karriere/",
+      "target": "https://marketconsultive.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://marketconsultive.de/impressum/",
+        "https://marketconsultive.de/agb/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://marketconsultive.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Mindelheim und München",
+      "url": "https://marketconsultive.de/karriere/"
+    },
+    "example_role": {
+      "title": "E-Commerce-Manager (m/w/d) für Shopify Brands",
+      "evidence_url": "https://marketconsultive.jobs.personio.de/job/1924349",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "marketconsultive-direct",
+      "registry_company_id": "marketconsultive",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 7,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "investforwomen",
+    "name": "Investforwomen GmbH",
+    "employer_type": "consultancy",
+    "official_website": "https://www.investforwomen.de/",
+    "careers_url": "https://www.investforwomen.de/karriere/",
+    "ats": "personio",
+    "board_identifier": "investforwomen",
+    "board_url": "https://investforwomen.jobs.personio.com/",
+    "endpoint": "https://investforwomen.jobs.personio.com/xml",
+    "source_id": "investforwomen-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.investforwomen.de/karriere/",
+      "target": "https://investforwomen.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://www.investforwomen.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://investforwomen.jobs.personio.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Kiel",
+      "url": "https://www.investforwomen.de/karriere/"
+    },
+    "example_role": {
+      "title": "Senior Social Media Manager (m/w/d)",
+      "evidence_url": "https://investforwomen.jobs.personio.com/job/2597776",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "investforwomen-direct",
+      "registry_company_id": "investforwomen",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 4,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "afb",
+    "name": "AfB gemeinnützige GmbH",
+    "employer_type": "retail",
+    "official_website": "https://www.afb-group.de/",
+    "careers_url": "https://www.afb-group.de/ueber-uns/karriere/stellenmarkt/",
+    "ats": "personio",
+    "board_identifier": "afb-ggmbh",
+    "board_url": "https://afb-ggmbh.jobs.personio.de/",
+    "endpoint": "https://afb-ggmbh.jobs.personio.de/xml",
+    "source_id": "afb-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.afb-group.de/ueber-uns/karriere/stellenmarkt/",
+      "target": "https://afb-ggmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://www.afb-group.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Original creative content and texts restricted. Only factual fields from public ATS, no original work reproduced. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://afb-ggmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ettlingen und Düren",
+      "url": "https://www.afb-group.de/ueber-uns/karriere/stellenmarkt/"
+    },
+    "example_role": {
+      "title": "Digital Marketing Specialist (m/w/d)",
+      "evidence_url": "https://afb-ggmbh.jobs.personio.de/job/2886356",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "afb-direct",
+      "registry_company_id": "afb",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 33,
+      "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "faaren",
+    "name": "FAAREN GmbH",
+    "employer_type": "ecommerce",
+    "official_website": "https://faaren.com/",
+    "careers_url": "https://faaren.com/karriere",
+    "ats": "personio",
+    "board_identifier": "faaren",
+    "board_url": "https://faaren.jobs.personio.de/",
+    "endpoint": "https://faaren.jobs.personio.de/xml",
+    "source_id": "faaren-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://faaren.com/karriere",
+      "target": "https://faaren.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:34:39.609Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:34:39.609Z",
+      "urls": [
+        "https://faaren.com/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://faaren.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Würzburg",
+      "url": "https://faaren.com/karriere"
+    },
+    "example_role": {
+      "title": "Senior Performance Marketing Manager (m/w/d)",
+      "evidence_url": "https://faaren.jobs.personio.de/job/2907822",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "faaren-direct",
+      "registry_company_id": "faaren",
+      "checked_at": "2026-12-25T11:34:39.609Z",
+      "board_size": 2,
+      "eligible_before_dedup": 1
     }
   }
 ]

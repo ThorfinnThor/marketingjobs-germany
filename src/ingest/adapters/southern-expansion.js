@@ -20,6 +20,39 @@ export function parseBergzeitFeed(data,s){
  }));
 }
 
+// The employer advertises this unfiltered DataFeed on its own job board.
+// Check every card before filtering. The job URL doubles as the application page.
+export function parseRapunzelFeed(data,s){
+ const board='https://jobs.rapunzel.de/',employer='Rapunzel Naturkost GmbH & Co. KG';
+ if(s.board_url!==board||data?.['@type']!=='DataFeed'||data.meta?.source!==board||
+    data.meta.schema!=='https://schema.org/JobPosting'||!Array.isArray(data.dataFeedElement)||
+    data.numberOfItems!==data.dataFeedElement.length||data.next||data.nextPage||data.next_url)
+   fail('Rapunzel: unvollständiger Stellenfeed');
+ return unique(data.dataFeedElement.map(e=>{
+   const j=e?.item,id=j?.identifier?.value;
+   if(e?.['@type']!=='DataFeedItem'||j?.['@type']!=='JobPosting'||j.hiringOrganization?.name!==employer||
+      !/^\d+$/.test(String(id))||!j.description||!j.url?.startsWith(board+'jobs/'+id+'/')||
+      j['@id']!==j.url+'#jobposting'||j.directApply!==true)fail('Rapunzel: Stellenidentität ungeprüft');
+   const row=base(id,j.title,j.url,s);
+   if(!new URL(row.url).pathname.startsWith('/jobs/'+id+'/'))fail('Rapunzel: URL/ID-Konflikt');
+   if(!shouldFetchMarketingDetail(row.title))return row;
+   const body=plain(j.description);
+   const tasks=between(body,/Was Dich erwartet\s*:/i,/Was du mitbringen solltest\s*:/i);
+   const profile=between(body,/Was du mitbringen solltest\s*:/i,/Das bietet Rapunzel\s*:/i);
+   const locations=array(j.jobLocation).map(place=>{
+     const a=place?.address;
+     if(!a?.addressLocality||typeof a.addressCountry!=='string'||!a.addressCountry)fail('Rapunzel: Arbeitsort fehlt');
+     return {city:a.addressLocality,country:a.addressCountry,region:a.addressRegion};
+   });
+   for(const date of [j.datePosted,j.validThrough])if(date&&!Number.isFinite(Date.parse(date)))fail('Rapunzel: Datum ungültig');
+   if(!locations.length)fail('Rapunzel: Arbeitsort fehlt');
+   const types=array(j.employmentType);
+   return {...row,locations,description:'Deine Aufgaben:\n'+tasks+'\nDein Profil:\n'+profile,
+     date_posted:j.datePosted||null,valid_through:j.validThrough||null,
+     employment_type:types.length===1?({FULL_TIME:'Vollzeit',PART_TIME:'Teilzeit'})[types[0]]||null:null};
+ }));
+}
+
 export function parseLodenfreyList(html,s){
  if(!html.includes('</html>')||!text(html).includes('KARRIERE BEI LODENFREY STELLENANGEBOTE')||/pagination|load.more|mehr anzeigen/i.test(html))fail('LODENFREY: vollständige native Liste fehlt');
  const anchors=[...html.matchAll(/<a[^>]+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)].filter(m=>text(m[2])==='ZUM JOB');
@@ -50,10 +83,11 @@ export function parseTeamviewerDetail(html,r,s){
 }
 
 export async function fetchSouthern(s,client,first,robots,previous,now){
- const expected={'bergzeit-feed':['bergzeit','https://jobs.bergzeit.de/jobs.feed.json'],'lodenfrey-native':['lodenfrey','https://www.lodenfrey.com/Karriere-l-aktuelle-Jobboerse/'],'teamviewer-native':['teamviewer','https://careers.teamviewer.com/jobs?department=Marketing']}[s.detail_template];
+ const expected={'rapunzel-feed':['rapunzel-naturkost-gmbh-co-kg','https://jobs.rapunzel.de/jobs.feed.json'],'bergzeit-feed':['bergzeit','https://jobs.bergzeit.de/jobs.feed.json'],'lodenfrey-native':['lodenfrey','https://www.lodenfrey.com/Karriere-l-aktuelle-Jobboerse/'],'teamviewer-native':['teamviewer','https://careers.teamviewer.com/jobs?department=Marketing']}[s.detail_template];
  if(!expected||s.company_id!==expected[0]||s.endpoint!==expected[1])fail('Ungeprüfte süddeutsche Quellenkette');
  if(first.status===304){if(!previous.complete_snapshot)fail('Südquellen:304 ohne vollständigen Snapshot');return{status:'not_modified',jobs:[],etag:previous.etag,last_modified:previous.last_modified};}
- if(s.detail_template==='bergzeit-feed'){const jobs=parseBergzeitFeed(JSON.parse(first.body),s);return{status:'complete',jobs,raw_count:jobs.length,etag:first.headers.etag||null,last_modified:first.headers['last-modified']||null};}
+ const parseFeed={'bergzeit-feed':parseBergzeitFeed,'rapunzel-feed':parseRapunzelFeed}[s.detail_template];
+ if(parseFeed){const jobs=parseFeed(JSON.parse(first.body),s);return{status:'complete',jobs,raw_count:jobs.length,etag:first.headers.etag||null,last_modified:first.headers['last-modified']||null};}
  const jobs=s.detail_template==='lodenfrey-native'?parseLodenfreyList(first.body,s):parseTeamviewerList(first.body,s),observed_ids=jobs.map(j=>j.id),reused_ids=[],detail_cache={};
  for(let i=0;i<jobs.length;i++){const r=jobs[i];if(!shouldFetchMarketingDetail(r.title))continue;
   if(reusableDetail(previous,r,s.id,now)){reused_ids.push(r.id);detail_cache[r.id]=previous.detail_cache[r.id];continue;}

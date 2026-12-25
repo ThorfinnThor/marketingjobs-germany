@@ -63,11 +63,17 @@ export function publicContent(job) {
   return content;
 }
 export function dedupeJobs(jobs) {
-  const accepted=[], ids=new Map(), urls=new Map(), signatures=new Map(),positions=new Map();
+  const accepted=[], ids=new Map(), urls=new Map(), signatures=new Map(),positions=new Map(),directByTitle=new Map();
   for (const job of [...jobs].sort((a,b)=>Number(a.source_type==='partner-feed')-Number(b.source_type==='partner-feed')||a.id.localeCompare(b.id))) {
     const url = canonicalJobUrl(job.source_url)+(job.source_section?'#'+job.source_section:'')+(job.source_inline_id?'|inline:'+job.source_inline_id:'');
     const title=keyText(job.title).replace(/\((?:[mfwad]\s*[/|]\s*){1,2}[mfwad]\)|\(all genders\)/g,'');
-    const signature = [job.company_id,title.replace(/[^a-z0-9]/g,''),JSON.stringify(job.locations),job.locations.length?'':JSON.stringify(job.eligible_countries)].join('|');
+    const role=[job.company_id,title.replace(/[^a-z0-9]/g,'')].join('|');
+    const signature = [role,JSON.stringify(job.locations),job.locations.length?'':JSON.stringify(job.eligible_countries)].join('|');
+    // Partner feeds may list just the first city of a multi-site opening.
+    // Keep distinct direct postings, and never merge on country or region alone.
+    if(job.source_type==='partner-feed'&&job.locations.length&&directByTitle.get(role)?.some(direct=>
+      job.locations.every(l=>l.city&&direct.locations.some(d=>d.city===l.city&&d.country===l.country&&d.region===l.region))
+    ))continue;
     const position=job.source_position_id?`${job.source_id}:${job.source_position_id}`:null;
     const samePosition=position&&positions.get(position);
     if(samePosition){
@@ -82,6 +88,10 @@ export function dedupeJobs(jobs) {
     const existing = ids.get(job.id)||urls.get(url)||signatures.get(signature);
     if (existing) {if(position)positions.set(position,existing);continue;}
     const copy={...job,locations:[...job.locations]};
+    if(job.source_type!=='partner-feed'){
+      if(!directByTitle.has(role))directByTitle.set(role,[]);
+      directByTitle.get(role).push(copy);
+    }
     accepted.push(copy); ids.set(job.id,copy); urls.set(url,copy); signatures.set(signature,copy);if(position)positions.set(position,copy);
   }
   return accepted;

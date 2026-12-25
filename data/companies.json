@@ -8,6 +8,22 @@
     "careers_url": "https://1komma5.com/de/ueber-uns/jobs/"
   },
   {
+    "id": "aampere",
+    "slug": "aampere",
+    "name": "Aampere GmbH",
+    "website": "https://www.aampere.com/",
+    "careers_url": "https://www.aampere.com/about/careers",
+    "employer_type": "ecommerce"
+  },
+  {
+    "id": "academia-genetikum",
+    "slug": "academia-genetikum",
+    "name": "Academia Gruppe",
+    "website": "https://www.academia-gruppe.de/",
+    "careers_url": "https://www.academia-gruppe.de/en/career",
+    "employer_type": "healthcare"
+  },
+  {
     "id": "achtung",
     "name": "Achtung!",
     "slug": "achtung",
@@ -62,6 +78,14 @@
     "employer_type": "agency",
     "website": "https://www.advidera.com/",
     "careers_url": "https://www.advidera.com/jobs/"
+  },
+  {
+    "id": "afb",
+    "slug": "afb",
+    "name": "AfB gemeinnützige GmbH",
+    "website": "https://www.afb-group.de/",
+    "careers_url": "https://www.afb-group.de/ueber-uns/karriere/stellenmarkt/",
+    "employer_type": "retail"
   },
   {
     "id": "afilio",
@@ -271,6 +295,14 @@
     "careers_url": "https://www.centrotherm.de/de/karriere"
   },
   {
+    "id": "commercetools",
+    "slug": "commercetools",
+    "name": "commercetools",
+    "website": "https://commercetools.com/",
+    "careers_url": "https://commercetools.com/careers",
+    "employer_type": "saas"
+  },
+  {
     "id": "compassio",
     "name": "compassio Gruppe B.V. & Co. KG",
     "slug": "compassio-gruppe",
@@ -333,6 +365,14 @@
     "employer_type": "manufacturing",
     "website": "https://www.diehl.com/",
     "careers_url": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/"
+  },
+  {
+    "id": "dreicad",
+    "slug": "dreicad",
+    "name": "DREICAD GmbH",
+    "website": "https://dreicad.de/",
+    "careers_url": "https://dreicad.de/karriere/",
+    "employer_type": "software"
   },
   {
     "id": "dymatrix",
@@ -421,6 +461,14 @@
     "employer_type": null,
     "website": "https://evofitness.de/",
     "careers_url": "https://evofitness.de/jobs"
+  },
+  {
+    "id": "faaren",
+    "slug": "faaren",
+    "name": "FAAREN GmbH",
+    "website": "https://faaren.com/",
+    "careers_url": "https://faaren.com/karriere",
+    "employer_type": "ecommerce"
   },
   {
     "id": "fahrradprofis",
@@ -3707,11 +3755,11 @@
   },
   {
     "id": "feed-3da56e4eceed4f0e",
-    "name": "væridion",
+    "name": "VÆRIDION GmbH",
     "slug": "v-ridion-67467b",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "manufacturing",
+    "website": "https://vaeridion.com/",
+    "careers_url": "https://vaeridion.com/careers/",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -5500,9 +5548,9 @@
     "id": "feed-62cea1684fe83833",
     "name": "Luminovo GmbH",
     "slug": "luminovo-gmbh-570b90",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "saas",
+    "website": "https://luminovo.com/",
+    "careers_url": "https://luminovo.com/careers",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -6317,11 +6365,11 @@
   },
   {
     "id": "feed-72ad11826a93fce0",
-    "name": "Apaleo",
+    "name": "Apaleo GmbH",
     "slug": "apaleo-33dd1d",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "saas",
+    "website": "https://apaleo.com/",
+    "careers_url": "https://apaleo.com/careers",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -11827,9 +11875,9 @@
     "id": "feed-dc8fa1a4e6a03e64",
     "name": "Staffbase",
     "slug": "staffbase-eecdcb",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "saas",
+    "website": "https://staffbase.com/",
+    "careers_url": "https://staffbase.com/careers/jobs",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -11899,9 +11947,9 @@
     "id": "feed-dd64a9c405091252",
     "name": "Digital Loop GmbH",
     "slug": "digital-loop-gmbh-36466d",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "agency",
+    "website": "https://digital-loop.com/",
+    "careers_url": "https://digital-loop.com/karriere",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -12176,12 +12224,15 @@
   },
   {
     "id": "feed-e494f45cd36c6e71",
-    "name": "Liqid Lig",
+    "name": "LIQID Investments GmbH",
     "slug": "liqid-lig-792413",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
-    "discovered_via": "arbeitnow-api"
+    "employer_type": "fintech",
+    "website": "https://www.liqid.de/",
+    "careers_url": "https://www.liqid.de/ueber-uns/karriere",
+    "discovered_via": "arbeitnow-api",
+    "feed_aliases": [
+      "Liqid Lig"
+    ]
   },
   {
     "id": "feed-e4b2c72c2a683a03",
@@ -13559,6 +13610,14 @@
     "careers_url": "https://www.getflip.com/careers/jobs/"
   },
   {
+    "id": "fonio",
+    "slug": "fonio",
+    "name": "fonio GmbH",
+    "website": "https://www.fonio.ai/",
+    "careers_url": "https://www.fonio.ai/de/karriere/",
+    "employer_type": "saas"
+  },
+  {
     "id": "getpress",
     "name": "getpress",
     "slug": "getpress",
@@ -13631,12 +13690,36 @@
     "careers_url": "https://hr-pioneers.com/jobs/"
   },
   {
+    "id": "iconic-sales",
+    "slug": "iconic-sales",
+    "name": "ICONIC GmbH",
+    "website": "https://iconic-sales.com/",
+    "careers_url": "https://iconic-sales.com/karriere/",
+    "employer_type": "agency"
+  },
+  {
+    "id": "innolizer",
+    "slug": "innolizer",
+    "name": "Innolizer GmbH",
+    "website": "https://www.innolizer.de/",
+    "careers_url": "https://www.innolizer.de/de/karriere/",
+    "employer_type": "software"
+  },
+  {
     "id": "intersem",
     "name": "INTERSEM",
     "slug": "intersem",
     "employer_type": "agency",
     "website": "https://www.intersem.de/",
     "careers_url": "https://www.intersem.de/intersem/jobs-online-marketing/"
+  },
+  {
+    "id": "investforwomen",
+    "slug": "investforwomen",
+    "name": "Investforwomen GmbH",
+    "website": "https://www.investforwomen.de/",
+    "careers_url": "https://www.investforwomen.de/karriere/",
+    "employer_type": "consultancy"
   },
   {
     "id": "it-wings",
@@ -13702,6 +13785,14 @@
     "careers_url": "https://justdice.io/jobs/"
   },
   {
+    "id": "justplay",
+    "slug": "justplay",
+    "name": "JustPlay GmbH",
+    "website": "https://www.justplayengine.com/",
+    "careers_url": "https://www.justplayengine.com/careers",
+    "employer_type": "digital_services"
+  },
+  {
     "id": "kabs-service-logistik-gmbh",
     "name": "Kabs",
     "slug": "kabs",
@@ -13750,6 +13841,14 @@
     "careers_url": "https://jobs.landig.com/"
   },
   {
+    "id": "leitwerk",
+    "slug": "leitwerk",
+    "name": "LeitWerk AG",
+    "website": "https://leitwerk-ag.de/",
+    "careers_url": "https://leitwerk-ag.de/karriere/",
+    "employer_type": "consultancy"
+  },
+  {
     "id": "lemundo",
     "name": "Lemundo",
     "slug": "lemundo",
@@ -13764,6 +13863,14 @@
     "employer_type": "retail",
     "website": "https://www.lidl.de/",
     "careers_url": "https://jobs.lidl.de/berufseinsteiger-berufserfahrene/fachbereiche/marketing-werbung-und-kommunikation"
+  },
+  {
+    "id": "liqui-moly",
+    "slug": "liqui-moly",
+    "name": "LIQUI MOLY GmbH",
+    "website": "https://www.liqui-moly.com/",
+    "careers_url": "https://www.liqui-moly.com/de/de/unternehmen/karriere/ulm.html",
+    "employer_type": "manufacturing"
   },
   {
     "id": "lobeco",
@@ -13822,6 +13929,14 @@
     "careers_url": "https://www.maniko-nails.de/"
   },
   {
+    "id": "marketconsultive",
+    "slug": "marketconsultive",
+    "name": "Marketconsultive GmbH",
+    "website": "https://marketconsultive.de/",
+    "careers_url": "https://marketconsultive.de/karriere/",
+    "employer_type": "agency"
+  },
+  {
     "id": "matchandmake",
     "name": "matchandmake GmbH",
     "slug": "matchandmake",
@@ -13836,6 +13951,14 @@
     "employer_type": "agency",
     "website": "https://www.mawave.com/",
     "careers_url": "https://www.mawave.com/careers"
+  },
+  {
+    "id": "meinlschmidt",
+    "slug": "meinlschmidt",
+    "name": "Meinlschmidt Unternehmensgruppe",
+    "website": "https://meinlschmidt.de/",
+    "careers_url": "https://meinlschmidt.de/karriere/",
+    "employer_type": "retail"
   },
   {
     "id": "metzler",
@@ -13902,6 +14025,14 @@
     "careers_url": "https://netzstrategen.com/profile/"
   },
   {
+    "id": "newboxes",
+    "slug": "newboxes",
+    "name": "newboxes GmbH",
+    "website": "https://newboxes.com/",
+    "careers_url": "https://newboxes.com/de/karriere",
+    "employer_type": "consultancy"
+  },
+  {
     "id": "ogilvy-germany",
     "name": "Ogilvy Germany",
     "slug": "ogilvy-germany",
@@ -13924,6 +14055,22 @@
     "employer_type": "digital_services",
     "website": "https://omr.com/",
     "careers_url": "https://omr.com/de/career"
+  },
+  {
+    "id": "online-birds",
+    "slug": "online-birds",
+    "name": "Online Birds GmbH",
+    "website": "https://www.online-birds.com/",
+    "careers_url": "https://www.online-birds.com/karriere/stellenausschreibungen",
+    "employer_type": "agency"
+  },
+  {
+    "id": "online-rebellion",
+    "slug": "online-rebellion",
+    "name": "Rebel GmbH",
+    "website": "https://www.online-rebellion.de/",
+    "careers_url": "https://www.online-rebellion.de/jobs/",
+    "employer_type": "agency"
   },
   {
     "id": "oviva",
@@ -14078,6 +14225,14 @@
     "careers_url": "https://www.raisin.com/en/corporate/careers/"
   },
   {
+    "id": "rapunzel-naturkost-gmbh-co-kg",
+    "slug": "rapunzel-naturkost-gmbh-co-kg",
+    "name": "Rapunzel Naturkost GmbH & Co. KG",
+    "website": "https://www.rapunzel.de/",
+    "careers_url": "https://www.rapunzel.de/",
+    "employer_type": "manufacturing"
+  },
+  {
     "id": "re-cap",
     "name": "re:cap",
     "slug": "re-cap",
@@ -14108,6 +14263,14 @@
     "employer_type": "saas",
     "website": "https://reonic.com/",
     "careers_url": "https://reonic.com/en-ca/about/jobs/"
+  },
+  {
+    "id": "reviderm",
+    "slug": "reviderm",
+    "name": "REVIDERM AG",
+    "website": "https://www.reviderm.com/",
+    "careers_url": "https://www.reviderm.com/jobs/",
+    "employer_type": "consumer_brand"
   },
   {
     "id": "revive",
@@ -14269,6 +14432,14 @@
     "careers_url": "https://www.suedpack.com/de/karriere"
   },
   {
+    "id": "suedwestmetall",
+    "slug": "suedwestmetall",
+    "name": "Südwestmetall",
+    "website": "https://karriere-suedwestmetall.de/",
+    "careers_url": "https://karriere-suedwestmetall.de/",
+    "employer_type": null
+  },
+  {
     "id": "sunday-natural",
     "name": "Sunday Natural",
     "slug": "sunday-natural",
@@ -14315,6 +14486,14 @@
     "employer_type": "saas",
     "website": "https://taktile.com/",
     "careers_url": "https://taktile.com/careers"
+  },
+  {
+    "id": "tasko",
+    "slug": "tasko",
+    "name": "tasko Products GmbH",
+    "website": "https://www.tasko.de/",
+    "careers_url": "https://www.tasko.de/jobs/",
+    "employer_type": "ecommerce"
   },
   {
     "id": "teamviewer",

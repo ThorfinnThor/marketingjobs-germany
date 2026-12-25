@@ -6,6 +6,8 @@ export function feedCompany(name,companies,source){
   if(!clean||!key)throw new Error('Feed ohne Arbeitgeberidentität');
   const exact=companies.filter(c=>keyText(c.name)===keyText(clean));
   if(exact.length===1)return exact[0];
+  const aliases=companies.filter(c=>c.feed_aliases?.some(alias=>keyText(alias)===keyText(clean)));
+  if(aliases.length===1)return aliases[0];
   const matches=companies.filter(c=>companyKey(c.name)===key);
   if(matches.length===1)return matches[0];
   // No guessed employer sector, website or ownership metadata.

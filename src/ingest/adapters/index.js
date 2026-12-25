@@ -31,7 +31,8 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   // provenance is checked on onboarding; don't fetch the home page every day.
   if(source.ats==='regional-commerce'&&source.detail_template==='decathlon-public')return fetchCommerce(source,client,null,checkRobots,previous,now);
   const headers={};
-  const detailBoard=['personio-html','smarketer-html','softgarden','united-internet-html','native-approved','regional-native','bite-public','employer-native','trade-industry','regional-commerce'].includes(source.ats);
+  const completeFeed=source.ats==='native-approved'&&['bergzeit-feed','rapunzel-feed'].includes(source.detail_template);
+  const detailBoard=!completeFeed&&['personio-html','smarketer-html','softgarden','united-internet-html','native-approved','regional-native','bite-public','employer-native','trade-industry','regional-commerce'].includes(source.ats);
   if(!detailBoard&&previous.complete_snapshot && previous.etag) headers['if-none-match']=previous.etag;
   else if(!detailBoard&&previous.complete_snapshot && previous.last_modified) headers['if-modified-since']=previous.last_modified;
   const response=await client.get(source.endpoint,{hosts:source.allowed_hosts,headers});
@@ -40,7 +41,7 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   if(source.ats==='regional-commerce')return ['scheel-native','fahrrad-inline','unimess-native'].includes(source.detail_template)?fetchLocalRetail(source,client,response,checkRobots,previous,now):source.detail_template==='falch-native'?fetchFalch(source,client,response,checkRobots,previous,now):fetchCommerce(source,client,response,checkRobots,previous,now);
   if(source.ats==='trade-industry')return fetchTrade(source,client,response,checkRobots,previous,now);
   if(source.ats==='regional-native')return fetchRegional(source,client,response,checkRobots,previous,now);
-  if(source.ats==='native-approved')return ['wiedenmann-watch','centrotherm-watch','suedpack-watch'].includes(source.detail_template)?fetchWatch(source,client,response,checkRobots,previous,now):['bergzeit-feed','lodenfrey-native','teamviewer-native'].includes(source.detail_template)?fetchSouthern(source,client,response,checkRobots,previous,now):fetchNative(source,client,response,checkRobots,previous,now);
+  if(source.ats==='native-approved')return ['wiedenmann-watch','centrotherm-watch','suedpack-watch'].includes(source.detail_template)?fetchWatch(source,client,response,checkRobots,previous,now):completeFeed||['lodenfrey-native','teamviewer-native'].includes(source.detail_template)?fetchSouthern(source,client,response,checkRobots,previous,now):fetchNative(source,client,response,checkRobots,previous,now);
   if(source.ats==='jobicy-api')return fetchJobicy(source,client,response,checkRobots,previous);
   if(source.ats==='arbeitnow-api')return fetchArbeitnow(source,client,response,checkRobots);
   if(source.ats==='vodafone-public')return fetchVodafone(source,client,response,checkRobots,previous,now);
