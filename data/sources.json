@@ -12168,5 +12168,219 @@
     "robots_url": "https://garantiemax.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
     "verified_at": "2026-12-25T15:15:52.286Z"
+  },
+  {
+    "id": "3bears-foods-gmbh-direct",
+    "company_id": "3bears-foods-gmbh",
+    "ats": "personio-html",
+    "board_identifier": "3bears-foods-gmbh",
+    "board_url": "https://3bears-foods-gmbh.jobs.personio.de/",
+    "endpoint": "https://3bears-foods-gmbh.jobs.personio.de/",
+    "allowed_hosts": [
+      "3bears-foods-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://3bears.de/pages/karriere",
+      "target": "https://3bears-foods-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:24:12.957Z",
+    "terms_reviewed_at": "2026-12-25T15:24:12.957Z",
+    "terms_urls": [
+      "https://3bears.de/policies/terms-of-service",
+      "https://3bears.de/pages/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Imprint and customer terms cover retail transactions. Use vacancy facts only from the linked employer board. No shop content. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://3bears-foods-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:24:12.957Z",
+    "verified_at": "2026-12-25T15:24:12.957Z"
+  },
+  {
+    "id": "motelamiio-direct",
+    "company_id": "motelamiio",
+    "ats": "personio-html",
+    "board_identifier": "motelamiio",
+    "board_url": "https://motelamiio.jobs.personio.de/",
+    "endpoint": "https://motelamiio.jobs.personio.de/",
+    "allowed_hosts": [
+      "motelamiio.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.motelamiio.com/pages/jobs",
+      "target": "https://motelamiio.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:24:12.957Z",
+    "terms_reviewed_at": "2026-12-25T15:24:12.957Z",
+    "terms_urls": [
+      "https://www.motelamiio.com/policies/terms-of-service",
+      "https://www.motelamiio.com/policies/legal-notice"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Imprint and customer terms cover retail transactions. Use vacancy facts only from the linked employer board. No shop content. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://motelamiio.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:24:12.957Z",
+    "verified_at": "2026-12-25T15:24:12.957Z"
+  },
+  {
+    "id": "multiecom-direct",
+    "company_id": "multiecom",
+    "ats": "personio",
+    "board_identifier": "multiecom-1",
+    "board_url": "https://multiecom-1.jobs.personio.com/",
+    "endpoint": "https://multiecom-1.jobs.personio.com/xml",
+    "allowed_hosts": [
+      "multiecom-1.jobs.personio.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.career.cfab.com/",
+      "target": "https://multiecom-1.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:24:12.957Z",
+    "terms_reviewed_at": "2026-12-25T15:24:12.957Z",
+    "terms_urls": [
+      "https://cfab.com/policies/legal-notice",
+      "https://cfab.com/policies/terms-of-service"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No reuse of retail content, images, logos or trademarks. Only vacancy facts from the separate public recruiting feed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://multiecom-1.jobs.personio.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:24:12.957Z",
+    "verified_at": "2026-12-25T15:24:12.957Z"
+  },
+  {
+    "id": "trusteq-direct",
+    "company_id": "trusteq",
+    "ats": "personio",
+    "board_identifier": "trusteq-gmbh",
+    "board_url": "https://trusteq-gmbh.jobs.personio.de/",
+    "endpoint": "https://trusteq-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "trusteq-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://trusteq.de/de/jobs",
+      "target": "https://trusteq-gmbh.jobs.personio.de/job/2948806?language=de&display=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:24:12.957Z",
+    "terms_reviewed_at": "2026-12-25T15:24:12.957Z",
+    "terms_urls": [
+      "https://trusteq.de/impressum",
+      "https://trusteq.de/de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No reuse of retail content, images, logos or trademarks. Only vacancy facts from the separate public recruiting feed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://trusteq-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:24:12.957Z",
+    "verified_at": "2026-12-25T15:24:12.957Z"
+  },
+  {
+    "id": "dr-grandel-direct",
+    "company_id": "dr-grandel",
+    "ats": "personio",
+    "board_identifier": "dr-grandel-gmbh",
+    "board_url": "https://dr-grandel-gmbh.jobs.personio.de/",
+    "endpoint": "https://dr-grandel-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "dr-grandel-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.grandel.de/jobs",
+      "target": "https://dr-grandel-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:24:12.957Z",
+    "terms_reviewed_at": "2026-12-25T15:24:12.957Z",
+    "terms_urls": [
+      "https://www.grandel.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No reuse of retail content, images, logos or trademarks. Only vacancy facts from the separate public recruiting feed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://dr-grandel-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:24:12.957Z",
+    "verified_at": "2026-12-25T15:24:12.957Z"
+  },
+  {
+    "id": "bitterpower-direct",
+    "company_id": "bitterpower",
+    "ats": "personio",
+    "board_identifier": "bitterpower-gmbh",
+    "board_url": "https://bitterpower-gmbh.jobs.personio.de/",
+    "endpoint": "https://bitterpower-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "bitterpower-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://bitterliebe.com/pages/jobs",
+      "target": "https://bitterpower-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:24:12.957Z",
+    "terms_reviewed_at": "2026-12-25T15:24:12.957Z",
+    "terms_urls": [
+      "https://bitterliebe.com/pages/impressum",
+      "https://bitterliebe.com/policies/terms-of-service"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No reuse of retail content, images, logos or trademarks. Only vacancy facts from the separate public recruiting feed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://bitterpower-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:24:12.957Z",
+    "verified_at": "2026-12-25T15:24:12.957Z"
+  },
+  {
+    "id": "pammys-direct",
+    "company_id": "feed-d909575bfcab6f3f",
+    "ats": "personio",
+    "board_identifier": "dieseo-gmbh",
+    "board_url": "https://dieseo-gmbh.jobs.personio.de/",
+    "endpoint": "https://dieseo-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "dieseo-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://pammys.com/pages/jobs",
+      "target": "https://dieseo-gmbh.jobs.personio.de/search.json",
+      "method": "The official shop links to this jobs page. It loads https://pammys.com/cdn/shop/t/333/assets/jobs.js?v=51842238253204635361798016667 which explicitly names this Personio tenant for listing and application URLs. The corresponding public XML board is confirmed."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:24:12.957Z",
+    "terms_reviewed_at": "2026-12-25T15:24:12.957Z",
+    "terms_urls": [
+      "https://pammys.com/pages/impressum",
+      "https://pammys.com/pages/agb"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Shop terms and legal notice checked. Purchase terms. No redistribution of store content. Public vacancy metadata on separate employer board only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://dieseo-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:24:12.957Z",
+    "verified_at": "2026-12-25T15:24:12.957Z"
   }
 ]

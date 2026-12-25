@@ -360,6 +360,28 @@
     "last_modified": null,
     "error": null
   },
+  "3bears-foods-gmbh-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:24:13.434Z",
+    "last_success": "2026-12-25T15:24:13.434Z",
+    "complete_snapshot": true,
+    "raw_count": 2,
+    "accepted_count": 1,
+    "observed_ids": [
+      "81940",
+      "2913608"
+    ],
+    "processing_version": "3e56bd049772becd260910d7cc039333546b431f90a1c8c8c5722a0fd458afac",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {
+      "2913608": {
+        "fingerprint": "839582d54d1bcbc3aea37ad71effc5dcad74a08e789be5a059c423d4e588e5ab",
+        "verified_at": "2026-12-25T15:24:13.434Z"
+      }
+    }
+  },
   "7learnings-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T12:49:57.379Z",
@@ -5659,6 +5681,22 @@
     "last_modified": null,
     "error": null
   },
+  "bitterpower-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:24:13.434Z",
+    "last_success": "2026-12-25T15:24:13.434Z",
+    "complete_snapshot": true,
+    "raw_count": 2,
+    "accepted_count": 0,
+    "observed_ids": [
+      "2413963",
+      "2877765"
+    ],
+    "processing_version": "910c963bde82dfab2d27a5c935e63461653d315757be387d42e609832ea801d3",
+    "etag": "\"e7b60ee99f768483a944cb7ca8e17f74\"",
+    "last_modified": null,
+    "error": null
+  },
   "bliro-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T14:52:51.550Z",
@@ -7892,6 +7930,24 @@
     ],
     "processing_version": "31b8db69ccdae696b2301c844b54f6f02175541cc4a6c76b16b08e67e416f37c",
     "etag": "\"ea39f2ce45632defd436149964ac9888\"",
+    "last_modified": null,
+    "error": null
+  },
+  "dr-grandel-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:24:13.434Z",
+    "last_success": "2026-12-25T15:24:13.434Z",
+    "complete_snapshot": true,
+    "raw_count": 4,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2780858",
+      "2909322",
+      "1495198",
+      "1974456"
+    ],
+    "processing_version": "4ca7764971ab3fe884466fe23982a747e7ca77d11ca2a896f093493cfece80ac",
+    "etag": "\"7fb4fc5d10f412be3381721a5af1d821\"",
     "last_modified": null,
     "error": null
   },
@@ -12624,6 +12680,49 @@
     "last_modified": null,
     "error": null
   },
+  "motelamiio-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:24:13.434Z",
+    "last_success": "2026-12-25T15:24:13.434Z",
+    "complete_snapshot": true,
+    "raw_count": 19,
+    "accepted_count": 2,
+    "observed_ids": [
+      "2887048",
+      "2842034",
+      "2909444",
+      "2440837",
+      "2935269",
+      "2912645",
+      "2072917",
+      "2695328",
+      "1095321",
+      "1666992",
+      "2896627",
+      "2909488",
+      "1434877",
+      "2926516",
+      "2938762",
+      "2659682",
+      "2930387",
+      "2904125",
+      "2706351"
+    ],
+    "processing_version": "ff85602dc710d2db0223abdc36441d77beb4a63c7006b58a40519ca9078e394b",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {
+      "2887048": {
+        "fingerprint": "5fccf980271af94f5fdb1ff5f7dbfa36d097421b98fe63d9a85d8c1799619790",
+        "verified_at": "2026-12-25T15:24:13.434Z"
+      },
+      "2909444": {
+        "fingerprint": "c5ba9be306db9773dbaaae5398d97bd9b3c93fcb9fb221b73c9f7d3a9abd520f",
+        "verified_at": "2026-12-25T15:24:13.434Z"
+      }
+    }
+  },
   "motor-presse-commerce": {
     "status": "complete",
     "last_attempt": "2026-12-19T09:10:07.523Z",
@@ -13575,6 +13674,36 @@
     ],
     "processing_version": "79e9dcc48b6a4d534f772505dddafb1a4d7fe3687b5fa1ad0ba70378059ae433",
     "etag": null,
+    "last_modified": null,
+    "error": null
+  },
+  "multiecom-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:24:13.434Z",
+    "last_success": "2026-12-25T15:24:13.434Z",
+    "complete_snapshot": true,
+    "raw_count": 16,
+    "accepted_count": 5,
+    "observed_ids": [
+      "2510321",
+      "2938219",
+      "2948007",
+      "2739120",
+      "2932628",
+      "2926013",
+      "2867804",
+      "2792636",
+      "2938230",
+      "2928632",
+      "2868111",
+      "2745089",
+      "2504438",
+      "2546792",
+      "2921404",
+      "2449120"
+    ],
+    "processing_version": "01518e9995ae7e89c497e5fdd27a7100721835f7770a66a109f1da89fe271566",
+    "etag": "\"eac84d1f27f44af77255e7c680681b7c\"",
     "last_modified": null,
     "error": null
   },
@@ -14668,6 +14797,37 @@
         "verified_at": "2026-12-25T12:49:57.379Z"
       }
     }
+  },
+  "pammys-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:24:13.434Z",
+    "last_success": "2026-12-25T15:24:13.434Z",
+    "complete_snapshot": true,
+    "raw_count": 17,
+    "accepted_count": 8,
+    "observed_ids": [
+      "2878804",
+      "2886773",
+      "2857151",
+      "2854309",
+      "2879312",
+      "2878985",
+      "2878813",
+      "2839288",
+      "2681815",
+      "2853674",
+      "2878995",
+      "2718187",
+      "2852962",
+      "2768800",
+      "2911195",
+      "2914027",
+      "2857589"
+    ],
+    "processing_version": "ffc1e1cab33dbd42affb215ce7bae90525d9f3cbf7e286090705518db1466e45",
+    "etag": "\"05dc362e70f953d30003a6a33b31e09e\"",
+    "last_modified": null,
+    "error": null
   },
   "paperandtea-personio": {
     "status": "complete",
@@ -18630,6 +18790,56 @@
     ],
     "processing_version": "b1c21af35ea52270c0e403ff3eb7d4e7f8e99a6edee1d027a4fcad3fa8b5149f",
     "etag": "W/\"job-board:a413424d8e80c2761a0b65321861a968ad7c847562babf6bdc0fe1bda181e209\"",
+    "last_modified": null,
+    "error": null
+  },
+  "trusteq-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:24:13.434Z",
+    "last_success": "2026-12-25T15:24:13.434Z",
+    "complete_snapshot": true,
+    "raw_count": 36,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2948776",
+      "2948778",
+      "2948780",
+      "2948781",
+      "2948785",
+      "2948786",
+      "2948787",
+      "2948788",
+      "2948789",
+      "2948790",
+      "2948770",
+      "2948791",
+      "2948792",
+      "2948793",
+      "2948794",
+      "2948795",
+      "2948796",
+      "2948799",
+      "2948800",
+      "2948801",
+      "2948802",
+      "2948803",
+      "2948804",
+      "2948805",
+      "2948806",
+      "2948807",
+      "2948809",
+      "2948810",
+      "2949587",
+      "2948811",
+      "2949552",
+      "2949491",
+      "2948813",
+      "2948814",
+      "2948816",
+      "2948817"
+    ],
+    "processing_version": "3f9386e01dea20c2c706b59944968f710398091048fce8b39b62c48a82d9d64a",
+    "etag": "\"1cc3d0f810923fe7c195617338fef936\"",
     "last_modified": null,
     "error": null
   },
