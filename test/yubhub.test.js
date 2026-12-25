@@ -12,6 +12,16 @@ const first={facet:{type:'category',value:'marketing'},jobs:[card],count:1,page:
 const json=data=>({body:JSON.stringify({data})});
 const run=(p,d)=>fetchYubhub(source,{get:async()=>json(d)},json(p),()=>{},now);
 
+test('employer deadline closes a fresh partner record and cannot transfer to another URL',async()=>{
+ const d={url:card.source_url,reviewed_at:now,valid_through:'2026-12-24T22:59:59.999Z'};
+ const checked={...source,reviewed_deadlines:{[card.id]:d}};
+ const get=()=>fetchYubhub(checked,{get:async()=>json(detail)},json(first),()=>{},now);
+ const [job]=(await get()).jobs;
+ assert.equal(normalizeJob(job,checked,now).status,'closed');
+ d.url+='4';
+ await assert.rejects(get(),/Frist|frist/);
+});
+
 test('licensed feed requires explicit DE and a fresh live detail, no language or HQ inference',async()=>{
   const seen=[];
   const result=await fetchYubhub(source,{get:async u=>{assert.equal(u,seen.at(-1));return json(detail);}},json(first),(_,u)=>seen.push(u),now);

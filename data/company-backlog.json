@@ -34257,5 +34257,377 @@
       "board_size": 84,
       "eligible_before_dedup": 1
     }
+  },
+  {
+    "company_id": "allgeier-inovar",
+    "name": "Allgeier Inovar GmbH",
+    "employer_type": "software",
+    "official_website": "https://allgeier-inovar.de/",
+    "careers_url": "https://allgeier-inovar.de/karriere/",
+    "ats": "personio",
+    "board_identifier": "allgeier-inovar-gmbh",
+    "board_url": "https://allgeier-inovar-gmbh.jobs.personio.com/",
+    "endpoint": "https://allgeier-inovar-gmbh.jobs.personio.com/xml",
+    "source_id": "allgeier-inovar-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://allgeier-inovar.de/karriere/",
+      "target": "https://allgeier-inovar-gmbh.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T17:44:33.038Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T17:44:33.038Z",
+      "urls": [
+        "https://allgeier-inovar.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://allgeier-inovar-gmbh.jobs.personio.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ravensburg, Nürnberg und weitere deutsche Standorte",
+      "url": "https://allgeier-inovar.de/karriere/"
+    },
+    "example_role": {
+      "title": "Agentic Software Engineer (m/w/d) - Erneuerbare Energien",
+      "evidence_url": "https://allgeier-inovar-gmbh.jobs.personio.com/job/2896161",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "allgeier-inovar-direct",
+      "registry_company_id": "allgeier-inovar",
+      "checked_at": "2026-12-25T17:44:33.038Z",
+      "board_size": 9,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "energieloesung",
+    "name": "energielösung GmbH",
+    "employer_type": "retail",
+    "official_website": "https://www.energieloesung.de/",
+    "careers_url": "https://www.energieloesung.de/",
+    "ats": "personio",
+    "board_identifier": "energieloesung-gmbh",
+    "board_url": "https://energieloesung-gmbh.jobs.personio.de/",
+    "endpoint": "https://energieloesung-gmbh.jobs.personio.de/xml",
+    "source_id": "energieloesung-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.energieloesung.de/",
+      "target": "https://energieloesung-gmbh.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T17:44:33.038Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T17:44:33.038Z",
+      "urls": [
+        "https://www.energieloesung.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://energieloesung-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Regensburg",
+      "url": "https://www.energieloesung.de/"
+    },
+    "example_role": {
+      "title": "Abschlussarbeit: Marktanalyse Energie- und Flottenmanagement im Bus- und Truck-Charging (m/w/d)",
+      "evidence_url": "https://energieloesung-gmbh.jobs.personio.de/job/2729557",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "energieloesung-direct",
+      "registry_company_id": "energieloesung",
+      "checked_at": "2026-12-25T17:44:33.038Z",
+      "board_size": 4,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "b-plus",
+    "name": "b-plus GmbH",
+    "employer_type": "engineering",
+    "official_website": "https://www.b-plus.com/",
+    "careers_url": "https://www.b-plus.com/de/karriere/jobs",
+    "ats": "personio",
+    "board_identifier": "b-plus",
+    "board_url": "https://b-plus.jobs.personio.de/",
+    "endpoint": "https://b-plus.jobs.personio.de/xml",
+    "source_id": "b-plus-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.b-plus.com/de/karriere/jobs",
+      "target": "https://b-plus.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T17:44:33.038Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T17:44:33.038Z",
+      "urls": [
+        "https://www.b-plus.com/de/impressum",
+        "https://www.b-plus.com/de/rechtliches/unser-hinweisgeberschutzsystem"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://b-plus.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Deggendorf und Regensburg",
+      "url": "https://www.b-plus.com/de/karriere/jobs"
+    },
+    "example_role": {
+      "title": "Controller (m/f/d)",
+      "evidence_url": "https://b-plus.jobs.personio.de/job/2821941",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "b-plus-direct",
+      "registry_company_id": "b-plus",
+      "checked_at": "2026-12-25T17:44:33.038Z",
+      "board_size": 8,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "bredl",
+    "name": "Bekleidungshaus bredl GmbH",
+    "employer_type": "retail",
+    "official_website": "https://bredl.com/",
+    "careers_url": "https://bredl.com/jobs",
+    "ats": "personio",
+    "board_identifier": "bekleidungshaus-bredl-gmbh",
+    "board_url": "https://bekleidungshaus-bredl-gmbh.jobs.personio.de/",
+    "endpoint": "https://bekleidungshaus-bredl-gmbh.jobs.personio.de/xml",
+    "source_id": "bredl-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://bredl.com/jobs",
+      "target": "https://bekleidungshaus-bredl-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T17:44:33.038Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T17:44:33.038Z",
+      "urls": [
+        "https://bredl.com/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://bekleidungshaus-bredl-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ravensburg",
+      "url": "https://bredl.com/jobs"
+    },
+    "example_role": {
+      "title": "Ausbildung Kauffrau / Kaufmann im Einzelhandel (m/w/d)",
+      "evidence_url": "https://bekleidungshaus-bredl-gmbh.jobs.personio.de/job/2086722",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "bredl-direct",
+      "registry_company_id": "bredl",
+      "checked_at": "2026-12-25T17:44:33.038Z",
+      "board_size": 6,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "lobster-data",
+    "name": "Lobster DATA GmbH",
+    "employer_type": "software",
+    "official_website": "https://www.lobstersoftware.com/",
+    "careers_url": "https://www.lobstersoftware.com/de/karriere/",
+    "ats": "personio",
+    "board_identifier": "lobster-data-gmbh",
+    "board_url": "https://lobster-data-gmbh.jobs.personio.com/",
+    "endpoint": "https://lobster-data-gmbh.jobs.personio.com/xml",
+    "source_id": "lobster-data-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.lobstersoftware.com/de/karriere/",
+      "target": "https://lobster-data-gmbh.jobs.personio.com/?language=en",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T17:44:33.038Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T17:44:33.038Z",
+      "urls": [
+        "https://www.lobstersoftware.com/de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://lobster-data-gmbh.jobs.personio.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Tutzing bei München",
+      "url": "https://www.lobstersoftware.com/de/karriere/"
+    },
+    "example_role": {
+      "title": "Customer Success Manager (m/f/d)",
+      "evidence_url": "https://lobster-data-gmbh.jobs.personio.com/job/2938887",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "lobster-data-direct",
+      "registry_company_id": "lobster-data",
+      "checked_at": "2026-12-25T17:44:33.038Z",
+      "board_size": 4,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "crewmeister",
+    "name": "Crewmeister (ATOSS Aloud GmbH)",
+    "employer_type": "software",
+    "official_website": "https://crewmeister.com/",
+    "careers_url": "https://crewmeister.com/de/your-career",
+    "ats": "greenhouse",
+    "board_identifier": "crewmeister",
+    "board_url": "https://job-boards.eu.greenhouse.io/crewmeister",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/crewmeister/jobs?content=true",
+    "source_id": "crewmeister-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://crewmeister.com/de/your-career",
+      "target": "https://job-boards.eu.greenhouse.io/crewmeister",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T17:44:33.038Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T17:44:33.038Z",
+      "urls": [
+        "https://crewmeister.com/de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Corporate notice restricts downloads and copies of that site. No page, text or media from the corporate website reused. Index only factual job metadata from the linked separate public Greenhouse API. Preserve the shared Greenhouse internal requisition ID across alternate titles. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://boards-api.greenhouse.io/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://crewmeister.com/de/your-career"
+    },
+    "example_role": {
+      "title": "Customer Lifecycle Campaign Manager  (m/w/d)",
+      "evidence_url": "https://job-boards.eu.greenhouse.io/crewmeister/jobs/5035747101",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "crewmeister-direct",
+      "registry_company_id": "crewmeister",
+      "checked_at": "2026-12-25T17:44:33.038Z",
+      "board_size": 7,
+      "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "molino",
+    "name": "Molino GmbH",
+    "employer_type": "publisher",
+    "official_website": "https://www.molino.de/",
+    "careers_url": "https://www.molino.de/",
+    "ats": "native-approved",
+    "board_identifier": "molino",
+    "board_url": "https://www.molino.de/karriere/",
+    "endpoint": "https://www.molino.de/karriere/",
+    "source_id": "molino-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.molino.de/",
+      "target": "https://www.molino.de/karriere/",
+      "method": "Employer-operated careers page and verified list of vacancy cards. Internal candidate detection only. Confirm vacancy, employer, work location, deadline, tasks and application separately before releasing any metadata."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T17:45:57.669Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T17:45:57.669Z",
+      "urls": [
+        "https://www.molino.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Internal review only. No publication or redistribution of content, descriptions, images or contact data. Store title and link for potential marketing positions only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.molino.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Sindelfingen und Schwäbisch Hall. Die Ausschreibungen lassen den Arbeitsort offen.",
+      "url": "https://www.molino.de/"
+    },
+    "example_role": {
+      "title": "Social Media Manager*in (m/w/d)",
+      "evidence_url": "https://www.molino.de/karriere/social-media-manager/",
+      "status": "List example only. Not counted as an active marketing job."
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "molino-direct",
+      "registry_company_id": "molino",
+      "checked_at": "2026-12-25T17:45:57.669Z",
+      "board_size": 5,
+      "eligible_before_dedup": 0
+    }
   }
 ]

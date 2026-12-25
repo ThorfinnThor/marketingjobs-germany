@@ -80,6 +80,13 @@ export async function fetchYubhub(source,client,response,robots,now){
   for(const card of cards){
     const detail=payload(await get('https://api.yubhub.co/stats/job/'+card.id));
     const job=yubhubJob(detail,card,now);
+    // Partner freshness does not override an earlier employer deadline.
+    const deadline=source.reviewed_deadlines?.[card.id];
+    if(job&&deadline){
+      if(deadline.url!==job.url||!deadline.reviewed_at||!Number.isFinite(Date.parse(deadline.valid_through)))
+        fail('Arbeitgeberfrist nicht mehr eindeutig zuordenbar');
+      job.valid_through=deadline.valid_through;
+    }
     if(job)jobs.push(job);
     else closed_ids.push(card.id);
   }

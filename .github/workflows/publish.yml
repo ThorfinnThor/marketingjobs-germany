@@ -22,9 +22,8 @@ on:
       source_group:
         description: Source group for a manual refresh (one bounded import)
         type: choice
-        default: all
+        default: employers
         options:
-          - all
           - platforms
           - platforms-mz
           - networks

@@ -5,6 +5,8 @@ import {PartialError} from '../http.js';
 // job location, deadline, tasks or publication status. Each profile is tied
 // to one reviewed employer URL. A changed card must not look like a closure.
 const boards={
+ 'molino':['https://www.molino.de/karriere/',/^Karriere bei Molino .*Molino GmbH$/i,
+  /<a class="job-link rv(?: d\d+)?" /g,/^href="[^"]+"><h2>([^<]+)<\/h2>/,/^href="([^"]+)"/,/^\/karriere\/[\w-]+\/$/],
  'buehler-ulm':['https://buehlerulm.de/karriere/',/Bühler.*Ulm/i,
   /<h5 class="text-heading-default font-weight-bold h5 animate-in heading-text el-title_custom_color mb-12"[^>]*>/g,/^([\s\S]*?)<\/h5>/,/href="([^"]+)"/,/^\/[\w-]+\/$/],
  'julius-gaiser':['https://www.gaiser-online.de/karriere',/^Gaiser:/i,
@@ -52,6 +54,7 @@ export function swabiaList(html,s){
  if(key==='adlatus-robotics'&&!h.includes('fusion-blog-rollover" data-pages="1"'))fail('weitere Seiten');
  if(key==='cellofoam'&&label(h.match(/<ul class="pagination[^"]*">([\s\S]*?)<\/ul>/)?.[1])!=='1')fail('Seitenzahl');
  const cards=h.split(profile[2]).slice(1),ids=new Set();
+ if(key==='molino'&&cards.length!==(h.match(/<a\b[^>]*\bjob-link\b/gi)||[]).length)fail('Stellenkarte geändert');
  if(key==='peg-ulm'&&label(cards[0]?.match(profile[3])?.[1])==='Karriere bei der PEG')cards.shift();
  if(key==='mantz'){
   if(!cards.at(-2)?.startsWith('Kontaktdaten</h3>')||!cards.at(-1)?.startsWith('Wichtige Links</h3>'))fail('Ende der Stellenliste');

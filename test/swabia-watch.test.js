@@ -19,6 +19,8 @@ test('e.wa riss requires its own live empty message, full template and both offi
 const title='Performance Marketing Manager (m/w/d)';
 const make=(company_id,url)=>({id:company_id+'-direct',company_id,ats:'native-approved',detail_template:'swabia-watch',discovery_only:true,board_url:url,endpoint:url});
 const cases=[
+ ['molino','https://www.molino.de/karriere/','Karriere bei Molino | Offene Stellen | Molino GmbH',
+  '<a class="job-link rv d1" href="/karriere/beispiel/"><h2>ROLE</h2></a>'],
  ['buehler-ulm','https://buehlerulm.de/karriere/','Bühler in Ulm',
   '<h5 class="text-heading-default font-weight-bold h5 animate-in heading-text el-title_custom_color mb-12">ROLE</h5><a href="/beispiel/">Mehr</a>'],
  ['julius-gaiser','https://www.gaiser-online.de/karriere','Gaiser: Karriere',

@@ -193,18 +193,26 @@ setzen, niemals im Chat oder Code eintragen:
 gh secret set CLOUDFLARE_API_TOKEN --repo ThorfinnThor/marketingjobs-germany
 gh variable set CLOUDFLARE_ACCOUNT_ID --repo ThorfinnThor/marketingjobs-germany --body DEINE_ACCOUNT_ID
 gh variable set SITE_URL --repo ThorfinnThor/marketingjobs-germany --body https://marketingjob-atlas-de.DEINE-SUBDOMAIN.workers.dev
-gh workflow run publish.yml --repo ThorfinnThor/marketingjobs-germany -f refresh=true -f force_deploy=true
+gh workflow run publish.yml --repo ThorfinnThor/marketingjobs-germany -f refresh=true -f source_group=employers
 gh run list --repo ThorfinnThor/marketingjobs-germany --workflow publish.yml --limit 3
 ```
 
-`ci.yml`: PRs, offline, keine Secrets/Deployments. `publish.yml`: main-Code-Push
-baut vorhandene Daten. Manuell mit Refresh oder täglich nach UTC um **03:17**
-für Personio XML (`platforms`), **09:17** für weitere ATS (`networks`),
-**15:17** für Partner, Handel, Industrie und die kleinen Listen der Typen
-`iller-positions` und `aplantis-positions` (`employers`) und **21:17** für
-die übrigen Direktportale und BITE (`regional`) die jeweilige Gruppe
-importieren, testen, nur geänderte Daten committen und in derselben Pipeline
-deployen. Nur der Snapshot-Job hat `contents:write`; Publish ist serialisiert.
+`ci.yml` testet PRs offline ohne Secrets und Deployment. `publish.yml` baut bei
+Codeänderungen auf main den vorhandenen Datenstand. Für eine manuelle Aktualisierung
+immer eine einzelne Gruppe wählen. Der gesamte Bestand überschreitet das Abrufbudget
+eines einzelnen Imports. Die Uhrzeiten der täglichen Läufe gelten in UTC.
+
+| Zeit | source_group | Portale |
+|---|---|---|
+| 03:17 | platforms | Personio XML bis L, einschließlich Ziffern |
+| 06:17 | platforms-mz | Personio XML von M bis Z |
+| 09:17 | networks | Andere ATS einschließlich Personio HTML |
+| 12:17 | discovery | Arbeitnow, YubHub und ausgewählte Agentur-, Handels- und Medienportale |
+| 15:17 | employers | Partner, Handel, Industrie und kleinere Arbeitgeberlisten |
+| 21:17 | regional | Übrige Direktportale und BITE |
+
+Ein erfolgreicher Import wird getestet, bei Änderungen versioniert und in derselben
+Pipeline veröffentlicht. Nur der Snapshot-Job hat `contents:write`. Die Läufe sind serialisiert.
 Überholter main-Stand wird abgewiesen, kein Force-Push. Öffentliche Build-Hashes
 verhindern unveränderte Deployments; `force_deploy=true` erlaubt Wiederholung.
 Die Live-Prüfung bestätigt Build-Hash und echte 404 mit begrenzten Wiederholungen,
@@ -220,7 +228,7 @@ Redirects/DNS werden geprüft, die Verbindung verwendet validierte IPs. Partial/
 Parserfehler gelten nie als erfolgreich leer. Eigene initiale JS-Dateien maximal
 80.000 Bytes gzip, Suchindex ohne Vollbeschreibungen maximal 500.000 Bytes gzip;
 sonst blockiert die Budgetprüfung. Messwerte: `docs/measurements.json`.
-Jahresprojektion als Summe der Importsekunden aller vier Gruppen × 365 / 60 in Minuten.
+Jahresprojektion als Summe der Importsekunden aller sechs Gruppen × 365 / 60 in Minuten.
 Installation/CI/Build/Deployment sowie zusätzliche PR-/Code-Läufe separat rechnen.
 Lokale Messung ist keine GitHub-Abrechnung; keine Gratis-/Indexierungsgarantie.
 Die Kosteneinordnung für tägliche JSON-Updates steht in `docs/costs.md`.

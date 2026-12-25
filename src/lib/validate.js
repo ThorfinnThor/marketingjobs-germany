@@ -36,6 +36,9 @@ export function validateData({jobs,sources,companies,state={},review=[]}) {
     if(s.ats==='personio'&&s.role_sections)assert(s.role_section_evidence?.reviewed_at&&s.role_section_evidence.urls?.length&&s.role_section_evidence.urls.every(httpUrl)&&Object.values(s.role_sections).every(v=>v.tasks&&v.profile&&(!v.remote_type||v.remote_type==='Hybrid'&&v.hybrid_evidence||v.remote_type==='Remote'&&v.remote_evidence?.length>=20)),'Personio-Abschnitte ohne konkrete Prüfung');
     if(s.position_aliases)assert(['personio','ashby'].includes(s.ats)&&s.position_alias_evidence?.reviewed_at&&s.position_alias_evidence?.reason&&s.position_alias_evidence?.urls?.every(httpUrl),'Positionsaliase ohne Prüfbeleg');
     if(s.ats==='yubhub-api')assert(s.multi_employer&&s.partner_label==='Data by YubHub'&&s.partner_home==='https://yubhub.co','YubHub ohne Namensnennung');
+    if(s.reviewed_deadlines)assert(s.ats==='yubhub-api'&&Object.entries(s.reviewed_deadlines).every(([id,d])=>
+      /^job_[a-f0-9]{8}-[a-f0-9]{3}$/.test(id)&&httpUrl(d.url)&&Number.isFinite(Date.parse(d.reviewed_at))&&
+      Number.isFinite(Date.parse(d.valid_through))&&d.reason),'Frist ohne geprüften Arbeitgeberbeleg');
     if(s.multi_employer)assert(s.partner_label&&httpUrl(s.partner_home),'Partnerquelle ohne Quellenangabe');
     assert(httpUrl(s.endpoint)&&s.allowed_hosts?.includes(new URL(s.endpoint).hostname),'Endpoint nicht freigegeben');
     if(s.enabled)assert(s.approval==='metadata-only-approved'&&s.official_link_verified&&s.endpoint_verified_at&&s.terms_reviewed_at,'Freigabe fehlt');

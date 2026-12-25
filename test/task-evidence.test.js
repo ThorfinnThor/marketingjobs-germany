@@ -2,6 +2,13 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {classify} from '../src/lib/taxonomy.js';
 
+test('named channels take precedence over the generic marketing category',()=>{
+ assert.equal(classify('Growth & AI Marketing Manager (m/w/d)').category,'growth-marketing');
+ assert.equal(classify('Senior Paid Marketing Strategist').category,'paid-media');
+ assert.equal(classify('Praktikum E-Mail & Push Marketing (m/w/d)').category,'email-automation');
+ assert.notEqual(classify('Unpaid Marketing Internship').category,'paid-media');
+});
+
 test('Growth leadership needs explicit acquisition or lead nurturing responsibilities',()=>{
  for(const [role,duties,expected] of [
   ['VP Growth','Lead performance marketing and affiliate programs, CRM and lifecycle.','growth-marketing'],

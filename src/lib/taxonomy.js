@@ -3,13 +3,13 @@ import { skillCatalog } from './skills.js';
 
 export const categories = [
   ['performance-marketing','Performance Marketing', /performance[ -]?marketing|customer acquisition\s*(?:&|and)\s*performance/i, true],
-  ['growth-marketing','Growth Marketing', /growth[ -]?(marketing|marketer)|wachstumsmarketing/i, true],
+  ['growth-marketing','Growth Marketing', /growth[ -]?(marketing|marketer)|\bgrowth\s*&\s*AI Marketing\b|wachstumsmarketing/i, true],
   ['paid-search','Paid Search / SEA / PPC', /paid search|\bSEA\b|\bPPC\b|google ads|microsoft (?:ads|advertising)|bing ads|search engine advertising|suchmaschinenwerbung/i, true],
   ['paid-social','Paid Social', /paid social|social media ads|meta ads|facebook ads|tiktok ads/i, true],
-  ['paid-media','Paid Media / Media Buying', /paid media|media buy(?:ing|er)|retail media|marketplace advertising|amazon advertising|paid advertising|programmatic (?:advertising|campaign|trading|manager|consultant)/i, true],
+  ['paid-media','Paid Media / Media Buying', /paid media|\bpaid marketing\b|media buy(?:ing|er)|retail media|marketplace advertising|amazon advertising|paid advertising|programmatic (?:advertising|campaign|trading|manager|consultant)/i, true],
   ['user-acquisition','User Acquisition', /user acquisition/i, true],
   ['crm-lifecycle','CRM / Lifecycle / Retention', /\bCRM\b|lifecycle|retention marketing/i, false],
-  ['email-automation','E-Mail / Marketing Automation', /e[ -]?mail[ -]?marketing|marketing(?: operations\s*[&/]\s*|[ -])automation/i, false],
+  ['email-automation','E-Mail / Marketing Automation', /e[ -]?mail(?:\s*&\s*push)?[ -]?marketing|marketing(?: operations\s*[&/]\s*|[ -])automation/i, false],
   ['cro-experimentation','CRO / Experimentation', /conversion[ -]?(?:rate[ -]?)?optimi(?:[sz]|er)|\bCRO\b|marketing experimentation/i, false],
   ['demand-generation','Demand Generation', /demand gen(?:eration)?/i, false],
   ['analytics-tracking','Marketing Analytics / Tracking', /marketing (?:data )?analy(?:tics|st)|marketing[ -]?tracking|marketing.{0,18}data\s*[&/]\s*analytics|web[ -]?analy(?:tics|st)/i, false],
