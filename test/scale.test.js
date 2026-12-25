@@ -102,6 +102,21 @@ test('observed native Personio detail fallback requires explicit approval and ma
   const parsed=parsePersonioDetail(html,row,{detail_template:'verified-native-personio'});assert.deepEqual(parsed.locations,['Hamburg']);assert.doesNotMatch(parsed.description,/Unrelated SQL/);
   assert.throws(()=>parsePersonioDetail(html.replace('/job/42?','/job/43?'),row,{detail_template:'verified-native-personio'}),/identität/i);
 });
+test('WENKO verifies office and reversed sections without promoting benefits or the office code',()=>{
+  const source={detail_template:'wenko-native-personio',company_id:'wenko-wenselaar'};
+  const job={id:'91',url:'https://wenko-wenselaar.jobs.personio.de/job/91',title:'SEA Manager'};
+  const html='<link rel="canonical" href="'+job.url+'"><h1 class="job-position-title">'+job.title+'</h1>'+
+    '<div class="JobAttributes_jobMetaItemLocation__test">1000 Wenko Hilden</div> Teilzeit Festanstellung Auf diese Stelle bewerben <a href="/job/91/apply">Jetzt</a>'+
+    '<div class="page_jobDescription__test">Warum wir? Remote-Events und SQL-Trainings. Ihr Profil Erfahrung mit der Analyse von Google Ads. Ihre Aufgaben Auswertung und Optimierung unserer SEA-Kampagnen.</div>';
+  const parse=h=>parsePersonioDetail(h,job,source);
+  const j=parse(html);
+  assert.equal(j.locations[0].city,'Hilden');
+  assert.equal(j.employment_type,'Teilzeit');
+  assert.equal(j.remote_type,null);
+  assert.match(j.description,/^Deine Aufgaben:\nAuswertung/);
+  assert.doesNotMatch(j.description,/SQL|Remote/);
+  for(const token of ['Hilden','Ihre Aufgaben','Ihr Profil','/apply'])assert.throws(()=>parse(html.replace(token,'-')));
+});
 test('Orca keeps two alternative locations on one job and validates the application and sections',()=>{
   const source={detail_template:'orca-native-personio',company_id:'orca-group'};
   const job={id:'91',url:'https://orca-group.jobs.personio.com/job/91',title:'Content Marketing Manager'};

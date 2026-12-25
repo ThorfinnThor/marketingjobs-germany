@@ -4862,25 +4862,27 @@
     "allowed_hosts": [
       "wenko-wenselaar.jobs.personio.de"
     ],
-    "enabled": false,
+    "enabled": true,
     "approval": "metadata-only-approved",
     "reuse": "metadata-only",
     "official_link_verified": true,
     "official_link_evidence": {
       "url": "https://www.wenko.com/de/karriere/stellenangebote",
       "target": "https://wenko-wenselaar.jobs.personio.de/",
-      "method": "Official page iframe link50 points to wenko-wenselaar (not guessed wenko tenant); followed board lists3 Marketing roles."
+      "method": "Original employer iframe points to the named WENKO tenant. The current native HTML detail confirms the employer office in Hilden, exact canonical job ID, matching title, application action and reversed role sections. No benefits or office code used as skill evidence."
     },
-    "endpoint_verified_at": "2026-10-27T09:04:57.758Z",
-    "terms_reviewed_at": "2026-10-27T09:08:01.159Z",
+    "endpoint_verified_at": "2026-12-25T15:28:25.773Z",
+    "terms_reviewed_at": "2026-12-25T15:29:06.552Z",
     "terms_urls": [
-      "https://www.wenko.com/de/agb"
+      "https://www.wenko.com/de/agb",
+      "https://www.wenko.com/de/impressum"
     ],
-    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+    "terms_review_method": "Rechecked public recruiting link, imprint, shop terms and current Personio application detail. Use individual vacancy facts only, no copy or imagery.",
     "robots_url": "https://wenko-wenselaar.jobs.personio.de/robots.txt",
-    "robots_reviewed_at": "2026-10-27T09:04:57.758Z",
-    "verified_at": "2026-10-27T09:04:57.758Z",
-    "disabled_reason": "Detail returned no required JobPosting content during live import; withheld until a compatible, verified detail source is established."
+    "robots_reviewed_at": "2026-12-25T15:29:06.552Z",
+    "verified_at": "2026-12-25T15:29:06.552Z",
+    "detail_template": "wenko-native-personio",
+    "check_empty_daily": true
   },
   {
     "id": "westwing-personio",
@@ -9077,7 +9079,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://logsol.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:06:26.897Z",
-    "verified_at": "2026-12-25T14:06:26.897Z"
+    "verified_at": "2026-12-25T14:06:26.897Z",
+    "check_empty_daily": true
   },
   {
     "id": "tte-strategy-direct",
@@ -9106,7 +9109,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://tte-strategy.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:06:26.897Z",
-    "verified_at": "2026-12-25T14:06:26.897Z"
+    "verified_at": "2026-12-25T14:06:26.897Z",
+    "check_empty_daily": true
   },
   {
     "id": "snapaddy-direct",
@@ -9136,7 +9140,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Original works require permission for uses beyond copyright exceptions. Use only individual facts from the public job feed with own summary and employer link. No original text or branding. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://snapaddy.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:06:26.897Z",
-    "verified_at": "2026-12-25T14:06:26.897Z"
+    "verified_at": "2026-12-25T14:06:26.897Z",
+    "check_empty_daily": true
   },
   {
     "id": "socialhub-direct",
@@ -9177,7 +9182,8 @@
         "evidence_url": "https://socialhub.jobs.personio.de/job/2924629",
         "reason": "Visible role address Ingolstadt (HQ). JobPosting explicitly confirms DE."
       }
-    ]
+    ],
+    "check_empty_daily": true
   },
   {
     "id": "summitas-direct",
@@ -9206,7 +9212,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://summitas.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:06:26.897Z",
-    "verified_at": "2026-12-25T14:06:26.897Z"
+    "verified_at": "2026-12-25T14:06:26.897Z",
+    "check_empty_daily": true
   },
   {
     "id": "haefft-direct",
@@ -9235,7 +9242,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://haefft.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:06:26.897Z",
-    "verified_at": "2026-12-25T14:06:26.897Z"
+    "verified_at": "2026-12-25T14:06:26.897Z",
+    "check_empty_daily": true
   },
   {
     "id": "sassyclassy-direct",
@@ -9264,7 +9272,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://sassyclassy.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:06:26.897Z",
-    "verified_at": "2026-12-25T14:06:26.897Z"
+    "verified_at": "2026-12-25T14:06:26.897Z",
+    "check_empty_daily": true
   },
   {
     "id": "faqhealth-direct",
@@ -9293,7 +9302,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://faqhealth.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:06:26.897Z",
-    "verified_at": "2026-12-25T14:06:26.897Z"
+    "verified_at": "2026-12-25T14:06:26.897Z",
+    "check_empty_daily": true
   },
   {
     "id": "flexa-direct",
@@ -9322,7 +9332,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://flexa.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:06:26.897Z",
-    "verified_at": "2026-12-25T14:06:26.897Z"
+    "verified_at": "2026-12-25T14:06:26.897Z",
+    "check_empty_daily": true
   },
   {
     "id": "apo-direct",
@@ -9352,7 +9363,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://apo.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:06:26.897Z",
-    "verified_at": "2026-12-25T14:06:26.897Z"
+    "verified_at": "2026-12-25T14:06:26.897Z",
+    "check_empty_daily": true
   },
   {
     "id": "egroma-direct",
@@ -9381,7 +9393,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://egroma.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:06:26.897Z",
-    "verified_at": "2026-12-25T14:06:26.897Z"
+    "verified_at": "2026-12-25T14:06:26.897Z",
+    "check_empty_daily": true
   },
   {
     "id": "nexis-direct",
@@ -9410,7 +9423,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://nexis.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:06:26.897Z",
-    "verified_at": "2026-12-25T14:06:26.897Z"
+    "verified_at": "2026-12-25T14:06:26.897Z",
+    "check_empty_daily": true
   },
   {
     "id": "aim-akademie-ggmbh-direct",
@@ -9439,7 +9453,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://aim-akademie-ggmbh.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:06:26.897Z",
-    "verified_at": "2026-12-25T14:06:26.897Z"
+    "verified_at": "2026-12-25T14:06:26.897Z",
+    "check_empty_daily": true
   },
   {
     "id": "harder-logistics-direct",
@@ -9537,7 +9552,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Public recruitment widget and factual job metadata only. Exclude all corporate editorial content, photos and other creative material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://cs-assets.b-ite.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:13:49.297Z",
-    "verified_at": "2026-12-25T14:13:49.297Z"
+    "verified_at": "2026-12-25T14:13:49.297Z",
+    "check_empty_daily": true
   },
   {
     "id": "gastromenue-direct",
@@ -9602,7 +9618,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Public recruitment widget and factual job metadata only. Exclude all corporate editorial content, photos and other creative material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://cs-assets.b-ite.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:13:49.297Z",
-    "verified_at": "2026-12-25T14:13:49.297Z"
+    "verified_at": "2026-12-25T14:13:49.297Z",
+    "check_empty_daily": true
   },
   {
     "id": "munk-ulm-direct",
@@ -9827,7 +9844,8 @@
         "https://outdooractive.jobs.personio.de/job/2814842"
       ],
       "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
-    }
+    },
+    "check_empty_daily": true
   },
   {
     "id": "caronsale-direct",
@@ -9858,7 +9876,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Terms for the automotive marketplace reviewed separately. Use only verified recruitment facts. Same Greenhouse internal_job_id is one opening even when alternate titles or office locations are posted. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://boards-api.greenhouse.io/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:14:52.878Z",
-    "verified_at": "2026-12-25T14:14:52.878Z"
+    "verified_at": "2026-12-25T14:14:52.878Z",
+    "check_empty_daily": true
   },
   {
     "id": "ionos-direct",
@@ -9888,7 +9907,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://boards-api.greenhouse.io/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:14:52.878Z",
-    "verified_at": "2026-12-25T14:14:52.878Z"
+    "verified_at": "2026-12-25T14:14:52.878Z",
+    "check_empty_daily": true
   },
   {
     "id": "tonies-direct",
@@ -9920,7 +9940,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://api.ashbyhq.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:14:52.878Z",
-    "verified_at": "2026-12-25T14:14:52.878Z"
+    "verified_at": "2026-12-25T14:14:52.878Z",
+    "check_empty_daily": true
   },
   {
     "id": "pennylane-direct",
@@ -9952,7 +9973,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://api.ashbyhq.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:14:52.878Z",
-    "verified_at": "2026-12-25T14:14:52.878Z"
+    "verified_at": "2026-12-25T14:14:52.878Z",
+    "check_empty_daily": true
   },
   {
     "id": "caelistic-direct",
@@ -10227,7 +10249,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Company imprint and commercial terms for products reviewed. Only the separate linked public employer feed is used. Exclude positions outside Germany. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://swarco.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
-    "verified_at": "2026-12-25T14:30:19.509Z"
+    "verified_at": "2026-12-25T14:30:19.509Z",
+    "check_empty_daily": true
   },
   {
     "id": "ropa-gmbh-direct",
@@ -10286,7 +10309,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://meistrogmbh.jobs.personio.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
-    "verified_at": "2026-12-25T14:30:19.509Z"
+    "verified_at": "2026-12-25T14:30:19.509Z",
+    "check_empty_daily": true
   },
   {
     "id": "mediengruppe-bayern-gmbh-direct",
@@ -10326,7 +10350,8 @@
         "evidence_url": "https://mediengruppe-bayern-gmbh.jobs.personio.de/job/2649727",
         "reason": "Board lists the Passau media centre alongside Bamberg and other offices. Only this label maps to Passau in Bavaria."
       }
-    ]
+    ],
+    "check_empty_daily": true
   },
   {
     "id": "medien-bayern-direct",
@@ -10355,7 +10380,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://medien-bayern.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
-    "verified_at": "2026-12-25T14:30:19.509Z"
+    "verified_at": "2026-12-25T14:30:19.509Z",
+    "check_empty_daily": true
   },
   {
     "id": "kijimea-direct",
@@ -10388,7 +10414,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Synformulas named in the shop and careers imprint. Product terms reviewed separately. Use the Kijimea brand and the separate employer feed, no shop content. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://api.ashbyhq.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
-    "verified_at": "2026-12-25T14:30:19.509Z"
+    "verified_at": "2026-12-25T14:30:19.509Z",
+    "check_empty_daily": true
   },
   {
     "id": "orca-group-direct",
@@ -10418,7 +10445,8 @@
     "robots_url": "https://orca-group.jobs.personio.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
     "verified_at": "2026-12-25T14:30:19.509Z",
-    "detail_template": "orca-native-personio"
+    "detail_template": "orca-native-personio",
+    "check_empty_daily": true
   },
   {
     "id": "gruma-direct",
@@ -10534,7 +10562,8 @@
         "https://reisenthel.jobs.personio.de/job/1417650"
       ],
       "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
-    }
+    },
+    "check_empty_daily": true
   },
   {
     "id": "new-soul-gmbh-direct",
@@ -10564,7 +10593,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No prohibition specific to job metadata identified. Consumer terms cover wellness studio contracts and bookings. No studio promotional copy. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://new-soul-gmbh.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
-    "verified_at": "2026-12-25T14:44:34.385Z"
+    "verified_at": "2026-12-25T14:44:34.385Z",
+    "check_empty_daily": true
   },
   {
     "id": "m-asam-gmbh-direct",
@@ -10593,7 +10623,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Shop terms reserve use of all shop components and images. No shop content. Use only individual job facts in the separate linked public Personio feed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://m-asam-gmbh.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
-    "verified_at": "2026-12-25T14:44:34.385Z"
+    "verified_at": "2026-12-25T14:44:34.385Z",
+    "check_empty_daily": true
   },
   {
     "id": "msr-family-office-direct",
@@ -10652,7 +10683,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://pixxio.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
-    "verified_at": "2026-12-25T14:44:34.385Z"
+    "verified_at": "2026-12-25T14:44:34.385Z",
+    "check_empty_daily": true
   },
   {
     "id": "iffland-hoeren-direct",
@@ -10682,7 +10714,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://iffland-hoeren.softgarden.io/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
-    "verified_at": "2026-12-25T14:44:34.385Z"
+    "verified_at": "2026-12-25T14:44:34.385Z",
+    "check_empty_daily": true
   },
   {
     "id": "pfeiffer-may-direct",
@@ -10746,7 +10779,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://www.sixt.jobs/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
-    "verified_at": "2026-12-25T14:44:34.385Z"
+    "verified_at": "2026-12-25T14:44:34.385Z",
+    "check_empty_daily": true
   },
   {
     "id": "e-ventis-direct",
@@ -10776,7 +10810,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Original works and shop components reserved. No text reproduction. Only isolated facts from the dedicated jobs portal and original summaries. Published dates are old but the current listings, applications and 2027 deadlines are verified. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://jobs.e-ventis.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
-    "verified_at": "2026-12-25T14:44:34.385Z"
+    "verified_at": "2026-12-25T14:44:34.385Z",
+    "check_empty_daily": true
   },
   {
     "id": "schapfenmuehle-direct",
@@ -10809,7 +10844,8 @@
     "terms_review_method": "The company website limits document reproduction to non-commercial use. No copying, indexing or reuse of its pages or texts. Employer link for readers only. Independently published structured job facts from a separate BITE vacancy are the sole automated source. No full-board coverage, no copying of job descriptions or images.",
     "robots_url": "https://bewerbermanagement.net/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
-    "verified_at": "2026-12-25T14:44:34.385Z"
+    "verified_at": "2026-12-25T14:44:34.385Z",
+    "check_empty_daily": true
   },
   {
     "id": "wenger-engineering-direct",
@@ -10874,7 +10910,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Official recruitment widget. Individual role metadata only. Exclude original texts, applicant data, graphics and benefits. Validate employer, deadline, office and job identity on detail. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://cs-assets.b-ite.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:52:51.085Z",
-    "verified_at": "2026-12-25T14:52:51.085Z"
+    "verified_at": "2026-12-25T14:52:51.085Z",
+    "check_empty_daily": true
   },
   {
     "id": "bliro-direct",
@@ -10906,7 +10943,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Bliro terms on SaaS product, customer data and support checked. No application or data extraction from SaaS. Only metadata of public recruiting feed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://api.ashbyhq.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:52:51.085Z",
-    "verified_at": "2026-12-25T14:52:51.085Z"
+    "verified_at": "2026-12-25T14:52:51.085Z",
+    "check_empty_daily": true
   },
   {
     "id": "avimedical-direct",
@@ -10937,7 +10975,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Portal imprint, usage conditions of medical services and separate public recruiting board checked. Use individual vacancy facts only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://boards-api.greenhouse.io/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:52:51.085Z",
-    "verified_at": "2026-12-25T14:52:51.085Z"
+    "verified_at": "2026-12-25T14:52:51.085Z",
+    "check_empty_daily": true
   },
   {
     "id": "khadi-direct",
@@ -10966,7 +11005,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://khadi-naturprodukte-gmbh-co-kg-1.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:02:10.014Z",
-    "verified_at": "2026-12-25T15:02:10.014Z"
+    "verified_at": "2026-12-25T15:02:10.014Z",
+    "check_empty_daily": true
   },
   {
     "id": "edurino-direct",
@@ -10996,7 +11036,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://edurino.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:02:10.014Z",
-    "verified_at": "2026-12-25T15:02:10.014Z"
+    "verified_at": "2026-12-25T15:02:10.014Z",
+    "check_empty_daily": true
   },
   {
     "id": "gestalten-direct",
@@ -11027,7 +11068,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://gestalten.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:02:10.014Z",
-    "verified_at": "2026-12-25T15:02:10.014Z"
+    "verified_at": "2026-12-25T15:02:10.014Z",
+    "check_empty_daily": true
   },
   {
     "id": "juskys-direct",
@@ -11092,7 +11134,8 @@
         "https://juskys-gruppe-gmbh.jobs.personio.de/job/1562061"
       ],
       "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
-    }
+    },
+    "check_empty_daily": true
   },
   {
     "id": "nucompany-direct",
@@ -11122,7 +11165,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://the-nu-company-gmbh.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:02:10.014Z",
-    "verified_at": "2026-12-25T15:02:10.014Z"
+    "verified_at": "2026-12-25T15:02:10.014Z",
+    "check_empty_daily": true
   },
   {
     "id": "jehle-gruppe-direct",
@@ -11183,7 +11227,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://gustileder.recruitee.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:02:10.014Z",
-    "verified_at": "2026-12-25T15:02:10.014Z"
+    "verified_at": "2026-12-25T15:02:10.014Z",
+    "check_empty_daily": true
   },
   {
     "id": "cortex-biophysik-direct",
@@ -11215,7 +11260,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Only vacancies of this subsidiary. The separate HTP Maximum and MBRC employers must not inherit CORTEX as workplace or hiring organization. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://cs-assets.b-ite.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
-    "verified_at": "2026-12-25T15:08:44.929Z"
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "check_empty_daily": true
   },
   {
     "id": "towncountry-direct",
@@ -11244,7 +11290,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://towncountry.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
-    "verified_at": "2026-12-25T15:08:44.929Z"
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "check_empty_daily": true
   },
   {
     "id": "consileon-direct",
@@ -11273,7 +11320,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://consileon.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
-    "verified_at": "2026-12-25T15:08:44.929Z"
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "check_empty_daily": true
   },
   {
     "id": "mpire-direct",
@@ -11302,7 +11350,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://mpire.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
-    "verified_at": "2026-12-25T15:08:44.929Z"
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "check_empty_daily": true
   },
   {
     "id": "natuvion-direct",
@@ -11332,7 +11381,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://natuvion.recruitee.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
-    "verified_at": "2026-12-25T15:08:44.929Z"
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "check_empty_daily": true
   },
   {
     "id": "spreadgroup-direct",
@@ -11363,7 +11413,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://spreadgroup.recruitee.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
-    "verified_at": "2026-12-25T15:08:44.929Z"
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "check_empty_daily": true
   },
   {
     "id": "recruitingfabrik-direct",
@@ -11393,7 +11444,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://recruitingfabrik.recruitee.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
-    "verified_at": "2026-12-25T15:08:44.929Z"
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "check_empty_daily": true
   },
   {
     "id": "myflexbox-direct",
@@ -11423,7 +11475,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://myflexbox.recruitee.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
-    "verified_at": "2026-12-25T15:08:44.929Z"
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "check_empty_daily": true
   },
   {
     "id": "makersite-direct",
@@ -11453,7 +11506,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://makersitegmbh.recruitee.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
-    "verified_at": "2026-12-25T15:08:44.929Z"
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "check_empty_daily": true
   },
   {
     "id": "emr-unternehmensberatung-direct",
@@ -11483,7 +11537,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://emrunternehmensberatung.recruitee.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
-    "verified_at": "2026-12-25T15:08:44.929Z"
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "check_empty_daily": true
   },
   {
     "id": "solaris-and-more-direct",
@@ -11513,7 +11568,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://solarisandmoregmbh.recruitee.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
-    "verified_at": "2026-12-25T15:08:44.929Z"
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "check_empty_daily": true
   },
   {
     "id": "le-roux-direct",
@@ -11962,7 +12018,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://every.jobs.personio.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
-    "verified_at": "2026-12-25T15:15:52.286Z"
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "check_empty_daily": true
   },
   {
     "id": "the-platform-group-direct",
@@ -11991,7 +12048,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://tpg.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
-    "verified_at": "2026-12-25T15:15:52.286Z"
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "check_empty_daily": true
   },
   {
     "id": "vivid-direct",
@@ -12022,7 +12080,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://vivid.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
-    "verified_at": "2026-12-25T15:15:52.286Z"
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "check_empty_daily": true
   },
   {
     "id": "natuur-direct",
@@ -12051,7 +12110,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://natuur.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
-    "verified_at": "2026-12-25T15:15:52.286Z"
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "check_empty_daily": true
   },
   {
     "id": "dcon-direct",
@@ -12080,7 +12140,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://dcon.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
-    "verified_at": "2026-12-25T15:15:52.286Z"
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "check_empty_daily": true
   },
   {
     "id": "developer-akademie-direct",
@@ -12109,7 +12170,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://developer-akademie.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
-    "verified_at": "2026-12-25T15:15:52.286Z"
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "check_empty_daily": true
   },
   {
     "id": "agriportance-direct",
@@ -12138,7 +12200,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://agriportance.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
-    "verified_at": "2026-12-25T15:15:52.286Z"
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "check_empty_daily": true
   },
   {
     "id": "garantiemax-direct",
@@ -12167,7 +12230,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://garantiemax.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
-    "verified_at": "2026-12-25T15:15:52.286Z"
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "check_empty_daily": true
   },
   {
     "id": "3bears-foods-gmbh-direct",
@@ -12259,7 +12323,8 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No reuse of retail content, images, logos or trademarks. Only vacancy facts from the separate public recruiting feed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://multiecom-1.jobs.personio.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:24:12.957Z",
-    "verified_at": "2026-12-25T15:24:12.957Z"
+    "verified_at": "2026-12-25T15:24:12.957Z",
+    "check_empty_daily": true
   },
   {
     "id": "trusteq-direct",
@@ -12381,6 +12446,247 @@
     "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Shop terms and legal notice checked. Purchase terms. No redistribution of store content. Public vacancy metadata on separate employer board only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
     "robots_url": "https://dieseo-gmbh.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:24:12.957Z",
-    "verified_at": "2026-12-25T15:24:12.957Z"
+    "verified_at": "2026-12-25T15:24:12.957Z",
+    "check_empty_daily": true
+  },
+  {
+    "id": "stabl-energy-direct",
+    "company_id": "feed-ba5fca5a8ab121cb",
+    "ats": "personio",
+    "board_identifier": "stabl-energy-gmbh",
+    "board_url": "https://stabl-energy-gmbh.jobs.personio.de/",
+    "endpoint": "https://stabl-energy-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "stabl-energy-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://stabl.com/de/jobs/partner-experience-marketing-manager-m-w-d-2939542/",
+      "target": "https://stabl-energy-gmbh.jobs.personio.de/job/2939542?language=de#apply",
+      "method": "The employer links to the Personio apply section on the matching requisition. Employer job ID, title and tenant verified against the separate public XML feed."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:28:24.789Z",
+    "terms_reviewed_at": "2026-12-25T15:28:24.789Z",
+    "terms_urls": [
+      "https://stabl.com/de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://stabl-energy-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:28:24.789Z",
+    "verified_at": "2026-12-25T15:28:24.789Z"
+  },
+  {
+    "id": "leonine-direct",
+    "company_id": "leonine",
+    "ats": "personio",
+    "board_identifier": "leonine",
+    "board_url": "https://leonine.jobs.personio.de/",
+    "endpoint": "https://leonine.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "leonine.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.leoninestudios.com/karriere/alle-jobangebote",
+      "target": "https://leonine.jobs.personio.de/job/2890971?language=0&display=0",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:28:24.789Z",
+    "terms_reviewed_at": "2026-12-25T15:28:24.789Z",
+    "terms_urls": [
+      "https://www.leoninestudios.com/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://leonine.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:28:24.789Z",
+    "verified_at": "2026-12-25T15:28:24.789Z"
+  },
+  {
+    "id": "myneva-group-direct",
+    "company_id": "myneva-group",
+    "ats": "personio-html",
+    "board_identifier": "myneva-group",
+    "board_url": "https://myneva-group.jobs.personio.de/",
+    "endpoint": "https://myneva-group.jobs.personio.de/",
+    "allowed_hosts": [
+      "myneva-group.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.myneva.eu/",
+      "target": "https://myneva-group.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:28:24.789Z",
+    "terms_reviewed_at": "2026-12-25T15:28:24.789Z",
+    "terms_urls": [
+      "https://www.myneva.eu/de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://myneva-group.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:28:24.789Z",
+    "verified_at": "2026-12-25T15:28:24.789Z"
+  },
+  {
+    "id": "goetel-direct",
+    "company_id": "goetel",
+    "ats": "personio",
+    "board_identifier": "goetel-gmbh",
+    "board_url": "https://goetel-gmbh.jobs.personio.de/",
+    "endpoint": "https://goetel-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "goetel-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.goetel.de/karriere/",
+      "target": "https://goetel-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:30:45.287Z",
+    "terms_reviewed_at": "2026-12-25T15:30:45.287Z",
+    "terms_urls": [
+      "https://www.goetel.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://goetel-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:30:45.287Z",
+    "verified_at": "2026-12-25T15:30:45.287Z"
+  },
+  {
+    "id": "ines-ag-direct",
+    "company_id": "ines-ag",
+    "ats": "personio",
+    "board_identifier": "ines-ag",
+    "board_url": "https://ines-ag.jobs.personio.de/",
+    "endpoint": "https://ines-ag.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "ines-ag.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.ines-it.de/karriere/jobs/",
+      "target": "https://ines-ag.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:30:45.287Z",
+    "terms_reviewed_at": "2026-12-25T15:30:45.287Z",
+    "terms_urls": [
+      "https://www.ines-it.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://ines-ag.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:30:45.287Z",
+    "verified_at": "2026-12-25T15:30:45.287Z"
+  },
+  {
+    "id": "stilfaser-direct",
+    "company_id": "stilfaser",
+    "ats": "personio",
+    "board_identifier": "stilfaser-gmbh",
+    "board_url": "https://stilfaser-gmbh.jobs.personio.de/",
+    "endpoint": "https://stilfaser-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "stilfaser-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://jungfeld.com/",
+      "target": "https://stilfaser-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:30:45.287Z",
+    "terms_reviewed_at": "2026-12-25T15:30:45.287Z",
+    "terms_urls": [
+      "https://jungfeld.com/policies/terms-of-service"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://stilfaser-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:30:45.287Z",
+    "verified_at": "2026-12-25T15:30:45.287Z"
+  },
+  {
+    "id": "sirius-facilities-direct",
+    "company_id": "sirius-facilities",
+    "ats": "personio",
+    "board_identifier": "sirius",
+    "board_url": "https://sirius.jobs.personio.de/",
+    "endpoint": "https://sirius.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "sirius.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://jobs.siriusfacilities.com/",
+      "target": "https://sirius.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:30:45.287Z",
+    "terms_reviewed_at": "2026-12-25T15:30:45.287Z",
+    "terms_urls": [
+      "https://www.siriusfacilities.com/de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://sirius.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:30:45.287Z",
+    "verified_at": "2026-12-25T15:30:45.287Z"
+  },
+  {
+    "id": "thomann-metall-direct",
+    "company_id": "thomann-metall",
+    "ats": "personio",
+    "board_identifier": "thomann",
+    "board_url": "https://thomann.jobs.personio.de/",
+    "endpoint": "https://thomann.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "thomann.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://thomann.biz/karriere/",
+      "target": "https://thomann.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:30:45.287Z",
+    "terms_reviewed_at": "2026-12-25T15:30:45.287Z",
+    "terms_urls": [
+      "https://thomann.biz/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. This Hergatz and Lindau employer works in metal processing. Corporate links and imprint establish the specific entity. Unrelated to music retail. Only public vacancy facts. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://thomann.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:30:45.287Z",
+    "verified_at": "2026-12-25T15:30:45.287Z"
   }
 ]

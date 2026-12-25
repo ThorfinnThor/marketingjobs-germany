@@ -28,6 +28,17 @@ function observedNativeDetail(html,raw,source){
   };
   if(!actual||actual.origin!==expected.origin||actual.pathname!==expected.pathname||title!==raw.title||!html.includes(`href="/job/${raw.id}/apply"`))throw new Error('Personio-HTML Detailidentität nicht bestätigt');
   const description=section(/<div\b[^>]*class="page_jobDescription__[^"]*"[^>]*>/g),place=plain(section(/<div\b[^>]*class="[^"]*JobAttributes_jobMetaItemLocation__[^"]*"[^>]*>/g));
+  if(source.detail_template==='wenko-native-personio'){
+    const body=plain(description).replace(/\s+/g,' ').trim();
+    const parts=body.match(/Ihr Profil (.{30,}?) Ihre Aufgaben (.{40,})$/);
+    const type=plain(html).replace(/\s+/g,' ').match(/1000 Wenko Hilden (Teilzeit|Vollzeit) Festanstellung Auf diese Stelle bewerben/);
+    if(source.company_id!=='wenko-wenselaar'||expected.origin!=='https://wenko-wenselaar.jobs.personio.de'||
+       expected.pathname!=='/job/'+raw.id||place.trim()!=='1000 Wenko Hilden'||!parts||!type||
+       /Über uns|Warum wir\?/i.test(parts[2]))throw new Error('WENKO: Aufgaben oder Arbeitsort unbestätigt');
+    return {...raw,locations:[{city:'Hilden',country:'DE',region:'Nordrhein-Westfalen'}],
+      description:'Deine Aufgaben:\n'+parts[2]+'\nDein Profil:\n'+parts[1],
+      remote_type:null,employment_type:type[1],date_posted:null,valid_through:null};
+  }
   if(source.detail_template==='orca-native-personio'){
     const parts=plain(description).replace(/\s+/g,' ').match(/Deine Aufgaben (.{40,}?) Dein Profil (.{30,}?) Warum wir\?/i);
     if(source.company_id!=='orca-group'||expected.origin!=='https://orca-group.jobs.personio.com'||
@@ -58,7 +69,7 @@ export function parsePersonioDetail(html,raw,source={}) {
   const records=blocks.flatMap(([,text])=>{const v=JSON.parse(text);return Array.isArray(v)?v:v['@graph']||[v];});
   const job=records.find(j=>j['@type']==='JobPosting');
   if(!job?.title||!job.description){
-    if(['verified-native-personio','apo-native-personio','orca-native-personio'].includes(source.detail_template))return observedNativeDetail(html,raw,source);
+    if(['verified-native-personio','apo-native-personio','orca-native-personio','wenko-native-personio'].includes(source.detail_template))return observedNativeDetail(html,raw,source);
     throw new Error('Personio-Detail ohne JobPosting-Inhalt');
   }
   if(plain(job.title)!==raw.title)throw new Error('Titelkonflikt Personio-Board/Detail');

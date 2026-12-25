@@ -6790,30 +6790,34 @@
     "official_link_evidence": {
       "url": "https://www.wenko.com/de/karriere/stellenangebote",
       "target": "https://wenko-wenselaar.jobs.personio.de/",
-      "method": "Official page iframe link50 points to wenko-wenselaar (not guessed wenko tenant); followed board lists3 Marketing roles."
+      "method": "Original employer iframe points to the named WENKO tenant. The current native HTML detail confirms the employer office in Hilden, exact canonical job ID, matching title, application action and reversed role sections. No benefits or office code used as skill evidence."
     },
     "de_connection": null,
-    "example_role": null,
-    "verified_at": "2026-10-27T09:04:57.758Z",
+    "example_role": {
+      "title": "Google Ads / SEA Manager in Teilzeit",
+      "evidence_url": "https://wenko-wenselaar.jobs.personio.de/job/2611476",
+      "status": "Current board, detail, office and application link verified"
+    },
+    "verified_at": "2026-12-25T15:29:06.552Z",
     "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
-    "status": "pending",
-    "publication_mode": "withheld-detail-verification",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
     "robots": {
       "url": "https://wenko-wenselaar.jobs.personio.de/robots.txt",
       "status": 200,
       "policy": "parsed"
     },
     "terms": {
-      "status": "reviewed-metadata-only",
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:29:06.552Z",
       "urls": [
-        "https://www.wenko.com/de/agb"
+        "https://www.wenko.com/de/agb",
+        "https://www.wenko.com/de/impressum"
       ],
-      "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
+      "review_method": "Rechecked public recruiting link, imprint, shop terms and current Personio application detail. Use individual vacancy facts only, no copy or imagery.",
       "full_description_republication": false
     },
-    "blockers": [
-      "Detail returned no required JobPosting content during live import; withheld until a compatible, verified detail source is established."
-    ]
+    "blockers": []
   },
   {
     "company_id": "westwing",
@@ -26080,6 +26084,430 @@
       "registry_company_id": "bitterpower",
       "checked_at": "2026-12-25T15:24:12.957Z",
       "board_size": 2,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "feed-ba5fca5a8ab121cb",
+    "name": "STABL Energy GmbH",
+    "employer_type": "energy",
+    "official_website": "https://stabl.com/",
+    "careers_url": "https://stabl.com/de/jobs/partner-experience-marketing-manager-m-w-d-2939542/",
+    "ats": "personio",
+    "board_identifier": "stabl-energy-gmbh",
+    "board_url": "https://stabl-energy-gmbh.jobs.personio.de/",
+    "endpoint": "https://stabl-energy-gmbh.jobs.personio.de/xml",
+    "source_id": "stabl-energy-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://stabl.com/de/jobs/partner-experience-marketing-manager-m-w-d-2939542/",
+      "target": "https://stabl-energy-gmbh.jobs.personio.de/job/2939542?language=de#apply",
+      "method": "The employer links to the Personio apply section on the matching requisition. Employer job ID, title and tenant verified against the separate public XML feed."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:28:24.789Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:28:24.789Z",
+      "urls": [
+        "https://stabl.com/de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://stabl-energy-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München und Berlin",
+      "url": "https://stabl.com/de/jobs/partner-experience-marketing-manager-m-w-d-2939542/"
+    },
+    "example_role": {
+      "title": "Partner & Experience Marketing Manager (m/w/d)",
+      "evidence_url": "https://stabl-energy-gmbh.jobs.personio.de/job/2939542",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "stabl-energy-direct",
+      "registry_company_id": "feed-ba5fca5a8ab121cb",
+      "checked_at": "2026-12-25T15:28:24.789Z",
+      "board_size": 20,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "leonine",
+    "name": "LEONINE Holding GmbH",
+    "employer_type": "media",
+    "official_website": "https://www.leoninestudios.com/",
+    "careers_url": "https://www.leoninestudios.com/karriere/alle-jobangebote",
+    "ats": "personio",
+    "board_identifier": "leonine",
+    "board_url": "https://leonine.jobs.personio.de/",
+    "endpoint": "https://leonine.jobs.personio.de/xml",
+    "source_id": "leonine-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.leoninestudios.com/karriere/alle-jobangebote",
+      "target": "https://leonine.jobs.personio.de/job/2890971?language=0&display=0",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:28:24.789Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:28:24.789Z",
+      "urls": [
+        "https://www.leoninestudios.com/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://leonine.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München und Köln",
+      "url": "https://www.leoninestudios.com/karriere/alle-jobangebote"
+    },
+    "example_role": {
+      "title": "(Senior-) Campaign & Marketing Manager (m/w/d)",
+      "evidence_url": "https://leonine.jobs.personio.de/job/2890971",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "leonine-direct",
+      "registry_company_id": "leonine",
+      "checked_at": "2026-12-25T15:28:24.789Z",
+      "board_size": 7,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "myneva-group",
+    "name": "myneva Group GmbH",
+    "employer_type": "saas",
+    "official_website": "https://www.myneva.eu/",
+    "careers_url": "https://www.myneva.eu/",
+    "ats": "personio-html",
+    "board_identifier": "myneva-group",
+    "board_url": "https://myneva-group.jobs.personio.de/",
+    "endpoint": "https://myneva-group.jobs.personio.de/",
+    "source_id": "myneva-group-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.myneva.eu/",
+      "target": "https://myneva-group.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:28:24.789Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:28:24.789Z",
+      "urls": [
+        "https://www.myneva.eu/de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://myneva-group.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Essen und Hamburg",
+      "url": "https://www.myneva.eu/"
+    },
+    "example_role": {
+      "title": "Business Development Representative",
+      "evidence_url": "https://myneva-group.jobs.personio.de/job/2929881",
+      "status": "Official board example. Only a successfully parsed and validated detail can enter the public index."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "myneva-group-direct",
+      "registry_company_id": "myneva-group",
+      "checked_at": "2026-12-25T15:28:24.789Z",
+      "board_size": 8,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "goetel",
+    "name": "goetel GmbH",
+    "employer_type": "telecommunications",
+    "official_website": "https://www.goetel.de/",
+    "careers_url": "https://www.goetel.de/karriere/",
+    "ats": "personio",
+    "board_identifier": "goetel-gmbh",
+    "board_url": "https://goetel-gmbh.jobs.personio.de/",
+    "endpoint": "https://goetel-gmbh.jobs.personio.de/xml",
+    "source_id": "goetel-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.goetel.de/karriere/",
+      "target": "https://goetel-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:30:45.287Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:30:45.287Z",
+      "urls": [
+        "https://www.goetel.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://goetel-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Göttingen und Alsfeld",
+      "url": "https://www.goetel.de/karriere/"
+    },
+    "example_role": {
+      "title": "Debitorenbuchhalter:in (w/m/d)",
+      "evidence_url": "https://goetel-gmbh.jobs.personio.de/job/2915604",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "goetel-direct",
+      "registry_company_id": "goetel",
+      "checked_at": "2026-12-25T15:30:45.287Z",
+      "board_size": 2,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "ines-ag",
+    "name": "INES AG",
+    "employer_type": "technology",
+    "official_website": "https://www.ines-it.de/",
+    "careers_url": "https://www.ines-it.de/karriere/jobs/",
+    "ats": "personio",
+    "board_identifier": "ines-ag",
+    "board_url": "https://ines-ag.jobs.personio.de/",
+    "endpoint": "https://ines-ag.jobs.personio.de/xml",
+    "source_id": "ines-ag-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.ines-it.de/karriere/jobs/",
+      "target": "https://ines-ag.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:30:45.287Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:30:45.287Z",
+      "urls": [
+        "https://www.ines-it.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://ines-ag.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Unterneukirchen",
+      "url": "https://www.ines-it.de/karriere/jobs/"
+    },
+    "example_role": {
+      "title": "Auszubildender Fachinformatiker für Systemintegration (m/ w/ d) - ab September 2027",
+      "evidence_url": "https://ines-ag.jobs.personio.de/job/2677964",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "ines-ag-direct",
+      "registry_company_id": "ines-ag",
+      "checked_at": "2026-12-25T15:30:45.287Z",
+      "board_size": 5,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "stilfaser",
+    "name": "stilfaser GmbH",
+    "employer_type": "ecommerce",
+    "official_website": "https://jungfeld.com/",
+    "careers_url": "https://jungfeld.com/",
+    "ats": "personio",
+    "board_identifier": "stilfaser-gmbh",
+    "board_url": "https://stilfaser-gmbh.jobs.personio.de/",
+    "endpoint": "https://stilfaser-gmbh.jobs.personio.de/xml",
+    "source_id": "stilfaser-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jungfeld.com/",
+      "target": "https://stilfaser-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:30:45.287Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:30:45.287Z",
+      "urls": [
+        "https://jungfeld.com/policies/terms-of-service"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://stilfaser-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Mannheim",
+      "url": "https://jungfeld.com/"
+    },
+    "example_role": {
+      "title": "Praktikant:in (m/w/d) im Produktmanagement (Pflichtpraktikum)",
+      "evidence_url": "https://stilfaser-gmbh.jobs.personio.de/job/2069282",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "stilfaser-direct",
+      "registry_company_id": "stilfaser",
+      "checked_at": "2026-12-25T15:30:45.287Z",
+      "board_size": 3,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "sirius-facilities",
+    "name": "Sirius Facilities GmbH",
+    "employer_type": "real_estate",
+    "official_website": "https://jobs.siriusfacilities.com/",
+    "careers_url": "https://jobs.siriusfacilities.com/",
+    "ats": "personio",
+    "board_identifier": "sirius",
+    "board_url": "https://sirius.jobs.personio.de/",
+    "endpoint": "https://sirius.jobs.personio.de/xml",
+    "source_id": "sirius-facilities-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.siriusfacilities.com/",
+      "target": "https://sirius.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:30:45.287Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:30:45.287Z",
+      "urls": [
+        "https://www.siriusfacilities.com/de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://sirius.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Mannheim, Raum Stuttgart und München",
+      "url": "https://jobs.siriusfacilities.com/"
+    },
+    "example_role": {
+      "title": "Area Sales Manager für Gewerbeimmobilien (everyone is welcome) Lademannbogen (bei Hamburg)",
+      "evidence_url": "https://sirius.jobs.personio.de/job/2527665",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "sirius-facilities-direct",
+      "registry_company_id": "sirius-facilities",
+      "checked_at": "2026-12-25T15:30:45.287Z",
+      "board_size": 31,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "thomann-metall",
+    "name": "Thomann GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://thomann.biz/",
+    "careers_url": "https://thomann.biz/karriere/",
+    "ats": "personio",
+    "board_identifier": "thomann",
+    "board_url": "https://thomann.jobs.personio.de/",
+    "endpoint": "https://thomann.jobs.personio.de/xml",
+    "source_id": "thomann-metall-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://thomann.biz/karriere/",
+      "target": "https://thomann.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:30:45.287Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:30:45.287Z",
+      "urls": [
+        "https://thomann.biz/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. This Hergatz and Lindau employer works in metal processing. Corporate links and imprint establish the specific entity. Unrelated to music retail. Only public vacancy facts. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://thomann.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Hergatz und Lindau",
+      "url": "https://thomann.biz/karriere/"
+    },
+    "example_role": {
+      "title": "Ausbildung zum Kaufmann für Groß- und Außenhandelsmanagement (m/w/d) 2027",
+      "evidence_url": "https://thomann.jobs.personio.de/job/2781676",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "thomann-metall-direct",
+      "registry_company_id": "thomann-metall",
+      "checked_at": "2026-12-25T15:30:45.287Z",
+      "board_size": 7,
       "eligible_before_dedup": 0
     }
   }
