@@ -8470,6 +8470,19 @@
     "error": null,
     "detail_cache": {}
   },
+  "dfa-neu-ulm-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T16:47:16.813Z",
+    "last_success": "2026-12-25T16:47:16.813Z",
+    "complete_snapshot": true,
+    "raw_count": 4,
+    "accepted_count": 1,
+    "observed_ids": [
+      "content-creator-social-media"
+    ],
+    "processing_version": "f5d86ad0396f8a8eb059c421844570ebd51383821d8ba1e3b76455325470d2fe",
+    "error": null
+  },
   "dhvplus-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T16:40:03.813Z",
@@ -11046,6 +11059,21 @@
     "processing_version": "3db814698d573585fd023e68fe56a10f5dee4aa28a715316a78bae84d6ae8921",
     "etag": "\"40c0d075376b56ebc62fdaabec61dc3f\"",
     "last_modified": null,
+    "error": null
+  },
+  "hensoldt-group-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T16:47:16.813Z",
+    "last_success": "2026-12-25T16:47:16.813Z",
+    "complete_snapshot": true,
+    "raw_count": 14,
+    "accepted_count": 2,
+    "observed_ids": [
+      "7203",
+      "7204",
+      "8133"
+    ],
+    "processing_version": "09ba1d27a2ec7166801fd32c236ac8be42e7349f3863eafcd603d9b676c6aac2",
     "error": null
   },
   "hermann-medizintechnik-direct": {
@@ -20305,6 +20333,26 @@
     "processing_version": "274dabdd01a196963929615954d7b09910d871868d9951130bd14fcd868faa72",
     "etag": "W/\"job-board:a4f10ae5a284b3284de01b7e6b06e53bfa970130b944fccdcd7c3d48f3d09483\"",
     "last_modified": null,
+    "error": null
+  },
+  "tchibo-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T16:43:35.270Z",
+    "last_success": "2026-12-25T16:43:35.270Z",
+    "complete_snapshot": true,
+    "raw_count": 428,
+    "accepted_count": 7,
+    "observed_ids": [
+      "1461103533",
+      "1468127333",
+      "1468129533",
+      "1468128333",
+      "1467215133",
+      "1467302233",
+      "1465863933",
+      "1464270633"
+    ],
+    "processing_version": "466c8c88c21f2e5633e7fb5a99bfc38ef2db0e1483d3b821eb90d1a165e5b45c",
     "error": null
   },
   "teamviewer-r6": {

@@ -70,7 +70,8 @@ export function classify(title, description = '') {
   const broaderTitle=titleHits.some(c=>c.broader&&c.id!=='marketing-management');
   const adProduction=/operatives marketing/i.test(t)&&/Gestaltung.{0,65}Anzeigen/i.test(tasks)&&/Werbemittel/i.test(tasks);
   const digitalAssets=/marketing/i.test(t)&&/(?:[Pp]rüf|[Kk]orrigier|[Kk]oordinier).{0,55}Werbemittel/i.test(tasks)&&/(?:digital|Sponsoringaktivit)/i.test(tasks);
-  const marketingTask=adProduction||digitalAssets||/marketing|kampagn|campaign|\bSEO\b|social.media|brand|marken|Gesicht unserer Marke|zielgruppen|lead.gener|newsletter|landing.?page|mediaplan|mediastrateg|werbewirk/i.test(tasks);
+  const socialPublishing=/social[ -]media/i.test(t)&&/instagram|tiktok|youtube/i.test(tasks)&&/poste(?:n|st)|veröffentli|publish/i.test(tasks)&&/community|kennzahlen|\bKPIs?\b/i.test(tasks);
+  const marketingTask=adProduction||digitalAssets||socialPublishing||/marketing|kampagn|campaign|\bSEO\b|social.media|brand|marken|Gesicht unserer Marke|zielgruppen|lead.gener|newsletter|landing.?page|mediaplan|mediastrateg|werbewirk/i.test(tasks);
   if(/\bsocial strategist\b/i.test(t)&&/facebook|instagram|tiktok/i.test(tasks)&&/brand voice|social media/i.test(tasks))
     titleHits.push(categories.find(c=>c.id==='social-media-marketing'));
   if(creative&&(!coreTask||!/creatives?|werbemittel|werbeanzeigen|\bads\b|kampagn|campaign|a\s*\/\s*b/i.test(tasks))&&!(broaderTitle&&marketingTask))return {decision:'reject',category:null,confidence:0.95,reasons:['Kreativrolle ohne belegte Marketing-Aufgabe'],version:'marketing-de-en-v5'};

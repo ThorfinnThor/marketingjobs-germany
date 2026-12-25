@@ -15257,5 +15257,105 @@
     "robots_url": "https://cloudbridge-consulting-gmbh.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
     "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "tchibo-direct",
+    "company_id": "tchibo",
+    "ats": "native-approved",
+    "detail_template": "tchibo-list",
+    "board_identifier": "tchibo",
+    "board_url": "https://jobs.tchibo.com/search/",
+    "endpoint": "https://jobs.tchibo.com/search/",
+    "allowed_hosts": [
+      "jobs.tchibo.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://jobs.tchibo.com/",
+      "target": "https://jobs.tchibo.com/search/",
+      "method": "Employer links to its full job search. All pages, displayed counts, location, desktop and mobile links, posting date, detail URL, company, job title and application requisition checked."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:43:35.125Z",
+    "terms_reviewed_at": "2026-12-25T16:43:35.125Z",
+    "terms_urls": [
+      "https://www.tchibo-karriere.de/karriere/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Copyright and trademark notice checked. No modified content, media, logos or original descriptions. Job ID, title and factual metadata with direct link only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://jobs.tchibo.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:43:35.125Z",
+    "verified_at": "2026-12-25T16:43:35.125Z"
+  },
+  {
+    "id": "dfa-neu-ulm-direct",
+    "company_id": "dfa-neu-ulm",
+    "ats": "native-approved",
+    "detail_template": "dfa-jobs",
+    "board_identifier": "dfa-neu-ulm",
+    "board_url": "https://www.deutsche-friseur-akademie.de/jobs",
+    "endpoint": "https://www.deutsche-friseur-akademie.de/jobs",
+    "allowed_hosts": [
+      "www.deutsche-friseur-akademie.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.deutsche-friseur-akademie.de/",
+      "target": "https://www.deutsche-friseur-akademie.de/jobs",
+      "method": "Direct corporate career navigation, current card, canonical URL, job schema and dedicated public application form confirmed. No form submission."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:47:16.445Z",
+    "terms_reviewed_at": "2026-12-25T16:47:16.445Z",
+    "terms_urls": [
+      "https://www.deutsche-friseur-akademie.de/impressum",
+      "https://www.deutsche-friseur-akademie.de/agb"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked provider imprint and training terms. Restrictions relate to course material. No protected seminar or job content reused. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.deutsche-friseur-akademie.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:47:16.445Z",
+    "verified_at": "2026-12-25T16:47:16.445Z"
+  },
+  {
+    "id": "hensoldt-group-direct",
+    "company_id": "hensoldt-group",
+    "ats": "native-approved",
+    "detail_template": "hensoldt-de",
+    "board_identifier": "hensoldt-group",
+    "board_url": "https://jobs.hensoldt.net/search/?q=Marketing&locale=de_DE",
+    "endpoint": "https://jobs.hensoldt.net/search/?q=Marketing&locale=de_DE",
+    "allowed_hosts": [
+      "jobs.hensoldt.net"
+    ],
+    "official_link_evidence": {
+      "url": "https://jobs.hensoldt.net/go/Deutschland/9459855/",
+      "target": "https://jobs.hensoldt.net/search/?q=Marketing&locale=de_DE",
+      "method": "German marketing query from the employer search form. Matched visible title, workplace and structured metadata with the job detail and application ID. German requisition ID instead of duplicate language-specific tiles."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:47:16.445Z",
+    "terms_reviewed_at": "2026-12-25T16:47:16.445Z",
+    "terms_urls": [
+      "https://www.hensoldt.net/legal-notice"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. User content clause concerns material submitted by visitors. Only individual facts from the separate public job portal. No content or images copied from the corporate website. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://jobs.hensoldt.net/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:47:16.445Z",
+    "verified_at": "2026-12-25T16:47:16.445Z",
+    "withheld_job_ids": [
+      "8133"
+    ],
+    "withheld_job_reasons": {
+      "8133": "Strategische Geschäftsentwicklung und Gremienarbeit. Kein eindeutiger Schwerpunkt im operativen Marketing."
+    }
   }
 ]
