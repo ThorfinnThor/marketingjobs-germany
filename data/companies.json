@@ -24,6 +24,14 @@
     "employer_type": "ecommerce"
   },
   {
+    "id": "abusix",
+    "slug": "abusix",
+    "name": "Abusix",
+    "website": "https://abusix.com/",
+    "careers_url": "https://abusix.com/careers/",
+    "employer_type": "software"
+  },
+  {
     "id": "academia-genetikum",
     "slug": "academia-genetikum",
     "name": "Academia Gruppe",
@@ -383,6 +391,14 @@
     "employer_type": "manufacturing"
   },
   {
+    "id": "codesphere",
+    "slug": "codesphere",
+    "name": "Codesphere",
+    "website": "https://www.codesphere.com/",
+    "careers_url": "https://www.codesphere.com/company-people",
+    "employer_type": "software"
+  },
+  {
     "id": "commercetools",
     "slug": "commercetools",
     "name": "commercetools",
@@ -517,6 +533,14 @@
     "employer_type": "agency",
     "website": "https://elephant-digital.de/",
     "careers_url": "https://elephant-digital.de/"
+  },
+  {
+    "id": "emagine",
+    "slug": "emagine",
+    "name": "emagine",
+    "website": "https://emagine.org/",
+    "careers_url": "https://emagine.org/about-us/working-at-emagine",
+    "employer_type": "consultancy"
   },
   {
     "id": "emetriq",
@@ -889,9 +913,9 @@
     "id": "feed-06975581894d266e",
     "name": "Columbus Interactive GmbH",
     "slug": "columbus-interactive-gmbh-05f3e3",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "agency",
+    "website": "https://www.columbus-interactive.de/",
+    "careers_url": "https://www.columbus-interactive.de/ueber-uns/stellenangebote",
     "discovered_via": "omr-jobs-native"
   },
   {
@@ -4381,9 +4405,9 @@
     "id": "feed-48a80b4f2e0aa3f2",
     "name": "Klassik Radio",
     "slug": "klassik-radio-f66ddd",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "publishing",
+    "website": "https://www.klassikradio.de/",
+    "careers_url": "https://www.klassikradio.de/ag/karriere",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -7756,9 +7780,9 @@
     "id": "feed-8a288f293dc6f80c",
     "name": "HKK Bionics GmbH",
     "slug": "hkk-bionics-gmbh-d535c6",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "healthtech",
+    "website": "https://hkk-bionics.de/",
+    "careers_url": "https://hkk-bionics.de/ueber-uns/",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -11749,6 +11773,15 @@
     "discovered_via": "arbeitnow-api"
   },
   {
+    "id": "feed-d7c43bb7420b44ca",
+    "name": "AirTaxi Express AG",
+    "slug": "airtaxi-express-ag-d027ce",
+    "employer_type": null,
+    "website": null,
+    "careers_url": null,
+    "discovered_via": "arbeitnow-api"
+  },
+  {
     "id": "feed-d7c7cb0e1be39954",
     "name": "Enter by baupal GmbH",
     "slug": "enter-by-baupal-gmbh-7025c5",
@@ -11887,9 +11920,9 @@
     "id": "feed-da56d22edd0bb193",
     "name": "squadt GmbH",
     "slug": "squadt-gmbh-520070",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "agency",
+    "website": "https://squadt.com/",
+    "careers_url": "https://squadt.com/karriere/",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -13722,6 +13755,30 @@
     "careers_url": "https://finway.de/karriere/"
   },
   {
+    "id": "fischerappelt",
+    "slug": "fischerappelt",
+    "name": "fischerAppelt AG",
+    "website": "https://www.fischerappelt.de/",
+    "careers_url": "https://www.fischerappelt.de/karriere/jobs",
+    "employer_type": "agency"
+  },
+  {
+    "name": "fischerAppelt, live marketing",
+    "id": "fischerappelt-live",
+    "slug": "fischerappelt-live",
+    "employer_type": "agency",
+    "website": "https://www.fischerappelt.de/spezialisten/live",
+    "careers_url": "https://www.fischerappelt.de/karriere/jobs"
+  },
+  {
+    "name": "fischerAppelt, relations",
+    "id": "fischerappelt-relations",
+    "slug": "fischerappelt-relations",
+    "employer_type": "agency",
+    "website": "https://www.fischerappelt.de/spezialisten/relations",
+    "careers_url": "https://www.fischerappelt.de/karriere/jobs"
+  },
+  {
     "id": "flip",
     "name": "Flip GmbH",
     "slug": "flip-gmbh",
@@ -14425,6 +14482,14 @@
     "careers_url": "https://www.provitex.de/karriere"
   },
   {
+    "name": "PUK agency",
+    "id": "puk-agency",
+    "slug": "puk-agency",
+    "employer_type": "agency",
+    "website": "https://www.fischerappelt.de/spezialisten/puk-agency",
+    "careers_url": "https://www.fischerappelt.de/karriere/jobs"
+  },
+  {
     "id": "qonto",
     "name": "Qonto",
     "slug": "qonto",
@@ -14760,6 +14825,14 @@
     "employer_type": "digital_services"
   },
   {
+    "id": "swu",
+    "slug": "swu",
+    "name": "SWU Stadtwerke Ulm/Neu-Ulm",
+    "website": "https://www.swu.de/",
+    "careers_url": "https://www.swu.de/privatkunden/karriere/stellenangebote",
+    "employer_type": "energy"
+  },
+  {
     "id": "syzygy",
     "name": "SYZYGY Deutschland",
     "slug": "syzygy-deutschland",
@@ -14910,6 +14983,14 @@
     "employer_type": "ecommerce",
     "website": "https://www.walz.de/",
     "careers_url": "https://karriere.walz.de/stellenangebote.html"
+  },
+  {
+    "id": "vfb-stuttgart",
+    "slug": "vfb-stuttgart",
+    "name": "VfB Stuttgart 1893 AG",
+    "website": "https://www.vfb.de/",
+    "careers_url": "https://www.vfb.de/de/1893/aktuell/jobs/jobs/",
+    "employer_type": "sports"
   },
   {
     "id": "vitafy",

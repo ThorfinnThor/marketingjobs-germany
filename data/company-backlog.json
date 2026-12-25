@@ -2388,16 +2388,16 @@
     "employer_type": "saas",
     "official_website": "https://www.getyourguide.com/",
     "careers_url": "https://www.getyourguide.careers/open-roles",
-    "ats": "greenhouse",
-    "board_identifier": "getyourguide",
-    "board_url": "https://boards.greenhouse.io/getyourguide",
-    "endpoint": "https://boards-api.greenhouse.io/v1/boards/getyourguide/jobs?content=true",
+    "ats": "ashby",
+    "board_identifier": "GetYourGuide",
+    "board_url": "https://jobs.ashbyhq.com/GetYourGuide",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/GetYourGuide",
     "endpoint_verified": true,
     "official_link_verified": true,
     "official_link_evidence": {
-      "url": "https://www.getyourguide.careers/jobs/8152695",
-      "target": "https://boards.greenhouse.io/embed/job_app?for=getyourguide&gh_src=0e7b8c8b1us&token=8152695",
-      "method": "Official Brand Strategy Lead page contains Greenhouse iframe. Click revealed exact for=getyourguide namespace; iframe fetch had tool error after redirect."
+      "url": "https://www.getyourguide.careers/jobs/director-of-performance-marketing-social-display-and-video",
+      "target": "https://jobs.ashbyhq.com/GetYourGuide",
+      "method": "Original Greenhouse endpoint now 404. Official GetYourGuide role and application embed explicitly name Ashby tenant GetYourGuide. Matching 76 listings, role IDs and Berlin detail verification. Legacy registry ID retained for closed history."
     },
     "de_connection": {
       "evidence": "Berlin",
@@ -2408,7 +2408,7 @@
       "evidence_url": "https://job-boards.greenhouse.io/getyourguide/jobs/7657103",
       "status": "Observed in verified board; final normalization decides publication"
     },
-    "verified_at": "2026-10-26T22:46:22.877Z",
+    "verified_at": "2026-12-25T12:46:49.842Z",
     "verification_scope": "Official ownership, endpoint, robots and conditions; metadata and original summary only",
     "status": "active",
     "publication_mode": "metadata-only-approved",
@@ -2425,7 +2425,18 @@
       "review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
       "full_description_republication": false
     },
-    "blockers": []
+    "blockers": [],
+    "source_id": "getyourguide-greenhouse",
+    "latest_dec25_recheck": {
+      "checked_at": "2026-12-25T12:46:49.842Z",
+      "previous_endpoint": "https://boards-api.greenhouse.io/v1/boards/getyourguide/jobs?content=true",
+      "source_id": "getyourguide-greenhouse",
+      "terms": [
+        "https://www.getyourguide.careers/open-roles",
+        "https://www.getyourguide.careers/privacy-policy"
+      ],
+      "reason": "Original Greenhouse endpoint now 404. Official GetYourGuide role and application embed explicitly name Ashby tenant GetYourGuide. Matching 76 listings, role IDs and Berlin detail verification. Legacy registry ID retained for closed history."
+    }
   },
   {
     "company_id": "haebmau",
@@ -7737,24 +7748,56 @@
   },
   {
     "company_id": "fischerappelt",
-    "name": "fischerAppelt Gruppe",
+    "name": "fischerAppelt AG",
     "official_website": "https://www.fischerappelt.de/",
     "careers_url": "https://www.fischerappelt.de/karriere/jobs",
-    "ats": "native-fischerappelt",
-    "status": "pending",
-    "verified_at": "2026-10-27T12:26:01.971038+00:00",
-    "publication_mode": "not-approved",
+    "ats": "native-approved",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T12:48:08.515Z",
+    "publication_mode": "metadata-only-approved",
     "official_link_verified": true,
     "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:48:08.515Z",
       "urls": [
         "https://www.fischerappelt.de/impressum"
       ],
-      "review_method": "Officialimprintcorporateidentity,noadditionalwebsitereuserestrictionobserved. No full-textlicense.",
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
       "full_description_republication": false
     },
-    "blockers": [
-      "pending_complete_board_native_parser_robots"
-    ]
+    "blockers": [],
+    "employer_type": "agency",
+    "board_identifier": "fischerappelt",
+    "board_url": "https://www.fischerappelt.de/karriere/jobs",
+    "endpoint": "https://www.fischerappelt.de/karriere/jobs",
+    "source_id": "fischerappelt-direct",
+    "official_link_evidence": {
+      "url": "https://www.fischerappelt.de/karriere/jobs",
+      "target": "https://www.fischerappelt.de/karriere/jobs",
+      "method": "Employer job overview plus official jobs sitemap from robots.txt and sitemap index. First cards reconciled. Check each published role against visible title, structured date, German workplace, agency and application button. URLs may be recycled for unrelated positions, so slug hints alone never establish job labels."
+    },
+    "endpoint_verified": true,
+    "requires_current_marketing_job": false,
+    "robots": {
+      "url": "https://www.fischerappelt.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Stuttgart, Hamburg, Köln und Frankfurt am Main",
+      "url": "https://www.fischerappelt.de/karriere/jobs"
+    },
+    "example_role": {
+      "title": "Trainee Marketing & PR im Group Marketing (m/w/d)",
+      "evidence_url": "https://www.fischerappelt.de/jobs/trainee-marketing-pr-m-w-d",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "fischerappelt-direct",
+      "registry_company_id": "fischerappelt",
+      "checked_at": "2026-12-25T12:48:08.515Z",
+      "board_size": 25,
+      "eligible_before_dedup": 3
+    }
   },
   {
     "company_id": "zooplus-native",
@@ -20098,6 +20141,488 @@
       "checked_at": "2026-12-25T12:40:19.174Z",
       "board_size": 10,
       "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "feed-da56d22edd0bb193",
+    "name": "squadt GmbH",
+    "employer_type": "agency",
+    "official_website": "https://squadt.com/",
+    "careers_url": "https://squadt.com/karriere/",
+    "ats": "native-approved",
+    "board_identifier": "squadt",
+    "board_url": "https://squadt.com/karriere/",
+    "endpoint": "https://squadt.com/karriere/",
+    "source_id": "squadt-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://squadt.com/karriere/",
+      "target": "https://squadt.com/karriere/",
+      "method": "Employer job listings before the disabled jobs accordion only. Visible title, canonical, Bielefeld address, application form, German remote eligibility and individual publication and expiration dates checked. Project management title has a verified reverse word order in schema."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:43:44.560Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:43:44.560Z",
+      "urls": [
+        "https://squadt.com/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://squadt.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Bielefeld, Remote Deutschland",
+      "url": "https://squadt.com/karriere/"
+    },
+    "example_role": {
+      "title": "Projektmanager/Consultant im Online Marketing (m/w/d)",
+      "evidence_url": "https://squadt.com/karriere/online-marketing-manager-projektmanagement-consulting/",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "squadt-direct",
+      "registry_company_id": "feed-da56d22edd0bb193",
+      "checked_at": "2026-12-25T12:43:44.560Z",
+      "board_size": 2,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "emagine",
+    "name": "emagine",
+    "employer_type": "consultancy",
+    "official_website": "https://emagine.org/",
+    "careers_url": "https://emagine.org/about-us/working-at-emagine",
+    "ats": "ashby",
+    "board_identifier": "emagine",
+    "board_url": "https://jobs.ashbyhq.com/emagine",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/emagine",
+    "source_id": "emagine-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://emagine.org/about-us/working-at-emagine",
+      "target": "https://jobs.ashbyhq.com/emagine",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:46:49.767Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:46:49.767Z",
+      "urls": [
+        "https://emagine.org/privacy-policy"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Stuttgart, München und weitere deutsche Büros",
+      "url": "https://emagine.org/about-us/working-at-emagine"
+    },
+    "example_role": {
+      "title": "GER | Werkstudent HR Administration (m/w/d)",
+      "evidence_url": "https://jobs.ashbyhq.com/emagine/4063bf90-8dab-436f-9444-9ccb02998062",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "emagine-direct",
+      "registry_company_id": "emagine",
+      "checked_at": "2026-12-25T12:46:49.767Z",
+      "board_size": 35,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "codesphere",
+    "name": "Codesphere",
+    "employer_type": "software",
+    "official_website": "https://www.codesphere.com/",
+    "careers_url": "https://www.codesphere.com/company-people",
+    "ats": "ashby",
+    "board_identifier": "codesphere",
+    "board_url": "https://jobs.ashbyhq.com/codesphere",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/codesphere",
+    "source_id": "codesphere-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.codesphere.com/company-people",
+      "target": "https://jobs.ashbyhq.com/codesphere",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:46:49.767Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:46:49.767Z",
+      "urls": [
+        "https://www.codesphere.com/imprint"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Karlsruhe, München",
+      "url": "https://www.codesphere.com/company-people"
+    },
+    "example_role": {
+      "title": "Technical Bid Manager (m/f/d)",
+      "evidence_url": "https://jobs.ashbyhq.com/codesphere/d3ae9e13-8c04-4cd8-ab9c-384cb752e2af",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "codesphere-direct",
+      "registry_company_id": "codesphere",
+      "checked_at": "2026-12-25T12:46:49.767Z",
+      "board_size": 15,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "abusix",
+    "name": "Abusix",
+    "employer_type": "software",
+    "official_website": "https://abusix.com/",
+    "careers_url": "https://abusix.com/careers/",
+    "ats": "ashby",
+    "board_identifier": "abusix",
+    "board_url": "https://jobs.ashbyhq.com/abusix",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/abusix",
+    "source_id": "abusix-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://abusix.com/careers/",
+      "target": "https://jobs.ashbyhq.com/abusix",
+      "method": "Employer careers page explicitly names Ashby board and constructs its public posting API URL using the constant abusix. Confirmed with job and employer imprint in Karlsruhe."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:46:49.767Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:46:49.767Z",
+      "urls": [
+        "https://abusix.com/imprint/",
+        "https://abusix.com/terms-of-service/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Karlsruhe",
+      "url": "https://abusix.com/careers/"
+    },
+    "example_role": {
+      "title": "Senior Content & Customer Marketing Specialist in Cybersecuirty (Remote in EU or UK) - Germany",
+      "evidence_url": "https://jobs.ashbyhq.com/abusix/39c67db1-53a0-415f-8c6d-26daf2bfc8d1",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "abusix-direct",
+      "registry_company_id": "abusix",
+      "checked_at": "2026-12-25T12:46:49.767Z",
+      "board_size": 5,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "feed-48a80b4f2e0aa3f2",
+    "name": "Klassik Radio",
+    "employer_type": "publishing",
+    "official_website": "https://www.klassikradio.de/",
+    "careers_url": "https://www.klassikradio.de/ag/karriere",
+    "ats": "native-approved",
+    "board_identifier": "klassik",
+    "board_url": "https://jobs.klassikradio.de/de",
+    "endpoint": "https://jobs.klassikradio.de/de",
+    "source_id": "klassik-radio-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.klassikradio.de/ag/karriere",
+      "target": "https://jobs.klassikradio.de/de",
+      "method": "Corporate career page explicitly links HRworks tenant. All 14 current IDs in the official post-offer sitemap, including two outside the first 12 cards. Verify hiring organization, title, apply link and Augsburg workplace."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T13:02:33.986Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T13:02:33.986Z",
+      "urls": [
+        "https://www.klassikradio.de/impressum",
+        "https://www.klassikradio.de/impressum/klassik-radio/",
+        "https://www.klassikradio.de/agb/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Corporate imprint reserves protected texts and media. Restrict to factual position metadata and own summaries. No use of copyrighted article or broadcast content. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://jobs.klassikradio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Augsburg",
+      "url": "https://www.klassikradio.de/ag/karriere"
+    },
+    "example_role": {
+      "title": "Social Media Content Creator (m/w/d)",
+      "evidence_url": "https://jobs.klassikradio.de/de?id=24b4ee",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "klassik-radio-direct",
+      "registry_company_id": "feed-48a80b4f2e0aa3f2",
+      "checked_at": "2026-12-25T13:02:33.986Z",
+      "board_size": 14,
+      "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "feed-06975581894d266e",
+    "name": "Columbus Interactive GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.columbus-interactive.de/",
+    "careers_url": "https://www.columbus-interactive.de/ueber-uns/stellenangebote",
+    "ats": "native-approved",
+    "board_identifier": "columbus",
+    "board_url": "https://www.columbus-interactive.de/ueber-uns/stellenangebote",
+    "endpoint": "https://www.columbus-interactive.de/ueber-uns/stellenangebote",
+    "source_id": "columbus-interactive-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.columbus-interactive.de/ueber-uns/stellenangebote",
+      "target": "https://www.columbus-interactive.de/ueber-uns/stellenangebote",
+      "method": "Employer job list links the role with matching canonical, title, current application CTA and German office. Job schema year is 2024. Current listing still public and open."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T13:02:33.986Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T13:02:33.986Z",
+      "urls": [
+        "https://www.columbus-interactive.de/impressum",
+        "https://www.columbus-interactive.de/agb"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.columbus-interactive.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ravensburg",
+      "url": "https://www.columbus-interactive.de/ueber-uns/stellenangebote"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager (m/w/d)",
+      "evidence_url": "https://www.columbus-interactive.de/ueber-uns/stellenangebote/performance-marketing-manager",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "columbus-interactive-direct",
+      "registry_company_id": "feed-06975581894d266e",
+      "checked_at": "2026-12-25T13:02:33.986Z",
+      "board_size": 1,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "vfb-stuttgart",
+    "name": "VfB Stuttgart 1893 AG",
+    "employer_type": "sports",
+    "official_website": "https://www.vfb.de/",
+    "careers_url": "https://www.vfb.de/de/1893/aktuell/jobs/jobs/",
+    "ats": "native-approved",
+    "board_identifier": "vfb",
+    "board_url": "https://www.vfb.de/de/1893/aktuell/jobs/jobs/",
+    "endpoint": "https://www.vfb.de/de/1893/aktuell/jobs/jobs/",
+    "source_id": "vfb-stuttgart-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.vfb.de/de/1893/aktuell/jobs/jobs/",
+      "target": "https://www.vfb.de/de/1893/aktuell/jobs/jobs/",
+      "method": "Only the primary employer job list. Each approved PDF independently read, matched against the vacancy, scope and application, plus separate job-specific location confirmation. New or changed PDFs held for review. No parsing of applicant data."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T13:02:33.986Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T13:02:33.986Z",
+      "urls": [
+        "https://www.vfb.de/de/1893/club/service/formales/impressum/",
+        "https://www.vfb.de/de/1893/club/service/formales/agb/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.vfb.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Stuttgart",
+      "url": "https://www.vfb.de/de/1893/aktuell/jobs/jobs/"
+    },
+    "example_role": {
+      "title": "Mitarbeiter (m/w/d) Partnership Management (Fokus Strategy, Brand Knowledge & Activation)",
+      "evidence_url": "https://www.vfb.de/?proxy=redaktion/downloads/verein/jobs/2026/Mitarbeiter-Partnership-Management-Fokus-Strategy-Brand-Knowledge-Activation-.pdf",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "vfb-stuttgart-direct",
+      "registry_company_id": "vfb-stuttgart",
+      "checked_at": "2026-12-25T13:02:33.986Z",
+      "board_size": 4,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "feed-8a288f293dc6f80c",
+    "name": "HKK Bionics GmbH",
+    "employer_type": "healthtech",
+    "official_website": "https://hkk-bionics.de/",
+    "careers_url": "https://hkk-bionics.de/ueber-uns/",
+    "ats": "native-approved",
+    "board_identifier": "hkk",
+    "board_url": "https://hkk-bionics.de/ueber-uns/",
+    "endpoint": "https://hkk-bionics.de/ueber-uns/",
+    "source_id": "hkk-bionics-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://hkk-bionics.de/ueber-uns/",
+      "target": "https://hkk-bionics.de/ueber-uns/",
+      "method": "Two distinct published careers articles on the corporate site. Future new titles for verification, no automatic publication. Existing partner vacancy is not a new job."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T13:02:33.986Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T13:02:33.986Z",
+      "urls": [
+        "https://hkk-bionics.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://hkk-bionics.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm",
+      "url": "https://hkk-bionics.de/ueber-uns/"
+    },
+    "example_role": {
+      "title": "Technischer Support Außendienst (m/w/d) In Vollzeit, Norddeutschland",
+      "evidence_url": "https://hkk-bionics.de/karriere/technischer-support-aussendienst-m-w-d-in-vollzeit-norddeutschland/",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "hkk-bionics-direct",
+      "registry_company_id": "feed-8a288f293dc6f80c",
+      "checked_at": "2026-12-25T13:02:33.986Z",
+      "board_size": 2,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "swu",
+    "name": "SWU Stadtwerke Ulm/Neu-Ulm",
+    "employer_type": "energy",
+    "official_website": "https://www.swu.de/",
+    "careers_url": "https://www.swu.de/privatkunden/karriere/stellenangebote",
+    "ats": "native-approved",
+    "board_identifier": "swu",
+    "board_url": "https://www.swu.de/privatkunden/karriere/stellenangebote",
+    "endpoint": "https://www.swu.de/privatkunden/karriere/stellenangebote",
+    "source_id": "swu-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.swu.de/privatkunden/karriere/stellenangebote",
+      "target": "https://www.swu.de/privatkunden/karriere/stellenangebote",
+      "method": "Complete visible list of employer job IDs and job-card titles, no advertising or cookie text. Internal discovery only, no republication."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T13:02:33.986Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T13:02:33.986Z",
+      "urls": [
+        "https://www.swu.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Corporate text and media excluded from use. Only internal discovery of employer links, no publishing. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.swu.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm, Neu-Ulm und Herbrechtingen",
+      "url": "https://www.swu.de/privatkunden/karriere/stellenangebote"
+    },
+    "example_role": {
+      "title": "Facharbeiter (m/w/d) Freiflächen- und Gewässerunterhalt",
+      "evidence_url": "https://www.swu.de/privatkunden/karriere/stellenangebote/stellenanzeige/facharbeiter-freiflaechen-und-gewaesserunterhalt",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "swu-direct",
+      "registry_company_id": "swu",
+      "checked_at": "2026-12-25T13:02:33.986Z",
+      "board_size": 14,
+      "eligible_before_dedup": 0
     }
   }
 ]

@@ -4,6 +4,8 @@ import {PartialError} from '../http.js';
 import {reusableDetail} from '../detail-cache.js';
 
 export const ulmBoards={
+ 'hkk-list':['feed-8a288f293dc6f80c','https://hkk-bionics.de/ueber-uns/'],
+ 'swu-list':['swu','https://www.swu.de/privatkunden/karriere/stellenangebote'],
  'vollmer-list':['vollmer-werke','https://www.vollmer-group.com/de/unternehmen/karriere/stellenangebote'],
  'sparkasse-ulm':['sparkasse-ulm','https://jobs.guidecom.de/jobportal/sparkasse-ulm/viewAusschreibungen.html'],
  'settele-list':['settele-kfz','https://www.settele-kfz.de/karriere'],
@@ -28,10 +30,31 @@ function row(id,title,href,s){
 export function parseUlmList(html,s){
  const h=visible(html),body=text(h);
  const [company,site]=ulmBoards[s.detail_template]||[];
- if(!company||s.company_id!==company||s.endpoint!==site||!h.includes('</html>')||
+ const complete=s.detail_template==='swu-list'?/<script src=\/build\/assets\/Footer-[a-zA-Z0-9_-]+\.js\?\d+ type=module><\/script>\s*$/.test(html):h.includes('</html>'); if(!company||s.company_id!==company||s.endpoint!==site||!complete||
     /rel="next"|class="(?:[^"]*\s)?(?:pagination|page-numbers|load-more)\b/i.test(h))fail('Unbekannte oder unvollständige Quelle');
  let jobs,count;
  switch(s.detail_template){
+ case 'hkk-list':{
+   const active=h.replace(/<!--[\s\S]*?-->/g,'');
+   if(!active.includes('rel="canonical" href="'+site+'"')||!text(active).includes('Karriere')||
+      !text(active).includes('HKK Bionics'))fail('HKK Bionics: Stellenbereich fehlt');
+   count=(active.match(/jobs type-jobs status-publish/g)||[]).length;
+   jobs=[...active.matchAll(/<article class="elementor-post elementor-grid-item post-(\d+) jobs type-jobs status-publish hentry"[^>]*>([\s\S]*?)<\/article>/g)]
+     .map(([,id,block])=>{
+       const link=block.match(/<h3 class="elementor-post__title">\s*<a href="(https:\/\/hkk-bionics\.de\/karriere\/[a-z0-9-]+\/)"[^>]*>([\s\S]+?)<\/a>/);
+       return row(id,link?.[2],link?.[1],s);
+     });
+   break;
+ }
+ case 'swu-list':{
+   if(!body.includes('Aktuelle Stellenangebote SWU Stadtwerke Ulm/Neu-Ulm')||
+      !body.includes('Wie sieht der Bewerbungsprozess bei uns aus?'))fail('SWU: Listenende oder Kopf fehlt');
+   count=(h.match(/data-testid=job-title>/g)||[]).length;
+   if(count!==(h.match(/data-testid=job-item /g)||[]).length)fail('SWU: Stellenkarten unvollständig');
+   jobs=[...h.matchAll(/data-job-id=(\d+) data-testid=job-item href=(\/privatkunden\/karriere\/stellenangebote\/stellenanzeige\/[a-z0-9-]+)>([\s\S]*?)<\/a>/g)]
+     .map(([,id,href,card])=>row(id,card.match(/data-testid=job-title>([^<]+)<\/span>/)?.[1],href,s));
+   break;
+ }
  case 'vollmer-list':{
    count=Number(body.match(/(\d+) aktuelle Stellenangebote/i)?.[1]);
    if(!h.includes('rel="canonical" href="'+site+'"')||count!==(h.match(/class="job__title text--l"/g)||[]).length)

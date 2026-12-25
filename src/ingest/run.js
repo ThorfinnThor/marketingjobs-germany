@@ -8,14 +8,18 @@ import { validateData } from '../lib/validate.js';
 import { readFile } from 'node:fs/promises';
 import { hash } from '../lib/safe.js';
 import { feedCompany } from '../lib/feed-companies.js';
+import { dailyGroup,resolveGroup } from './schedule.js';
 
 const root=fileURLToPath(new URL('../..',import.meta.url));
-export async function ingest({rootDir=root,client=new HttpClient(),now=new Date().toISOString(),sourceIds=null}={}) {
+export async function ingest({rootDir=root,client=new HttpClient(),now=new Date().toISOString(),sourceIds=null,group='all'}={}) {
+  resolveGroup(null,group);
   const [sources,companies,oldJobs,oldState,oldReview]=await Promise.all(['sources','companies','jobs','source-state','review'].map(f=>readJson(join(rootDir,`data/${f}.json`))));
   if(client instanceof HttpClient)for(const s of sources.filter(s=>s.enabled&&Number.isFinite(s.min_request_spacing_ms)))for(const host of s.allowed_hosts)client.hostSpacing[host]=Math.max(client.hostSpacing[host]||0,s.min_request_spacing_ms,1000);
-  const processingVersion=hash(await Promise.all(['lib/normalize.js','lib/taxonomy.js','lib/skills.js','lib/geo.js','lib/municipalities.json','lib/feed-companies.js','ingest/adapters/arbeitnow.js','ingest/adapters/vodafone.js','ingest/adapters/united-internet.js','ingest/adapters/hirschen.js','ingest/adapters/personio.js','ingest/adapters/personio-html.js','ingest/adapters/ashby.js','ingest/adapters/greenhouse.js','ingest/adapters/smarketer.js','ingest/adapters/softgarden.js','ingest/adapters/recruitee.js','ingest/adapters/havas.js','ingest/adapters/south-native.js','ingest/adapters/regional-native.js','ingest/adapters/bite.js','ingest/adapters/falch.js','ingest/adapters/roma.js','ingest/adapters/rehm.js','ingest/adapters/agency-jobs.js','ingest/adapters/ulm-employers.js','ingest/adapters/rexx-collections.js','ingest/adapters/local-retail.js','ingest/adapters/southern-expansion.js','ingest/adapters/employer-collections.js','ingest/adapters/employer-watch.js','ingest/adapters/employer-native.js','ingest/adapters/trade-industry.js','ingest/adapters/regional-commerce.js','ingest/adapters/jobicy.js','ingest/adapters/index.js','ingest/detail-cache.js'].map(f=>readFile(new URL(`../${f}`,import.meta.url),'utf8'))));
+  const processingVersion=hash(await Promise.all(['lib/normalize.js','lib/taxonomy.js','lib/skills.js','lib/geo.js','lib/municipalities.json','lib/feed-companies.js','ingest/adapters/arbeitnow.js','ingest/adapters/vodafone.js','ingest/adapters/united-internet.js','ingest/adapters/hirschen.js','ingest/adapters/personio.js','ingest/adapters/personio-html.js','ingest/adapters/ashby.js','ingest/adapters/greenhouse.js','ingest/adapters/smarketer.js','ingest/adapters/softgarden.js','ingest/adapters/recruitee.js','ingest/adapters/havas.js','ingest/adapters/south-native.js','ingest/adapters/regional-native.js','ingest/adapters/bite.js','ingest/adapters/falch.js','ingest/adapters/roma.js','ingest/adapters/rehm.js','ingest/adapters/agency-jobs.js','ingest/adapters/fischerappelt.js','ingest/adapters/southern-careers.js','ingest/adapters/ulm-employers.js','ingest/adapters/rexx-collections.js','ingest/adapters/local-retail.js','ingest/adapters/southern-expansion.js','ingest/adapters/employer-collections.js','ingest/adapters/employer-watch.js','ingest/adapters/employer-native.js','ingest/adapters/trade-industry.js','ingest/adapters/regional-commerce.js','ingest/adapters/jobicy.js','ingest/adapters/index.js','ingest/detail-cache.js'].map(f=>readFile(new URL(`../${f}`,import.meta.url),'utf8'))));
   const state={...oldState}, bySource=new Map(sources.map(s=>[s.id,oldJobs.filter(j=>j.source_id===s.id)]));
-  const review=oldReview.filter(j=>!sources.find(s=>s.id===j.source_id)?.enabled||sourceIds&&!sourceIds.includes(j.source_id));
+  const configured=sources.filter(s=>s.enabled&&(!sourceIds||sourceIds.includes(s.id))&&(group==='all'||dailyGroup(s)===group));
+  const selected=new Set(configured.map(s=>s.id));
+  const review=oldReview.filter(j=>!selected.has(j.source_id));
   const robots=new Map();
   async function checkRobots(source,url) {
     const u=new URL(url),origin=u.origin;
@@ -24,7 +28,6 @@ export async function ingest({rootDir=root,client=new HttpClient(),now=new Date(
     })());
     if(!robotsAllowed(await robots.get(origin),u.pathname+u.search)) throw new Error('robots.txt untersagt den Endpoint');
   }
-  const configured=sources.filter(s=>s.enabled&&(!sourceIds||sourceIds.includes(s.id)));
   // Existing open jobs are checked daily. Boards with no accepted/open jobs are
   // rediscovered weekly, leaving the bounded daily budget for current vacancies.
   const hasOpen=id=>oldJobs.some(j=>j.source_id===id&&j.status==='active'&&j.classification.decision==='publish');
@@ -34,6 +37,9 @@ export async function ingest({rootDir=root,client=new HttpClient(),now=new Date(
     // Jobicy asks for at most one automated traversal per hour, including
     // manual refresh workflows. Preserve the already confirmed snapshot.
     if(s.ats==='jobicy-api'&&last&&age>=0&&age<3600000){fresh.add(s.id);return false;}
+    // Only one completed daily traversal of the paginated partner feed,
+    // including when a manual refresh follows the scheduled workflow.
+    if(s.ats==='arbeitnow-api'&&last&&age>=0&&last.slice(0,10)===now.slice(0,10)){fresh.add(s.id);return false;}
     const prev=oldState[s.id],empty=prev?.accepted_count===0&&prev.last_success&&!prev.accepted_ids?.length&&!hasOpen(s.id)&&['complete','not_modified'].includes(prev.status);
     if(sourceIds||!empty||s.check_empty_daily===true)return true;
     const emptyAge=Date.parse(now)-Date.parse(prev.last_success),day=Number.parseInt(hash(s.id).slice(0,8),16)%7;
@@ -49,7 +55,7 @@ export async function ingest({rootDir=root,client=new HttpClient(),now=new Date(
   let next=0;
   async function worker() {while(next<enabled.length){
     const source=enabled[next++],prev=oldState[source.id]||{};
-    const sourceProcessingVersion=hash({processingVersion,ats:source.ats,endpoint:source.endpoint,board_url:source.board_url,reuse:source.reuse,...(source.detail_template?{detail_template:source.detail_template}:{}),language:source.language||null,location_evidence:source.location_evidence||[],withheld_job_ids:source.withheld_job_ids||[],allow_source_sections:source.allow_source_sections||false,position_aliases:source.position_aliases||{},role_sections:source.role_sections||{},metadata_conflicts:source.metadata_conflicts||{},...(source.publisher_companies?{publisher_companies:source.publisher_companies}:{}),inline_positions:source.inline_positions||{},withheld_job_reasons:source.withheld_job_reasons||{}});
+    const sourceProcessingVersion=hash({processingVersion,ats:source.ats,agency_companies:source.agency_companies,jobs_sitemap:source.jobs_sitemap,reviewed_pdfs:source.reviewed_pdfs,endpoint:source.endpoint,board_url:source.board_url,reuse:source.reuse,...(source.detail_template?{detail_template:source.detail_template}:{}),language:source.language||null,location_evidence:source.location_evidence||[],withheld_job_ids:source.withheld_job_ids||[],allow_source_sections:source.allow_source_sections||false,position_aliases:source.position_aliases||{},role_sections:source.role_sections||{},metadata_conflicts:source.metadata_conflicts||{},...(source.publisher_companies?{publisher_companies:source.publisher_companies}:{}),inline_positions:source.inline_positions||{},withheld_job_reasons:source.withheld_job_reasons||{}});
     try {
       if(source.approval!=='metadata-only-approved'||!source.official_link_verified||!source.endpoint_verified_at||!source.terms_reviewed_at)throw new Error('Quellenfreigabe unvollständig');
       await checkRobots(source,source.endpoint);
@@ -96,11 +102,14 @@ export async function ingest({rootDir=root,client=new HttpClient(),now=new Date(
   validateData({...snapshot,companies,sources});
   await atomicJson(join(rootDir,'data/companies.json'),companies.sort((a,b)=>a.id.localeCompare(b.id)));
   await saveSnapshot(rootDir,snapshot);
-  const report={...client.metrics(),configured:configured.length,skipped_empty:skipped.size-fresh.size,...(fresh.size?{skipped_fresh:fresh.size}:{}),attempted:enabled.length,successful:enabled.filter(s=>['complete','not_modified'].includes(state[s.id]?.status)).length,
+  const report={...client.metrics(),group,configured:configured.length,skipped_empty:skipped.size-fresh.size,...(fresh.size?{skipped_fresh:fresh.size}:{}),attempted:enabled.length,successful:enabled.filter(s=>['complete','not_modified'].includes(state[s.id]?.status)).length,
     failed:enabled.filter(s=>['error','partial','review'].includes(state[s.id]?.status)).length,
     active:snapshot.jobs.filter(j=>j.status==='active').length,review:review.length};
   await atomicJson(join(rootDir,'work/last-ingest.json'),report).catch(()=>{});
   console.log(JSON.stringify(report));
   return report;
 }
-if(process.argv[1]===fileURLToPath(import.meta.url))await ingest();
+if(process.argv[1]===fileURLToPath(import.meta.url)){
+  const group=resolveGroup(process.env.ATLAS_SCHEDULE,process.env.ATLAS_GROUP||'all');
+  await ingest({group});
+}

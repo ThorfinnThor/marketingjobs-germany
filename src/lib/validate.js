@@ -13,6 +13,13 @@ export function validateData({jobs,sources,companies,state={},review=[]}) {
   assert(new Set(sources.filter(s=>s.enabled).map(s=>s.endpoint)).size===sources.filter(s=>s.enabled).length,'Doppelter aktivierter Quellenendpoint');
   for(const s of sources) {
     assert(companyIds.has(s.company_id),'Quelle ohne Firma');
+    if(s.reviewed_pdfs)assert(s.ats==='native-approved'&&s.detail_template==='vfb-pdf'&&s.company_id==='vfb-stuttgart'&&
+      s.reviewed_pdfs.every(p=>/^https:\/\/www\.vfb\.de\/\?proxy=redaktion\/downloads\/verein\/jobs\/\d{4}\/[A-Za-z0-9_-]+\.pdf$/.test(p.url)&&
+      /^[a-f0-9]{64}$/.test(p.sha256)&&p.list_title&&p.title&&p.tasks&&p.reviewed_at&&httpUrl(p.location_evidence_url)),
+      'Ungeprüfte VfB-Stellenbeschreibung');
+    if(s.agency_companies)assert(s.ats==='native-approved'&&s.detail_template==='fischerappelt-group'&&
+      Object.entries(s.agency_companies).every(([name,id])=>companies.some(c=>c.id===id&&c.name===name)),
+      'Ungültige Agenturzuordnung');
     if(s.publisher_companies)assert(s.ats==='softgarden'&&s.detail_template==='bonnier-publishers'&&
       Object.entries(s.publisher_companies).every(([name,id])=>companies.some(c=>c.id===id&&c.name===name)),
       'Ungültige Verlagszuordnung');

@@ -40,14 +40,20 @@ export function classify(title, description = '') {
   if(/initiativbewerbung|speculative application|open application|talent\s*(?:pool|community)|future (?:talent|opportunities)/i.test(t))return {decision:'reject',category:null,confidence:0.99,reasons:['Talentpool/Initiativbewerbung ohne konkrete offene Stelle'],version:'marketing-de-en-v5'};
   const excluded = /\b(?:software|backend|frontend|full[ -]?stack|performance|growth)\s+(?:engineer|developer)|\b(?:sales|vertrieb|recruit(?:er|ing)|talent acquisition|public relations|event manager|people.{0,5}culture|HR.{0,5}office)\b/i;
   const strong = categories.filter(c => c.core && c.pattern.test(t));
+  // Mixed sales titles need direct ownership of multiple marketing channels.
+  const mixedGrowth=/growth marketing, social media & sales/i.test(t)&&/leadgenerierung/i.test(tasks)&&
+    /online.kampagnen/i.test(tasks)&&/instagram/i.test(tasks)&&/mailings/i.test(tasks)&&/\bCRM\b/i.test(tasks);
   const marketingSupportLead=/sales support\s*&\s*marketingkommunikation/i.test(t)&&/lead nurtur/i.test(tasks)&&/eigenverantwortlich/i.test(tasks)&&/CRM/i.test(tasks)&&/erfolgsmessung.*kampagnen/i.test(tasks);
   const campaignProject=/projektmanager\s*\/\s*projektassistenz/i.test(t)&&/Betreuung von SEO\s*\/\s*SEA Kampagnen/i.test(tasks)&&/Betreuung\s*\/\s*Beratung von Social-Media-Themen/i.test(tasks);
-  if (excluded.test(t)&&!marketingSupportLead || /\b(?:engineer|developer|entwickler|product manager|decision scientist|data scientist|business development|new business|account executive|customer success|finance|financial|accounting|procurement|sourcing|FP&A|commercial media|IT inhouse|ERP|system administrator)\b/i.test(t)) return { decision:'reject', category:null, confidence:0.99, reasons:['Ausgeschlossene Rollenfamilie im Titel'], version:'marketing-de-en-v5' };
+  if (excluded.test(t)&&!marketingSupportLead&&!mixedGrowth || /\b(?:engineer|developer|entwickler|product manager|decision scientist|data scientist|business development|new business|account executive|customer success|finance|financial|accounting|procurement|sourcing|FP&A|commercial media|IT inhouse|ERP|system administrator)\b/i.test(t)) return { decision:'reject', category:null, confidence:0.99, reasons:['Ausgeschlossene Rollenfamilie im Titel'], version:'marketing-de-en-v5' };
   const titleHits = categories.filter(c => c.pattern.test(t) && (c.id!=='crm-lifecycle'||/\bCRM\b|(?:customer|user|marketing|email) lifecycle|lifecycle marketing|retention marketing/i.test(t)));
   if(/\bcontent\s*&\s*pr\b/i.test(t)&&/social media/i.test(tasks)&&/newsletter/i.test(tasks)&&/website/i.test(tasks))
     titleHits.push(categories.find(c=>c.id==='content-marketing'));
   if(/\bcontent creation\b/i.test(t)&&/\bbrands?\b/i.test(tasks)&&/social|tiktok|instagram/i.test(tasks))
     titleHits.push(categories.find(c=>c.id==='content-marketing'));
+  if(/\bpartnership management\b/i.test(t)&&/brand knowledge & activation/i.test(t)&&
+     /sponsoring/i.test(tasks)&&/markenkampagnen/i.test(tasks)&&/aktivierung/i.test(tasks))
+    titleHits.push(categories.find(c=>c.id==='brand-marketing'));
   const taskHits = categories.filter(c => c.pattern.test(tasks) && (c.id!=='crm-lifecycle'||/\bCRM\b|(?:customer|user|marketing|email) lifecycle|lifecycle marketing|retention marketing/i.test(tasks)));
   // A channel owner may be titled Growth Strategist without the word marketing.
   if(/\bgrowth strategist\b/i.test(t)&&/acquisition channels/i.test(tasks)&&/\bROAS\b/i.test(tasks)&&/budgets?/i.test(tasks))

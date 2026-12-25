@@ -1599,33 +1599,34 @@
   {
     "id": "getyourguide-greenhouse",
     "company_id": "getyourguide",
-    "ats": "greenhouse",
-    "board_identifier": "getyourguide",
-    "board_url": "https://boards.greenhouse.io/getyourguide",
-    "endpoint": "https://boards-api.greenhouse.io/v1/boards/getyourguide/jobs?content=true",
+    "ats": "ashby",
+    "board_identifier": "GetYourGuide",
+    "board_url": "https://jobs.ashbyhq.com/GetYourGuide",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/GetYourGuide",
     "allowed_hosts": [
-      "boards-api.greenhouse.io",
-      "boards.greenhouse.io"
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
     ],
     "enabled": true,
     "approval": "metadata-only-approved",
     "reuse": "metadata-only",
     "official_link_verified": true,
     "official_link_evidence": {
-      "url": "https://www.getyourguide.careers/jobs/8152695",
-      "target": "https://boards.greenhouse.io/embed/job_app?for=getyourguide&gh_src=0e7b8c8b1us&token=8152695",
-      "method": "Official Brand Strategy Lead page contains Greenhouse iframe. Click revealed exact for=getyourguide namespace; iframe fetch had tool error after redirect."
+      "url": "https://www.getyourguide.careers/jobs/director-of-performance-marketing-social-display-and-video",
+      "target": "https://jobs.ashbyhq.com/GetYourGuide",
+      "method": "Original Greenhouse endpoint now 404. Official GetYourGuide role and application embed explicitly name Ashby tenant GetYourGuide. Matching 76 listings, role IDs and Berlin detail verification. Legacy registry ID retained for closed history."
     },
-    "endpoint_verified_at": "2026-10-26T22:46:22.877Z",
-    "terms_reviewed_at": "2026-10-26T22:54:14.352Z",
+    "endpoint_verified_at": "2026-12-25T12:46:49.842Z",
+    "terms_reviewed_at": "2026-12-25T12:46:49.842Z",
     "terms_urls": [
-      "https://www.getyourguide.careers/open-roles"
+      "https://www.getyourguide.careers/open-roles",
+      "https://www.getyourguide.careers/privacy-policy"
     ],
-    "terms_review_method": "Career page and linked relevant terms checked during onboarding; no full-text license inferred.",
-    "robots_url": "https://boards-api.greenhouse.io/robots.txt",
-    "robots_reviewed_at": "2026-10-26T22:46:22.877Z",
-    "verified_at": "2026-10-26T22:46:22.877Z",
-    "public_api_documentation": "https://docs.greenhouse.io/job-board.html"
+    "terms_review_method": "Open roles, respective German employer details, privacy and cookie notice checked on migration. No restriction on factual metadata found. No original copy republished.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:46:49.842Z",
+    "verified_at": "2026-12-25T12:46:49.842Z",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api"
   },
   {
     "id": "hama-trade",
@@ -8589,5 +8590,350 @@
       ],
       "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
     }
+  },
+  {
+    "id": "squadt-direct",
+    "company_id": "feed-da56d22edd0bb193",
+    "ats": "native-approved",
+    "detail_template": "squadt-jobs",
+    "board_identifier": "squadt",
+    "board_url": "https://squadt.com/karriere/",
+    "endpoint": "https://squadt.com/karriere/",
+    "allowed_hosts": [
+      "squadt.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://squadt.com/karriere/",
+      "target": "https://squadt.com/karriere/",
+      "method": "Employer job listings before the disabled jobs accordion only. Visible title, canonical, Bielefeld address, application form, German remote eligibility and individual publication and expiration dates checked. Project management title has a verified reverse word order in schema."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:43:44.560Z",
+    "terms_reviewed_at": "2026-12-25T12:43:44.560Z",
+    "terms_urls": [
+      "https://squadt.com/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://squadt.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:43:44.560Z",
+    "verified_at": "2026-12-25T12:43:44.560Z"
+  },
+  {
+    "id": "emagine-direct",
+    "company_id": "emagine",
+    "ats": "ashby",
+    "board_identifier": "emagine",
+    "board_url": "https://jobs.ashbyhq.com/emagine",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/emagine",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://emagine.org/about-us/working-at-emagine",
+      "target": "https://jobs.ashbyhq.com/emagine",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:46:49.767Z",
+    "terms_reviewed_at": "2026-12-25T12:46:49.767Z",
+    "terms_urls": [
+      "https://emagine.org/privacy-policy"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:46:49.767Z",
+    "verified_at": "2026-12-25T12:46:49.767Z",
+    "withheld_job_ids": [
+      "8ee2e073-c399-4e95-8b7d-7c309f42b78c"
+    ],
+    "withheld_job_reasons": {
+      "8ee2e073-c399-4e95-8b7d-7c309f42b78c": "Schwerpunkt CRM-Administration, Datenqualität und Revenue Operations, keine eigenständige Marketingverantwortung."
+    }
+  },
+  {
+    "id": "codesphere-direct",
+    "company_id": "codesphere",
+    "ats": "ashby",
+    "board_identifier": "codesphere",
+    "board_url": "https://jobs.ashbyhq.com/codesphere",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/codesphere",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.codesphere.com/company-people",
+      "target": "https://jobs.ashbyhq.com/codesphere",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:46:49.767Z",
+    "terms_reviewed_at": "2026-12-25T12:46:49.767Z",
+    "terms_urls": [
+      "https://www.codesphere.com/imprint"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:46:49.767Z",
+    "verified_at": "2026-12-25T12:46:49.767Z"
+  },
+  {
+    "id": "abusix-direct",
+    "company_id": "abusix",
+    "ats": "ashby",
+    "board_identifier": "abusix",
+    "board_url": "https://jobs.ashbyhq.com/abusix",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/abusix",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://abusix.com/careers/",
+      "target": "https://jobs.ashbyhq.com/abusix",
+      "method": "Employer careers page explicitly names Ashby board and constructs its public posting API URL using the constant abusix. Confirmed with job and employer imprint in Karlsruhe."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:46:49.767Z",
+    "terms_reviewed_at": "2026-12-25T12:46:49.767Z",
+    "terms_urls": [
+      "https://abusix.com/imprint/",
+      "https://abusix.com/terms-of-service/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:46:49.767Z",
+    "verified_at": "2026-12-25T12:46:49.767Z"
+  },
+  {
+    "id": "fischerappelt-direct",
+    "company_id": "fischerappelt",
+    "ats": "native-approved",
+    "detail_template": "fischerappelt-group",
+    "board_identifier": "fischerappelt",
+    "board_url": "https://www.fischerappelt.de/karriere/jobs",
+    "endpoint": "https://www.fischerappelt.de/karriere/jobs",
+    "jobs_sitemap": "https://www.fischerappelt.de/sitemap_sections_5_0.xml",
+    "allowed_hosts": [
+      "www.fischerappelt.de"
+    ],
+    "agency_companies": {
+      "fischerAppelt AG": "fischerappelt",
+      "PUK agency": "puk-agency",
+      "fischerAppelt, relations": "fischerappelt-relations",
+      "fischerAppelt, live marketing": "fischerappelt-live"
+    },
+    "official_link_evidence": {
+      "url": "https://www.fischerappelt.de/karriere/jobs",
+      "target": "https://www.fischerappelt.de/karriere/jobs",
+      "method": "Employer job overview plus official jobs sitemap from robots.txt and sitemap index. First cards reconciled. Check each published role against visible title, structured date, German workplace, agency and application button. URLs may be recycled for unrelated positions, so slug hints alone never establish job labels."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:48:08.515Z",
+    "terms_reviewed_at": "2026-12-25T12:48:08.515Z",
+    "terms_urls": [
+      "https://www.fischerappelt.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.fischerappelt.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:48:08.515Z",
+    "verified_at": "2026-12-25T12:48:08.515Z"
+  },
+  {
+    "id": "klassik-radio-direct",
+    "company_id": "feed-48a80b4f2e0aa3f2",
+    "ats": "native-approved",
+    "board_url": "https://jobs.klassikradio.de/de",
+    "endpoint": "https://jobs.klassikradio.de/de",
+    "board_identifier": "klassik",
+    "allowed_hosts": [
+      "jobs.klassikradio.de"
+    ],
+    "detail_template": "klassik-hrworks",
+    "official_link_evidence": {
+      "url": "https://www.klassikradio.de/ag/karriere",
+      "target": "https://jobs.klassikradio.de/de",
+      "method": "Corporate career page explicitly links HRworks tenant. All 14 current IDs in the official post-offer sitemap, including two outside the first 12 cards. Verify hiring organization, title, apply link and Augsburg workplace."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T13:02:33.986Z",
+    "terms_reviewed_at": "2026-12-25T13:02:33.986Z",
+    "terms_urls": [
+      "https://www.klassikradio.de/impressum",
+      "https://www.klassikradio.de/impressum/klassik-radio/",
+      "https://www.klassikradio.de/agb/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Corporate imprint reserves protected texts and media. Restrict to factual position metadata and own summaries. No use of copyrighted article or broadcast content. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://jobs.klassikradio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T13:02:33.986Z",
+    "verified_at": "2026-12-25T13:02:33.986Z"
+  },
+  {
+    "id": "columbus-interactive-direct",
+    "company_id": "feed-06975581894d266e",
+    "ats": "native-approved",
+    "board_url": "https://www.columbus-interactive.de/ueber-uns/stellenangebote",
+    "endpoint": "https://www.columbus-interactive.de/ueber-uns/stellenangebote",
+    "board_identifier": "columbus",
+    "allowed_hosts": [
+      "www.columbus-interactive.de"
+    ],
+    "detail_template": "columbus-roles",
+    "official_link_evidence": {
+      "url": "https://www.columbus-interactive.de/ueber-uns/stellenangebote",
+      "target": "https://www.columbus-interactive.de/ueber-uns/stellenangebote",
+      "method": "Employer job list links the role with matching canonical, title, current application CTA and German office. Job schema year is 2024. Current listing still public and open."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T13:02:33.986Z",
+    "terms_reviewed_at": "2026-12-25T13:02:33.986Z",
+    "terms_urls": [
+      "https://www.columbus-interactive.de/impressum",
+      "https://www.columbus-interactive.de/agb"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.columbus-interactive.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T13:02:33.986Z",
+    "verified_at": "2026-12-25T13:02:33.986Z"
+  },
+  {
+    "id": "vfb-stuttgart-direct",
+    "company_id": "vfb-stuttgart",
+    "ats": "native-approved",
+    "board_url": "https://www.vfb.de/de/1893/aktuell/jobs/jobs/",
+    "endpoint": "https://www.vfb.de/de/1893/aktuell/jobs/jobs/",
+    "board_identifier": "vfb",
+    "allowed_hosts": [
+      "www.vfb.de"
+    ],
+    "detail_template": "vfb-pdf",
+    "official_link_evidence": {
+      "url": "https://www.vfb.de/de/1893/aktuell/jobs/jobs/",
+      "target": "https://www.vfb.de/de/1893/aktuell/jobs/jobs/",
+      "method": "Only the primary employer job list. Each approved PDF independently read, matched against the vacancy, scope and application, plus separate job-specific location confirmation. New or changed PDFs held for review. No parsing of applicant data."
+    },
+    "reviewed_pdfs": [
+      {
+        "title": "Mitarbeiter (m/w/d) Partnership Management (Fokus Strategy, Brand Knowledge & Activation)",
+        "list_title": "Mitarbeiter (m/w/d) Partnership Management",
+        "url": "https://www.vfb.de/?proxy=redaktion/downloads/verein/jobs/2026/Mitarbeiter-Partnership-Management-Fokus-Strategy-Brand-Knowledge-Activation-.pdf",
+        "sha256": "4d43794e42491d40fbd69fea477e5ef103714e5119a79cb640b6ebe24022d113",
+        "reviewed_at": "2026-12-25T13:02:33.991Z",
+        "location_evidence_url": "https://www.footballjobs.net/de/job/5572883727/vfb-stuttgart/mitarbeiter-m-w-d-partnership-management?category=marketing&club=vfb-stuttgart",
+        "tasks": "Strategien für die Aktivierung von Sponsoring-Rechten entwerfen. Markenkampagnen für Partner planen und über digitale Kanäle, Content und Veranstaltungen umsetzen. Wirkung mit Kennzahlen auswerten und die Partner beraten."
+      },
+      {
+        "title": "Mitarbeiter (m/w/d) Growth Marketing, Social Media & Sales",
+        "list_title": "Mitarbeiter (m/w/d) Growth Marketing, Social Media & Sales",
+        "url": "https://www.vfb.de/?proxy=redaktion/downloads/verein/jobs/2026/Mitarbeiter-m_w_d-Growth-Marketing-Social-Media-Sales.pdf",
+        "sha256": "876d4eee304f64978e33582fcf9852e4b81ce3a7efa6ed4591c7498f3f2408e3",
+        "reviewed_at": "2026-12-25T13:02:33.991Z",
+        "location_evidence_url": "https://www.footballjobs.net/en/job/2046466280/vfb-stuttgart/mitarbeiter-m-w-d-growth-marketing-social-media-sales",
+        "tasks": "Für VfB Bildung die Kanäle Instagram und LinkedIn ausbauen. Online-Kampagnen und Mailings zur Leadgenerierung planen und steuern. CRM pflegen, Kontakte qualifizieren, Marketingkennzahlen auswerten und auch im Vertrieb mitarbeiten."
+      }
+    ],
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T13:02:33.986Z",
+    "terms_reviewed_at": "2026-12-25T13:02:33.986Z",
+    "terms_urls": [
+      "https://www.vfb.de/de/1893/club/service/formales/impressum/",
+      "https://www.vfb.de/de/1893/club/service/formales/agb/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.vfb.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T13:02:33.986Z",
+    "verified_at": "2026-12-25T13:02:33.986Z"
+  },
+  {
+    "id": "hkk-bionics-direct",
+    "company_id": "feed-8a288f293dc6f80c",
+    "ats": "native-approved",
+    "board_url": "https://hkk-bionics.de/ueber-uns/",
+    "endpoint": "https://hkk-bionics.de/ueber-uns/",
+    "board_identifier": "hkk",
+    "allowed_hosts": [
+      "hkk-bionics.de"
+    ],
+    "detail_template": "hkk-list",
+    "official_link_evidence": {
+      "url": "https://hkk-bionics.de/ueber-uns/",
+      "target": "https://hkk-bionics.de/ueber-uns/",
+      "method": "Two distinct published careers articles on the corporate site. Future new titles for verification, no automatic publication. Existing partner vacancy is not a new job."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T13:02:33.986Z",
+    "terms_reviewed_at": "2026-12-25T13:02:33.986Z",
+    "terms_urls": [
+      "https://hkk-bionics.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://hkk-bionics.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T13:02:33.986Z",
+    "verified_at": "2026-12-25T13:02:33.986Z",
+    "discovery_only": true
+  },
+  {
+    "id": "swu-direct",
+    "company_id": "swu",
+    "ats": "native-approved",
+    "board_url": "https://www.swu.de/privatkunden/karriere/stellenangebote",
+    "endpoint": "https://www.swu.de/privatkunden/karriere/stellenangebote",
+    "board_identifier": "swu",
+    "allowed_hosts": [
+      "www.swu.de"
+    ],
+    "detail_template": "swu-list",
+    "official_link_evidence": {
+      "url": "https://www.swu.de/privatkunden/karriere/stellenangebote",
+      "target": "https://www.swu.de/privatkunden/karriere/stellenangebote",
+      "method": "Complete visible list of employer job IDs and job-card titles, no advertising or cookie text. Internal discovery only, no republication."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T13:02:33.986Z",
+    "terms_reviewed_at": "2026-12-25T13:02:33.986Z",
+    "terms_urls": [
+      "https://www.swu.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Corporate text and media excluded from use. Only internal discovery of employer links, no publishing. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.swu.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T13:02:33.986Z",
+    "verified_at": "2026-12-25T13:02:33.986Z",
+    "discovery_only": true
   }
 ]

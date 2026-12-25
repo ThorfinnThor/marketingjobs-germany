@@ -37,7 +37,7 @@ export class HttpClient {
   async post(value,payload,options={}) {
     return this.get(value,{...options,method:'POST',body:JSON.stringify(payload),headers:{'content-type':'application/json;charset=utf-8',...options.headers}});
   }
-  async get(value,{hosts,headers={},redirects=0,retry=0,method='GET',body=null}={}) {
+  async get(value,{hosts,headers={},redirects=0,retry=0,method='GET',body=null,binary=false}={}) {
     if(!['GET','POST'].includes(method)||body!==null&&(typeof body!=='string'||Buffer.byteLength(body)>65536))throw new Error('Nicht unterstützte Anfrage');
     this.check();
     const u=allowedUrl(value,hosts);
@@ -53,7 +53,7 @@ export class HttpClient {
       if(!records.length||records.some(r=>!publicAddress(r.address))) throw new Error('Private/reservierte DNS-Adresse blockiert');
       const timeout=Math.min(this.timeout-(performance.now()-requestStarted),this.remaining());
       if(timeout<=0)throw new Error('Request timeout');
-      response=await this.transport(u,records,{...headers,'user-agent':'MarketingJobAtlas/1.0 (+source-linked metadata index)','accept':'application/json,application/xml,text/plain;q=0.8'},timeout,{method,body});
+      response=await this.transport(u,records,{...headers,'user-agent':'MarketingJobAtlas/1.0 (+source-linked metadata index)','accept':binary?'application/pdf':'application/json,application/xml,text/plain;q=0.8'},timeout,{method,body,binary});
     } catch(error) {
       if(error instanceof PartialError) throw error;
       if(retry<2&&/timeout|ECONNRESET|EAI_AGAIN|ENOTFOUND|socket hang up/i.test(error.message)) {
@@ -63,38 +63,38 @@ export class HttpClient {
     if([301,302,303,307,308].includes(response.status)) {
       if(method!=='GET')throw new Error('POST-Weiterleitung nicht freigegeben');
       if(redirects>=4) throw new Error('Zu viele Redirects');
-      return this.get(new URL(response.headers.location,u).href,{hosts,headers,redirects:redirects+1,retry});
+      return this.get(new URL(response.headers.location,u).href,{hosts,headers,redirects:redirects+1,retry,binary});
     }
     if([408,429,500,502,503,504].includes(response.status)&&retry<2) {
       const after=response.headers['retry-after'];
       const ms=after ? (/^\d+$/.test(after)?Number(after)*1000:Math.max(0,Date.parse(after)-Date.now())) : (retry+1)*1000;
       if(!Number.isFinite(ms)||ms>this.remaining()) throw new PartialError('Retry-After überschreitet Laufzeitbudget');
       await this.sleep(Math.max(ms,1000));
-      return this.get(value,{hosts,headers,redirects,retry:retry+1,method,body});
+      return this.get(value,{hosts,headers,redirects,retry:retry+1,method,body,binary});
     }
     if(response.status!==304&&(response.status<200||response.status>=300)) throw new Error(`HTTP ${response.status}`);
     return response;
   }
   metrics() { return {requests:this.requests,duration_ms:Math.round(performance.now()-this.started),max_requests:this.maxRequests,max_duration_ms:this.maxMs}; }
 }
-export function decodeResponseBody(buffer,encoding='identity'){
+export function decodeResponseBody(buffer,encoding='identity',binary=false){
   const limit=8*1024*1024;
   if(buffer.length>limit)throw new PartialError('Antwort größer als 8 MiB');
   encoding=String(encoding).trim().toLowerCase();
   const decoders={gzip:gunzipSync,br:brotliDecompressSync,deflate:inflateSync};
   if(encoding&&encoding!=='identity'&&!Object.hasOwn(decoders,encoding))throw new PartialError('Nicht unterstützte Antwortkompression');
   const decoder=Object.hasOwn(decoders,encoding)?decoders[encoding]:null;
-  try{return (decoder?decoder(buffer,{maxOutputLength:limit}):buffer).toString('utf8');}
+  try{const bytes=decoder?decoder(buffer,{maxOutputLength:limit}):buffer;return binary?bytes:bytes.toString('utf8');}
   catch{throw new PartialError('Ungültige oder zu große komprimierte Antwort');}
 }
-function networkRequest(url,records,headers,timeout,{method='GET',body=null}={}) {
+function networkRequest(url,records,headers,timeout,{method='GET',body=null,binary=false}={}) {
   return new Promise((resolve,reject)=>{
     // Pin the validated DNS results to this connection to prevent DNS rebinding.
     const lookup=(_hostname,options,callback)=> options?.all ? callback(null,records) : callback(null,records[0].address,records[0].family);
     const request=https.request(url,{method,headers,lookup,agent:false,timeout,maxHeaderSize:64*1024},response=>{
       const chunks=[]; let size=0;
       response.on('data',chunk=>{size+=chunk.length;if(size>8*1024*1024) response.destroy(new PartialError('Antwort größer als 8 MiB'));else chunks.push(chunk);});
-      response.on('end',()=>{try{resolve({status:response.statusCode,headers:response.headers,body:decodeResponseBody(Buffer.concat(chunks),response.headers['content-encoding'])});}catch(error){reject(error);}});
+      response.on('end',()=>{try{resolve({status:response.statusCode,headers:response.headers,body:decodeResponseBody(Buffer.concat(chunks),response.headers['content-encoding'],binary)});}catch(error){reject(error);}});
       response.on('error',reject);
     });
     const deadline=setTimeout(()=>request.destroy(new Error('Request timeout')),Math.max(1,timeout));

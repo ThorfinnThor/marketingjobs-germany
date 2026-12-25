@@ -4,6 +4,7 @@ import {PartialError} from '../http.js';
 import {reusableDetail} from '../detail-cache.js';
 
 export const agencyBoards={
+ 'squadt-jobs':['feed-da56d22edd0bb193','https://squadt.com/karriere/'],
  'construktiv-jobs':['construktiv','https://construktiv.de/jobs/'],
  'sf-jobs':['scholz-friends','https://www.s-f.family/jobs'],
  'ommax-jobs':['ommax','https://www.ommax.com/de_de/karriere/stellenangebote-bei-ommax']
@@ -19,7 +20,19 @@ export function parseAgencyJobs(html,s){
     !h.includes('rel="canonical" href="'+site+'"')||company!=='scholz-friends'&&/rel="next"|class="(?:[^"]*\s)?pagination\b/i.test(h))
    fail('Unbekannter oder unvollständiger Stellenbereich');
  let count,jobs;
- if(company==='construktiv'){
+ if(s.detail_template==='squadt-jobs'){
+   // The accordion contains archived positions, including unexpired-looking
+   // job pages. Only cards preceding this explicit boundary are open.
+   const split=h.split(/<details\b[^>]*>\s*<summary\b[^>]*>\s*<div\b[^>]*>Ältere Stellenanzeigen ansehen<\/div><\/summary><div id="disabled_jobs"/);
+   if(split.length!==2||!text(split[0]).includes('Welches Berufslevel passt zu dir?'))fail('squadt: Archivgrenze fehlt');
+   count=(split[0].match(/class="ct-link job-list-item"/g)||[]).length;
+   jobs=[...split[0].matchAll(/<a [^>]+class="ct-link job-list-item" href="(https:\/\/squadt\.com\/karriere\/([a-z0-9-]+)\/)"[^>]*>([\s\S]*?)<\/a>/g)]
+     .map(([,href,id,card])=>{
+       const title=card.match(/class="ct-code-block"[^>]*>([^<]+)<div [^>]*>([^<]+)<\/div>/);
+       if(!title||!card.includes('class="chip-jobs-category"'))fail('squadt: Stellenkarte geändert');
+       return item(id,title[1]+' '+title[2],href);
+     });
+ }else if(company==='construktiv'){
    const lists=[...h.matchAll(/data-page="(\d+)" data-pages="(\d+)" data-listing-source="const_vacanc(?:y_departments|ies_by_department)"/g)];
    if(lists.length<2||lists.some(m=>m[1]!=='0'||m[2]!=='0'))fail('construktiv: neue Pagination');
    const links=[...h.matchAll(/<a href="(https:\/\/construktiv\.de\/jobs\/\d+-[^"]+)" class="jet-engine-listing-overlay-link/g)].map(m=>m[1]);
@@ -59,7 +72,24 @@ export function parseAgencyDetail(html,r,s){
  if(!h.includes('</html>')||canonical!==r.url||text(h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1])!==r.title)
    fail('Stellenidentität geändert');
  let links,sections;
- if(s.detail_template==='construktiv-jobs'){
+ if(s.detail_template==='squadt-jobs'){
+   const postings=[...html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
+     .flatMap(m=>{const d=JSON.parse(m[1]);return d['@graph']||[d];}).filter(j=>j['@type']==='JobPosting');
+   const j=postings[0],address=j?.jobLocation?.address;
+   const alias=r.id==='online-marketing-manager-projektmanagement-consulting'&&
+     r.title==='Projektmanager/Consultant im Online Marketing (m/w/d)'&&
+     text(j?.title)==='Online Marketing Manager im Projektmanagement/Consulting (m/w/d)';
+   if(postings.length!==1||!alias&&text(j.title)!==r.title||j.hiringOrganization?.name!=='squadt GmbH'||
+      !body.includes('Jetzt bewerben')||!h.includes('for="label-file_lebenslauf"')||
+      !Number.isFinite(Date.parse(j.validThrough))||!Number.isFinite(Date.parse(j.datePosted))||
+      address?.addressLocality!=='Bielefeld'||address.addressCountry!=='Deutschland'||!body.includes('33602 Bielefeld'))
+     fail('squadt: Identität, Datum oder Bewerbung fehlt');
+   const role=body.match(/Klingt das ganz nach dir\? (.+?) Bist du bereit für neue Herausforderungen\? (.+?) Lust auf das nächste Level\?/);
+   const remote=j.jobLocationType==='TELECOMMUTE'&&/^(Deutschland|Germany)$/.test(j.applicantLocationRequirements?.name)&&body.includes('Remote possible');
+   sections=role&&[role[0],role[2],role[1]];
+   links={locations:[{city:'Bielefeld',country:'DE'}],remote_type:remote?'Remote':null,eligible_countries:remote?['DE']:[],
+     date_posted:j.datePosted,valid_through:j.validThrough};
+ }else if(s.detail_template==='construktiv-jobs'){
    const records=[...html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
      .flatMap(m=>JSON.parse(m[1])['@graph']||[]).filter(j=>j['@type']==='JobPosting');
    const j=records[0],apply=r.url+'bewerben/';

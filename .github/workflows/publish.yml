@@ -19,12 +19,21 @@ on:
         description: Import approved sources before publishing
         type: boolean
         default: false
+      source_group:
+        description: Source group for a manual refresh (one bounded import)
+        type: choice
+        default: all
+        options:
+          - all
+          - platforms
+          - employers
       force_deploy:
         description: Deploy even if public content is unchanged
         type: boolean
         default: false
   schedule:
     - cron: '17 3 * * *'
+    - cron: '17 15 * * *'
 permissions:
   contents: read
 concurrency:
@@ -52,6 +61,9 @@ jobs:
         run: test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
       - name: Refresh approved sources
         if: github.event_name == 'schedule' || (github.event_name == 'workflow_dispatch' && inputs.refresh)
+        env:
+          ATLAS_SCHEDULE: ${{ github.event.schedule }}
+          ATLAS_GROUP: ${{ inputs.source_group }}
         run: npm run ingest
         timeout-minutes: 9
       - run: npm test

@@ -23,6 +23,8 @@ import {fetchRexx,rexxBoards} from './rexx-collections.js';
 import {fetchRehm} from './rehm.js';
 import {fetchUlm,ulmBoards} from './ulm-employers.js';
 import {fetchAgency,agencyBoards} from './agency-jobs.js';
+import {fetchFischer} from './fischerappelt.js';
+import {fetchSouthern as fetchSouthernCareers,southernBoards} from './southern-careers.js';
 import {collections,fetchCollection} from './employer-collections.js';
 import {fetchEmployer} from './employer-native.js';
 import {fetchTrade} from './trade-industry.js';
@@ -41,6 +43,10 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   if(!detailBoard&&previous.complete_snapshot && previous.etag) headers['if-none-match']=previous.etag;
   else if(!detailBoard&&previous.complete_snapshot && previous.last_modified) headers['if-modified-since']=previous.last_modified;
   const response=await client.get(source.endpoint,{hosts:source.allowed_hosts,headers});
+  if(source.ats==='native-approved'&&Object.hasOwn(southernBoards,source.detail_template))
+    return fetchSouthernCareers(source,client,response,checkRobots,previous,now);
+  if(source.ats==='native-approved'&&source.detail_template==='fischerappelt-group')
+    return fetchFischer(source,client,response,checkRobots,previous,now);
   if(source.ats==='native-approved'&&Object.hasOwn(agencyBoards,source.detail_template))
     return fetchAgency(source,client,response,checkRobots,previous,now);
   if(source.ats==='native-approved'&&Object.hasOwn(ulmBoards,source.detail_template))
