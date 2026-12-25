@@ -17,6 +17,7 @@ import {reusableDetail} from '../detail-cache.js';
 import {fetchNative} from './south-native.js';
 import {fetchJobicy} from './jobicy.js';
 import {fetchBite} from './bite.js';
+import {fetchLocalBite} from './donau-bite.js';
 import {fetchRegional} from './regional-native.js';
 import {fetchSouthern} from './southern-expansion.js';
 import {fetchRexx,rexxBoards} from './rexx-collections.js';
@@ -51,6 +52,8 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
     return fetchAgency(source,client,response,checkRobots,previous,now);
   if(source.ats==='native-approved'&&Object.hasOwn(ulmBoards,source.detail_template))
     return fetchUlm(source,client,response,checkRobots,previous,now);
+  if(source.ats==='bite-public'&&source.detail_template==='donau-widget')
+    return fetchLocalBite(source,client,response,checkRobots,previous,now);
   if(source.ats==='bite-public'&&source.company_id==='rehm')
     return fetchRehm(source,client,response,checkRobots,previous,now);
   if(source.ats==='native-approved'&&Object.hasOwn(rexxBoards,source.detail_template))

@@ -359,6 +359,14 @@
     "careers_url": "https://www.burda.com/de/karriere/jobs-bewerbung/jobsuche"
   },
   {
+    "id": "butzbach-gmbh-industrietore",
+    "slug": "butzbach-gmbh-industrietore",
+    "name": "Butzbach GmbH Industrietore",
+    "website": "https://www.butzbach.com/",
+    "careers_url": "https://www.butzbach.com/de/stellenangebote/",
+    "employer_type": "manufacturing"
+  },
+  {
     "id": "carl-walther",
     "slug": "carl-walther",
     "name": "Carl Walther GmbH & Co. Produktions KG",
@@ -381,6 +389,14 @@
     "employer_type": "agency",
     "website": "https://carnegiea.de/",
     "careers_url": "https://carnegiea.de/career"
+  },
+  {
+    "id": "caronsale",
+    "slug": "caronsale",
+    "name": "CarOnSale (Castle Tech GmbH)",
+    "website": "https://www.caronsale.com/",
+    "careers_url": "https://www.caronsale.com",
+    "employer_type": "ecommerce"
   },
   {
     "id": "centrotherm",
@@ -1132,11 +1148,11 @@
   },
   {
     "id": "feed-0a73ae491847c531",
-    "name": "Tonies",
+    "name": "tonies GmbH & Co. KG",
     "slug": "tonies-697e29",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "consumer_brand",
+    "website": "https://tonies.com/",
+    "careers_url": "https://tonies.com/de-de/career",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -4291,11 +4307,11 @@
   },
   {
     "id": "feed-4433656bd010cc46",
-    "name": "IONOS SE",
+    "name": "IONOS",
     "slug": "ionos-se-f6dca3",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "technology",
+    "website": "https://www.ionos-group.com/de/",
+    "careers_url": "https://www.ionos-group.com/de/jobs-karriere/5081441101-advisor-paid-social-media-wmd.html",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -13215,9 +13231,9 @@
     "id": "feed-f3243eb437ca8397",
     "name": "Pennylane",
     "slug": "pennylane-3c1466",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "fintech",
+    "website": "https://www.pennylane.com/",
+    "careers_url": "https://www.pennylane.com/de/careers",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -13835,12 +13851,28 @@
     "employer_type": "saas"
   },
   {
+    "id": "fruchthof",
+    "slug": "fruchthof",
+    "name": "Fruchthof Nagel GmbH",
+    "website": "https://www.fruchthof.de/",
+    "careers_url": "https://www.fruchthof.de/stellenangebote-neu-ulm/",
+    "employer_type": "logistics"
+  },
+  {
     "id": "futrue-neurosciences",
     "slug": "futrue-neurosciences",
     "name": "FUTRUE Neurosciences",
     "website": "https://futrue-neurosciences.com/",
     "careers_url": "https://futrue-neurosciences.com/",
     "employer_type": "healthtech"
+  },
+  {
+    "id": "gastromenue",
+    "slug": "gastromenue",
+    "name": "gastromenü GmbH",
+    "website": "https://www.gastromenue.de/",
+    "careers_url": "https://www.gastromenue.de/karriere/",
+    "employer_type": "consumer_brand"
   },
   {
     "id": "getpress",
@@ -13899,6 +13931,14 @@
     "careers_url": "https://www.hammer.de/karriere-bei-hammer"
   },
   {
+    "id": "harder-logistics",
+    "slug": "harder-logistics",
+    "name": "HARDER logistics GmbH & Co. KG",
+    "website": "https://www.harder-logistics.com/",
+    "careers_url": "https://www.harder-logistics.com/jobs/stellenangebote-kaufmaennisch-/-gewerblich/",
+    "employer_type": "logistics"
+  },
+  {
     "id": "havas-media",
     "name": "Havas Media Germany",
     "slug": "havas-media-germany",
@@ -13947,12 +13987,28 @@
     "careers_url": "https://hr-pioneers.com/jobs/"
   },
   {
+    "id": "hugendubel",
+    "slug": "hugendubel",
+    "name": "Hugendubel",
+    "website": "https://www.hugendubel.com/",
+    "careers_url": "https://www.hugendubel.com/karriere/stellenangebote/",
+    "employer_type": "retail"
+  },
+  {
     "id": "iconic-sales",
     "slug": "iconic-sales",
     "name": "ICONIC GmbH",
     "website": "https://iconic-sales.com/",
     "careers_url": "https://iconic-sales.com/karriere/",
     "employer_type": "agency"
+  },
+  {
+    "id": "incatec",
+    "slug": "incatec",
+    "name": "InCaTec Gruppe GmbH",
+    "website": "https://incatec.de/",
+    "careers_url": "https://incatec.de/jobs/",
+    "employer_type": "digital_services"
   },
   {
     "id": "ingenics",
@@ -14104,6 +14160,14 @@
     "employer_type": "agency",
     "website": "https://kkp.agency/",
     "careers_url": "https://kkp.agency/karriere"
+  },
+  {
+    "id": "kutzschbach",
+    "slug": "kutzschbach",
+    "name": "Kutzschbach Unternehmensgruppe",
+    "website": "https://www.kutzschbach.de/",
+    "careers_url": "https://www.kutzschbach.de/karriere/",
+    "employer_type": "technology"
   },
   {
     "id": "landig",
@@ -14322,6 +14386,14 @@
     "employer_type": "publishing"
   },
   {
+    "id": "munk-ulm",
+    "slug": "munk-ulm",
+    "name": "Munk Immobilien",
+    "website": "https://www.munk-ulm.de/",
+    "careers_url": "https://www.munk-ulm.de/unternehmen/stellenangebote",
+    "employer_type": "digital_services"
+  },
+  {
     "id": "n26",
     "slug": "n26",
     "name": "N26",
@@ -14416,6 +14488,14 @@
     "website": "https://www.online-rebellion.de/",
     "careers_url": "https://www.online-rebellion.de/jobs/",
     "employer_type": "agency"
+  },
+  {
+    "id": "outdooractive",
+    "slug": "outdooractive",
+    "name": "Outdooractive AG",
+    "website": "https://corporate.outdooractive.com/",
+    "careers_url": "https://corporate.outdooractive.com/de/karriere/?noredirect=de_DE",
+    "employer_type": "technology"
   },
   {
     "id": "oviva",
@@ -14664,6 +14744,14 @@
     "website": "https://www.riess-ambiente.net/",
     "careers_url": "https://www.riess-ambiente.net/karriere/",
     "employer_type": "ecommerce"
+  },
+  {
+    "id": "robatherm",
+    "slug": "robatherm",
+    "name": "robatherm",
+    "website": "https://www.robatherm.com/",
+    "careers_url": "https://www.robatherm.com/de/unternehmen/karriere/stellenangebote/stellenangebote-verwaltung",
+    "employer_type": "manufacturing"
   },
   {
     "id": "roma",

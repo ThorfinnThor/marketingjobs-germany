@@ -13190,7 +13190,7 @@
   {
     "company_id": "robatherm",
     "name": "robatherm",
-    "publication_mode": "withheld",
+    "publication_mode": "metadata-only-approved",
     "latest_regional_round3_research": {
       "name": "robatherm",
       "careers_url": "https://www.robatherm.com/de/unternehmen/karriere",
@@ -13201,8 +13201,8 @@
       "status": "current_dynamic_collection_unresolved_not_zero",
       "evidence": "Exact own navigation links visited. Reader exposes section shells but no actual job rows, so cannot assert0 or onboard without shipped source evidence. Actual HQ Jettingen-Scheppach, not Ulm."
     },
-    "verified_at": "2026-10-28T10:45:01.687Z",
-    "status": "complete_verified_collection_no_marketing_candidates",
+    "verified_at": "2026-12-25T14:13:49.297Z",
+    "status": "active_metadata_only",
     "latest_regional_round4_research": {
       "name": "robatherm",
       "careers_url": "https://www.robatherm.com/de/unternehmen/karriere",
@@ -13222,6 +13222,52 @@
       "raw_count": 3,
       "marketing_title_candidates": 0,
       "evidence": "Exact own BITE loader/config/v5 SDK chain and runtime robots checked via bounded safe HTTP. Complete unique-ID/total checked collection: 3 rows, no marketing title candidates. robatherm count covers its actual administration filters, not all employer departments."
+    },
+    "employer_type": "manufacturing",
+    "official_website": "https://www.robatherm.com/",
+    "careers_url": "https://www.robatherm.com/de/unternehmen/karriere/stellenangebote/stellenangebote-verwaltung",
+    "ats": "bite-public",
+    "board_identifier": "robatherm:verwaltung-listing",
+    "board_url": "https://www.robatherm.com/de/unternehmen/karriere/stellenangebote/stellenangebote-verwaltung",
+    "endpoint": "https://cs-assets.b-ite.com/robatherm/jobs-api/verwaltung-listing.min.js",
+    "source_id": "robatherm-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.robatherm.com/de/unternehmen/karriere/stellenangebote/stellenangebote-verwaltung",
+      "target": "https://cs-assets.b-ite.com/robatherm/jobs-api/verwaltung-listing.min.js",
+      "method": "Employer page embeds robatherm:verwaltung-listing. The linked listing loader https://static.b-ite.com/jobs-api/loader-v1/api-loader-v1.min.js selects this configuration, which loads the public v5 SDK. Verified its read-only search with the published channel and filters, full ID count and an employer-matched detail with application link. Only confirmed marketing details may publish."
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T14:13:49.297Z",
+      "urls": [
+        "https://www.robatherm.com/de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Public recruitment widget and factual job metadata only. Exclude all corporate editorial content, photos and other creative material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Jettingen-Scheppach, Bayern",
+      "url": "https://www.robatherm.com/de/unternehmen/karriere/stellenangebote/stellenangebote-verwaltung"
+    },
+    "example_role": {
+      "title": "Duales Studium Maschinenbau (m/w/d)",
+      "evidence_url": "https://jobs.robatherm.com/jobposting/261176397de48e45b4400e9f61da4226953be4880",
+      "status": "Application link and structured job identity verified. Non-marketing sample, no publication."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "robatherm-direct",
+      "registry_company_id": "robatherm",
+      "checked_at": "2026-12-25T14:13:49.297Z",
+      "board_size": 3,
+      "eligible_before_dedup": 0
     }
   },
   {
@@ -13590,9 +13636,55 @@
       "status": "no_current_marketing_verified",
       "evidence": "Own current career page and separate branded campaign site contain technical,service,disposition,production and sales positions. No genuine marketing current original details. Distinct city Butzbach marketing ads belong to unrelated SMS employer, not Kellmünz company."
     },
-    "verified_at": "2026-10-28T10:45:01.687Z",
-    "status": "no_current_marketing_verified",
-    "publication_mode": "withheld"
+    "verified_at": "2026-12-25T14:13:49.297Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.butzbach.com/",
+    "careers_url": "https://www.butzbach.com/de/stellenangebote/",
+    "ats": "bite-public",
+    "board_identifier": "butzbach:karriere-listing",
+    "board_url": "https://www.butzbach.com/de/stellenangebote/",
+    "endpoint": "https://cs-assets.b-ite.com/butzbach/jobs-api/karriere-listing.min.js",
+    "source_id": "butzbach-gmbh-industrietore-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.butzbach.com/de/stellenangebote/",
+      "target": "https://cs-assets.b-ite.com/butzbach/jobs-api/karriere-listing.min.js",
+      "method": "Employer page embeds butzbach:karriere-listing. The linked listing loader https://static.b-ite.com/jobs-api/loader-v1/api-loader-v1.min.js selects this configuration, which loads the public v5 SDK. Verified its read-only search with the published channel and filters, full ID count and an employer-matched detail with application link. Only confirmed marketing details may publish."
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T14:13:49.297Z",
+      "urls": [
+        "https://www.butzbach.com/de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Public recruitment widget and factual job metadata only. Exclude all corporate editorial content, photos and other creative material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Unterroth, Bayern",
+      "url": "https://www.butzbach.com/de/stellenangebote/"
+    },
+    "example_role": {
+      "title": "Ausbildung zum Industriekaufmann (m/w/d) für 09/2027",
+      "evidence_url": "https://karriere.butzbach.com/jobposting/4b980e82e0a118138a62d2ec77b28d21931cf3d70",
+      "status": "Application link and structured job identity verified. Non-marketing sample, no publication."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "butzbach-gmbh-industrietore-direct",
+      "registry_company_id": "butzbach-gmbh-industrietore",
+      "checked_at": "2026-12-25T14:13:49.297Z",
+      "board_size": 26,
+      "eligible_before_dedup": 0
+    }
   },
   {
     "company_id": "ulrich-medical",
@@ -21420,6 +21512,647 @@
       "checked_at": "2026-12-25T14:06:26.897Z",
       "board_size": 5,
       "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "harder-logistics",
+    "name": "HARDER logistics GmbH & Co. KG",
+    "employer_type": "logistics",
+    "official_website": "https://www.harder-logistics.com/",
+    "careers_url": "https://www.harder-logistics.com/jobs/stellenangebote-kaufmaennisch-/-gewerblich/",
+    "ats": "bite-public",
+    "board_identifier": "harder-logistics:stellen",
+    "board_url": "https://www.harder-logistics.com/jobs/stellenangebote-kaufmaennisch-/-gewerblich/",
+    "endpoint": "https://cs-assets.b-ite.com/harder-logistics/jobs-api/stellen.min.js",
+    "source_id": "harder-logistics-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.harder-logistics.com/jobs/stellenangebote-kaufmaennisch-/-gewerblich/",
+      "target": "https://cs-assets.b-ite.com/harder-logistics/jobs-api/stellen.min.js",
+      "method": "Employer page embeds harder-logistics:stellen. The linked listing loader https://static.b-ite.com/jobs-api/loader-v1/api-loader-v1.min.js selects this configuration, which loads the public v5 SDK. Verified its read-only search with the published channel and filters, full ID count and an employer-matched detail with application link. Only confirmed marketing details may publish."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T14:13:49.297Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T14:13:49.297Z",
+      "urls": [
+        "https://www.harder-logistics.com/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Public recruitment widget and factual job metadata only. Exclude all corporate editorial content, photos and other creative material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Neu-Ulm, Bayern",
+      "url": "https://www.harder-logistics.com/jobs/stellenangebote-kaufmaennisch-/-gewerblich/"
+    },
+    "example_role": {
+      "title": "Berufskraftfahrer mit Montagefähigkeiten (m/w/d)",
+      "evidence_url": "https://bewerbermanagement.net/jobposting/f5ac61325e1fec8195e9fc35400a7fbf234a82295",
+      "status": "Application link and structured job identity verified. Non-marketing sample, no publication."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "harder-logistics-direct",
+      "registry_company_id": "harder-logistics",
+      "checked_at": "2026-12-25T14:13:49.297Z",
+      "board_size": 9,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "incatec",
+    "name": "InCaTec Gruppe GmbH",
+    "employer_type": "digital_services",
+    "official_website": "https://incatec.de/",
+    "careers_url": "https://incatec.de/jobs/",
+    "ats": "bite-public",
+    "board_identifier": "incatec-gruppe:main-listing",
+    "board_url": "https://incatec.de/jobs/",
+    "endpoint": "https://cs-assets.b-ite.com/incatec-gruppe/jobs-api/main-listing.min.js",
+    "source_id": "incatec-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://incatec.de/jobs/",
+      "target": "https://cs-assets.b-ite.com/incatec-gruppe/jobs-api/main-listing.min.js",
+      "method": "Employer page embeds incatec-gruppe:main-listing. The linked listing loader https://incatec.de/wp-content/cache/min/1/jobs-api/loader-v1/api-loader-v1.min.js selects this configuration, which loads the public v5 SDK. Verified its read-only search with the published channel and filters, full ID count and an employer-matched detail with application link. Only confirmed marketing details may publish."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T14:13:49.297Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T14:13:49.297Z",
+      "urls": [
+        "https://incatec.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Public recruitment widget and factual job metadata only. Exclude all corporate editorial content, photos and other creative material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Neu-Ulm, Bayern",
+      "url": "https://incatec.de/jobs/"
+    },
+    "example_role": {
+      "title": "Reinigungskräfte (m/w/d) für ein Objekt in 6300 Wörgel / 6460 Imst /6130 Schwaz (Österreich) oder Subunternehmer",
+      "evidence_url": "https://bewerbermanagement.net/jobposting/45409698f47b16c8267e83ecc7a5fd8669d765530",
+      "status": "Application link and structured job identity verified. Non-marketing sample, no publication."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "incatec-direct",
+      "registry_company_id": "incatec",
+      "checked_at": "2026-12-25T14:13:49.297Z",
+      "board_size": 1,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "kutzschbach",
+    "name": "Kutzschbach Unternehmensgruppe",
+    "employer_type": "technology",
+    "official_website": "https://www.kutzschbach.de/",
+    "careers_url": "https://www.kutzschbach.de/karriere/",
+    "ats": "bite-public",
+    "board_identifier": "kutzschbach-innovations:main-listing",
+    "board_url": "https://www.kutzschbach.de/karriere/",
+    "endpoint": "https://cs-assets.b-ite.com/kutzschbach-innovations/jobs-api/main-listing.min.js",
+    "source_id": "kutzschbach-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.kutzschbach.de/karriere/",
+      "target": "https://cs-assets.b-ite.com/kutzschbach-innovations/jobs-api/main-listing.min.js",
+      "method": "Employer page embeds kutzschbach-innovations:main-listing. The linked listing loader https://static.b-ite.com/jobs-api/loader-v1/api-loader-v1.min.js selects this configuration, which loads the public v5 SDK. Verified its read-only search with the published channel and filters, full ID count and an employer-matched detail with application link. Only confirmed marketing details may publish."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T14:13:49.297Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T14:13:49.297Z",
+      "urls": [
+        "https://www.kutzschbach.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Public recruitment widget and factual job metadata only. Exclude all corporate editorial content, photos and other creative material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Nördlingen, Bayern",
+      "url": "https://www.kutzschbach.de/karriere/"
+    },
+    "example_role": {
+      "title": "Key Account Manager",
+      "evidence_url": "https://karriere.kutzschbach.de/jobposting/0f153b3f7b52007c93c92a2929c5d08b1c9e24f60",
+      "status": "Application link and structured job identity verified. Non-marketing sample, no publication."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "kutzschbach-direct",
+      "registry_company_id": "kutzschbach",
+      "checked_at": "2026-12-25T14:13:49.297Z",
+      "board_size": 5,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "gastromenue",
+    "name": "gastromenü GmbH",
+    "employer_type": "consumer_brand",
+    "official_website": "https://www.gastromenue.de/",
+    "careers_url": "https://www.gastromenue.de/karriere/",
+    "ats": "bite-public",
+    "board_identifier": "hogaka:gastromenue-stellen-listing",
+    "board_url": "https://www.gastromenue.de/karriere/",
+    "endpoint": "https://cs-assets.b-ite.com/hogaka/jobs-api/gastromenue-stellen-listing.min.js",
+    "source_id": "gastromenue-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.gastromenue.de/karriere/",
+      "target": "https://cs-assets.b-ite.com/hogaka/jobs-api/gastromenue-stellen-listing.min.js",
+      "method": "Employer page embeds hogaka:gastromenue-stellen-listing. The linked listing loader https://static.b-ite.com/jobs-api/loader-v1/api-loader-v1.min.js selects this configuration, which loads the public v5 SDK. Verified its read-only search with the published channel and filters, full ID count and an employer-matched detail with application link. Only confirmed marketing details may publish."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T14:13:49.297Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T14:13:49.297Z",
+      "urls": [
+        "https://www.gastromenue.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Public recruitment widget and factual job metadata only. Exclude all corporate editorial content, photos and other creative material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm und Illertissen",
+      "url": "https://www.gastromenue.de/karriere/"
+    },
+    "example_role": {
+      "title": "Elektroniker für Betriebstechnik (m/w/d)",
+      "evidence_url": "https://karriere.gastromenue.de/jobposting/c0be7e95b1266d2dc749217a5bb98ad91b60375c0",
+      "status": "Application link and structured job identity verified. Non-marketing sample, no publication."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "gastromenue-direct",
+      "registry_company_id": "gastromenue",
+      "checked_at": "2026-12-25T14:13:49.297Z",
+      "board_size": 16,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "hugendubel",
+    "name": "Hugendubel",
+    "employer_type": "retail",
+    "official_website": "https://www.hugendubel.com/",
+    "careers_url": "https://www.hugendubel.com/karriere/stellenangebote/",
+    "ats": "bite-public",
+    "board_identifier": "hugendubel:main-listing2",
+    "board_url": "https://www.hugendubel.com/karriere/stellenangebote/",
+    "endpoint": "https://cs-assets.b-ite.com/hugendubel/jobs-api/main-listing2.min.js",
+    "source_id": "hugendubel-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.hugendubel.com/karriere/stellenangebote/",
+      "target": "https://cs-assets.b-ite.com/hugendubel/jobs-api/main-listing2.min.js",
+      "method": "Employer page embeds hugendubel:main-listing2. The linked listing loader https://static.b-ite.com/jobs-api/loader-v1/api-loader-v1.min.js selects this configuration, which loads the public v5 SDK. Verified its read-only search with the published channel and filters, full ID count and an employer-matched detail with application link. Only confirmed marketing details may publish."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T14:13:49.297Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T14:13:49.297Z",
+      "urls": [
+        "https://www.hugendubel.de/de/shortcut/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Public recruitment widget and factual job metadata only. Exclude all corporate editorial content, photos and other creative material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München und weitere deutsche Buchhandlungen",
+      "url": "https://www.hugendubel.com/karriere/stellenangebote/"
+    },
+    "example_role": {
+      "title": "Aushilfen (m/w/d) für die Buchmesse in Leipzig",
+      "evidence_url": "https://karriere.hugendubel.de/jobposting/5947a92079f382b0025daf9fa7c7a30924bcf32b0",
+      "status": "Application link and structured job identity verified. Non-marketing sample, no publication."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "hugendubel-direct",
+      "registry_company_id": "hugendubel",
+      "checked_at": "2026-12-25T14:13:49.297Z",
+      "board_size": 41,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "munk-ulm",
+    "name": "Munk Immobilien",
+    "employer_type": "digital_services",
+    "official_website": "https://www.munk-ulm.de/",
+    "careers_url": "https://www.munk-ulm.de/unternehmen/stellenangebote",
+    "ats": "bite-public",
+    "board_identifier": "volker-munk-immobilien:main-listing",
+    "board_url": "https://www.munk-ulm.de/unternehmen/stellenangebote",
+    "endpoint": "https://cs-assets.b-ite.com/volker-munk-immobilien/jobs-api/main-listing.min.js",
+    "source_id": "munk-ulm-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.munk-ulm.de/unternehmen/stellenangebote",
+      "target": "https://cs-assets.b-ite.com/volker-munk-immobilien/jobs-api/main-listing.min.js",
+      "method": "Employer page embeds volker-munk-immobilien:main-listing. The linked listing loader https://static.b-ite.com/jobs-api/loader-v1/api-loader-v1.min.js selects this configuration, which loads the public v5 SDK. Verified its read-only search with the published channel and filters, full ID count and an employer-matched detail with application link. Only confirmed marketing details may publish."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T14:13:49.297Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T14:13:49.297Z",
+      "urls": [
+        "https://www.munk-ulm.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Public recruitment widget and factual job metadata only. Exclude all corporate editorial content, photos and other creative material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm",
+      "url": "https://www.munk-ulm.de/unternehmen/stellenangebote"
+    },
+    "example_role": {
+      "title": "Immobilienmakler Vermietung (m/w/d)",
+      "evidence_url": "https://jobs.munk-ulm.de/jobposting/bc4cba8c6aaf92cf39bf4ce4b8beb3eba921b08e0",
+      "status": "Application link and structured job identity verified. Non-marketing sample, no publication."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "munk-ulm-direct",
+      "registry_company_id": "munk-ulm",
+      "checked_at": "2026-12-25T14:13:49.297Z",
+      "board_size": 3,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "fruchthof",
+    "name": "Fruchthof Nagel GmbH",
+    "employer_type": "logistics",
+    "official_website": "https://www.fruchthof.de/",
+    "careers_url": "https://www.fruchthof.de/stellenangebote-neu-ulm/",
+    "ats": "bite-public",
+    "board_identifier": "fruchthof-nagel:neu-ulm-listing",
+    "board_url": "https://www.fruchthof.de/stellenangebote-neu-ulm/",
+    "endpoint": "https://cs-assets.b-ite.com/fruchthof-nagel/jobs-api/neu-ulm-listing.min.js",
+    "source_id": "fruchthof-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.fruchthof.de/stellenangebote-neu-ulm/",
+      "target": "https://cs-assets.b-ite.com/fruchthof-nagel/jobs-api/neu-ulm-listing.min.js",
+      "method": "Employer page embeds fruchthof-nagel:neu-ulm-listing. The linked listing loader https://static.b-ite.com/jobs-api/loader-v1/api-loader-v1.min.js selects this configuration, which loads the public v5 SDK. Verified its read-only search with the published channel and filters, full ID count and an employer-matched detail with application link. Only confirmed marketing details may publish."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T14:13:49.297Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T14:13:49.297Z",
+      "urls": [
+        "https://www.fruchthof.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Public recruitment widget and factual job metadata only. Exclude all corporate editorial content, photos and other creative material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Neu-Ulm, Bayern",
+      "url": "https://www.fruchthof.de/stellenangebote-neu-ulm/"
+    },
+    "example_role": {
+      "title": "Lagerhelfer (m/w/d)",
+      "evidence_url": "https://karriere.fruchthof.de/jobposting/1311d2763c4eb4e72b75c8014f1e96ce42ec68350",
+      "status": "Application link and structured job identity verified. Non-marketing sample, no publication."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "fruchthof-direct",
+      "registry_company_id": "fruchthof",
+      "checked_at": "2026-12-25T14:13:49.297Z",
+      "board_size": 8,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "outdooractive",
+    "name": "Outdooractive AG",
+    "employer_type": "technology",
+    "official_website": "https://corporate.outdooractive.com/",
+    "careers_url": "https://corporate.outdooractive.com/de/karriere/?noredirect=de_DE",
+    "ats": "personio",
+    "board_identifier": "outdooractive",
+    "board_url": "https://outdooractive.jobs.personio.de/",
+    "endpoint": "https://outdooractive.jobs.personio.de/xml",
+    "source_id": "outdooractive-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://corporate.outdooractive.com/de/karriere/?noredirect=de_DE",
+      "target": "https://outdooractive.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T14:14:52.878Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T14:14:52.878Z",
+      "urls": [
+        "https://corporate.outdooractive.com/de/impressum/",
+        "https://corporate.outdooractive.com/de/agb/",
+        "https://business.outdooractive.com/general-terms-and-conditions"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Corporate business terms refer to the paid outdoor platform, cartographic content and customer contracts. No maps, descriptions or product material used. Only vacancy facts from the separate recruitment feed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://outdooractive.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Immenstadt im Allgäu, Bayern",
+      "url": "https://corporate.outdooractive.com/de/karriere/?noredirect=de_DE"
+    },
+    "example_role": {
+      "title": "Head of B2B Marketing & Product Marketing (w/m/d)",
+      "evidence_url": "https://outdooractive.jobs.personio.de/job/2841306",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "outdooractive-direct",
+      "registry_company_id": "outdooractive",
+      "checked_at": "2026-12-25T14:14:52.878Z",
+      "board_size": 22,
+      "eligible_before_dedup": 5
+    }
+  },
+  {
+    "company_id": "caronsale",
+    "name": "CarOnSale (Castle Tech GmbH)",
+    "employer_type": "ecommerce",
+    "official_website": "https://www.caronsale.com/",
+    "careers_url": "https://www.caronsale.com",
+    "ats": "greenhouse",
+    "board_identifier": "caronsale",
+    "board_url": "https://job-boards.eu.greenhouse.io/caronsale",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/caronsale/jobs?content=true",
+    "source_id": "caronsale-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.caronsale.com",
+      "target": "https://boards.eu.greenhouse.io/caronsale",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T14:14:52.878Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T14:14:52.878Z",
+      "urls": [
+        "https://www.caronsale.com/impressum",
+        "https://www.caronsale.com/terms"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Terms for the automotive marketplace reviewed separately. Use only verified recruitment facts. Same Greenhouse internal_job_id is one opening even when alternate titles or office locations are posted. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://boards-api.greenhouse.io/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München und Berlin",
+      "url": "https://www.caronsale.com"
+    },
+    "example_role": {
+      "title": "CRM & Lifecycle Manager (m/w/d) | B2B Marketing",
+      "evidence_url": "https://job-boards.eu.greenhouse.io/caronsale/jobs/5043785101",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "caronsale-direct",
+      "registry_company_id": "caronsale",
+      "checked_at": "2026-12-25T14:14:52.878Z",
+      "board_size": 89,
+      "eligible_before_dedup": 7
+    }
+  },
+  {
+    "company_id": "feed-4433656bd010cc46",
+    "name": "IONOS",
+    "employer_type": "technology",
+    "official_website": "https://www.ionos-group.com/de/",
+    "careers_url": "https://www.ionos-group.com/de/jobs-karriere/5081441101-advisor-paid-social-media-wmd.html",
+    "ats": "greenhouse",
+    "board_identifier": "ionos",
+    "board_url": "https://job-boards.eu.greenhouse.io/ionos",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/ionos/jobs?content=true",
+    "source_id": "ionos-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.ionos-group.com/de/jobs-karriere/5081441101-advisor-paid-social-media-wmd.html",
+      "target": "https://job-boards.eu.greenhouse.io/ionos/jobs/5081441101",
+      "method": "Two current German IONOS roles on the group jobs page link to this tenant with matching Greenhouse IDs 5081441101 and 5027317101. Use only the German board, not the English mirror or other group brands."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T14:14:52.878Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T14:14:52.878Z",
+      "urls": [
+        "https://www.ionos-group.com/de/impressum.html"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://boards-api.greenhouse.io/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Karlsruhe, Zweibrücken und Berlin",
+      "url": "https://www.ionos-group.com/de/jobs-karriere/5081441101-advisor-paid-social-media-wmd.html"
+    },
+    "example_role": {
+      "title": "Advisor Paid Social Media (w/m/d)",
+      "evidence_url": "https://job-boards.eu.greenhouse.io/ionos/jobs/5081441101",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "ionos-direct",
+      "registry_company_id": "feed-4433656bd010cc46",
+      "checked_at": "2026-12-25T14:14:52.878Z",
+      "board_size": 36,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "feed-0a73ae491847c531",
+    "name": "tonies GmbH & Co. KG",
+    "employer_type": "consumer_brand",
+    "official_website": "https://tonies.com/",
+    "careers_url": "https://tonies.com/de-de/career",
+    "ats": "ashby",
+    "board_identifier": "tonies",
+    "board_url": "https://jobs.ashbyhq.com/tonies",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/tonies",
+    "source_id": "tonies-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://tonies.com/de-de/career",
+      "target": "https://jobs.ashbyhq.com/tonies",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T14:14:52.878Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T14:14:52.878Z",
+      "urls": [
+        "https://tonies.com/de-de/imprint",
+        "https://my.tonies.com/legals/terms-of-service"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Düsseldorf",
+      "url": "https://tonies.com/de-de/career"
+    },
+    "example_role": {
+      "title": "Werkstudent Brand Communications DACH (all genders)",
+      "evidence_url": "https://jobs.ashbyhq.com/tonies/00ba93ef-6fb6-4646-95a6-5466e4ebfc23",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "tonies-direct",
+      "registry_company_id": "feed-0a73ae491847c531",
+      "checked_at": "2026-12-25T14:14:52.878Z",
+      "board_size": 21,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "feed-f3243eb437ca8397",
+    "name": "Pennylane",
+    "employer_type": "fintech",
+    "official_website": "https://www.pennylane.com/",
+    "careers_url": "https://www.pennylane.com/de/careers",
+    "ats": "ashby",
+    "board_identifier": "pennylane",
+    "board_url": "https://jobs.ashbyhq.com/pennylane",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/pennylane",
+    "source_id": "pennylane-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.pennylane.com/de/careers",
+      "target": "https://jobs.ashbyhq.com/pennylane?locationId=45d109b3-b6fa-4459-96c0-cbb5cd8ea2d6",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T14:14:52.878Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T14:14:52.878Z",
+      "urls": [
+        "https://www.pennylane.com/de/legal/impressum",
+        "https://www.pennylane.com/de/legal/cookie"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin, München und Düsseldorf",
+      "url": "https://www.pennylane.com/de/careers"
+    },
+    "example_role": {
+      "title": "Paid Marketing Manager (m/w/d) - Germany 🇩🇪",
+      "evidence_url": "https://jobs.ashbyhq.com/pennylane/2be00cf2-e309-466f-b755-6766f5f83b98",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "pennylane-direct",
+      "registry_company_id": "feed-f3243eb437ca8397",
+      "checked_at": "2026-12-25T14:14:52.878Z",
+      "board_size": 200,
+      "eligible_before_dedup": 1
     }
   }
 ]
