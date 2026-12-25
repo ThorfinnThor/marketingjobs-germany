@@ -16170,6 +16170,82 @@
     "processing_version": "e58b1905f42118d26d8bf0b61ae9bbdabc3014698565836593516e2dad0c6dba",
     "error": null
   },
+  "lebenskraftpur-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:52:52.957Z",
+    "last_success": "2026-12-25T23:52:52.957Z",
+    "complete_snapshot": true,
+    "raw_count": 36,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2342721",
+      "2551351",
+      "2553556",
+      "2633474",
+      "2854493",
+      "2860836",
+      "2817510",
+      "2588522",
+      "2854732",
+      "2840575",
+      "2840583",
+      "2575164",
+      "2588470",
+      "2493258",
+      "2361764",
+      "2544298",
+      "2865116",
+      "2905632",
+      "2821262",
+      "2865172",
+      "2820834",
+      "2466560",
+      "2362807",
+      "2687322",
+      "2510497",
+      "2688832",
+      "2718029",
+      "2919403",
+      "2919406",
+      "2521368",
+      "2745864",
+      "2361756",
+      "2811380",
+      "2910319",
+      "2755510",
+      "2755480"
+    ],
+    "processing_version": "35cd2d21dcb43d155280b8ad761746560a3adb493ba6d56ef427c8cbf7eb8ea5",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {
+      "2575164": {
+        "fingerprint": "c7083f2227fd632c307b69bdc7d8b91218703cf8052ae5f63a17ce1befff1b45",
+        "verified_at": "2026-12-25T23:52:52.957Z"
+      },
+      "2588470": {
+        "fingerprint": "f18bcc2e315e859d5021cdada1c1078e81d59cc7456cb7f13b842f83d8e9f509",
+        "verified_at": "2026-12-25T23:52:52.957Z"
+      },
+      "2588522": {
+        "fingerprint": "fecec845de741bbb6fa1f06e4030f92740463820fcc412ba64f898f26814ad54",
+        "verified_at": "2026-12-25T23:52:52.957Z"
+      },
+      "2817510": {
+        "fingerprint": "1a30402ab9bd0c35823dc90346eb9581c6dada480b509b525907bdddf7e877f9",
+        "verified_at": "2026-12-25T23:52:52.957Z"
+      },
+      "2840575": {
+        "fingerprint": "6f3635fe8c4b19547496a75cbb639a826db845337de7037b447a14c7e647ff33",
+        "verified_at": "2026-12-25T23:52:52.957Z"
+      },
+      "2840583": {
+        "fingerprint": "2faf8266483660521f52d8b08a5daeb1a33ae0f768752087eaf525bd6bebd2ae",
+        "verified_at": "2026-12-25T23:52:52.957Z"
+      }
+    }
+  },
   "leitwerk-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:08:08.720Z",

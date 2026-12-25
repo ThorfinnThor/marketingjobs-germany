@@ -109,6 +109,21 @@ export function parsePersonioDetail(html,raw,source={}) {
     throw new Error('Personio-Detail ohne JobPosting-Inhalt');
   }
   if(plain(job.title)!==raw.title)throw new Error('Titelkonflikt Personio-Board/Detail');
+  if(source.company_id==='lebenskraftpur'&&raw.id==='2575164'){
+    // The second office has a conflicting state. Both entries, the visible
+    // location and the imprint agree on 68753 Waghäusel. Resolve the state
+    // once from the official municipal directory, without guessing a pin.
+    const offices=[].concat(job.jobLocation).map(l=>l?.address);
+    const role=plain(job.description).match(/Deine Aufgaben([\s\S]{40,}?)Dein Profil/);
+    const visible=plain(html.replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi,' ')).replace(/\s+/g,' ');
+    if(raw.url!=='https://lebenskraftpur.jobs.personio.com/job/2575164'||job.identifier?.value!=='2575164-439598'||
+      job.hiringOrganization?.name!=='Lebenskraftpur GmbH'||!html.includes('href="/job/2575164/apply"')||
+      !offices.length||!offices.every(a=>a?.addressLocality==='Waghäusel'&&a.postalCode==='68753'&&a.addressCountry==='DE')||
+      !visible.includes('Hybrid, Waghäusel Vollzeit Festanstellung')||[].concat(job.employmentType).join()!=='FULL_TIME'||
+      !role||!/SEA und Paid Social/i.test(role[1]))throw new Error('Lebenskraftpur: Standort oder Stelle prüfen');
+    return {...raw,description:'Deine Aufgaben:\n'+role[1],locations:[{city:'Waghäusel',country:'DE'}],
+      date_posted:job.datePosted||null,valid_through:job.validThrough||null,employment_type:'Vollzeit',remote_type:'Hybrid'};
+  }
   if(['travelworks-html','clesana-html'].includes(source.detail_template)){
     const clesana=source.detail_template==='clesana-html';
     const board=clesana?'https://clesanaag.jobs.personio.com/':'https://travelworks.jobs.personio.de/';

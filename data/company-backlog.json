@@ -42294,5 +42294,52 @@
       "evidence_url": "https://karriere.anfragenfluss.de/o/performance-marketing-manager-vollzeit-mwd",
       "status": "checked listing"
     }
+  },
+  {
+    "company_id": "lebenskraftpur",
+    "name": "Lebenskraftpur GmbH",
+    "employer_type": "consumer_brand",
+    "official_website": "https://www.lebenskraftpur.de/",
+    "careers_url": "https://www.lebenskraftpur.de/",
+    "ats": "personio-html",
+    "board_identifier": "lebenskraftpur",
+    "board_url": "https://lebenskraftpur.jobs.personio.com/",
+    "endpoint": "https://lebenskraftpur.jobs.personio.com/",
+    "source_id": "lebenskraftpur-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.lebenskraftpur.de/",
+      "target": "https://lebenskraftpur.jobs.personio.com/",
+      "method": "Employer links this exact Personio tenant. Confirmed job ID 2575164 with application, hybrid and full-time. Both office addresses agree on DE 68753 Waghäusel, matching the visible municipality and imprint. Disregard conflicting state in second office and use official municipality directory for the state."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:52:52.854Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:52:52.854Z",
+      "urls": [
+        "https://www.lebenskraftpur.de/pages/impressum",
+        "https://www.lebenskraftpur.de/pages/agb"
+      ],
+      "review_method": "Imprint and customer shop terms reviewed. Section 6 restricts purchased digital content. No shop content used. Only metadata and original link from the separate public Personio board. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://lebenskraftpur.jobs.personio.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "68753 Waghäusel, Baden-Württemberg",
+      "url": "https://www.lebenskraftpur.de/"
+    },
+    "example_role": {
+      "title": "Senior Performance Marketing – SEA und Paid Social",
+      "evidence_url": "https://lebenskraftpur.jobs.personio.com/job/2575164",
+      "status": "checked listing"
+    }
   }
 ]

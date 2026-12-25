@@ -3,11 +3,25 @@ import assert from 'node:assert/strict';
 import {fetchBoard} from '../src/ingest/adapters/index.js';
 import {normalizeJob} from '../src/lib/normalize.js';
 import {inLocalRegion} from '../src/lib/search.js';
+import {parsePersonioDetail} from '../src/ingest/adapters/personio-html.js';
 
 const root='https://example.org/karriere';
 const s={endpoint:root,board_url:root,ats:'native-approved',focus_fulltime:true,
   id:'careers',company_id:'beyond-products',allowed_hosts:['example.org'],detail_template:'south-acquisition'};
 const load=(list,detail,source=s)=>fetchBoard(source,{get:async u=>({body:u===root?list:detail})});
+
+test('Waghäusel: reconcile two office addresses only for the verified municipality and postcode',()=>{
+  const source={...s,company_id:'lebenskraftpur',ats:'personio-html'};
+  const raw={id:'2575164',title:'Senior Performance Marketing Manager',url:'https://lebenskraftpur.jobs.personio.com/job/2575164'};
+  const address={addressLocality:'Waghäusel',postalCode:'68753',addressCountry:'DE'};
+  const data={'@type':'JobPosting',title:raw.title,identifier:{value:'2575164-439598'},hiringOrganization:{name:'Lebenskraftpur GmbH'},description:'Deine Aufgaben Du verantwortest bezahlte Kampagnen für SEA und Paid Social. Dein Profil',employmentType:['FULL_TIME'],jobLocation:[{address},{address:{...address,addressRegion:'Brandenburg'}}]};
+  const html='<script type="application/ld+json">'+JSON.stringify(data)+'</script> Hybrid, Waghäusel Vollzeit Festanstellung <a href="/job/2575164/apply">Bewerben</a>';
+  const n=normalizeJob(parsePersonioDetail(html,raw,source),source);
+  assert.deepEqual(n.locations.map(l=>l.region),['Baden-Württemberg']);
+  assert.equal(n.remote_type,'Hybrid');
+  assert.throws(()=>parsePersonioDetail(html.replace('68753','10115'),raw,source),/Standort/);
+  assert.throws(()=>parsePersonioDetail(html.replace('Vollzeit','Teilzeit'),raw,source),/Standort/);
+});
 
 test('Schönebach: match municipal address and German deadline for the combined CRM role',async()=>{
   const source={...s,company_id:'welzhofer'};
