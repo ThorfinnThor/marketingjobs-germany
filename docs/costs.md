@@ -25,14 +25,21 @@ erzwungen. JSON-Dateien zählen als statische Assets ebenso wie HTML und CSS.
 
 ## GitHub Actions
 
-Im [Messlauf vom 25.12.2026](employer-onboarding-2026-12-25.md) benötigten die
-beiden lokalen Importe zusammen 184,218 Sekunden. Bei unveränderter Laufzeit
-ergäben sich 92,109 reine Importminuten in 30 Tagen. Zusammen mit den gemessenen
-21 und 24 Sekunden für Prüfung und Deployment des letzten Code-Laufs ergibt
-das Modell mit Einzelaufrundung 210 Runner-Minuten für 30 Tage. Der zweite
-Import erreichte das Abruflimit. Nachläufe und Änderungen am Quellenbestand
-können die Rechnung verändern. Neun separate Veröffentlichungen während der
-Erweiterung ergeben nach derselben Rundung 19 Minuten zusätzlich.
+Der [zweite Messlauf am 25.12.2026](employer-onboarding-2026-12-25-r2.md)
+umfasste vier getrennte Importe mit 377 aktivierten Quellen. Die 311 fälligen
+Abrufe von Quellen benötigten zusammen 892 HTTP-Requests in 360,919 Sekunden.
+Das entspricht bei unveränderter Laufzeit 180,46 reinen Importminuten in 30 Tagen.
+Die letzten drei Quellen und die anschließende Umverteilung kleiner Portale
+sind in dieser Messung noch nicht enthalten.
+
+Die zwölf Veröffentlichungen während dieser Runde lieferten einen Median von
+29,5 Sekunden für den Snapshot ohne Import und 27,5 Sekunden für das Deployment.
+Das Rechenmodell addiert pro Gruppe die Importzeit zum Snapshot, rundet beide
+Jobs getrennt auf volle Minuten und rechnet mit vier Deployments pro Tag.
+Damit ergeben sich 420 Runner-Minuten in 30 Tagen. Die zwölf Code-Veröffentlichungen
+ergeben separat 24 Minuten nach derselben Rundung. Das sind Modellwerte.
+Die Nutzung anderer Projekte, seltene Fehler, neue Anzeigen und die tatsächliche
+Abrechnung können die monatliche Summe verändern.
 
 ## Historisches Rechenbeispiel vom 27.10.2026
 

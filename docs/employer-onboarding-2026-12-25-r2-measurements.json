@@ -1,0 +1,379 @@
+{
+  "stats": {
+    "hash": "21bef5ebc9f27069c31bd63b891661e8ba62f46e9a738f5ff616747ea61232ab",
+    "verified_at": "2026-12-25T15:45:52.386Z",
+    "before": 593,
+    "total": 707,
+    "net": 114,
+    "companies_before": 290,
+    "companies": 344,
+    "added_sources": 116,
+    "distinct_direct_employers": 116,
+    "first_time_company_records": 105,
+    "added_sources_hiring": 57,
+    "jobs_new_sources": 109,
+    "source_upgrades": 4,
+    "other_removed": 4,
+    "new_jobs": 118,
+    "new_specialist": 62,
+    "new_south": 65,
+    "new_local_region": 4,
+    "new_munich_region": 40,
+    "checks": 136,
+    "local_sources": 31,
+    "review_only": 11,
+    "local_filter_before": 74,
+    "local_filter_now": 78,
+    "new_categories": {
+      "analytics-tracking": 2,
+      "brand-marketing": 1,
+      "content-marketing": 13,
+      "crm-lifecycle": 10,
+      "cro-experimentation": 1,
+      "demand-generation": 2,
+      "digital-marketing": 14,
+      "email-automation": 2,
+      "growth-marketing": 3,
+      "influencer-marketing": 10,
+      "marketing-management": 24,
+      "media-campaign-strategy": 3,
+      "paid-search": 5,
+      "paid-social": 2,
+      "performance-marketing": 16,
+      "seo-organic": 5,
+      "social-media-marketing": 5
+    },
+    "enabled": 380,
+    "empty_daily": 149,
+    "source_errors": 0,
+    "groups": {
+      "employers": 55,
+      "networks": 111,
+      "platforms": 152,
+      "regional": 62
+    },
+    "regions_and_focus": {
+      "specialist": {
+        "before": 321,
+        "after": 380,
+        "new": 62
+      },
+      "south": {
+        "before": 257,
+        "after": 321,
+        "new": 65
+      },
+      "munich": {
+        "before": 130,
+        "after": 169,
+        "new": 40
+      },
+      "ulm": {
+        "before": 15,
+        "after": 19,
+        "new": 4
+      },
+      "ulm_stuttgart": {
+        "before": 74,
+        "after": 78,
+        "new": 4
+      }
+    },
+    "expired": 2,
+    "existing_duplicates": 2,
+    "companies_before_corrected": 289,
+    "new_jobs_via_added_sources": 105,
+    "new_jobs_via_existing_sources": 13
+  },
+  "totals": {
+    "survey_lists": 37,
+    "submitted_links": 1177,
+    "distinct_start_hosts": 1084,
+    "onboard_requests": 279,
+    "onboard_ms": 88895,
+    "initial_failed": 3,
+    "daily_requests": 892,
+    "daily_ms": 360919,
+    "daily_success": 311,
+    "daily_failed": 0,
+    "start_hosts_with_recorded_pages": 858,
+    "start_hosts_without_recorded_pages": 226,
+    "saved_page_checks": 3973,
+    "saved_page_hosts": 1389
+  },
+  "model": {
+    "snapshot_median_s": 29.5,
+    "deploy_median_s": 27.5,
+    "import_minutes_30d": 180.4595,
+    "runner_min_30d": 420,
+    "code_publish_min": 24
+  },
+  "daily": [
+    {
+      "group": "networks",
+      "requests": 195,
+      "duration_ms": 56691,
+      "attempted": 85,
+      "successful": 85,
+      "failed": 0,
+      "skipped_empty": 26,
+      "skipped_fresh": 0
+    },
+    {
+      "group": "platforms",
+      "requests": 248,
+      "duration_ms": 47847,
+      "attempted": 124,
+      "successful": 124,
+      "failed": 0,
+      "skipped_empty": 28,
+      "skipped_fresh": 0
+    },
+    {
+      "group": "regional",
+      "requests": 279,
+      "duration_ms": 81794,
+      "attempted": 70,
+      "successful": 70,
+      "failed": 0,
+      "skipped_empty": 1,
+      "skipped_fresh": 0
+    },
+    {
+      "group": "employers",
+      "requests": 170,
+      "duration_ms": 174587,
+      "attempted": 32,
+      "successful": 32,
+      "failed": 0,
+      "skipped_empty": 10,
+      "skipped_fresh": 1
+    }
+  ],
+  "onboard": [
+    {
+      "batch": "apl-retry",
+      "requests": 3,
+      "duration_ms": 2472,
+      "attempted": 1,
+      "successful": 1,
+      "failed": 0
+    },
+    {
+      "batch": "apo-retry",
+      "requests": 4,
+      "duration_ms": 3253,
+      "attempted": 1,
+      "successful": 1,
+      "failed": 0
+    },
+    {
+      "batch": "emil-retry",
+      "requests": 2,
+      "duration_ms": 1661,
+      "attempted": 1,
+      "successful": 1,
+      "failed": 0
+    },
+    {
+      "batch": "orca-retry",
+      "requests": 4,
+      "duration_ms": 3257,
+      "attempted": 1,
+      "successful": 1,
+      "failed": 0
+    },
+    {
+      "batch": "set1",
+      "requests": 32,
+      "duration_ms": 6657,
+      "attempted": 15,
+      "successful": 14,
+      "failed": 1
+    },
+    {
+      "batch": "set10",
+      "requests": 17,
+      "duration_ms": 4396,
+      "attempted": 7,
+      "successful": 7,
+      "failed": 0
+    },
+    {
+      "batch": "set11",
+      "requests": 7,
+      "duration_ms": 2444,
+      "attempted": 3,
+      "successful": 3,
+      "failed": 0
+    },
+    {
+      "batch": "set12",
+      "requests": 10,
+      "duration_ms": 2828,
+      "attempted": 5,
+      "successful": 5,
+      "failed": 0
+    },
+    {
+      "batch": "set13",
+      "requests": 5,
+      "duration_ms": 2058,
+      "attempted": 3,
+      "successful": 2,
+      "failed": 1
+    },
+    {
+      "batch": "set2",
+      "requests": 22,
+      "duration_ms": 10268,
+      "attempted": 9,
+      "successful": 9,
+      "failed": 0
+    },
+    {
+      "batch": "set3",
+      "requests": 8,
+      "duration_ms": 3355,
+      "attempted": 5,
+      "successful": 5,
+      "failed": 0
+    },
+    {
+      "batch": "set4",
+      "requests": 34,
+      "duration_ms": 6916,
+      "attempted": 16,
+      "successful": 15,
+      "failed": 1
+    },
+    {
+      "batch": "set5",
+      "requests": 26,
+      "duration_ms": 9006,
+      "attempted": 10,
+      "successful": 10,
+      "failed": 0
+    },
+    {
+      "batch": "set6",
+      "requests": 15,
+      "duration_ms": 5546,
+      "attempted": 4,
+      "successful": 4,
+      "failed": 0
+    },
+    {
+      "batch": "set7",
+      "requests": 16,
+      "duration_ms": 3579,
+      "attempted": 8,
+      "successful": 8,
+      "failed": 0
+    },
+    {
+      "batch": "set8",
+      "requests": 26,
+      "duration_ms": 5889,
+      "attempted": 11,
+      "successful": 11,
+      "failed": 0
+    },
+    {
+      "batch": "set9",
+      "requests": 45,
+      "duration_ms": 12702,
+      "attempted": 21,
+      "successful": 21,
+      "failed": 0
+    },
+    {
+      "batch": "wenko-retry",
+      "requests": 3,
+      "duration_ms": 2608,
+      "attempted": 1,
+      "successful": 1,
+      "failed": 0
+    }
+  ],
+  "runs": [
+    {
+      "run": "51797328290",
+      "snapshot_s": 25,
+      "deploy_s": 29
+    },
+    {
+      "run": "51798157974",
+      "snapshot_s": 30,
+      "deploy_s": 23
+    },
+    {
+      "run": "51800068031",
+      "snapshot_s": 24,
+      "deploy_s": 33
+    },
+    {
+      "run": "51801870589",
+      "snapshot_s": 31,
+      "deploy_s": 26
+    },
+    {
+      "run": "51802832000",
+      "snapshot_s": 31,
+      "deploy_s": 28
+    },
+    {
+      "run": "51803948816",
+      "snapshot_s": 32,
+      "deploy_s": 33
+    },
+    {
+      "run": "51804812675",
+      "snapshot_s": 28,
+      "deploy_s": 27
+    },
+    {
+      "run": "51805698789",
+      "snapshot_s": 26,
+      "deploy_s": 26
+    },
+    {
+      "run": "51806788120",
+      "snapshot_s": 30,
+      "deploy_s": 27
+    },
+    {
+      "run": "51807611123",
+      "snapshot_s": 30,
+      "deploy_s": 32
+    },
+    {
+      "run": "51808468933",
+      "snapshot_s": 26,
+      "deploy_s": 33
+    },
+    {
+      "run": "51809104947",
+      "snapshot_s": 29,
+      "deploy_s": 26
+    }
+  ],
+  "live": {
+    "start": "2026-12-25T15:45:25.272Z",
+    "finish": "2026-12-25T15:46:59.869Z",
+    "hash": "21bef5ebc9f27069c31bd63b891661e8ba62f46e9a738f5ff616747ea61232ab",
+    "total": 707,
+    "confirmed": 707,
+    "failed": [],
+    "dupes": []
+  },
+  "build": {
+    "commit": "38a5f5b",
+    "tests_passed": 288,
+    "build_ms": 6049,
+    "html_pages": 3689,
+    "js_gzip_bytes": 5054,
+    "index_gzip_bytes": 55174,
+    "css_gzip_bytes": 5424
+  }
+}

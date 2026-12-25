@@ -1,12 +1,14 @@
 # MarketingJob Atlas
 
-## Veröffentlichung vom 25.12.2026
+## Zweite Veröffentlichung vom 25.12.2026
 
-[593 aktive Jobs bei 290 Arbeitgebern](https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/) nach dem Abgleich mit dem vorherigen Live-Stand. 85 zusätzliche direkte Arbeitgeberquellen, darunter acht mit interner Prüfung vor der Veröffentlichung. 118 neue Stellen und 50 Abgänge ergeben 68 zusätzliche Angebote. Die Region Ulm/Stuttgart steigt von 61 auf 74 Treffer.
+[707 aktive Jobs bei 344 Arbeitgebern](https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/). Seit dem vorherigen Stand kamen 118 Stellen hinzu. Zwei Fristabläufe und zwei bereinigte Dubletten ergeben netto 114 zusätzliche Stellen. Der Filter Ulm zeigt 19 statt 15 Treffer.
 
-Der tägliche JSON-Import läuft in zwei getrennten Gruppen um 03:17 und 15:17 UTC. Je Lauf gelten weiterhin 300 Requests und acht Minuten. 32 Quellen werden auch ohne Treffer täglich eingeplant. Die übrigen leeren Quellen werden gestaffelt geprüft. Bei den bestehenden Quellen Emil Frey und Rosental sind noch Fehler offen.
+116 weitere Arbeitgeber werden direkt geprüft, darunter 31 mit Bezug zum Raum Ulm oder Biberach. 105 Quellen können nach Prüfung automatisch veröffentlichen, elf liefern interne Prüffälle. WENKO ist wieder aktiviert, Rosental und Emil Frey wurden repariert.
 
-[Prüfbericht und Messwerte](docs/employer-onboarding-2026-12-25.md) · [Cloudflare-Veröffentlichung](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/51790208531)
+Die 380 aktiven Quellen verteilen sich auf vier tägliche Gruppen um 03:17, 09:17, 15:17 und 21:17 UTC. Die Limits pro Import bleiben bei 300 Abrufen und acht Minuten. Auch bei leerem Angebot sind 149 Quellen täglich eingeplant, darunter alle 116 neuen. Für die übrigen leeren Altquellen gilt eine wöchentliche Rotation.
+
+[Prüfbericht](docs/employer-onboarding-2026-12-25-r2.md) · [Cloudflare-Veröffentlichung](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/51809104947) · [Erste Runde](docs/employer-onboarding-2026-12-25.md)
 
 ## Frühere Stände
 
@@ -198,8 +200,9 @@ gh run list --repo ThorfinnThor/marketingjobs-germany --workflow publish.yml --l
 `ci.yml`: PRs, offline, keine Secrets/Deployments. `publish.yml`: main-Code-Push
 baut vorhandene Daten. Manuell mit Refresh oder täglich nach UTC um **03:17**
 für Personio XML (`platforms`), **09:17** für weitere ATS (`networks`),
-**15:17** für übrige Quellen (`employers`) und **21:17** für
-Direktportale und BITE (`regional`) die jeweilige Gruppe
+**15:17** für Partner, Handel, Industrie und die kleinen Listen der Typen
+`iller-positions` und `aplantis-positions` (`employers`) und **21:17** für
+die übrigen Direktportale und BITE (`regional`) die jeweilige Gruppe
 importieren, testen, nur geänderte Daten committen und in derselben Pipeline
 deployen. Nur der Snapshot-Job hat `contents:write`; Publish ist serialisiert.
 Überholter main-Stand wird abgewiesen, kein Force-Push. Öffentliche Build-Hashes
