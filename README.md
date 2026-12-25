@@ -196,8 +196,10 @@ gh run list --repo ThorfinnThor/marketingjobs-germany --workflow publish.yml --l
 ```
 
 `ci.yml`: PRs, offline, keine Secrets/Deployments. `publish.yml`: main-Code-Push
-baut vorhandene Daten. Manuell mit Refresh oder täglich **03:17 UTC** für
-`platforms` und **15:17 UTC** für `employers` die jeweilige Gruppe
+baut vorhandene Daten. Manuell mit Refresh oder täglich nach UTC um **03:17**
+für Personio XML (`platforms`), **09:17** für weitere ATS (`networks`),
+**15:17** für übrige Quellen (`employers`) und **21:17** für
+Direktportale und BITE (`regional`) die jeweilige Gruppe
 importieren, testen, nur geänderte Daten committen und in derselben Pipeline
 deployen. Nur der Snapshot-Job hat `contents:write`; Publish ist serialisiert.
 Überholter main-Stand wird abgewiesen, kein Force-Push. Öffentliche Build-Hashes
@@ -215,7 +217,7 @@ Redirects/DNS werden geprüft, die Verbindung verwendet validierte IPs. Partial/
 Parserfehler gelten nie als erfolgreich leer. Eigene initiale JS-Dateien maximal
 80.000 Bytes gzip, Suchindex ohne Vollbeschreibungen maximal 500.000 Bytes gzip;
 sonst blockiert die Budgetprüfung. Messwerte: `docs/measurements.json`.
-Jahresprojektion als Summe der Importsekunden beider Gruppen × 365 / 60 in Minuten.
+Jahresprojektion als Summe der Importsekunden aller vier Gruppen × 365 / 60 in Minuten.
 Installation/CI/Build/Deployment sowie zusätzliche PR-/Code-Läufe separat rechnen.
 Lokale Messung ist keine GitHub-Abrechnung; keine Gratis-/Indexierungsgarantie.
 Die Kosteneinordnung für tägliche JSON-Updates steht in `docs/costs.md`.

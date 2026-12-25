@@ -26,6 +26,10 @@ export function parseRapunzelFeed(data,s){
  return parseEmployerFeed(data,s,'https://jobs.rapunzel.de/','Rapunzel Naturkost GmbH & Co. KG',
    [/Was Dich erwartet\s*:/i,/Was du mitbringen solltest\s*:/i,/Das bietet Rapunzel\s*:/i]);
 }
+export function parseGrumaFeed(data,s){
+ return parseEmployerFeed(data,s,'https://karriere.gruma.de/','GRUMA Nutzfahrzeuge GmbH',
+   [/Was Du bei uns bewegst/i,/Dein Profil/i,/Was dich bei uns erwartet/i]);
+}
 export function parseAxiansFeed(data,s){
  return parseEmployerFeed(data,s,'https://jobs.axians.de/','Axians Deutschland',
    [/DAS ERWARTET DICH/,/DAS BRINGST DU MIT/,/DARAUF DARFST DU DICH FREUEN/]);
@@ -90,10 +94,10 @@ export function parseTeamviewerDetail(html,r,s){
 }
 
 export async function fetchSouthern(s,client,first,robots,previous,now){
- const expected={'axians-feed':['axians','https://jobs.axians.de/jobs.feed.json'],'rapunzel-feed':['rapunzel-naturkost-gmbh-co-kg','https://jobs.rapunzel.de/jobs.feed.json'],'bergzeit-feed':['bergzeit','https://jobs.bergzeit.de/jobs.feed.json'],'lodenfrey-native':['lodenfrey','https://www.lodenfrey.com/Karriere-l-aktuelle-Jobboerse/'],'teamviewer-native':['teamviewer','https://careers.teamviewer.com/jobs?department=Marketing']}[s.detail_template];
+ const expected={'gruma-feed':['gruma','https://karriere.gruma.de/jobs.feed.json'],'axians-feed':['axians','https://jobs.axians.de/jobs.feed.json'],'rapunzel-feed':['rapunzel-naturkost-gmbh-co-kg','https://jobs.rapunzel.de/jobs.feed.json'],'bergzeit-feed':['bergzeit','https://jobs.bergzeit.de/jobs.feed.json'],'lodenfrey-native':['lodenfrey','https://www.lodenfrey.com/Karriere-l-aktuelle-Jobboerse/'],'teamviewer-native':['teamviewer','https://careers.teamviewer.com/jobs?department=Marketing']}[s.detail_template];
  if(!expected||s.company_id!==expected[0]||s.endpoint!==expected[1])fail('Ungeprüfte süddeutsche Quellenkette');
  if(first.status===304){if(!previous.complete_snapshot)fail('Südquellen:304 ohne vollständigen Snapshot');return{status:'not_modified',jobs:[],etag:previous.etag,last_modified:previous.last_modified};}
- const parseFeed={'axians-feed':parseAxiansFeed,'bergzeit-feed':parseBergzeitFeed,'rapunzel-feed':parseRapunzelFeed}[s.detail_template];
+ const parseFeed={'gruma-feed':parseGrumaFeed,'axians-feed':parseAxiansFeed,'bergzeit-feed':parseBergzeitFeed,'rapunzel-feed':parseRapunzelFeed}[s.detail_template];
  if(parseFeed){const jobs=parseFeed(JSON.parse(first.body),s);return{status:'complete',jobs,raw_count:jobs.length,etag:first.headers.etag||null,last_modified:first.headers['last-modified']||null};}
  const jobs=s.detail_template==='lodenfrey-native'?parseLodenfreyList(first.body,s):parseTeamviewerList(first.body,s),observed_ids=jobs.map(j=>j.id),reused_ids=[],detail_cache={};
  for(let i=0;i<jobs.length;i++){const r=jobs[i];if(!shouldFetchMarketingDetail(r.title))continue;

@@ -4,7 +4,7 @@ Die Laufzeitmessungen stammen vom 25.12.2026. Die historischen Preisbeispiele
 vom 27.10.2026 sind keine Prüfung der Cloudflare- oder GitHub-Rechnung.
 
 Die App speichert ihre geprüften Jobs, Firmen und Quellen als JSON-Snapshots im
-privaten GitHub-Repository. GitHub Actions importiert täglich um 03:17 und 15:17 UTC verschiedene Quellengruppen,
+privaten GitHub-Repository. GitHub Actions importiert täglich um 03:17, 09:17, 15:17 und 21:17 UTC jeweils eine eigene Quellengruppe,
 prüft und versioniert Änderungen und baut vollständige HTML-Seiten sowie einen
 kleinen JSON-Suchindex. Cloudflare veröffentlicht ausschließlich `dist/` als
 Workers Static Assets, ohne Worker-Script, SSR, Datenbank oder Storage-Bindings.

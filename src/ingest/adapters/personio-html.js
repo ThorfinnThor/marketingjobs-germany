@@ -1,6 +1,13 @@
 import { plain } from '../../lib/safe.js';
 // Only the observed Personio career-page template. Never follow arbitrary links.
 export function parsePersonioBoard(html,source) {
+  // The Götz board currently has an explicit empty state. A missing group,
+  // translated message in a script, or conflicting job card is not enough.
+  if(source.company_id==='carl-goetz-gmbh'&&source.board_url==='https://carl-goetz-gmbh.jobs.personio.de/'&&
+     html.includes('<title>Jobs bei Carl Götz Unternehmensgruppe</title>')&&
+     html.includes('href="https://www.carlgoetz.de/impressum"')&&
+     /<p class="[^"]*\bno-jobs-title">Derzeit keine offenen Positionen<\/p>/.test(html)&&
+     !/<(?:a|span)\b[^>]*(?:job-box|jobsGroupCount|href="\/job\/)/i.test(html))return [];
   const counts=[...html.matchAll(/<span\b[^>]*class="[^"]*jobsGroupCount[^"]*"[^>]*>(\d+)<\/span>/gi)].map(m=>+m[1]);
   const jobs=[...html.matchAll(/<a\b[^>]*class="[^"]*job-box[^"]*"[^>]*href="(\/job\/[\w-]+)"[^>]*>([\s\S]*?)<\/a>/gi)].map(([,path,block])=>{
     const title=plain(block.match(/<h3\b[^>]*>([\s\S]*?)<\/h3>/i)?.[1]);
@@ -21,6 +28,16 @@ function observedNativeDetail(html,raw,source){
   };
   if(!actual||actual.origin!==expected.origin||actual.pathname!==expected.pathname||title!==raw.title||!html.includes(`href="/job/${raw.id}/apply"`))throw new Error('Personio-HTML Detailidentität nicht bestätigt');
   const description=section(/<div\b[^>]*class="page_jobDescription__[^"]*"[^>]*>/g),place=plain(section(/<div\b[^>]*class="[^"]*JobAttributes_jobMetaItemLocation__[^"]*"[^>]*>/g));
+  if(source.detail_template==='orca-native-personio'){
+    const parts=plain(description).replace(/\s+/g,' ').match(/Deine Aufgaben (.{40,}?) Dein Profil (.{30,}?) Warum wir\?/i);
+    if(source.company_id!=='orca-group'||expected.origin!=='https://orca-group.jobs.personio.com'||
+       expected.pathname!=='/job/'+raw.id||!parts||place.trim()!=='München oder Großraum Rosenheim'||
+       !plain(html).replace(/\s+/g,' ').includes('Vollzeit Festanstellung Auf diese Stelle bewerben'))
+      throw new Error('Orca: Arbeitsort, Umfang oder Aufgaben unklar');
+    return {...raw,locations:[{city:'München',country:'DE',region:'Bayern'},{city:'Großraum Rosenheim',country:'DE',region:'Bayern'}],
+      description:'Deine Aufgaben:\n'+parts[1]+'\nDein Profil:\n'+parts[2],
+      remote_type:null,employment_type:'Vollzeit',date_posted:null,valid_through:null};
+  }
   if(source.detail_template==='apo-native-personio'){
     const body=plain(description).replace(/\s+/g,' ');
     const parts=body.match(/Deine Aufgaben bei uns (.{40,}?) Das bringst du mit (.{30,}?) Das bieten wir dir/i);
@@ -41,7 +58,7 @@ export function parsePersonioDetail(html,raw,source={}) {
   const records=blocks.flatMap(([,text])=>{const v=JSON.parse(text);return Array.isArray(v)?v:v['@graph']||[v];});
   const job=records.find(j=>j['@type']==='JobPosting');
   if(!job?.title||!job.description){
-    if(['verified-native-personio','apo-native-personio'].includes(source.detail_template))return observedNativeDetail(html,raw,source);
+    if(['verified-native-personio','apo-native-personio','orca-native-personio'].includes(source.detail_template))return observedNativeDetail(html,raw,source);
     throw new Error('Personio-Detail ohne JobPosting-Inhalt');
   }
   if(plain(job.title)!==raw.title)throw new Error('Titelkonflikt Personio-Board/Detail');

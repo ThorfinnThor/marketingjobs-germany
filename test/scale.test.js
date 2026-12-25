@@ -102,6 +102,19 @@ test('observed native Personio detail fallback requires explicit approval and ma
   const parsed=parsePersonioDetail(html,row,{detail_template:'verified-native-personio'});assert.deepEqual(parsed.locations,['Hamburg']);assert.doesNotMatch(parsed.description,/Unrelated SQL/);
   assert.throws(()=>parsePersonioDetail(html.replace('/job/42?','/job/43?'),row,{detail_template:'verified-native-personio'}),/identität/i);
 });
+test('Orca keeps two alternative locations on one job and validates the application and sections',()=>{
+  const source={detail_template:'orca-native-personio',company_id:'orca-group'};
+  const job={id:'91',url:'https://orca-group.jobs.personio.com/job/91',title:'Content Marketing Manager'};
+  const html='<link rel="canonical" href="'+job.url+'?language=de"><h1 class="job-position-title">'+job.title+'</h1>'+
+    '<div class="JobAttributes_jobMetaItemLocation__test">München oder Großraum Rosenheim</div> Vollzeit Festanstellung Auf diese Stelle bewerben <a href="/job/91/apply">Bewerben</a>'+
+    '<div class="page_jobDescription__test">Deine Aufgaben Du koordinierst Inhalte und wertest Kampagnen aus. Dein Profil Erfahrung mit Content und Webanalyse. Warum wir? SQL</div>';
+  const parse=h=>parsePersonioDetail(h,job,source);
+  assert.deepEqual(parse(html).locations.map(l=>l.city),['München','Großraum Rosenheim']);
+  assert.doesNotMatch(parse(html).description,/SQL/);
+  assert.throws(()=>parse(html.replace('München','Wien')),/Arbeitsort/);
+  assert.throws(()=>parse(html.replace('/91/apply','/92/apply')),/identität/);
+  assert.throws(()=>parse(html.replace('Dein Profil','Erfahrung')),/Aufgaben/);
+});
 test('apo.com checks the workplace, application and actual work arrangement before importing',()=>{
   const source={detail_template:'apo-native-personio',company_id:'apo'};
   const job={id:'82',url:'https://apo.jobs.personio.de/job/82',title:'Marketing Manager'};

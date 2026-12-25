@@ -1,6 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {parseRapunzelFeed} from '../src/ingest/adapters/southern-expansion.js';
+import {parseRapunzelFeed,parseGrumaFeed} from '../src/ingest/adapters/southern-expansion.js';
+import {parsePersonioBoard} from '../src/ingest/adapters/personio-html.js';
+import {locations} from '../src/lib/geo.js';
 import {fetchBoard} from '../src/ingest/adapters/index.js';
 import {parsePersonio} from '../src/ingest/adapters/personio.js';
 import {parseGreenhouse} from '../src/ingest/adapters/greenhouse.js';
@@ -25,6 +27,40 @@ const fixture=()=>({
     description:'Was Dich erwartet: Budgets für Google Ads verwalten. Was du mitbringen solltest: Sicherer Umgang mit Meta Ads. Das bietet Rapunzel: HubSpot',
     employmentType:['OTHER']
   }}]
+});
+
+test('Gruma accepts the complete first-party feed and separates job requirements from benefits',()=>{
+ const origin='https://karriere.gruma.de/',s={board_url:origin,allowed_hosts:['karriere.gruma.de']};
+ const data=fixture(),j=data.dataFeedElement[0].item;
+ data.meta.source=origin;
+ j.hiringOrganization.name='GRUMA Nutzfahrzeuge GmbH';
+ j.url=origin+'jobs/123/Test/';
+ j['@id']=j.url+'#jobposting';
+ j.jobLocation.address.addressLocality='Affing';
+ j.description='Was Du bei uns bewegst Planung von Kampagnen mit Google Ads. Dein Profil Erfahrung mit Meta Ads und Tracking. Was dich bei uns erwartet HubSpot';
+ const [row]=parseGrumaFeed(data,s);
+ assert.match(row.description,/Google Ads/);
+ assert.doesNotMatch(row.description,/HubSpot/);
+ assert.equal(row.locations[0].city,'Affing');
+ assert.equal(row.valid_through,j.validThrough);
+ assert.throws(()=>parseGrumaFeed({...data,nextPage:2},s));
+ j.hiringOrganization.name='Unverified';
+ assert.throws(()=>parseGrumaFeed(data,s));
+});
+
+test('Carl Götz requires the verified empty page, not missing markup or a conflicting card',()=>{
+ const s={company_id:'carl-goetz-gmbh',board_url:'https://carl-goetz-gmbh.jobs.personio.de/'};
+ const page='<title>Jobs bei Carl Götz Unternehmensgruppe</title><p class="no-jobs-title">Derzeit keine offenen Positionen</p><a href="https://www.carlgoetz.de/impressum">Impressum</a>';
+ assert.deepEqual(parsePersonioBoard(page,s),[]);
+ assert.throws(()=>parsePersonioBoard(page.replace('keine offenen','einige offene'),s));
+ assert.throws(()=>parsePersonioBoard(page+'<a href="/job/123">Job</a>',s));
+ assert.throws(()=>parsePersonioBoard(page,{...s,company_id:'other'}));
+});
+
+test('English state names in a German ATS must still match the Munich region',()=>{
+ const places=locations([{city:'Gräfelfing',country:'DE',region:'Bavaria'}]);
+ assert.equal(places[0].region,'Bayern');
+ assert.ok(inMunichRegion({locations:places}));
 });
 
 test('Rapunzel keeps the actual location, deadline and only role evidence',()=>{

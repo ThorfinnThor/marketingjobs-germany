@@ -11,8 +11,17 @@ import {normalizeJob} from '../src/lib/normalize.js';
 test('daily workflow crons partition enabled sources exactly once and use one bounded refresh step',async()=>{
  const workflow=await readFile(new URL('../.github/workflows/publish.yml',import.meta.url),'utf8');
  const times=[...workflow.matchAll(/- cron: '([^']+)'/g)].map(m=>m[1]);
- assert.equal(times.length,2);
- assert.deepEqual(times.map(t=>resolveGroup(t)),['platforms','employers']);
+ assert.deepEqual(times.map(t=>resolveGroup(t)),['platforms','networks','employers','regional']);
+ for(const t of times){
+   const group=resolveGroup(t);
+   assert.ok(workflow.includes('          - '+group+'\n'));
+   assert.equal(resolveGroup('',group),group);
+ }
+ assert.equal(dailyGroup({ats:'personio'}),'platforms');
+ assert.equal(dailyGroup({ats:'personio-html'}),'networks');
+ assert.equal(dailyGroup({ats:'bite-public'}),'regional');
+ assert.equal(dailyGroup({ats:'native-approved'}),'regional');
+ assert.equal(dailyGroup({ats:'arbeitnow-api'}),'employers');
  assert.match(workflow,/ATLAS_SCHEDULE: \$\{\{ github\.event\.schedule \}\}/);
  assert.equal((workflow.match(/run: npm run ingest/g)||[]).length,1);
  const sources=JSON.parse(await readFile(new URL('../data/sources.json',import.meta.url),'utf8'));

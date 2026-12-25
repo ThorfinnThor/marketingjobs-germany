@@ -56,7 +56,9 @@ export function explicitGermanRemote(title,description) {
 export function locations(raw) {
   const values = (raw || []).map(v => typeof v === 'string' ? {label:v} : v).filter(Boolean);
   const found = [];
-  for (const value of values) {
+  for (const rawValue of values) {
+    // International ATS feeds can send English state names with German cities.
+    const value=/^Bavaria$/i.test(rawValue.region)?{...rawValue,region:'Bayern'}:rawValue;
     const text = keyText([value.label,value.city].filter(Boolean).join(' ')).replace(/\(bei [^)]*\)/g,'');
     const country = value.country ? (/^(de|deu|germany|deutschland)$/i.test(value.country) ? 'DE' : value.country) : null;
     if(!country && /\b(?:united states|usa|new hampshire|united kingdom|australia|canada|switzerland|schweiz|france|frankreich|netherlands|nederland|niederlande|austria|osterreich)\b/.test(text) && !/\b(?:germany|deutschland)\b/.test(text))continue;

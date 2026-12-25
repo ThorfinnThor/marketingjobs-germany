@@ -26,14 +26,18 @@ on:
         options:
           - all
           - platforms
+          - networks
           - employers
+          - regional
       force_deploy:
         description: Deploy even if public content is unchanged
         type: boolean
         default: false
   schedule:
     - cron: '17 3 * * *'
+    - cron: '17 9 * * *'
     - cron: '17 15 * * *'
+    - cron: '17 21 * * *'
 permissions:
   contents: read
 concurrency:

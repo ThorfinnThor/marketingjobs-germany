@@ -367,6 +367,22 @@
     "employer_type": "manufacturing"
   },
   {
+    "id": "caelistic",
+    "slug": "caelistic",
+    "name": "CAELISTIC Ulm GmbH",
+    "website": "https://www.caelistic.de/",
+    "careers_url": "https://www.caelistic.de/karriere/",
+    "employer_type": "healthcare"
+  },
+  {
+    "id": "carl-goetz-gmbh",
+    "slug": "carl-goetz-gmbh",
+    "name": "Carl Götz Unternehmensgruppe",
+    "website": "https://www.carlgoetz.de/",
+    "careers_url": "https://www.carlgoetz.de/karriere",
+    "employer_type": "trade"
+  },
+  {
     "id": "carl-walther",
     "slug": "carl-walther",
     "name": "Carl Walther GmbH & Co. Produktions KG",
@@ -5182,9 +5198,9 @@
     "id": "feed-55cb8d8df90a91a0",
     "name": "Kijimea",
     "slug": "kijimea-4a2d81",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "consumer_brand",
+    "website": "https://www.kijimea.de/",
+    "careers_url": "https://career.kijimea.de/",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -13907,6 +13923,22 @@
     "careers_url": "https://www.getyourguide.careers/open-roles"
   },
   {
+    "id": "glorious",
+    "slug": "glorious",
+    "name": "Glorious Art",
+    "website": "https://glorious-art.de/",
+    "careers_url": "https://glorious-art.de/jobs/",
+    "employer_type": "consumer_brand"
+  },
+  {
+    "id": "gruma",
+    "slug": "gruma",
+    "name": "GRUMA Nutzfahrzeuge GmbH",
+    "website": "https://www.gruma.de/",
+    "careers_url": "https://www.gruma.de/",
+    "employer_type": "industrial_services"
+  },
+  {
     "id": "haefft",
     "slug": "haefft",
     "name": "Häfft-Verlag GmbH",
@@ -14011,6 +14043,14 @@
     "employer_type": "digital_services"
   },
   {
+    "id": "indutec-holding-gmbh",
+    "slug": "indutec-holding-gmbh",
+    "name": "Indutec International Holding GmbH & Co. KG",
+    "website": "https://www.indutec-holding.de/",
+    "careers_url": "https://www.indutec-holding.de/karriere.html",
+    "employer_type": "industrial_services"
+  },
+  {
     "id": "ingenics",
     "slug": "ingenics",
     "name": "Ingenics AG",
@@ -14073,6 +14113,14 @@
     "employer_type": "fintech",
     "website": "https://www.iwoca.co.uk/",
     "careers_url": "https://www.iwoca.co.uk/careers"
+  },
+  {
+    "id": "ixon",
+    "slug": "ixon",
+    "name": "IXON B.V.",
+    "website": "https://www.ixon.cloud/de/",
+    "careers_url": "https://careers.ixon.cloud/",
+    "employer_type": "technology"
   },
   {
     "id": "jobicy",
@@ -14298,12 +14346,36 @@
     "careers_url": "https://www.mawave.com/careers"
   },
   {
+    "id": "medien-bayern",
+    "slug": "medien-bayern",
+    "name": "Medien.Bayern GmbH",
+    "website": "https://medien-bayern.de/",
+    "careers_url": "https://medien-bayern.de/",
+    "employer_type": "publishing"
+  },
+  {
+    "id": "mediengruppe-bayern-gmbh",
+    "slug": "mediengruppe-bayern-gmbh",
+    "name": "Mediengruppe Bayern GmbH",
+    "website": "https://www.mediengruppe-bayern.de/",
+    "careers_url": "https://www.mediengruppe-bayern.de/",
+    "employer_type": "publishing"
+  },
+  {
     "id": "meinlschmidt",
     "slug": "meinlschmidt",
     "name": "Meinlschmidt Unternehmensgruppe",
     "website": "https://meinlschmidt.de/",
     "careers_url": "https://meinlschmidt.de/karriere/",
     "employer_type": "retail"
+  },
+  {
+    "id": "meistro",
+    "slug": "meistro",
+    "name": "meistro GmbH",
+    "website": "https://www.meistro.de/",
+    "careers_url": "https://www.meistro.de/arbeiten-bei-meistro/",
+    "employer_type": "energy"
   },
   {
     "id": "mercanis",
@@ -14418,6 +14490,14 @@
     "careers_url": "https://naturtreu.de/pages/karriere"
   },
   {
+    "id": "ncs-gmbh",
+    "slug": "ncs-gmbh",
+    "name": "NCS Netzwerke Computer Service GmbH",
+    "website": "https://www.ncs.de/",
+    "careers_url": "https://www.ncs.de/stellenanzeige/it-dispatcher-w-m-d/",
+    "employer_type": "technology"
+  },
+  {
     "id": "netzstrategen",
     "name": "netzstrategen",
     "slug": "netzstrategen",
@@ -14440,6 +14520,14 @@
     "website": "https://nexis-secure.com/",
     "careers_url": "https://nexis-secure.com/company/career/",
     "employer_type": "software"
+  },
+  {
+    "id": "nvision-quantum-technologies",
+    "slug": "nvision-quantum-technologies",
+    "name": "NVision Quantum Technologies GmbH",
+    "website": "https://www.nvision-quantum.com/",
+    "careers_url": "https://www.nvision-quantum.com/",
+    "employer_type": "technology"
   },
   {
     "id": "ogilvy-germany",
@@ -14488,6 +14576,14 @@
     "website": "https://www.online-rebellion.de/",
     "careers_url": "https://www.online-rebellion.de/jobs/",
     "employer_type": "agency"
+  },
+  {
+    "id": "orca-group",
+    "slug": "orca-group",
+    "name": "Orca Group GmbH",
+    "website": "https://www.orca.group/",
+    "careers_url": "https://www.orca.group/karriere/",
+    "employer_type": "software"
   },
   {
     "id": "outdooractive",
@@ -14626,6 +14722,14 @@
     "careers_url": "https://www.provitex.de/karriere"
   },
   {
+    "id": "proway",
+    "slug": "proway",
+    "name": "Proway GmbH",
+    "website": "https://www.proway.de/",
+    "careers_url": "https://www.proway.de/karriere",
+    "employer_type": "technology"
+  },
+  {
     "name": "PUK agency",
     "id": "puk-agency",
     "slug": "puk-agency",
@@ -14760,6 +14864,14 @@
     "employer_type": "manufacturing",
     "website": "https://www.roma.de/",
     "careers_url": "https://www.roma.de/karriere/stellenangebote"
+  },
+  {
+    "id": "ropa-gmbh",
+    "slug": "ropa-gmbh",
+    "name": "ropa GmbH",
+    "website": "https://www.ropa.de/",
+    "careers_url": "https://www.ropa.de/karriere/stellenangebote/?p=994331",
+    "employer_type": "technology"
   },
   {
     "id": "rosental-organics",
@@ -15023,6 +15135,14 @@
     "website": "https://surftown.de/",
     "careers_url": "https://surftown.de/de/jobs",
     "employer_type": "digital_services"
+  },
+  {
+    "id": "swarco",
+    "slug": "swarco",
+    "name": "SWARCO",
+    "website": "https://www.swarco.com/",
+    "careers_url": "https://www.swarco.com/de/karriere",
+    "employer_type": "manufacturing"
   },
   {
     "id": "swu",

@@ -9950,5 +9950,503 @@
     "robots_url": "https://api.ashbyhq.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:14:52.878Z",
     "verified_at": "2026-12-25T14:14:52.878Z"
+  },
+  {
+    "id": "caelistic-direct",
+    "company_id": "caelistic",
+    "ats": "recruitee",
+    "board_url": "https://caelisticgroup.recruitee.com/",
+    "endpoint": "https://caelisticgroup.recruitee.com/api/offers.xml",
+    "board_identifier": "caelisticgroup",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "allowed_hosts": [
+      "caelisticgroup.recruitee.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.caelistic.de/karriere/",
+      "target": "https://caelisticgroup.recruitee.com/",
+      "method": "Employer links directly to the Recruitee board. Checked employer identity, public XML board, locations and posting URLs."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:30:19.509Z",
+    "terms_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "terms_urls": [
+      "https://www.caelistic.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked website copyright notice and separate Recruitee publication feed. Do not copy website works. Only structured hiring facts and direct URLs. Both workplaces belong to the same position. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://caelisticgroup.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "verified_at": "2026-12-25T14:30:19.509Z"
+  },
+  {
+    "id": "nvision-quantum-technologies-direct",
+    "company_id": "nvision-quantum-technologies",
+    "ats": "personio-html",
+    "board_identifier": "nvision-quantum-technologies",
+    "board_url": "https://nvision-quantum-technologies.jobs.personio.de/",
+    "endpoint": "https://nvision-quantum-technologies.jobs.personio.de/",
+    "allowed_hosts": [
+      "nvision-quantum-technologies.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.nvision-quantum.com/",
+      "target": "https://nvision-quantum-technologies.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:30:19.509Z",
+    "terms_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "terms_urls": [
+      "https://www.nvision-quantum.com/legal/imprint",
+      "https://www.nvision-quantum.com/legal/cookie-notice"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Copyright clause covers use of works beyond copyright exceptions. No copying of original text, works, logos or images. Only recruitment facts from the separate Personio portal. XML unavailable. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://nvision-quantum-technologies.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "verified_at": "2026-12-25T14:30:19.509Z"
+  },
+  {
+    "id": "carl-goetz-gmbh-direct",
+    "company_id": "carl-goetz-gmbh",
+    "ats": "personio-html",
+    "board_identifier": "carl-goetz-gmbh",
+    "board_url": "https://carl-goetz-gmbh.jobs.personio.de/",
+    "endpoint": "https://carl-goetz-gmbh.jobs.personio.de/",
+    "allowed_hosts": [
+      "carl-goetz-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.carlgoetz.de/karriere",
+      "target": "https://carl-goetz-gmbh.jobs.personio.de/",
+      "method": "Employer careers page embeds this exact Personio tenant. The board explicitly states that no jobs are open and links back to the Neu-Ulm employer imprint. Historical vacancies excluded."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:30:19.509Z",
+    "terms_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "terms_urls": [
+      "https://www.carlgoetz.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://carl-goetz-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "verified_at": "2026-12-25T14:30:19.509Z"
+  },
+  {
+    "id": "indutec-holding-gmbh-direct",
+    "company_id": "indutec-holding-gmbh",
+    "ats": "personio",
+    "board_identifier": "indutec-holding-gmbh",
+    "board_url": "https://indutec-holding-gmbh.jobs.personio.de/",
+    "endpoint": "https://indutec-holding-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "indutec-holding-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.indutec-holding.de/karriere.html",
+      "target": "https://indutec-holding-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:30:19.509Z",
+    "terms_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "terms_urls": [
+      "https://www.indutec-holding.de/impressum.html"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://indutec-holding-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "verified_at": "2026-12-25T14:30:19.509Z"
+  },
+  {
+    "id": "glorious-direct",
+    "company_id": "glorious",
+    "ats": "personio",
+    "board_identifier": "glorious",
+    "board_url": "https://glorious.jobs.personio.de/",
+    "endpoint": "https://glorious.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "glorious.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://glorious-art.de/jobs/",
+      "target": "https://glorious.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:30:19.509Z",
+    "terms_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "terms_urls": [
+      "https://glorious-art.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://glorious.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "verified_at": "2026-12-25T14:30:19.509Z"
+  },
+  {
+    "id": "proway-direct",
+    "company_id": "proway",
+    "ats": "softgarden",
+    "board_url": "https://proway.softgarden.io/vacancies",
+    "endpoint": "https://proway.softgarden.io/vacancies",
+    "board_identifier": "proway",
+    "allowed_hosts": [
+      "proway.softgarden.io"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.proway.de/karriere",
+      "target": "https://proway.softgarden.io/job/55927582",
+      "method": "Company links directly to this Softgarden posting, whose imprint links to this complete vacancies board. Matching employer and vacancy IDs checked."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:30:19.509Z",
+    "terms_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "terms_urls": [
+      "https://www.proway.de/impressum",
+      "https://proway.softgarden.io/imprint"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://proway.softgarden.io/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "verified_at": "2026-12-25T14:30:19.509Z"
+  },
+  {
+    "id": "ixon-direct",
+    "company_id": "ixon",
+    "ats": "recruitee",
+    "board_url": "https://ixonbv.recruitee.com/",
+    "endpoint": "https://ixonbv.recruitee.com/api/offers.xml",
+    "board_identifier": "ixonbv",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "allowed_hosts": [
+      "ixonbv.recruitee.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://careers.ixon.cloud/",
+      "target": "https://ixonbv.recruitee.com/",
+      "method": "Employer links directly to the Recruitee board. Checked employer identity, public XML board, locations and posting URLs."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:30:19.509Z",
+    "terms_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "terms_urls": [
+      "https://www.ixon.cloud/general-terms-and-conditions",
+      "https://www.ixon.cloud/legal"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Products and hardware terms reviewed. Only the employer recruitment feed is used. Ulm listed explicitly in the DE office field of the Southern Germany vacancy. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://ixonbv.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "verified_at": "2026-12-25T14:30:19.509Z"
+  },
+  {
+    "id": "ncs-gmbh-direct",
+    "company_id": "ncs-gmbh",
+    "ats": "personio",
+    "board_identifier": "ncs-gmbh",
+    "board_url": "https://ncs-gmbh.jobs.personio.de/",
+    "endpoint": "https://ncs-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "ncs-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.ncs.de/stellenanzeige/it-dispatcher-w-m-d/",
+      "target": "https://ncs-gmbh.jobs.personio.de/job/2939029/apply",
+      "method": "Current official NCS IT Dispatcher vacancy links directly to the same Personio ID 2939029 on this board. Employer imprint and office locations confirmed. Use listed locations, not the Ulm site as a default."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:30:19.509Z",
+    "terms_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "terms_urls": [
+      "https://www.ncs.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://ncs-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "verified_at": "2026-12-25T14:30:19.509Z"
+  },
+  {
+    "id": "swarco-direct",
+    "company_id": "swarco",
+    "ats": "personio",
+    "board_identifier": "swarco",
+    "board_url": "https://swarco.jobs.personio.de/",
+    "endpoint": "https://swarco.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "swarco.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.swarco.com/de/karriere",
+      "target": "https://swarco.jobs.personio.de/?language=de&hide_header=true",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:30:19.509Z",
+    "terms_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "terms_urls": [
+      "https://www.swarco.com/de/impressum",
+      "https://www.swarco.com/de/agbs"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Company imprint and commercial terms for products reviewed. Only the separate linked public employer feed is used. Exclude positions outside Germany. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://swarco.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "verified_at": "2026-12-25T14:30:19.509Z"
+  },
+  {
+    "id": "ropa-gmbh-direct",
+    "company_id": "ropa-gmbh",
+    "ats": "personio",
+    "board_identifier": "ropa-gmbh",
+    "board_url": "https://ropa-gmbh.jobs.personio.de/",
+    "endpoint": "https://ropa-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "ropa-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.ropa.de/karriere/stellenangebote/?p=994331",
+      "target": "https://ropa-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:30:19.509Z",
+    "terms_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "terms_urls": [
+      "https://www.ropa.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://ropa-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "verified_at": "2026-12-25T14:30:19.509Z"
+  },
+  {
+    "id": "meistro-direct",
+    "company_id": "meistro",
+    "ats": "personio",
+    "board_identifier": "meistrogmbh",
+    "board_url": "https://meistrogmbh.jobs.personio.com/",
+    "endpoint": "https://meistrogmbh.jobs.personio.com/xml",
+    "allowed_hosts": [
+      "meistrogmbh.jobs.personio.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.meistro.de/arbeiten-bei-meistro/",
+      "target": "https://meistrogmbh.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:30:19.509Z",
+    "terms_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "terms_urls": [
+      "https://www.meistro.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://meistrogmbh.jobs.personio.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "verified_at": "2026-12-25T14:30:19.509Z"
+  },
+  {
+    "id": "mediengruppe-bayern-gmbh-direct",
+    "company_id": "mediengruppe-bayern-gmbh",
+    "ats": "personio",
+    "board_identifier": "mediengruppe-bayern-gmbh",
+    "board_url": "https://mediengruppe-bayern-gmbh.jobs.personio.de/",
+    "endpoint": "https://mediengruppe-bayern-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "mediengruppe-bayern-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.mediengruppe-bayern.de/",
+      "target": "https://mediengruppe-bayern-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:30:19.509Z",
+    "terms_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "terms_urls": [
+      "https://www.mediengruppe-bayern.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://mediengruppe-bayern-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "verified_at": "2026-12-25T14:30:19.509Z",
+    "location_evidence": [
+      {
+        "label": "Passau Medienzentrum",
+        "city": "Passau",
+        "region": "Bayern",
+        "country": "DE",
+        "verified_at": "2026-12-25T14:30:19.513Z",
+        "evidence_url": "https://mediengruppe-bayern-gmbh.jobs.personio.de/job/2649727",
+        "reason": "Board lists the Passau media centre alongside Bamberg and other offices. Only this label maps to Passau in Bavaria."
+      }
+    ]
+  },
+  {
+    "id": "medien-bayern-direct",
+    "company_id": "medien-bayern",
+    "ats": "personio",
+    "board_identifier": "medien-bayern",
+    "board_url": "https://medien-bayern.jobs.personio.de/",
+    "endpoint": "https://medien-bayern.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "medien-bayern.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://medien-bayern.de/",
+      "target": "https://medien-bayern.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:30:19.509Z",
+    "terms_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "terms_urls": [
+      "https://medien-bayern.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://medien-bayern.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "verified_at": "2026-12-25T14:30:19.509Z"
+  },
+  {
+    "id": "kijimea-direct",
+    "company_id": "feed-55cb8d8df90a91a0",
+    "ats": "ashby",
+    "board_identifier": "kijimea",
+    "board_url": "https://jobs.ashbyhq.com/kijimea",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/kijimea",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://career.kijimea.de/",
+      "target": "https://jobs.ashbyhq.com/kijimea?utm_source=0GOKmgdOpd",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:30:19.509Z",
+    "terms_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "terms_urls": [
+      "https://www.kijimea.de/policies/terms-of-service",
+      "https://www.kijimea.de/policies/legal-notice",
+      "https://career.kijimea.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Synformulas named in the shop and careers imprint. Product terms reviewed separately. Use the Kijimea brand and the separate employer feed, no shop content. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "verified_at": "2026-12-25T14:30:19.509Z"
+  },
+  {
+    "id": "orca-group-direct",
+    "company_id": "orca-group",
+    "ats": "personio-html",
+    "board_identifier": "orca-group",
+    "board_url": "https://orca-group.jobs.personio.com/",
+    "endpoint": "https://orca-group.jobs.personio.com/",
+    "allowed_hosts": [
+      "orca-group.jobs.personio.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.orca.group/karriere/",
+      "target": "https://orca-group.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:30:19.509Z",
+    "terms_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "terms_urls": [
+      "https://www.orca.group/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://orca-group.jobs.personio.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "verified_at": "2026-12-25T14:30:19.509Z",
+    "detail_template": "orca-native-personio"
+  },
+  {
+    "id": "gruma-direct",
+    "company_id": "gruma",
+    "ats": "native-approved",
+    "board_url": "https://karriere.gruma.de/",
+    "board_identifier": "gruma",
+    "detail_template": "gruma-feed",
+    "allowed_hosts": [
+      "karriere.gruma.de"
+    ],
+    "endpoint": "https://karriere.gruma.de/jobs.feed.json",
+    "official_link_evidence": {
+      "url": "https://www.gruma.de/",
+      "target": "https://karriere.gruma.de/",
+      "method": "Employer links this portal. Its HTML head explicitly advertises an alternate application/feed+json URL, unfiltered JobPosting DataFeed with direct application pages. Verified 46 unique job identities and the two relevant role templates."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:30:19.509Z",
+    "terms_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "terms_urls": [
+      "https://www.gruma.de/impressum/",
+      "https://gruma.softgarden.io/imprint"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Both imprints reserve rights to original text and graphics. No such content may be reproduced. Index individual vacancy facts from the dedicated alternate structured feed only. No original copy, quotes, imagery or logos; generate independent summaries. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://karriere.gruma.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:30:19.509Z",
+    "verified_at": "2026-12-25T14:30:19.509Z"
   }
 ]

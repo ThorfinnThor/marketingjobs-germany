@@ -39,7 +39,7 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   // provenance is checked on onboarding; don't fetch the home page every day.
   if(source.ats==='regional-commerce'&&source.detail_template==='decathlon-public')return fetchCommerce(source,client,null,checkRobots,previous,now);
   const headers={};
-  const completeFeed=source.ats==='native-approved'&&['bergzeit-feed','rapunzel-feed','axians-feed'].includes(source.detail_template);
+  const completeFeed=source.ats==='native-approved'&&['bergzeit-feed','rapunzel-feed','axians-feed','gruma-feed'].includes(source.detail_template);
   const detailBoard=!completeFeed&&['personio-html','smarketer-html','softgarden','united-internet-html','native-approved','regional-native','bite-public','employer-native','trade-industry','regional-commerce'].includes(source.ats);
   if(!detailBoard&&previous.complete_snapshot && previous.etag) headers['if-none-match']=previous.etag;
   else if(!detailBoard&&previous.complete_snapshot && previous.last_modified) headers['if-modified-since']=previous.last_modified;
