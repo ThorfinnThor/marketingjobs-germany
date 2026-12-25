@@ -36,6 +36,10 @@ export function roleTasks(description) {
 
 export function classify(title, description = '') {
   const t = plain(title), tasks = roleTasks(description), reasons = [];
+  // CRM in an ERP implementation title can mean software configuration.
+  if(/\bCRM\b/i.test(t)&&/\b(?:SAP|S\/4HANA)\b/i.test(t)&&/consultant|berater/i.test(t)&&
+      !/campaign|kampagn|marketing|lifecycle|retention/i.test(t))
+    return {decision:'review',category:null,confidence:0.3,reasons:['SAP-Beratung mit CRM-Bezug, Marketingverantwortung unklar'],version:'marketing-de-en-v5'};
   if(/\bCMO\b/i.test(t)&&/contract manufactur|auftragsfertig/i.test(t))return {decision:'reject',category:null,confidence:0.99,reasons:['CMO bezeichnet hier Contract Manufacturing, keine Marketingrolle'],version:'marketing-de-en-v5'};
   if(/initiativbewerbung|speculative application|open application|talent\s*(?:pool|community)|future (?:talent|opportunities)/i.test(t))return {decision:'reject',category:null,confidence:0.99,reasons:['Talentpool/Initiativbewerbung ohne konkrete offene Stelle'],version:'marketing-de-en-v5'};
   const excluded = /\b(?:software|backend|frontend|full[ -]?stack|performance|growth)\s+(?:engineer|developer)|\b(?:sales|vertrieb|recruit(?:er|ing)|talent acquisition|public relations|event manager|people.{0,5}culture|HR.{0,5}office)\b/i;

@@ -24078,5 +24078,589 @@
       "board_size": 76,
       "eligible_before_dedup": 4
     }
+  },
+  {
+    "company_id": "cortex-biophysik",
+    "name": "CORTEX Biophysik GmbH",
+    "employer_type": "medical_technology",
+    "official_website": "https://www.htp-maximum.de/",
+    "careers_url": "https://www.htp-maximum.de/jobs/",
+    "ats": "bite-public",
+    "board_identifier": "htp-maximum:main-listing",
+    "board_url": "https://www.htp-maximum.de/jobs/",
+    "endpoint": "https://cs-assets.b-ite.com/htp-maximum/jobs-api/main-listing.min.js",
+    "source_id": "cortex-biophysik-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.htp-maximum.de/jobs/",
+      "target": "https://cs-assets.b-ite.com/htp-maximum/jobs-api/main-listing.min.js",
+      "method": "Parent HTP Maximum embeds its main-listing on the group recruitment page. Loader https://static.b-ite.com/jobs-api/loader-v1/api-loader-v1.min.js selects this configuration, with the published htp filter. Accept only CORTEX employer names confirmed in the board record, structured job detail and heading."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:08:44.929Z",
+      "urls": [
+        "https://www.htp-maximum.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Only vacancies of this subsidiary. The separate HTP Maximum and MBRC employers must not inherit CORTEX as workplace or hiring organization. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Leipzig",
+      "url": "https://www.htp-maximum.de/jobs/"
+    },
+    "example_role": {
+      "title": "Marketing & Growth Manager (m/w/d)",
+      "evidence_url": "https://jobs.htp-maximum.de/jobposting/9b90a3d11dfdc6af407cc374091271ea5f0a13a70",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "cortex-biophysik-direct",
+      "registry_company_id": "cortex-biophysik",
+      "checked_at": "2026-12-25T15:08:44.929Z",
+      "board_size": 4,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "towncountry",
+    "name": "Town & Country Haus Lizenzgeber GmbH",
+    "employer_type": "construction",
+    "official_website": "https://www.tc.de/",
+    "careers_url": "https://www.tc.de/unternehmen/job-karriere-bei-town-country-haus",
+    "ats": "personio",
+    "board_identifier": "towncountry",
+    "board_url": "https://towncountry.jobs.personio.de/",
+    "endpoint": "https://towncountry.jobs.personio.de/xml",
+    "source_id": "towncountry-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.tc.de/unternehmen/job-karriere-bei-town-country-haus",
+      "target": "https://towncountry.jobs.personio.de/job/2525394",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:08:44.929Z",
+      "urls": [
+        "https://www.tc.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://towncountry.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Hörselberg-Hainich",
+      "url": "https://www.tc.de/unternehmen/job-karriere-bei-town-country-haus"
+    },
+    "example_role": {
+      "title": "Leiter Onlinemarketing & Leadgenerierung (m/w/d)",
+      "evidence_url": "https://towncountry.jobs.personio.de/job/2637605",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "towncountry-direct",
+      "registry_company_id": "towncountry",
+      "checked_at": "2026-12-25T15:08:44.929Z",
+      "board_size": 32,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "consileon",
+    "name": "Consileon Business Consultancy GmbH",
+    "employer_type": "consulting",
+    "official_website": "https://www.consileon.de/",
+    "careers_url": "https://www.consileon.de/",
+    "ats": "personio",
+    "board_identifier": "consileon",
+    "board_url": "https://consileon.jobs.personio.de/",
+    "endpoint": "https://consileon.jobs.personio.de/xml",
+    "source_id": "consileon-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.consileon.de/",
+      "target": "https://consileon.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:08:44.929Z",
+      "urls": [
+        "https://www.consileon.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://consileon.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Karlsruhe und weitere deutsche Standorte",
+      "url": "https://www.consileon.de/"
+    },
+    "example_role": {
+      "title": "Bilanzbuchhalter (w/m/d)",
+      "evidence_url": "https://consileon.jobs.personio.de/job/2420119",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "consileon-direct",
+      "registry_company_id": "consileon",
+      "checked_at": "2026-12-25T15:08:44.929Z",
+      "board_size": 37,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "mpire",
+    "name": "Mpire GmbH",
+    "employer_type": "services",
+    "official_website": "https://www.mpire.gmbh/",
+    "careers_url": "https://www.mpire.gmbh/jobs",
+    "ats": "personio",
+    "board_identifier": "mpire",
+    "board_url": "https://mpire.jobs.personio.de/",
+    "endpoint": "https://mpire.jobs.personio.de/xml",
+    "source_id": "mpire-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.mpire.gmbh/jobs",
+      "target": "https://mpire.jobs.personio.de/job/2579051",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:08:44.929Z",
+      "urls": [
+        "https://www.mpire.gmbh/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://mpire.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Dresden und weitere deutsche Standorte",
+      "url": "https://www.mpire.gmbh/jobs"
+    },
+    "example_role": {
+      "title": "Initiativbewerbung (m/w/d) – RIVA-Gruppe",
+      "evidence_url": "https://mpire.jobs.personio.de/job/2579051",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "mpire-direct",
+      "registry_company_id": "mpire",
+      "checked_at": "2026-12-25T15:08:44.929Z",
+      "board_size": 21,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "feed-2950bab406645695",
+    "name": "Natuvion GmbH",
+    "employer_type": "consulting",
+    "official_website": "https://www.natuvion.com/",
+    "careers_url": "https://www.natuvion.com/",
+    "ats": "recruitee",
+    "board_identifier": "natuvion",
+    "board_url": "https://natuvion.recruitee.com/",
+    "endpoint": "https://natuvion.recruitee.com/api/offers.xml",
+    "source_id": "natuvion-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.natuvion.com/",
+      "target": "https://natuvion.recruitee.com/",
+      "method": "Corporate site links the named Recruitee tenant. Verified publicly syndicated vacancies against the linked tenant and checked German workplaces. No application forms accessed."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:08:44.929Z",
+      "urls": [
+        "https://www.natuvion.com/imprint/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://natuvion.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Walldorf, München und weitere deutsche Standorte",
+      "url": "https://www.natuvion.com/"
+    },
+    "example_role": {
+      "title": "(Senior) Campaign Manager DACH (m/w/d)",
+      "evidence_url": "https://natuvion.recruitee.com/o/senior-campaign-manager-dach-mwd",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "natuvion-direct",
+      "registry_company_id": "feed-2950bab406645695",
+      "checked_at": "2026-12-25T15:08:44.929Z",
+      "board_size": 58,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "spreadgroup",
+    "name": "Spread Group (sprd.net AG)",
+    "employer_type": "ecommerce",
+    "official_website": "https://www.spreadgroup.com/",
+    "careers_url": "https://www.spreadgroup.com/",
+    "ats": "recruitee",
+    "board_identifier": "spreadgroup",
+    "board_url": "https://spreadgroup.recruitee.com/",
+    "endpoint": "https://spreadgroup.recruitee.com/api/offers.xml",
+    "source_id": "spreadgroup-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.spreadgroup.com/",
+      "target": "https://spreadgroup.recruitee.com/open-positions",
+      "method": "Corporate site links the named Recruitee tenant. Verified publicly syndicated vacancies against the linked tenant and checked German workplaces. No application forms accessed."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:08:44.929Z",
+      "urls": [
+        "https://www.spreadgroup.com/legal/",
+        "https://www.spreadgroup.com/de/legal/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://spreadgroup.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Leipzig und Berlin",
+      "url": "https://www.spreadgroup.com/"
+    },
+    "example_role": {
+      "title": "Senior Paid Social Manager",
+      "evidence_url": "https://spreadgroup.recruitee.com/o/senior-paid-social-manager",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "spreadgroup-direct",
+      "registry_company_id": "spreadgroup",
+      "checked_at": "2026-12-25T15:08:44.929Z",
+      "board_size": 8,
+      "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "recruitingfabrik",
+    "name": "VS RecruitingFabrik GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.recruitingfabrik.de/",
+    "careers_url": "https://www.recruitingfabrik.de/",
+    "ats": "recruitee",
+    "board_identifier": "recruitingfabrik",
+    "board_url": "https://recruitingfabrik.recruitee.com/",
+    "endpoint": "https://recruitingfabrik.recruitee.com/api/offers.xml",
+    "source_id": "recruitingfabrik-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.recruitingfabrik.de/",
+      "target": "https://recruitingfabrik.recruitee.com/",
+      "method": "Corporate site links the named Recruitee tenant. Verified publicly syndicated vacancies against the linked tenant and checked German workplaces. No application forms accessed."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:08:44.929Z",
+      "urls": [
+        "https://www.recruitingfabrik.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://recruitingfabrik.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Nagold und München",
+      "url": "https://www.recruitingfabrik.de/"
+    },
+    "example_role": {
+      "title": "Online Marketing Mitarbeiter (m/w/d)",
+      "evidence_url": "https://recruitingfabrik.de/o/online-marketing-mitarbeiter-mwd",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "recruitingfabrik-direct",
+      "registry_company_id": "recruitingfabrik",
+      "checked_at": "2026-12-25T15:08:44.929Z",
+      "board_size": 11,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "myflexbox",
+    "name": "MYFLEXBOX Germany GmbH",
+    "employer_type": "logistics",
+    "official_website": "https://www.myflexbox.com/",
+    "careers_url": "https://www.myflexbox.com/de-de/karriere-team/",
+    "ats": "recruitee",
+    "board_identifier": "myflexbox",
+    "board_url": "https://myflexbox.recruitee.com/",
+    "endpoint": "https://myflexbox.recruitee.com/api/offers.xml",
+    "source_id": "myflexbox-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.myflexbox.com/de-de/karriere-team/",
+      "target": "https://myflexbox.recruitee.com/",
+      "method": "Corporate site links the named Recruitee tenant. Verified publicly syndicated vacancies against the linked tenant and checked German workplaces. No application forms accessed."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:08:44.929Z",
+      "urls": [
+        "https://www.myflexbox.com/de-de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://myflexbox.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München und weitere deutsche Standorte",
+      "url": "https://www.myflexbox.com/de-de/karriere-team/"
+    },
+    "example_role": {
+      "title": "Objekt-Besichtigung im Außendienst (f/m/d) Rostock",
+      "evidence_url": "https://myflexbox.recruitee.com/o/objekt-besichtigung-im-auendienst-fmd-rostock",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "myflexbox-direct",
+      "registry_company_id": "myflexbox",
+      "checked_at": "2026-12-25T15:08:44.929Z",
+      "board_size": 15,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "makersite",
+    "name": "Makersite GmbH",
+    "employer_type": "saas",
+    "official_website": "https://makersite.io/",
+    "careers_url": "https://makersite.io/",
+    "ats": "recruitee",
+    "board_identifier": "makersitegmbh",
+    "board_url": "https://makersitegmbh.recruitee.com/",
+    "endpoint": "https://makersitegmbh.recruitee.com/api/offers.xml",
+    "source_id": "makersite-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://makersite.io/",
+      "target": "https://makersitegmbh.recruitee.com/",
+      "method": "Corporate site links the named Recruitee tenant. Verified publicly syndicated vacancies against the linked tenant and checked German workplaces. No application forms accessed."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:08:44.929Z",
+      "urls": [
+        "https://makersite.io/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://makersitegmbh.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Deutschland und Berlin",
+      "url": "https://makersite.io/"
+    },
+    "example_role": {
+      "title": "Senior Product Engineer (m/f/x)",
+      "evidence_url": "https://makersite.io/o/senior-product-engineer-mfx",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "makersite-direct",
+      "registry_company_id": "makersite",
+      "checked_at": "2026-12-25T15:08:44.929Z",
+      "board_size": 6,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "emr-unternehmensberatung",
+    "name": "EMR Unternehmensberatung GmbH",
+    "employer_type": "consulting",
+    "official_website": "https://emr-unternehmensberatung.de/",
+    "careers_url": "https://emr-unternehmensberatung.de/karriere",
+    "ats": "recruitee",
+    "board_identifier": "emrunternehmensberatung",
+    "board_url": "https://emrunternehmensberatung.recruitee.com/",
+    "endpoint": "https://emrunternehmensberatung.recruitee.com/api/offers.xml",
+    "source_id": "emr-unternehmensberatung-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://emr-unternehmensberatung.de/karriere",
+      "target": "https://emrunternehmensberatung.recruitee.com/o/kundenberaterin-vollzeit-mwd-3",
+      "method": "Corporate site links the named Recruitee tenant. Verified publicly syndicated vacancies against the linked tenant and checked German workplaces. No application forms accessed."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:08:44.929Z",
+      "urls": [
+        "https://emr-unternehmensberatung.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://emrunternehmensberatung.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Hamburg",
+      "url": "https://emr-unternehmensberatung.de/karriere"
+    },
+    "example_role": {
+      "title": "Vertriebsmitarbeiter - Vollzeit (m/w/d)",
+      "evidence_url": "https://emrunternehmensberatung.recruitee.com/o/vertriebsmitarbeiter-vollzeit-mwd",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "emr-unternehmensberatung-direct",
+      "registry_company_id": "emr-unternehmensberatung",
+      "checked_at": "2026-12-25T15:08:44.929Z",
+      "board_size": 5,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "solaris-and-more",
+    "name": "SOLARIS and more GmbH",
+    "employer_type": "energy",
+    "official_website": "https://solarisandmore.de/",
+    "careers_url": "https://solarisandmore.de/solaris/karriere-bei-solaris/",
+    "ats": "recruitee",
+    "board_identifier": "solarisandmoregmbh",
+    "board_url": "https://solarisandmoregmbh.recruitee.com/",
+    "endpoint": "https://solarisandmoregmbh.recruitee.com/api/offers.xml",
+    "source_id": "solaris-and-more-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://solarisandmore.de/solaris/karriere-bei-solaris/",
+      "target": "https://solarisandmoregmbh.recruitee.com/",
+      "method": "Corporate site links the named Recruitee tenant. Verified publicly syndicated vacancies against the linked tenant and checked German workplaces. No application forms accessed."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:08:44.929Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:08:44.929Z",
+      "urls": [
+        "https://solarisandmore.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://solarisandmoregmbh.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Hennef und Aachen",
+      "url": "https://solarisandmore.de/solaris/karriere-bei-solaris/"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager (m/w/d)",
+      "evidence_url": "https://solarisandmoregmbh.recruitee.com/o/performance-marketing-manager-mwd",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "solaris-and-more-direct",
+      "registry_company_id": "solaris-and-more",
+      "checked_at": "2026-12-25T15:08:44.929Z",
+      "board_size": 7,
+      "eligible_before_dedup": 1
+    }
   }
 ]

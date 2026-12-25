@@ -471,12 +471,28 @@
     "careers_url": "https://karriere.compassio.de/stellen/"
   },
   {
+    "id": "consileon",
+    "slug": "consileon",
+    "name": "Consileon Business Consultancy GmbH",
+    "website": "https://www.consileon.de/",
+    "careers_url": "https://www.consileon.de/",
+    "employer_type": "consulting"
+  },
+  {
     "id": "construktiv",
     "slug": "construktiv",
     "name": "construktiv GmbH",
     "website": "https://construktiv.de/",
     "careers_url": "https://construktiv.de/jobs/",
     "employer_type": "agency"
+  },
+  {
+    "id": "cortex-biophysik",
+    "slug": "cortex-biophysik",
+    "name": "CORTEX Biophysik GmbH",
+    "website": "https://www.htp-maximum.de/",
+    "careers_url": "https://www.htp-maximum.de/jobs/",
+    "employer_type": "medical_technology"
   },
   {
     "id": "customlytics",
@@ -645,6 +661,14 @@
     "employer_type": "agency",
     "website": "https://eminded.de/",
     "careers_url": "https://eminded.de/karriere/jobs/"
+  },
+  {
+    "id": "emr-unternehmensberatung",
+    "slug": "emr-unternehmensberatung",
+    "name": "EMR Unternehmensberatung GmbH",
+    "website": "https://emr-unternehmensberatung.de/",
+    "careers_url": "https://emr-unternehmensberatung.de/karriere",
+    "employer_type": "consulting"
   },
   {
     "id": "entityx",
@@ -2882,9 +2906,9 @@
     "id": "feed-2950bab406645695",
     "name": "Natuvion GmbH",
     "slug": "natuvion-gmbh-bc88e4",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "consulting",
+    "website": "https://www.natuvion.com/",
+    "careers_url": "https://www.natuvion.com/",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -14378,6 +14402,14 @@
     "careers_url": "https://www.mai-group.com/"
   },
   {
+    "id": "makersite",
+    "slug": "makersite",
+    "name": "Makersite GmbH",
+    "website": "https://makersite.io/",
+    "careers_url": "https://makersite.io/",
+    "employer_type": "saas"
+  },
+  {
     "id": "mammaly",
     "name": "mammaly",
     "slug": "mammaly",
@@ -14514,6 +14546,14 @@
     "careers_url": "https://jobs.motorpresse.de/index?persist_lang=de"
   },
   {
+    "id": "mpire",
+    "slug": "mpire",
+    "name": "Mpire GmbH",
+    "website": "https://www.mpire.gmbh/",
+    "careers_url": "https://www.mpire.gmbh/jobs",
+    "employer_type": "services"
+  },
+  {
     "id": "msr-family-office",
     "slug": "msr-family-office",
     "name": "MSR Family Office GmbH",
@@ -14544,6 +14584,14 @@
     "website": "https://www.munk-ulm.de/",
     "careers_url": "https://www.munk-ulm.de/unternehmen/stellenangebote",
     "employer_type": "digital_services"
+  },
+  {
+    "id": "myflexbox",
+    "slug": "myflexbox",
+    "name": "MYFLEXBOX Germany GmbH",
+    "website": "https://www.myflexbox.com/",
+    "careers_url": "https://www.myflexbox.com/de-de/karriere-team/",
+    "employer_type": "logistics"
   },
   {
     "id": "n26",
@@ -14906,6 +14954,14 @@
     "careers_url": "https://www.re-cap.com/careers"
   },
   {
+    "id": "recruitingfabrik",
+    "slug": "recruitingfabrik",
+    "name": "VS RecruitingFabrik GmbH",
+    "website": "https://www.recruitingfabrik.de/",
+    "careers_url": "https://www.recruitingfabrik.de/",
+    "employer_type": "agency"
+  },
+  {
     "id": "rehm",
     "slug": "rehm",
     "name": "Rehm Thermal Systems GmbH",
@@ -15178,6 +15234,14 @@
     "employer_type": "saas"
   },
   {
+    "id": "solaris-and-more",
+    "slug": "solaris-and-more",
+    "name": "SOLARIS and more GmbH",
+    "website": "https://solarisandmore.de/",
+    "careers_url": "https://solarisandmore.de/solaris/karriere-bei-solaris/",
+    "employer_type": "energy"
+  },
+  {
     "id": "sosafe",
     "name": "SoSafe",
     "slug": "sosafe",
@@ -15199,6 +15263,14 @@
     "website": "https://www.sportsohn.de/",
     "careers_url": "https://www.sportsohn.de/karriere/",
     "employer_type": "retail"
+  },
+  {
+    "id": "spreadgroup",
+    "slug": "spreadgroup",
+    "name": "Spread Group (sprd.net AG)",
+    "website": "https://www.spreadgroup.com/",
+    "careers_url": "https://www.spreadgroup.com/",
+    "employer_type": "ecommerce"
   },
   {
     "id": "stackfuel",
@@ -15359,6 +15431,14 @@
     "employer_type": "agency",
     "website": "https://touchpoint.agency/",
     "careers_url": "https://touchpoint.agency/en/careers"
+  },
+  {
+    "id": "towncountry",
+    "slug": "towncountry",
+    "name": "Town & Country Haus Lizenzgeber GmbH",
+    "website": "https://www.tc.de/",
+    "careers_url": "https://www.tc.de/unternehmen/job-karriere-bei-town-country-haus",
+    "employer_type": "construction"
   },
   {
     "id": "tp-link-gmbh",

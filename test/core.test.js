@@ -6,6 +6,12 @@ import { normalizeJob,dedupeJobs,activeJobs,effectiveStatus } from '../src/lib/n
 import { locations,germanyEligible } from '../src/lib/geo.js';
 import { mergeSource } from '../src/lib/store.js';
 import { canonicalJobUrl,escapeHtml,jsonLd } from '../src/lib/safe.js';
+
+test('CRM in SAP implementation consulting needs independent marketing evidence',()=>{
+  for(const name of ['Senior Consultant SAP Customer Engagement / CRM Utilities','Teamlead S/4HANA Customer Management & CRM Consultant'])
+    assert.equal(classify(name,'Deine Aufgaben: CRM-Customizing und Datenmodellierung.').decision,'review');
+  assert.equal(classify('Senior CRM Lifecycle Consultant').decision,'publish');
+});
 import { matches } from '../src/lib/search.js';
 import { stats } from '../src/lib/stats.js';
 import { jobPosting,detailBody,siteOrigin,layout } from '../src/lib/seo.js';

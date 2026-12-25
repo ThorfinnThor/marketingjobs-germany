@@ -11184,5 +11184,335 @@
     "robots_url": "https://gustileder.recruitee.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:02:10.014Z",
     "verified_at": "2026-12-25T15:02:10.014Z"
+  },
+  {
+    "id": "cortex-biophysik-direct",
+    "company_id": "cortex-biophysik",
+    "ats": "bite-public",
+    "board_identifier": "htp-maximum:main-listing",
+    "board_url": "https://www.htp-maximum.de/jobs/",
+    "endpoint": "https://cs-assets.b-ite.com/htp-maximum/jobs-api/main-listing.min.js",
+    "detail_template": "donau-widget",
+    "allowed_hosts": [
+      "cs-assets.b-ite.com",
+      "jobs.b-ite.com",
+      "jobs.htp-maximum.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.htp-maximum.de/jobs/",
+      "target": "https://cs-assets.b-ite.com/htp-maximum/jobs-api/main-listing.min.js",
+      "method": "Parent HTP Maximum embeds its main-listing on the group recruitment page. Loader https://static.b-ite.com/jobs-api/loader-v1/api-loader-v1.min.js selects this configuration, with the published htp filter. Accept only CORTEX employer names confirmed in the board record, structured job detail and heading."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:08:44.929Z",
+    "terms_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "terms_urls": [
+      "https://www.htp-maximum.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Only vacancies of this subsidiary. The separate HTP Maximum and MBRC employers must not inherit CORTEX as workplace or hiring organization. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://cs-assets.b-ite.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "verified_at": "2026-12-25T15:08:44.929Z"
+  },
+  {
+    "id": "towncountry-direct",
+    "company_id": "towncountry",
+    "ats": "personio",
+    "board_identifier": "towncountry",
+    "board_url": "https://towncountry.jobs.personio.de/",
+    "endpoint": "https://towncountry.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "towncountry.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.tc.de/unternehmen/job-karriere-bei-town-country-haus",
+      "target": "https://towncountry.jobs.personio.de/job/2525394",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:08:44.929Z",
+    "terms_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "terms_urls": [
+      "https://www.tc.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://towncountry.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "verified_at": "2026-12-25T15:08:44.929Z"
+  },
+  {
+    "id": "consileon-direct",
+    "company_id": "consileon",
+    "ats": "personio",
+    "board_identifier": "consileon",
+    "board_url": "https://consileon.jobs.personio.de/",
+    "endpoint": "https://consileon.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "consileon.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.consileon.de/",
+      "target": "https://consileon.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:08:44.929Z",
+    "terms_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "terms_urls": [
+      "https://www.consileon.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://consileon.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "verified_at": "2026-12-25T15:08:44.929Z"
+  },
+  {
+    "id": "mpire-direct",
+    "company_id": "mpire",
+    "ats": "personio",
+    "board_identifier": "mpire",
+    "board_url": "https://mpire.jobs.personio.de/",
+    "endpoint": "https://mpire.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "mpire.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.mpire.gmbh/jobs",
+      "target": "https://mpire.jobs.personio.de/job/2579051",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:08:44.929Z",
+    "terms_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "terms_urls": [
+      "https://www.mpire.gmbh/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://mpire.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "verified_at": "2026-12-25T15:08:44.929Z"
+  },
+  {
+    "id": "natuvion-direct",
+    "company_id": "feed-2950bab406645695",
+    "ats": "recruitee",
+    "board_url": "https://natuvion.recruitee.com/",
+    "endpoint": "https://natuvion.recruitee.com/api/offers.xml",
+    "board_identifier": "natuvion",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "allowed_hosts": [
+      "natuvion.recruitee.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.natuvion.com/",
+      "target": "https://natuvion.recruitee.com/",
+      "method": "Corporate site links the named Recruitee tenant. Verified publicly syndicated vacancies against the linked tenant and checked German workplaces. No application forms accessed."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:08:44.929Z",
+    "terms_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "terms_urls": [
+      "https://www.natuvion.com/imprint/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://natuvion.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "verified_at": "2026-12-25T15:08:44.929Z"
+  },
+  {
+    "id": "spreadgroup-direct",
+    "company_id": "spreadgroup",
+    "ats": "recruitee",
+    "board_url": "https://spreadgroup.recruitee.com/",
+    "endpoint": "https://spreadgroup.recruitee.com/api/offers.xml",
+    "board_identifier": "spreadgroup",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "allowed_hosts": [
+      "spreadgroup.recruitee.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.spreadgroup.com/",
+      "target": "https://spreadgroup.recruitee.com/open-positions",
+      "method": "Corporate site links the named Recruitee tenant. Verified publicly syndicated vacancies against the linked tenant and checked German workplaces. No application forms accessed."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:08:44.929Z",
+    "terms_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "terms_urls": [
+      "https://www.spreadgroup.com/legal/",
+      "https://www.spreadgroup.com/de/legal/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://spreadgroup.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "verified_at": "2026-12-25T15:08:44.929Z"
+  },
+  {
+    "id": "recruitingfabrik-direct",
+    "company_id": "recruitingfabrik",
+    "ats": "recruitee",
+    "board_url": "https://recruitingfabrik.recruitee.com/",
+    "endpoint": "https://recruitingfabrik.recruitee.com/api/offers.xml",
+    "board_identifier": "recruitingfabrik",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "allowed_hosts": [
+      "recruitingfabrik.recruitee.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.recruitingfabrik.de/",
+      "target": "https://recruitingfabrik.recruitee.com/",
+      "method": "Corporate site links the named Recruitee tenant. Verified publicly syndicated vacancies against the linked tenant and checked German workplaces. No application forms accessed."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:08:44.929Z",
+    "terms_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "terms_urls": [
+      "https://www.recruitingfabrik.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://recruitingfabrik.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "verified_at": "2026-12-25T15:08:44.929Z"
+  },
+  {
+    "id": "myflexbox-direct",
+    "company_id": "myflexbox",
+    "ats": "recruitee",
+    "board_url": "https://myflexbox.recruitee.com/",
+    "endpoint": "https://myflexbox.recruitee.com/api/offers.xml",
+    "board_identifier": "myflexbox",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "allowed_hosts": [
+      "myflexbox.recruitee.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.myflexbox.com/de-de/karriere-team/",
+      "target": "https://myflexbox.recruitee.com/",
+      "method": "Corporate site links the named Recruitee tenant. Verified publicly syndicated vacancies against the linked tenant and checked German workplaces. No application forms accessed."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:08:44.929Z",
+    "terms_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "terms_urls": [
+      "https://www.myflexbox.com/de-de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://myflexbox.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "verified_at": "2026-12-25T15:08:44.929Z"
+  },
+  {
+    "id": "makersite-direct",
+    "company_id": "makersite",
+    "ats": "recruitee",
+    "board_url": "https://makersitegmbh.recruitee.com/",
+    "endpoint": "https://makersitegmbh.recruitee.com/api/offers.xml",
+    "board_identifier": "makersitegmbh",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "allowed_hosts": [
+      "makersitegmbh.recruitee.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://makersite.io/",
+      "target": "https://makersitegmbh.recruitee.com/",
+      "method": "Corporate site links the named Recruitee tenant. Verified publicly syndicated vacancies against the linked tenant and checked German workplaces. No application forms accessed."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:08:44.929Z",
+    "terms_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "terms_urls": [
+      "https://makersite.io/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://makersitegmbh.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "verified_at": "2026-12-25T15:08:44.929Z"
+  },
+  {
+    "id": "emr-unternehmensberatung-direct",
+    "company_id": "emr-unternehmensberatung",
+    "ats": "recruitee",
+    "board_url": "https://emrunternehmensberatung.recruitee.com/",
+    "endpoint": "https://emrunternehmensberatung.recruitee.com/api/offers.xml",
+    "board_identifier": "emrunternehmensberatung",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "allowed_hosts": [
+      "emrunternehmensberatung.recruitee.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://emr-unternehmensberatung.de/karriere",
+      "target": "https://emrunternehmensberatung.recruitee.com/o/kundenberaterin-vollzeit-mwd-3",
+      "method": "Corporate site links the named Recruitee tenant. Verified publicly syndicated vacancies against the linked tenant and checked German workplaces. No application forms accessed."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:08:44.929Z",
+    "terms_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "terms_urls": [
+      "https://emr-unternehmensberatung.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://emrunternehmensberatung.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "verified_at": "2026-12-25T15:08:44.929Z"
+  },
+  {
+    "id": "solaris-and-more-direct",
+    "company_id": "solaris-and-more",
+    "ats": "recruitee",
+    "board_url": "https://solarisandmoregmbh.recruitee.com/",
+    "endpoint": "https://solarisandmoregmbh.recruitee.com/api/offers.xml",
+    "board_identifier": "solarisandmoregmbh",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "allowed_hosts": [
+      "solarisandmoregmbh.recruitee.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://solarisandmore.de/solaris/karriere-bei-solaris/",
+      "target": "https://solarisandmoregmbh.recruitee.com/",
+      "method": "Corporate site links the named Recruitee tenant. Verified publicly syndicated vacancies against the linked tenant and checked German workplaces. No application forms accessed."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:08:44.929Z",
+    "terms_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "terms_urls": [
+      "https://solarisandmore.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://solarisandmoregmbh.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
+    "verified_at": "2026-12-25T15:08:44.929Z"
   }
 ]

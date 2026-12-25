@@ -22,6 +22,17 @@ function detail(r){
 }
 const job=raw();
 const page=(j=job,offset=0,total=1)=>({page:{offset,total},jobPostings:[j]});
+test('CORTEX shared widget requires the hiring subsidiary in the detail heading and schema',()=>{
+ const company_id='cortex-biophysik',tenant={...s,company_id,endpoint:'https://cs-assets.b-ite.com/htp-maximum/jobs-api/main-listing.min.js'};
+ const item=raw(),origin='https://jobs.htp-maximum.de',name='CORTEX Biophysik GmbH';
+ Object.assign(item,{employer:{name},address:{city:'Leipzig',country:'de'},
+   url:origin+'/jobposting/'+item.id+'0',applyUrl:origin+'/de/jobposting/'+item.id+'0/apply'});
+ const [row]=localBitePage(page(item),0,tenant);
+ const html=detail(item).replace('</h1>','<br><small><p>'+name+'</p></small></h1>');
+ assert.equal(localBiteDetail(html,row).locations[0].city,'Leipzig');
+ assert.throws(()=>localBiteDetail(detail(item),row));
+ assert.throws(()=>localBiteDetail(html.replace('<p>'+name,'<p>Fremde Firma'),row));
+});
 test('Wenger boards keep true deadlines, never expose an end-of-2100 placeholder',()=>{
  const company_id='wenger-engineering',tenant={...s,company_id,endpoint:'https://cs-assets.b-ite.com/wenger-engineering/jobs-api/main-listing.min.js'};
  const item=raw(),origin='https://karriere.wenger-engineering.com';

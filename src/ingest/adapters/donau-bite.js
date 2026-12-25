@@ -12,6 +12,9 @@ const rule=(widget,host,names,signature,extra={})=>({
   origin:'https://'+host,names,signature,channel:0,sort:asc('title'),filter:{},...extra
 });
 const rules={
+ 'cortex-biophysik':rule('htp-maximum:main-listing','jobs.htp-maximum.de',
+   ['CORTEX Biophysik GmbH','MBRC the ocean GmbH','HTP Maximum GmbH & Co. KG'],
+   'i=0,n="homepage",r="htp",',{filter:{'custom.zuordnung':{in:['htp']}}}),
  'wenger-engineering':rule('wenger-engineering:main-listing','karriere.wenger-engineering.com',
    ['Wenger Engineering GmbH'],'i=0,n="homepage",'),
  'systeex':rule('systeex-brandschutzsysteme:main-listing','bewerbung.systeex.de',
@@ -68,7 +71,7 @@ export function localBiteDetail(h,row){
  if(!h.includes('</html>')||schemas.length!==1||!h.includes('href="'+row.apply_url+'"')||
     !h.includes('href="'+row.url.slice(0,-1)+'" rel="canonical"')||j.identifier?.value!==row.id||
     j.hiringOrganization?.name!==row.boardEmployer||text(j.title)!==row.title||
-    text(h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1])!==row.title||a?.addressCountry!=='de'||
+    text(h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1])!==row.title+(row.boardEmployer==='CORTEX Biophysik GmbH'?' '+row.boardEmployer:'')||a?.addressCountry!=='de'||
     !a.addressLocality||a.addressLocality!==row.locations[0]?.city)
    fail('Detail widerspricht der Stellenliste');
  const tasks=text(h.match(/bite-job-posting-identifier="tasks"[^>]*>([\s\S]*?)<\/div>/)?.[1]);
@@ -107,7 +110,8 @@ export async function fetchLocalBite(s,client,first,robots,previous={},now){
  for(const r of rows){
    if(!shouldFetchMarketingDetail(r.title)||/ausbildung|duales studium/i.test(r.title))continue;
    if(s.discovery_only||s.company_id==='butzbach-gmbh-industrietore'||!r.locations.length||
-      s.company_id==='systeex'&&r.boardEmployer!=='Systeex Brandschutzsysteme GmbH'){
+      s.company_id==='systeex'&&r.boardEmployer!=='Systeex Brandschutzsysteme GmbH'||
+      s.company_id==='cortex-biophysik'&&r.boardEmployer!=='CORTEX Biophysik GmbH'){
      jobs.push({...r,needs_detail_review:true});continue;
    }
    if(reusableDetail(previous,r,s.id,now)){reused_ids.push(r.id);detail_cache[r.id]=previous.detail_cache[r.id];continue;}
