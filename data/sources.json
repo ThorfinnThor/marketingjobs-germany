@@ -16454,5 +16454,191 @@
     "robots_url": "https://vamo.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T16:55:51.914Z",
     "verified_at": "2026-12-25T16:55:51.914Z"
+  },
+  {
+    "id": "proficio-direct",
+    "company_id": "proficio",
+    "ats": "native-approved",
+    "detail_template": "agency-south",
+    "board_identifier": "proficio",
+    "board_url": "https://proficio.de/karriere/",
+    "endpoint": "https://proficio.de/karriere/",
+    "allowed_hosts": [
+      "proficio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://proficio.de/",
+      "target": "https://proficio.de/karriere/",
+      "method": "Employer links directly to the jobs overview. Matched current position cards with original title, job location, tasks and application route on the canonical job page. Use employer dates only if provided."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:59:52.294Z",
+    "terms_reviewed_at": "2026-12-25T16:59:52.294Z",
+    "terms_urls": [
+      "https://proficio.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://proficio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:59:52.294Z",
+    "verified_at": "2026-12-25T16:59:52.294Z"
+  },
+  {
+    "id": "analyticaa-direct",
+    "company_id": "analyticaa",
+    "ats": "native-approved",
+    "detail_template": "agency-south",
+    "board_identifier": "analyticaa",
+    "board_url": "https://www.analyticaa.com/online-marketing-karriere/",
+    "endpoint": "https://www.analyticaa.com/online-marketing-karriere/",
+    "allowed_hosts": [
+      "www.analyticaa.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.analyticaa.com/",
+      "target": "https://www.analyticaa.com/online-marketing-karriere/",
+      "method": "Employer links directly to the jobs overview. Matched current position cards with original title, job location, tasks and application route on the canonical job page. Use employer dates only if provided."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:59:52.294Z",
+    "terms_reviewed_at": "2026-12-25T16:59:52.294Z",
+    "terms_urls": [
+      "https://www.analyticaa.com/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.analyticaa.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:59:52.294Z",
+    "verified_at": "2026-12-25T16:59:52.294Z"
+  },
+  {
+    "id": "properform-direct",
+    "company_id": "properform",
+    "ats": "native-approved",
+    "detail_template": "agency-south",
+    "board_identifier": "properform",
+    "board_url": "https://www.properform.de/karriere/",
+    "endpoint": "https://www.properform.de/karriere/",
+    "allowed_hosts": [
+      "www.properform.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.properform.de/",
+      "target": "https://www.properform.de/karriere/",
+      "method": "Employer links directly to the jobs overview. Matched current position cards with original title, job location, tasks and application route on the canonical job page. Use employer dates only if provided."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:59:52.294Z",
+    "terms_reviewed_at": "2026-12-25T16:59:52.294Z",
+    "terms_urls": [
+      "https://www.properform.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.properform.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:59:52.294Z",
+    "verified_at": "2026-12-25T16:59:52.294Z"
+  },
+  {
+    "id": "purple-people-direct",
+    "company_id": "purple-people",
+    "ats": "native-approved",
+    "detail_template": "agency-south",
+    "board_identifier": "purple-people",
+    "board_url": "https://www.purple-people.de/karriere",
+    "endpoint": "https://www.purple-people.de/karriere",
+    "allowed_hosts": [
+      "www.purple-people.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.purple-people.de/",
+      "target": "https://www.purple-people.de/karriere",
+      "method": "Employer links directly to the jobs overview. Matched current position cards with original title, job location, tasks and application route on the canonical job page. Use employer dates only if provided."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:59:52.294Z",
+    "terms_reviewed_at": "2026-12-25T16:59:52.294Z",
+    "terms_urls": [
+      "https://www.purple-people.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.purple-people.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:59:52.294Z",
+    "verified_at": "2026-12-25T16:59:52.294Z"
+  },
+  {
+    "id": "echomotion-direct",
+    "company_id": "echomotion",
+    "ats": "native-approved",
+    "detail_template": "agency-south",
+    "board_identifier": "echomotion",
+    "board_url": "https://echomotion.ai/karriere/",
+    "endpoint": "https://echomotion.ai/karriere/",
+    "allowed_hosts": [
+      "echomotion.ai"
+    ],
+    "official_link_evidence": {
+      "url": "https://echomotion.ai/",
+      "target": "https://echomotion.ai/karriere/",
+      "method": "Employer links directly to the jobs overview. Matched current position cards with original title, job location, tasks and application route on the canonical job page. Use employer dates only if provided."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:59:52.294Z",
+    "terms_reviewed_at": "2026-12-25T16:59:52.294Z",
+    "terms_urls": [
+      "https://echomotion.ai/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://echomotion.ai/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:59:52.294Z",
+    "verified_at": "2026-12-25T16:59:52.294Z"
+  },
+  {
+    "id": "nakaryu-direct",
+    "company_id": "nakaryu",
+    "ats": "native-approved",
+    "detail_template": "agency-south",
+    "board_identifier": "nakaryu",
+    "board_url": "https://nakaryu.de/jobs/",
+    "endpoint": "https://nakaryu.de/jobs/",
+    "allowed_hosts": [
+      "nakaryu.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://nakaryu.de/",
+      "target": "https://nakaryu.de/jobs/",
+      "method": "Employer links directly to the jobs overview. Matched current position cards with original title, job location, tasks and application route on the canonical job page. Use employer dates only if provided."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:59:52.294Z",
+    "terms_reviewed_at": "2026-12-25T16:59:52.294Z",
+    "terms_urls": [
+      "https://nakaryu.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://nakaryu.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:59:52.294Z",
+    "verified_at": "2026-12-25T16:59:52.294Z"
   }
 ]

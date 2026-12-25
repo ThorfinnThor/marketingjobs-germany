@@ -14,7 +14,7 @@ export function dailyGroup({ats,detail_template,board_identifier}){
   if(ats==='personio')return /^[m-z]/i.test(board_identifier||'')?'platforms-mz':'platforms';
   if(networks.has(ats))return 'networks';
   // Keep the small independent HTML lists away from detail-heavy widgets.
-  if(ats==='native-approved'&&['iller-positions','aplantis-positions','swabia-watch','rewe-marketing','tchibo-list','dfa-jobs','hensoldt-de'].includes(detail_template))return 'employers';
+  if(ats==='native-approved'&&['iller-positions','aplantis-positions','swabia-watch','rewe-marketing','tchibo-list','dfa-jobs','hensoldt-de','agency-south'].includes(detail_template))return 'employers';
   if(regional.has(ats))return 'regional';
   return 'employers';
 }

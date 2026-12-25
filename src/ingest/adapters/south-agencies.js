@@ -1,0 +1,105 @@
+import {plain,decode} from '../../lib/safe.js';
+import {shouldFetchMarketingDetail} from '../../lib/taxonomy.js';
+import {PartialError} from '../http.js';
+
+const label=x=>plain(x||'').replace(/[\u200b\u00ad]/g,'').replace(/\s+/g,' ').trim();
+const visible=h=>h.replace(/<(script|svg|style)\b[^>]*>[\s\S]*?<\/\1>/gi,'');
+const fail=m=>{throw new PartialError('Agenturportal: '+m);};
+const profiles={
+ proficio:{url:'https://proficio.de/karriere/',city:'München',name:/Proficio/,apply:/Jetzt bewerben als/i,
+   marker:/class="stretched-link inline focus-visible:outline-none"/g,link:/<a href="([^"]+)" class="stretched-link inline focus-visible:outline-none">([\s\S]*?)<\/a>/g},
+ analyticaa:{url:'https://www.analyticaa.com/online-marketing-karriere/',city:'München',name:/AnalyticaA/i,employer:/^AnalyticaA( GmbH)?$/,apply:/jetzt bewerben/i,
+   marker:/<a class="job"/g,link:/<a class="job" href="([^"]+)">\s*<span[^>]*>([^<]+)<\/span>/g},
+ echomotion:{url:'https://echomotion.ai/karriere/',city:'München',name:/Echomotion/,employer:/^Echomotion GmbH$/,apply:/Bewirb dich in einer Minute/i,
+   marker:/class="ed-card kr-job"/g,link:/<a href="([^"]+)" class="ed-card kr-job"[^>]*>[\s\S]*?<h2 class="kr-job__title"[^>]*>([\s\S]*?)<\/h2>/g},
+ nakaryu:{url:'https://nakaryu.de/jobs/',city:'Schwaig',name:/Nakaryu/,employer:/^Nakaryu GmbH$/,apply:/Bewirb dich jetzt/i,
+   marker:/<a href="https:\/\/nakaryu\.de\/jobs\/[^"]+" target="_self" data-lb-index="\d+"/g,link:/<a href="(https:\/\/nakaryu\.de\/jobs\/([a-z0-9-]+)\/)" target="_self" data-lb-index="\d+">/g},
+ properform:{url:'https://www.properform.de/karriere/',city:'Wiesbaden',name:/ProPerform/,employer:/^ProPerform Online-Marketing GmbH$/,apply:/Jetzt bewerben/i,
+   marker:/id="job-title-\d+"/g,link:/<h5><a href="([^"]+)" id="job-title-\d+"[^>]*><span>([^<]+)<\/span><\/a>/g},
+ 'purple-people':{url:'https://www.purple-people.de/karriere',city:'Augsburg',name:/Purple People in Augsburg/,employer:/^Purple People$/,apply:/Direkt bewerben/i,
+   marker:/class="karriere_item w-inline-block"/g,link:/<a [^>]+href="([^"]+)" class="karriere_item w-inline-block">[\s\S]*?<div class="heading-style-h3">([\s\S]*?)<\/div>/g}
+};
+function profile(s){
+ const p=Object.hasOwn(profiles,s.company_id)&&profiles[s.company_id];
+ if(!p||s.endpoint!==p.url||s.board_url!==p.url)fail('unbekanntes Portal');
+ return p;
+}
+export function southAgencyCards(html,s){
+ const p=profile(s),h=visible(html),ids=new Set();
+ if(!p.name.test(label(h.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]))||
+    !h.includes('</html>')||/rel="next"|weitere Stellen laden|mehr Stellen anzeigen/i.test(h))fail('Liste nicht bestätigt');
+ const cards=[...h.matchAll(p.link)].map(([,href,text])=>{
+   const url=new URL(decode(href),p.url),id=url.pathname.split('/').filter(Boolean).at(-1);
+   const title=label(text);
+   if(!title||!id||ids.has(id)||url.origin!==new URL(p.url).origin||url.search||url.hash||url.username||url.password||
+      !/^\/(?:karriere\/|jobs?\/)?[a-z0-9-]+\/?$/.test(url.pathname))fail('Stellenkarte geändert');
+   ids.add(id);
+   // Nakaryu's image grid has slugs only. Use these for selection, never as job titles.
+   return {id,title:s.company_id==='nakaryu'?title.replaceAll('-',' '):title,url:url.href};
+ });
+ if(!cards.length||cards.length!==(h.match(p.marker)||[]).length||cards.length>25)fail('Anzahl ungeprüft');
+ return cards;
+}
+
+function sections(company,id,t){
+ const formats={
+   proficio:/Deine Aufgaben (.+?) Deine Qualifikationen (.+?) Was wir bieten/,
+   echomotion:/Deine Aufgaben (.+?) Dein Profil (.+?) Was wir bieten/,
+   nakaryu:/Deine Aufgaben im Praktikum (.+?) Was du mitbringst (.+?) Was dich erwartet/,
+   properform:/Zuständigkeiten \/ Hauptaufgaben (.+?) Qualifikationen \/ Anforderungen (.+?) Arbeitgeber Arbeitspensum/,
+   'purple-people':/Deine Rolle bei uns: (.+?) Was du mitbringst: (.+?) Wie wir zusammenarbeiten:/,
+   analyticaa:id.startsWith('ai-sea-')?/So arbeiten wir 2027\. (.+?) Das bringst du mit (.+?) Das bieten wir/:
+     id.startsWith('sea-consultant-')?/Die Aufgaben (.+?) Was die Arbeit bei uns ausmacht .+? Ideale Voraussetzungen (.+?) Was für die Arbeit bei uns spricht/:
+     /Die Aufgaben (.+?) Das Profil (.+?) Unser Angebot/
+ };
+ const m=t.match(formats[company]);
+ if(!m||m[1].length<40||m[2].length<20)fail('Abschnittswechsel '+company);
+ return 'Deine Aufgaben:\n'+m[1]+'\nDein Profil:\n'+m[2];
+}
+
+export function southAgencyJob(html,card,s){
+ const p=profile(s),company=s.company_id,h=visible(html),t=label(h);
+ const canonical=decode(h.match(/<link rel="canonical" href="([^"]+)"/i)?.[1]||'');
+ const heading=label(h.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]);
+ if(!h.includes('</html>')||!p.apply.test(t)||/Stelle (?:ist )?(?:bereits besetzt|nicht mehr verfügbar)/i.test(t))fail('Bewerbungsweg oder Status prüfen');
+ const records=[...html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)]
+    .flatMap(m=>{const x=JSON.parse(m[1]);return x['@graph']||x;}).filter(j=>j['@type']==='JobPosting');
+ const j=records[0],address=j?.jobLocation?.address;
+ if((canonical||j?.url)!==card.url||j?.url&&j.url!==card.url)fail('Detailziel unbestätigt');
+ let title=card.title;
+ if(company==='proficio'){
+   if(records.length||heading!==title||!t.includes('Ort: München')||!h.includes('mailto:'))fail('Proficio: Titel oder Ort');
+ }else{
+   if(records.length!==1||!p.employer.test(j.hiringOrganization?.name)||!j.title||address?.addressLocality!==p.city||
+      !['DE','Deutschland'].includes(address.addressCountry)||!Number.isFinite(Date.parse(j.datePosted))||
+      (j.validThrough&&!Number.isFinite(Date.parse(j.validThrough))))fail('Stellen-Metadaten prüfen');
+   const schema=label(j.title);
+   if(company==='analyticaa'){
+     // The employer uses SEA Manager in schema, SEA Consultant in the list and H1.
+     if(!heading.startsWith(title)||schema!==title&&!(title==='SEA Consultant (m/w/d)'&&schema==='SEA Manager (m/w/d)'))fail('AnalyticaA: Titel');
+   }else if(company==='purple-people'){
+     if(title!=='SEO & Performance Marketing Manager:in (m/w/d)'||schema!==heading||
+        !heading.includes('SEA & SEO')||!t.includes('Standort: Augsburg')||!html.includes('https://tally.so/embed/'))fail('Purple People: Standort oder Titel');
+     title=heading;
+   }else if(company==='nakaryu'){
+     title=heading.split(' – ')[0];
+     if(!/^Praktikum (?:Marketing|Social Media Management \/ Content Creator) \(m\/w\/d\)$/.test(title)||
+        !schema.startsWith(title+' – ')||!t.includes('Schwaig bei Nürnberg'))fail('Nakaryu: Praktikumsbezug');
+   }else if(company==='properform'){
+     if(schema!==title||!t.includes('Stellenbezeichnung '+title))fail('ProPerform: Stellenbezeichnung');
+   }else if(schema!==title||heading!==schema+' (m/w/d)')fail('Echomotion: Titel');
+ }
+ return {id:card.id,title,url:card.url,locations:[{city:p.city,country:'DE'}],language:'de',
+   date_posted:j?.datePosted||null,valid_through:j?.validThrough||null,
+   employment_type:company==='nakaryu'?'Praktikum':j?.employmentType==='FULL_TIME'||company==='properform'?'Vollzeit':null,
+   remote_type:/Arbeitsmodell: hybrid|hybrides Arbeiten möglich/i.test(t)?'Hybrid':null,
+   description:sections(company,card.id,t)};
+}
+export async function fetchSouthAgency(s,client,response,robots){
+ const cards=southAgencyCards(response.body,s),jobs=[];
+ for(const card of cards.filter(c=>shouldFetchMarketingDetail(c.title))){
+   await robots(s,card.url);
+   jobs.push(southAgencyJob((await client.get(card.url,{hosts:s.allowed_hosts})).body,card,s));
+ }
+ return {status:'complete',jobs,raw_count:cards.length};
+}
