@@ -19,6 +19,18 @@ test('e.wa riss requires its own live empty message, full template and both offi
 const title='Performance Marketing Manager (m/w/d)';
 const make=(company_id,url)=>({id:company_id+'-direct',company_id,ats:'native-approved',detail_template:'swabia-watch',discovery_only:true,board_url:url,endpoint:url});
 const cases=[
+ ['buehler-ulm','https://buehlerulm.de/karriere/','Bühler in Ulm',
+  '<h5 class="text-heading-default font-weight-bold h5 animate-in heading-text el-title_custom_color mb-12">ROLE</h5><a href="/beispiel/">Mehr</a>'],
+ ['julius-gaiser','https://www.gaiser-online.de/karriere','Gaiser: Karriere',
+  '<td class="uk-width-2-5@m ga-stelle-titel"><a href="/karriere/job-m/w/d#c123" class="ga-stelle-detail">ROLE</a></td>'],
+ ['ranft-neu-ulm','https://www.ranft-neu-ulm.de/karriere/','Ranft Neu-Ulm','<h2>ROLE</h2>'],
+ ['goetz-metalle','https://www.goetz-neu-ulm.de/karriere/','Karriere bei Götz',
+  '<h3 class="kt-adv-heading5709_test">ROLE</h3><a href="/beispiel/"><span class="kt-btn-inner-text">Zum Job</span></a>'],
+ ['peg-ulm','https://www.peg-ulm.de/peg-ulm/karriere/','Karriere PEG Ulm','<h3>Karriere bei der PEG</h3><h3>ROLE</h3>'],
+ ['kupil','https://www.kupil.de/karriere/','Kupil Fenster',
+  '<h4 class="elementor-heading-title elementor-size-default"><a href="/karriere/beispiel/">ROLE</a></h4>'],
+ ['mantz','https://www.mantz-stadthygiene.de/karriere/','Karriere bei Mantz',
+  '<h3 class="elementor-heading-title elementor-size-default">ROLE</h3><a href="/jobs/beispiel/">Mehr</a><h3 class="elementor-heading-title elementor-size-default">Kontaktdaten</h3><h3 class="elementor-heading-title elementor-size-default">Wichtige Links</h3>'],
  ['ulrich-medical','https://www.ulrichmedical.com/de/karriere/stellenangebote','Stellenangebote – ulrich medical',
   '<div class="c-event-card-title"><h3>ROLE</h3></div><a href="/de/jobs/requisition/ccddbbef-2234-4898-9d65-a851b51e8bef">Mehr</a>'],
  ['jaus-bakery','https://www.jaus-bakery.de/karriere/','Stellenausschreibungen - jaus Bakery',

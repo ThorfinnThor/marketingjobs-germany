@@ -14212,5 +14212,1050 @@
     "robots_url": "https://jobs.rewe-group.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T16:32:11.648Z",
     "verified_at": "2026-12-25T16:32:11.648Z"
+  },
+  {
+    "id": "buehler-ulm-direct",
+    "company_id": "buehler-ulm",
+    "ats": "native-approved",
+    "board_url": "https://buehlerulm.de/karriere/",
+    "endpoint": "https://buehlerulm.de/karriere/",
+    "detail_template": "swabia-watch",
+    "board_identifier": "buehler-ulm",
+    "allowed_hosts": [
+      "buehlerulm.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://buehlerulm.de/",
+      "target": "https://buehlerulm.de/karriere/",
+      "method": "Employer-operated careers page and verified list of vacancy cards. Internal candidate detection only. Confirm vacancy, employer, work location, deadline, tasks and application separately before releasing any metadata."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:36:58.054Z",
+    "terms_reviewed_at": "2026-12-25T16:36:58.054Z",
+    "terms_urls": [
+      "https://buehlerulm.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Internal review only. No publication or redistribution of content, descriptions, images or contact data. Store title and link for potential marketing positions only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://buehlerulm.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:36:58.054Z",
+    "verified_at": "2026-12-25T16:36:58.054Z",
+    "discovery_only": true
+  },
+  {
+    "id": "julius-gaiser-direct",
+    "company_id": "julius-gaiser",
+    "ats": "native-approved",
+    "board_url": "https://www.gaiser-online.de/karriere",
+    "endpoint": "https://www.gaiser-online.de/karriere",
+    "detail_template": "swabia-watch",
+    "board_identifier": "julius-gaiser",
+    "allowed_hosts": [
+      "www.gaiser-online.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.gaiser-online.de/",
+      "target": "https://www.gaiser-online.de/karriere",
+      "method": "Employer-operated careers page and verified list of vacancy cards. Internal candidate detection only. Confirm vacancy, employer, work location, deadline, tasks and application separately before releasing any metadata."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:36:58.054Z",
+    "terms_reviewed_at": "2026-12-25T16:36:58.054Z",
+    "terms_urls": [
+      "https://www.gaiser-online.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Internal review only. No publication or redistribution of content, descriptions, images or contact data. Store title and link for potential marketing positions only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.gaiser-online.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:36:58.054Z",
+    "verified_at": "2026-12-25T16:36:58.054Z",
+    "discovery_only": true
+  },
+  {
+    "id": "ranft-neu-ulm-direct",
+    "company_id": "ranft-neu-ulm",
+    "ats": "native-approved",
+    "board_url": "https://www.ranft-neu-ulm.de/karriere/",
+    "endpoint": "https://www.ranft-neu-ulm.de/karriere/",
+    "detail_template": "swabia-watch",
+    "board_identifier": "ranft-neu-ulm",
+    "allowed_hosts": [
+      "www.ranft-neu-ulm.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.ranft-neu-ulm.de/",
+      "target": "https://www.ranft-neu-ulm.de/karriere/",
+      "method": "Employer-operated careers page and verified list of vacancy cards. Internal candidate detection only. Confirm vacancy, employer, work location, deadline, tasks and application separately before releasing any metadata."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:36:58.054Z",
+    "terms_reviewed_at": "2026-12-25T16:36:58.054Z",
+    "terms_urls": [
+      "https://www.ranft-neu-ulm.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Internal review only. No publication or redistribution of content, descriptions, images or contact data. Store title and link for potential marketing positions only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.ranft-neu-ulm.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:36:58.054Z",
+    "verified_at": "2026-12-25T16:36:58.054Z",
+    "discovery_only": true
+  },
+  {
+    "id": "goetz-metalle-direct",
+    "company_id": "goetz-metalle",
+    "ats": "native-approved",
+    "board_url": "https://www.goetz-neu-ulm.de/karriere/",
+    "endpoint": "https://www.goetz-neu-ulm.de/karriere/",
+    "detail_template": "swabia-watch",
+    "board_identifier": "goetz-metalle",
+    "allowed_hosts": [
+      "www.goetz-neu-ulm.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.goetz-neu-ulm.de/",
+      "target": "https://www.goetz-neu-ulm.de/karriere/",
+      "method": "Employer-operated careers page and verified list of vacancy cards. Internal candidate detection only. Confirm vacancy, employer, work location, deadline, tasks and application separately before releasing any metadata."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:36:58.054Z",
+    "terms_reviewed_at": "2026-12-25T16:36:58.054Z",
+    "terms_urls": [
+      "https://www.goetz-neu-ulm.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Internal review only. No publication or redistribution of content, descriptions, images or contact data. Store title and link for potential marketing positions only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.goetz-neu-ulm.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:36:58.054Z",
+    "verified_at": "2026-12-25T16:36:58.054Z",
+    "discovery_only": true
+  },
+  {
+    "id": "peg-ulm-direct",
+    "company_id": "peg-ulm",
+    "ats": "native-approved",
+    "board_url": "https://www.peg-ulm.de/peg-ulm/karriere/",
+    "endpoint": "https://www.peg-ulm.de/peg-ulm/karriere/",
+    "detail_template": "swabia-watch",
+    "board_identifier": "peg-ulm",
+    "allowed_hosts": [
+      "www.peg-ulm.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.peg-ulm.de/",
+      "target": "https://www.peg-ulm.de/peg-ulm/karriere/",
+      "method": "Employer-operated careers page and verified list of vacancy cards. Internal candidate detection only. Confirm vacancy, employer, work location, deadline, tasks and application separately before releasing any metadata."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:36:58.054Z",
+    "terms_reviewed_at": "2026-12-25T16:36:58.054Z",
+    "terms_urls": [
+      "https://www.peg-ulm.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Internal review only. No publication or redistribution of content, descriptions, images or contact data. Store title and link for potential marketing positions only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.peg-ulm.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:36:58.054Z",
+    "verified_at": "2026-12-25T16:36:58.054Z",
+    "discovery_only": true
+  },
+  {
+    "id": "kupil-direct",
+    "company_id": "kupil",
+    "ats": "native-approved",
+    "board_url": "https://www.kupil.de/karriere/",
+    "endpoint": "https://www.kupil.de/karriere/",
+    "detail_template": "swabia-watch",
+    "board_identifier": "kupil",
+    "allowed_hosts": [
+      "www.kupil.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.kupil.de/",
+      "target": "https://www.kupil.de/karriere/",
+      "method": "Employer-operated careers page and verified list of vacancy cards. Internal candidate detection only. Confirm vacancy, employer, work location, deadline, tasks and application separately before releasing any metadata."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:36:58.054Z",
+    "terms_reviewed_at": "2026-12-25T16:36:58.054Z",
+    "terms_urls": [
+      "https://www.kupil.de/kontakt/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Internal review only. No publication or redistribution of content, descriptions, images or contact data. Store title and link for potential marketing positions only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.kupil.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:36:58.054Z",
+    "verified_at": "2026-12-25T16:36:58.054Z",
+    "discovery_only": true
+  },
+  {
+    "id": "mantz-direct",
+    "company_id": "mantz",
+    "ats": "native-approved",
+    "board_url": "https://www.mantz-stadthygiene.de/karriere/",
+    "endpoint": "https://www.mantz-stadthygiene.de/karriere/",
+    "detail_template": "swabia-watch",
+    "board_identifier": "mantz",
+    "allowed_hosts": [
+      "www.mantz-stadthygiene.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.mantz-stadthygiene.de/",
+      "target": "https://www.mantz-stadthygiene.de/karriere/",
+      "method": "Employer-operated careers page and verified list of vacancy cards. Internal candidate detection only. Confirm vacancy, employer, work location, deadline, tasks and application separately before releasing any metadata."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:36:58.054Z",
+    "terms_reviewed_at": "2026-12-25T16:36:58.054Z",
+    "terms_urls": [
+      "https://www.mantz-stadthygiene.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Internal review only. No publication or redistribution of content, descriptions, images or contact data. Store title and link for potential marketing positions only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.mantz-stadthygiene.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:36:58.054Z",
+    "verified_at": "2026-12-25T16:36:58.054Z",
+    "discovery_only": true
+  },
+  {
+    "id": "flemming-dental-direct",
+    "company_id": "flemming-dental",
+    "ats": "personio",
+    "board_identifier": "flemming-dental",
+    "board_url": "https://flemming-dental.jobs.personio.com/",
+    "endpoint": "https://flemming-dental.jobs.personio.com/xml",
+    "allowed_hosts": [
+      "flemming-dental.jobs.personio.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.flemming-dental.de/karriere/",
+      "target": "https://flemming-dental.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://www.flemming-dental.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://flemming-dental.jobs.personio.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "fides-technology-direct",
+    "company_id": "fides-technology",
+    "ats": "personio",
+    "board_identifier": "fides-technology-gmbh",
+    "board_url": "https://fides-technology-gmbh.jobs.personio.de/",
+    "endpoint": "https://fides-technology-gmbh.jobs.personio.de/xml?language=en",
+    "allowed_hosts": [
+      "fides-technology-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.fides.technology/",
+      "target": "https://fides-technology-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://www.fides.technology/solutions/legal-operations"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://fides-technology-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z",
+    "role_sections": {
+      "2745797": {
+        "tasks": "Your mission",
+        "profile": "Your profile"
+      },
+      "2950756": {
+        "tasks": "Your mission",
+        "profile": "Your profile"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-25T16:40:02.516Z",
+      "urls": [
+        "https://fides-technology-gmbh.jobs.personio.de/job/2823643",
+        "https://fides-technology-gmbh.jobs.personio.de/job/2745797",
+        "https://fides-technology-gmbh.jobs.personio.de/job/615628",
+        "https://fides-technology-gmbh.jobs.personio.de/job/2950756"
+      ],
+      "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
+    }
+  },
+  {
+    "id": "entroservice-direct",
+    "company_id": "entroservice",
+    "ats": "personio",
+    "board_identifier": "entroservice",
+    "board_url": "https://entroservice.jobs.personio.de/",
+    "endpoint": "https://entroservice.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "entroservice.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://entro-service.de/karriere/",
+      "target": "https://entroservice.jobs.personio.de/job/2827947",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://entro-service.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://entroservice.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "kwautomotive-direct",
+    "company_id": "kwautomotive",
+    "ats": "personio",
+    "board_identifier": "kwautomotive",
+    "board_url": "https://kwautomotive.jobs.personio.de/",
+    "endpoint": "https://kwautomotive.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "kwautomotive.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.kwautomotive.de/",
+      "target": "https://kwautomotive.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://kwautomotive.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://kwautomotive.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "arvatis-direct",
+    "company_id": "arvatis",
+    "ats": "personio-html",
+    "board_identifier": "arvatis",
+    "board_url": "https://arvatis.jobs.personio.de/",
+    "endpoint": "https://arvatis.jobs.personio.de/",
+    "allowed_hosts": [
+      "arvatis.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.arvatis.com/",
+      "target": "https://arvatis.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://www.arvatis.com/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://arvatis.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "real-garant-direct",
+    "company_id": "real-garant",
+    "ats": "personio-html",
+    "board_identifier": "real-garant-versicherung-ag",
+    "board_url": "https://real-garant-versicherung-ag.jobs.personio.de/",
+    "endpoint": "https://real-garant-versicherung-ag.jobs.personio.de/",
+    "allowed_hosts": [
+      "real-garant-versicherung-ag.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://realgarant.com/",
+      "target": "https://real-garant-versicherung-ag.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://realgarant.com/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://real-garant-versicherung-ag.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "dhvplus-direct",
+    "company_id": "dhvplus",
+    "ats": "personio",
+    "board_identifier": "deutsche-hausverwaltung-plus-gmbh",
+    "board_url": "https://deutsche-hausverwaltung-plus-gmbh.jobs.personio.de/",
+    "endpoint": "https://deutsche-hausverwaltung-plus-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "deutsche-hausverwaltung-plus-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.dhvplus.com/karriere",
+      "target": "https://deutsche-hausverwaltung-plus-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://www.dhvplus.com/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://deutsche-hausverwaltung-plus-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "tmsgmbh-direct",
+    "company_id": "tmsgmbh",
+    "ats": "personio",
+    "board_identifier": "tmsgmbh",
+    "board_url": "https://tmsgmbh.jobs.personio.de/",
+    "endpoint": "https://tmsgmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "tmsgmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.tmsgmbh.de/",
+      "target": "https://tmsgmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://www.tmsgmbh.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://tmsgmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "egruppe-direct",
+    "company_id": "egruppe",
+    "ats": "personio",
+    "board_identifier": "egruppe",
+    "board_url": "https://egruppe.jobs.personio.com/",
+    "endpoint": "https://egruppe.jobs.personio.com/xml",
+    "allowed_hosts": [
+      "egruppe.jobs.personio.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.egruppe.com/",
+      "target": "https://egruppe.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://www.egruppe.com/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://egruppe.jobs.personio.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "banauten-direct",
+    "company_id": "banauten",
+    "ats": "personio",
+    "board_identifier": "banauten",
+    "board_url": "https://banauten.jobs.personio.de/",
+    "endpoint": "https://banauten.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "banauten.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://banauten.com/karriere",
+      "target": "https://banauten.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://banauten.com/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://banauten.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "mway-direct",
+    "company_id": "mway",
+    "ats": "personio",
+    "board_identifier": "mway",
+    "board_url": "https://mway.jobs.personio.de/",
+    "endpoint": "https://mway.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "mway.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://mway.io/career/",
+      "target": "https://mway.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://mway.io/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://mway.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "recup-direct",
+    "company_id": "recup",
+    "ats": "personio",
+    "board_identifier": "recup",
+    "board_url": "https://recup.jobs.personio.de/",
+    "endpoint": "https://recup.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "recup.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://recup.de/karriere/",
+      "target": "https://recup.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://recup.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://recup.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "impower-direct",
+    "company_id": "impower",
+    "ats": "personio",
+    "board_identifier": "impower",
+    "board_url": "https://impower.jobs.personio.de/",
+    "endpoint": "https://impower.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "impower.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.impower.de/jobs",
+      "target": "https://impower.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://www.impower.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://impower.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "mehr-ampere-direct",
+    "company_id": "mehr-ampere",
+    "ats": "personio",
+    "board_identifier": "mehr-ampere",
+    "board_url": "https://mehr-ampere.jobs.personio.de/",
+    "endpoint": "https://mehr-ampere.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "mehr-ampere.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.mehr-ampere.de/",
+      "target": "https://mehr-ampere.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://mehr-ampere.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://mehr-ampere.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "vision-reality-direct",
+    "company_id": "vision-reality",
+    "ats": "personio",
+    "board_identifier": "vision-reality",
+    "board_url": "https://vision-reality.jobs.personio.de/",
+    "endpoint": "https://vision-reality.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "vision-reality.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://vision-reality.de/karriere/",
+      "target": "https://vision-reality.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://vision-reality.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://vision-reality.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "42watt-direct",
+    "company_id": "42watt",
+    "ats": "personio",
+    "board_identifier": "42watt",
+    "board_url": "https://42watt.jobs.personio.de/",
+    "endpoint": "https://42watt.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "42watt.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://42watt.de/ueber-uns/karriere",
+      "target": "https://42watt.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://42watt.de/legal/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://42watt.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "salesculture-direct",
+    "company_id": "salesculture",
+    "ats": "personio",
+    "board_identifier": "salesculture",
+    "board_url": "https://salesculture.jobs.personio.de/",
+    "endpoint": "https://salesculture.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "salesculture.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://sales-culture.de/",
+      "target": "https://salesculture.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://sales-culture.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://salesculture.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "smartvillage-direct",
+    "company_id": "smartvillage",
+    "ats": "personio",
+    "board_identifier": "smartvillage",
+    "board_url": "https://smartvillage.jobs.personio.de/",
+    "endpoint": "https://smartvillage.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "smartvillage.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://smartvillage.com/ueber-uns/karriere/stellenangebote",
+      "target": "https://smartvillage.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://smartvillage.com/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://smartvillage.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "pjm-direct",
+    "company_id": "pjm",
+    "ats": "personio",
+    "board_identifier": "pjm",
+    "board_url": "https://pjm.jobs.personio.de/",
+    "endpoint": "https://pjm.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "pjm.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.pjmueller.de/karriere",
+      "target": "https://pjm.jobs.personio.de/job/2896971",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://www.pjmueller.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://pjm.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "kreativkarussell-direct",
+    "company_id": "kreativkarussell",
+    "ats": "personio",
+    "board_identifier": "kreativkarussell",
+    "board_url": "https://kreativkarussell.jobs.personio.de/",
+    "endpoint": "https://kreativkarussell.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "kreativkarussell.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.kreativkarussell.de/jobs/",
+      "target": "https://kreativkarussell.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://www.kreativkarussell.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://kreativkarussell.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "house-of-yas-direct",
+    "company_id": "house-of-yas",
+    "ats": "personio",
+    "board_identifier": "house-of-yas",
+    "board_url": "https://house-of-yas.jobs.personio.de/",
+    "endpoint": "https://house-of-yas.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "house-of-yas.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://houseofyas.de/karriere",
+      "target": "https://house-of-yas.jobs.personio.de/job/617350?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://houseofyas.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://house-of-yas.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "workerhero-direct",
+    "company_id": "workerhero",
+    "ats": "personio",
+    "board_identifier": "workerhero",
+    "board_url": "https://workerhero.jobs.personio.de/",
+    "endpoint": "https://workerhero.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "workerhero.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.workerhero.com/b2b/karriere",
+      "target": "https://workerhero.jobs.personio.de/job/2914026",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://www.workerhero.com/impressum",
+      "https://www.workerhero.com/nutzungsbedingungen"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://workerhero.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "autohaus-royal-direct",
+    "company_id": "autohaus-royal",
+    "ats": "personio",
+    "board_identifier": "autohaus-royal",
+    "board_url": "https://autohaus-royal.jobs.personio.com/",
+    "endpoint": "https://autohaus-royal.jobs.personio.com/xml",
+    "allowed_hosts": [
+      "autohaus-royal.jobs.personio.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.autohaus-royal.de/",
+      "target": "https://autohaus-royal.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://www.autohaus-royal.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://autohaus-royal.jobs.personio.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "digitalm-direct",
+    "company_id": "digitalm",
+    "ats": "personio",
+    "board_identifier": "digitalm-gmbh",
+    "board_url": "https://digitalm-gmbh.jobs.personio.de/",
+    "endpoint": "https://digitalm-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "digitalm-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://digital-at-m.de/karriere/",
+      "target": "https://digitalm-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://digital-at-m.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://digitalm-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "allbranded-direct",
+    "company_id": "allbranded",
+    "ats": "personio",
+    "board_identifier": "allbranded",
+    "board_url": "https://allbranded.jobs.personio.de/",
+    "endpoint": "https://allbranded.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "allbranded.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.allbranded.de/karriere/",
+      "target": "https://allbranded.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://www.allbranded.de/Impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://allbranded.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
+  },
+  {
+    "id": "cloudbridge-consulting-direct",
+    "company_id": "cloudbridge-consulting",
+    "ats": "personio",
+    "board_identifier": "cloudbridge-consulting-gmbh",
+    "board_url": "https://cloudbridge-consulting-gmbh.jobs.personio.de/",
+    "endpoint": "https://cloudbridge-consulting-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "cloudbridge-consulting-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.cloudbridge.eu/karriere",
+      "target": "https://cloudbridge-consulting-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:40:02.516Z",
+    "terms_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "terms_urls": [
+      "https://www.cloudbridge.eu/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. The corporate imprint limits downloads and copies of that website. No corporate page, excerpt, image, job description or contact information is reused. Index only individual vacancy facts from the separately activated, structured Personio XML endpoint on a distinct host. Link to the employer ATS posting. No HTML fallback or rights to republish text assumed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://cloudbridge-consulting-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:40:02.516Z",
+    "verified_at": "2026-12-25T16:40:02.516Z"
   }
 ]

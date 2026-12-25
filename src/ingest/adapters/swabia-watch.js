@@ -5,6 +5,20 @@ import {PartialError} from '../http.js';
 // job location, deadline, tasks or publication status. Each profile is tied
 // to one reviewed employer URL. A changed card must not look like a closure.
 const boards={
+ 'buehler-ulm':['https://buehlerulm.de/karriere/',/Bühler.*Ulm/i,
+  /<h5 class="text-heading-default font-weight-bold h5 animate-in heading-text el-title_custom_color mb-12"[^>]*>/g,/^([\s\S]*?)<\/h5>/,/href="([^"]+)"/,/^\/[\w-]+\/$/],
+ 'julius-gaiser':['https://www.gaiser-online.de/karriere',/^Gaiser:/i,
+  /<td class="uk-width-2-5@m ga-stelle-titel">/g,/<a [^>]+class="ga-stelle-detail">([\s\S]*?)<\/a>/,/href="([^"]+)"/,/^\/karriere\/[\w/-]+$/],
+ 'ranft-neu-ulm':['https://www.ranft-neu-ulm.de/karriere/',/Ranft Neu-Ulm/i,
+  /<h2>/g,/^([\s\S]*?)<\/h2>/,null,/^\/karriere\/$/],
+ 'goetz-metalle':['https://www.goetz-neu-ulm.de/karriere/',/Karriere bei Götz/i,
+  /<h3 class="kt-adv-heading5709_[^"]+"[^>]*>/g,/^([\s\S]*?)<\/h3>/,/href="([^"]+)"><span class="kt-btn-inner-text">Zum Job/,/^\/[\w-]+\/$/],
+ 'peg-ulm':['https://www.peg-ulm.de/peg-ulm/karriere/',/PEG Ulm/i,
+  /<h3>/g,/^([\s\S]*?)<\/h3>/,null,/^\/peg-ulm\/karriere\/$/],
+ 'kupil':['https://www.kupil.de/karriere/',/Kupil Fenster/i,
+  /<h4 class="elementor-heading-title elementor-size-default">\s*(?=<a )/g,/<a [^>]+>([\s\S]*?)<\/a>/,/href="([^"]+)"/,/^\/karriere\/[\w-]+\/$/],
+ 'mantz':['https://www.mantz-stadthygiene.de/karriere/',/Karriere bei Mantz/i,
+  /<h3 class="elementor-heading-title elementor-size-default">/g,/^([\s\S]*?)<\/h3>/,/href="([^"]+)"/,/^\/jobs\/[\w-]+\/$/],
  'ulrich-medical':['https://www.ulrichmedical.com/de/karriere/stellenangebote',/ulrich medical/i,
   /class="c-event-card-title"/g,/<h3\b[^>]*>([\s\S]+?)<\/h3>/, /href="([^"]+)"/,/^\/de\/jobs\/requisition\/[a-f0-9-]{36}$/],
  'jaus-bakery':['https://www.jaus-bakery.de/karriere/',/jaus Bakery/i,
@@ -38,19 +52,27 @@ export function swabiaList(html,s){
  if(key==='adlatus-robotics'&&!h.includes('fusion-blog-rollover" data-pages="1"'))fail('weitere Seiten');
  if(key==='cellofoam'&&label(h.match(/<ul class="pagination[^"]*">([\s\S]*?)<\/ul>/)?.[1])!=='1')fail('Seitenzahl');
  const cards=h.split(profile[2]).slice(1),ids=new Set();
+ if(key==='peg-ulm'&&label(cards[0]?.match(profile[3])?.[1])==='Karriere bei der PEG')cards.shift();
+ if(key==='mantz'){
+  if(!cards.at(-2)?.startsWith('Kontaktdaten</h3>')||!cards.at(-1)?.startsWith('Wichtige Links</h3>'))fail('Ende der Stellenliste');
+  cards.splice(-2);
+ }
  if(key==='eberhardt-modulbau'){
   if(!label(cards[0]?.match(profile[3])?.[1]).startsWith('Karriere bei EBERHARDT'))fail('Abschnitt fehlt');
   cards.shift();
  }
  if(!cards.length||cards.length>100)fail('Anzahl der Stellen');
  return cards.map(card=>{
-  const title=label(card.match(profile[3])?.[1]);
+  const title=label(card.match(profile[3])?.[1]).replaceAll('&shy;','');
   const href=profile[4]?decode(card.match(profile[4])?.[1]||''):s.board_url;
   if(!title||title.length>220||!href)fail('unvollständige Stellenkarte');
   const u=new URL(href,s.board_url);
+  if(key==='julius-gaiser'&&/^#c\d+$/.test(u.hash))u.hash='';
   if(u.origin!==new URL(s.board_url).origin||u.username||u.password||u.hash||!profile[5].test(u.pathname)||
      key!=='cellofoam'&&u.search)fail('unerwartetes Stellenziel');
   let id=hash(profile[4]?u.href:title).slice(0,20);
+  // Several Gaiser job titles point to sections of the same role page.
+  if(key==='julius-gaiser')id=hash([u.href,title]).slice(0,20);
   if(key==='cellofoam'){
    const q=u.searchParams;
    id=q.get('tx_jobapplications_detailview[posting]');
