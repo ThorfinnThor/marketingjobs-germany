@@ -6537,6 +6537,22 @@
     "last_modified": null,
     "error": null
   },
+  "bechtle-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:38:39.743Z",
+    "last_success": "2026-12-25T22:38:39.743Z",
+    "complete_snapshot": true,
+    "raw_count": 459,
+    "accepted_count": 0,
+    "observed_ids": [
+      "1380564457",
+      "813317802",
+      "1376903757",
+      "1376918057"
+    ],
+    "processing_version": "9598cdb7eb78d00397164cb0a8a3fce914406f70469165c3bda2044bdc863bbb",
+    "error": null
+  },
   "bedifolgmbh-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:05:36.552Z",
@@ -6656,6 +6672,19 @@
     "processing_version": "d0820ba73f45957a28dafa082023cad0cef2ebe757b5e380c2c993f36595740f",
     "etag": "W/\"1c5a7-mOxxzLbrohyAw97dHRIFDehYL9E\"",
     "last_modified": null,
+    "error": null
+  },
+  "bestsecret-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:38:39.743Z",
+    "last_success": "2026-12-25T22:38:39.743Z",
+    "complete_snapshot": true,
+    "raw_count": 61,
+    "accepted_count": 1,
+    "observed_ids": [
+      "1188"
+    ],
+    "processing_version": "dc3c66f3527846f6a6f526db9b636877ab91584f95208bddab473af9ecc2652a",
     "error": null
   },
   "betten-scheel-round4": {
@@ -7272,6 +7301,25 @@
     "processing_version": "0f7461ce0bd0b6200f40122750e656f88f029fe3e0c3fa0ee7300830f39e962c",
     "etag": "\"7aa21a652e868762271c458dc09267f8\"",
     "last_modified": null,
+    "error": null
+  },
+  "breuninger-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:38:39.743Z",
+    "last_success": "2026-12-25T22:38:39.743Z",
+    "complete_snapshot": true,
+    "raw_count": 146,
+    "accepted_count": 7,
+    "observed_ids": [
+      "744000159102086",
+      "744000162004629",
+      "744000162445109",
+      "744000162444889",
+      "744000167703275",
+      "744000168242019",
+      "744000168575002"
+    ],
+    "processing_version": "3b0affa505cecbdcfe03aef9c23110f9876b9c22c7292f1eef5ee7f32b78496c",
     "error": null
   },
   "bsh-hausgeraete-direct": {
@@ -16010,8 +16058,8 @@
   },
   "liebherr-native-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-25T22:31:57.879Z",
-    "last_success": "2026-12-25T22:31:57.879Z",
+    "last_attempt": "2026-12-25T22:40:54.664Z",
+    "last_success": "2026-12-25T22:40:54.664Z",
     "complete_snapshot": true,
     "raw_count": 8,
     "accepted_count": 4,
@@ -16022,7 +16070,7 @@
       "85789",
       "85637"
     ],
-    "processing_version": "777d9c9ade8d246f086d9bcadfada9c6c1ad9a0ca9b0dea7f39c1c56020bcc7d",
+    "processing_version": "f2ef8c42cd72f58bb179ed4f5ff818e17ad8b69daea83d7e033ab26aac027844",
     "error": null
   },
   "light-inc-direct": {

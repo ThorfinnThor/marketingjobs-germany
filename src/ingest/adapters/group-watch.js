@@ -7,11 +7,21 @@ const eberRoot='https://www.eberspaecher-career.com/de/jobboerse';
 const enbwRoot='https://careers.enbw.com/de/de';
 const festoRoot='https://jobs.festo.com';
 const boards={
+  'bechtle':['https://jobs.bechtle.com/sitemap.xml',bechtle],
   'zeiss-group':[zeissRoot+'siteMap.xml',zeiss],
   'enbw':[enbwRoot+'/sitemap.xml',enbw],
   'festo':[festoRoot+'/search/?q=Marketing&optionsFacetsDD_country=DE&locale=de_DE',festo],
   'eberspaecher':[eberRoot+'?type=1694680698&tx_successfactors_ajax[page]=1&tx_successfactors_ajax[titleId]=&tx_successfactors_ajax[location]=&tx_successfactors_ajax[targetDems]=&tx_successfactors_ajax[funcAreas]=functionalArea_Marketing_Communication&tx_successfactors_ajax[detailPid]=64681',eberspaecher]
 };
+function bechtle(body){
+  const root='https://jobs.bechtle.com/';
+  return sitemap(body,root).filter(url=>url.startsWith(root+'job/')).map(url=>{
+    const m=/\/job\/([^/]+)\/(\d+)\/$/.exec(url);
+    requireData(m,'Bechtle Stellenkennung');
+    const slug=decodeURIComponent(m[1]).replaceAll('-',' ');
+    return {id:m[2],url,title:/\b\d{5}$/.test(slug)&&!/application consultant|ausbildung|vertrieb/i.test(slug)?slug:''};
+  });
+}
 function zeiss(body) {
   const root=zeissRoot+'job/';
   return sitemap(body,root).map(url=>{

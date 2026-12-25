@@ -21662,5 +21662,103 @@
     "robots_url": "https://www.liebherr.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T22:31:56.847Z",
     "verified_at": "2026-12-25T22:31:56.847Z"
+  },
+  {
+    "id": "bestsecret-direct",
+    "company_id": "bestsecret",
+    "ats": "native-approved",
+    "detail_template": "fashion-groups",
+    "board_identifier": "bestsecret",
+    "board_url": "https://careersportal.bestsecret.com/",
+    "endpoint": "https://careersportal.bestsecret.com/sitemap.xml",
+    "allowed_hosts": [
+      "careersportal.bestsecret.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://careers.bestsecret.com/",
+      "target": "https://careersportal.bestsecret.com/",
+      "method": "Employer career site links job portal. Corporate sitemap item verified against canonical vacancy number and application link. Use explicit job location Munich, not site/recruiting address Aschheim."
+    },
+    "endpoint_verified_at": "2026-12-25T22:38:39.534Z",
+    "terms_reviewed_at": "2026-12-25T22:38:39.534Z",
+    "terms_urls": [
+      "https://careers.bestsecret.com/legal/privacy-policy",
+      "https://www.bestsecret.com/imprint.htm",
+      "https://www.bestsecret.com/terms.htm"
+    ],
+    "terms_review_method": "Career privacy and corporate legal notices checked, shop terms cover member purchasing. No reproduction of vacancy text. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://careersportal.bestsecret.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T22:38:39.534Z",
+    "verified_at": "2026-12-25T22:38:39.534Z"
+  },
+  {
+    "id": "breuninger-direct",
+    "company_id": "breuninger",
+    "ats": "native-approved",
+    "detail_template": "fashion-groups",
+    "board_identifier": "breuninger",
+    "board_url": "https://www.e-breuninger.de/de/karriere/stellenangebote/",
+    "endpoint": "https://www.e-breuninger.de/de/joboffers.json",
+    "allowed_hosts": [
+      "www.e-breuninger.de"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.e-breuninger.de/de/karriere/",
+      "target": "https://www.e-breuninger.de/de/karriere/stellenangebote/",
+      "method": "Employer job filter loads joboffers.json on its German corporate website. Confirmed each vacancy via the linked portal, search-engine JobPosting fields and corresponding job-specific application ID. Only individual factual references."
+    },
+    "endpoint_verified_at": "2026-12-25T22:38:39.534Z",
+    "terms_reviewed_at": "2026-12-25T22:38:39.534Z",
+    "terms_urls": [
+      "https://www.e-breuninger.de/de/legal/impressum/",
+      "https://www.e-breuninger.de/de/legal/agb/agb-uebersicht/"
+    ],
+    "terms_review_method": "Copyright notice restricts copying and onward publication of protected content on other sites. Index only independently classified job facts and links using structured postings. No headlines, excerpts, original layouts, illustrations or employer media are republished. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://www.e-breuninger.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T22:38:39.534Z",
+    "verified_at": "2026-12-25T22:38:39.534Z"
+  },
+  {
+    "id": "bechtle-direct",
+    "company_id": "bechtle",
+    "ats": "native-approved",
+    "detail_template": "group-watch",
+    "board_identifier": "bechtle",
+    "board_url": "https://jobs.bechtle.com/",
+    "endpoint": "https://jobs.bechtle.com/sitemap.xml",
+    "allowed_hosts": [
+      "jobs.bechtle.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.bechtle.com/",
+      "target": "https://jobs.bechtle.com/",
+      "method": "German employer job portal has first-party sitemap and job-specific canonical links. Private candidate review only. The dynamically rendered tasks cannot be verified from the accessible page. No use of third-party API keys."
+    },
+    "endpoint_verified_at": "2026-12-25T22:38:39.534Z",
+    "terms_reviewed_at": "2026-12-25T22:38:39.534Z",
+    "terms_urls": [
+      "https://www.bechtle.com/impressum",
+      "https://www.bechtle.com/agb"
+    ],
+    "terms_review_method": "Corporate imprint and customer terms checked. Only private review links and identifiers. No automatic publication. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://jobs.bechtle.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T22:38:39.534Z",
+    "verified_at": "2026-12-25T22:38:39.534Z",
+    "discovery_only": true
   }
 ]

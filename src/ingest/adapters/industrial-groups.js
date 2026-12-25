@@ -53,7 +53,8 @@ function liebherrDetail(row,html) {
     j.datePosted&&d.createdDateTime?.startsWith(j.datePosted+'T'),'Liebherr Detailzuordnung');
   const tasks=text(j.description).match(/Aufgaben\s+(.+?)\s+(?:Das bring(?:st|en)|Stärken einbringen)/i)?.[1]||'';
   const label=liebherrRole(j.title,tasks);
-  const city=row.city==='Ehingen/Donau'?'Ehingen (Donau)':row.city;
+  const city=row.city==='Ehingen/Donau'?'Ehingen (Donau)':
+    row.city==='Biberach'&&a.postalCode==='88400'?'Biberach an der Riß':row.city;
   return {id:row.id,url:row.url,title:label||'Marketing – Aufgaben prüfen',corporate_entity:row.entity,
     needs_detail_review:!label,description:'Aufgaben: '+tasks,language:'de',date_posted:j.datePosted,valid_through:expiry(j.validThrough),
     locations:[{city,country:'DE'}]};

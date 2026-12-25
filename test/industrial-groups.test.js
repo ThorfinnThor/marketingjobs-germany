@@ -4,6 +4,7 @@ import {readFileSync} from 'node:fs';
 import {fetchBoard} from '../src/ingest/adapters/index.js';
 import {normalizeJob} from '../src/lib/normalize.js';
 import {dailyGroup} from '../src/ingest/schedule.js';
+import {inLocalRegion} from '../src/lib/search.js';
 const sources=JSON.parse(readFileSync(new URL('../data/sources.json',import.meta.url)));
 const state=p=>'<script id="__NEXT_DATA__" type="application/json">'+JSON.stringify({props:{pageProps:p}})+'</script>';
 const ld=j=>'<script type="application/ld+json">'+JSON.stringify({'@type':'JobPosting',...j})+'</script>';
@@ -24,6 +25,16 @@ const detail=state({pageModel:{components:{additionalContent:[{job:{...row,count
  ld({hiringOrganization:{name},title,jobLocation:{address:{addressLocality:city,addressCountry:'DE'}},datePosted:date,
   description:'Deine Aufgaben A/B Testing im E-Commerce, Auswertung und Landingpages Das bringst du mit Google Ads'});
 const lie=(l,d=detail)=>run('liebherr-native',l,d);
+test('Only Biberach with matching postcode is merged into the existing local filter',async()=>{
+ const moved=detail.replaceAll('Ulm','Biberach');
+ const other=list.replaceAll('Ulm','Biberach');
+ const [job]=await lie(other,moved.replace('"addressCountry"', '"postalCode":"88400","addressCountry"'));
+ assert.equal(job.locations[0].city,'Biberach an der Riß');
+ assert(inLocalRegion(job));
+ assert.equal((await lie(other,moved))[0].locations[0].city,'Biberach');
+ assert(inLocalRegion({locations:[{city:'Wernau',region:'Baden-Württemberg',country:'DE'}]}));
+ assert(!inLocalRegion({locations:[{city:'Wernau',region:'Bayern',country:'DE'}]}));
+});
 test('Liebherr uses the structured workplace instead of the legal entity name and requires experimentation tasks',async()=>{
  const [job]=await lie(list);
  assert.equal(job.company_id,'liebherr-ochsenhausen');

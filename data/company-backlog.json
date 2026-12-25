@@ -8943,22 +8943,59 @@
   },
   {
     "company_id": "breuninger",
-    "name": "Breuninger",
+    "name": "E. Breuninger GmbH & Co.",
     "careers_url": "https://www.e-breuninger.de/de/karriere/",
-    "status": "held-policy",
-    "verified_at": "2026-12-25T15:38:06.212Z",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T22:38:39.534Z",
     "reason": "The Stuttgart list and job details work, but copying for redistribution or use on other websites requires consent. No automated source registered.",
-    "blockers": [
-      "explicit_use_restriction"
-    ],
+    "blockers": [],
     "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:38:39.534Z",
       "urls": [
-        "https://www.e-breuninger.de/de/legal/impressum/"
+        "https://www.e-breuninger.de/de/legal/impressum/",
+        "https://www.e-breuninger.de/de/legal/agb/agb-uebersicht/"
       ],
-      "reviewed_at": "2026-12-25T15:38:06.212Z",
-      "note": "The Stuttgart list and job details work, but copying for redistribution or use on other websites requires consent. No automated source registered."
+      "review_method": "Copyright notice restricts copying and onward publication of protected content on other sites. Index only independently classified job facts and links using structured postings. No headlines, excerpts, original layouts, illustrations or employer media are republished. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
     },
-    "publication_mode": "withheld"
+    "publication_mode": "metadata-only-approved",
+    "previous_review": {
+      "status": "held-policy",
+      "blockers": [
+        "explicit_use_restriction"
+      ],
+      "reason": "The Stuttgart list and job details work, but copying for redistribution or use on other websites requires consent. No automated source registered.",
+      "verified_at": "2026-12-25T15:38:06.212Z"
+    },
+    "employer_type": "retail",
+    "official_website": "https://www.e-breuninger.de/",
+    "ats": "native-approved",
+    "board_identifier": "breuninger",
+    "board_url": "https://www.e-breuninger.de/de/karriere/stellenangebote/",
+    "endpoint": "https://www.e-breuninger.de/de/joboffers.json",
+    "source_id": "breuninger-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.e-breuninger.de/de/karriere/",
+      "target": "https://www.e-breuninger.de/de/karriere/stellenangebote/",
+      "method": "Employer job filter loads joboffers.json on its German corporate website. Confirmed each vacancy via the linked portal, search-engine JobPosting fields and corresponding job-specific application ID. Only individual factual references."
+    },
+    "endpoint_verified": true,
+    "requires_current_marketing_job": false,
+    "robots": {
+      "url": "https://www.e-breuninger.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Stuttgart",
+      "url": "https://www.e-breuninger.de/de/karriere/"
+    },
+    "example_role": {
+      "title": "Internationales CRM und Lifecycle",
+      "evidence_url": "https://www.e-breuninger.de/de/stellenangebot/744000168242019/",
+      "status": "checked listing"
+    }
   },
   {
     "company_id": "outletcity",
@@ -41038,6 +41075,101 @@
     "robots": {
       "url": "https://www.liebherr.com/robots.txt",
       "policy": "checked_at_import"
+    }
+  },
+  {
+    "company_id": "bestsecret",
+    "name": "BESTSECRET",
+    "employer_type": "retail",
+    "official_website": "https://www.bestsecret.com/",
+    "careers_url": "https://careers.bestsecret.com/",
+    "ats": "native-approved",
+    "board_identifier": "bestsecret",
+    "board_url": "https://careersportal.bestsecret.com/",
+    "endpoint": "https://careersportal.bestsecret.com/sitemap.xml",
+    "source_id": "bestsecret-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://careers.bestsecret.com/",
+      "target": "https://careersportal.bestsecret.com/",
+      "method": "Employer career site links job portal. Corporate sitemap item verified against canonical vacancy number and application link. Use explicit job location Munich, not site/recruiting address Aschheim."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T22:38:39.534Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:38:39.534Z",
+      "urls": [
+        "https://careers.bestsecret.com/legal/privacy-policy",
+        "https://www.bestsecret.com/imprint.htm",
+        "https://www.bestsecret.com/terms.htm"
+      ],
+      "review_method": "Career privacy and corporate legal notices checked, shop terms cover member purchasing. No reproduction of vacancy text. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://careersportal.bestsecret.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://careers.bestsecret.com/"
+    },
+    "example_role": {
+      "title": "Performance-Kampagnen und A/B-Tests",
+      "evidence_url": "https://careersportal.bestsecret.com/job/Aschheim-Working-Student-Online-Marketing-%28all-genders%29/1381825855/",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "bechtle",
+    "name": "Bechtle",
+    "employer_type": "retail",
+    "official_website": "https://www.bechtle.com/",
+    "careers_url": "https://jobs.bechtle.com/",
+    "ats": "native-approved",
+    "board_identifier": "bechtle",
+    "board_url": "https://jobs.bechtle.com/",
+    "endpoint": "https://jobs.bechtle.com/sitemap.xml",
+    "source_id": "bechtle-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.bechtle.com/",
+      "target": "https://jobs.bechtle.com/",
+      "method": "German employer job portal has first-party sitemap and job-specific canonical links. Private candidate review only. The dynamically rendered tasks cannot be verified from the accessible page. No use of third-party API keys."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T22:38:39.534Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:38:39.534Z",
+      "urls": [
+        "https://www.bechtle.com/impressum",
+        "https://www.bechtle.com/agb"
+      ],
+      "review_method": "Corporate imprint and customer terms checked. Only private review links and identifiers. No automatic publication. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://jobs.bechtle.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Neckarsulm",
+      "url": "https://jobs.bechtle.com/"
+    },
+    "example_role": {
+      "title": "E-Mail-Marketing",
+      "evidence_url": "https://jobs.bechtle.com/job/Neckarsulm-E-Mail-Marketing-Manager-%28wmd%29-74172/813317802/",
+      "status": "candidate only; details required"
     }
   }
 ]
