@@ -167,6 +167,22 @@
     "careers_url": "https://www.autoscout24.de/as24-career-pages/search-roles/"
   },
   {
+    "id": "axians",
+    "slug": "axians",
+    "name": "Axians Deutschland",
+    "website": "https://www.axians.de/",
+    "careers_url": "https://www.axians.de/karriere/",
+    "employer_type": "software"
+  },
+  {
+    "id": "bader-gruppe",
+    "slug": "bader-gruppe",
+    "name": "Bader Gruppe",
+    "website": "https://badergruppe.com/",
+    "careers_url": "https://badergruppe.com/karriere/offene-stellen/",
+    "employer_type": "manufacturing"
+  },
+  {
     "id": "baetter",
     "name": "baetter",
     "slug": "baetter",
@@ -293,6 +309,14 @@
     "employer_type": "digital_services",
     "website": "https://www.burda.com/",
     "careers_url": "https://www.burda.com/de/karriere/suche/"
+  },
+  {
+    "id": "carl-walther",
+    "slug": "carl-walther",
+    "name": "Carl Walther GmbH & Co. Produktions KG",
+    "website": "https://carl-walther.de/",
+    "careers_url": "https://carl-walther.de/unternehmen/karriere",
+    "employer_type": "manufacturing"
   },
   {
     "id": "carnegiea",
@@ -477,6 +501,14 @@
     "employer_type": "healthtech",
     "website": "https://www.eucalyptus.health/",
     "careers_url": "https://www.eucalyptus.health/careers/paid-social-lead"
+  },
+  {
+    "id": "eura-mobil",
+    "slug": "eura-mobil",
+    "name": "Eura Mobil GmbH",
+    "website": "https://www.euramobil.de/",
+    "careers_url": "https://www.euramobil.de/stellenangebote/",
+    "employer_type": "manufacturing"
   },
   {
     "id": "evofitness",
@@ -2249,11 +2281,11 @@
   },
   {
     "id": "feed-20dfa0485a7da9f4",
-    "name": "RobCo",
+    "name": "RobCo GmbH",
     "slug": "robco-db8273",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "manufacturing",
+    "website": "https://www.rob.co/",
+    "careers_url": "https://www.rob.co/de/karriere",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -3169,9 +3201,9 @@
     "id": "feed-3129d1924a0131b4",
     "name": "Taxfix",
     "slug": "taxfix-4dd7e5",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "fintech",
+    "website": "https://taxfix.de/",
+    "careers_url": "https://taxfix.de/en/job-openings/",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -13722,6 +13754,14 @@
     "employer_type": "digital_services"
   },
   {
+    "id": "honold",
+    "slug": "honold",
+    "name": "Honold Logistik Gruppe",
+    "website": "https://honold.net/",
+    "careers_url": "https://honold.net/unternehmen/",
+    "employer_type": "logistics"
+  },
+  {
     "id": "hr-pioneers",
     "name": "HR Pioneers GmbH",
     "slug": "hr-pioneers-gmbh",
@@ -13736,6 +13776,14 @@
     "website": "https://iconic-sales.com/",
     "careers_url": "https://iconic-sales.com/karriere/",
     "employer_type": "agency"
+  },
+  {
+    "id": "ingenics",
+    "slug": "ingenics",
+    "name": "Ingenics AG",
+    "website": "https://www.ingenics.com/",
+    "careers_url": "https://career.ingenics.com/de/jobboerse/",
+    "employer_type": "consultancy"
   },
   {
     "id": "innolizer",
@@ -13760,6 +13808,14 @@
     "website": "https://www.investforwomen.de/",
     "careers_url": "https://www.investforwomen.de/karriere/",
     "employer_type": "consultancy"
+  },
+  {
+    "id": "it-sure",
+    "slug": "it-sure",
+    "name": "IT sure GmbH",
+    "website": "https://www.it-sure.de/",
+    "careers_url": "https://www.it-sure.de/karriere/",
+    "employer_type": "software"
   },
   {
     "id": "it-wings",
@@ -14041,6 +14097,14 @@
     "careers_url": "https://mindgruve.de/de/jobs/"
   },
   {
+    "id": "mistral-ai",
+    "slug": "mistral-ai",
+    "name": "Mistral AI",
+    "website": "https://mistral.ai/",
+    "careers_url": "https://mistral.ai/careers/",
+    "employer_type": "software"
+  },
+  {
     "id": "motor-presse",
     "name": "Motor Presse Stuttgart",
     "slug": "motor-presse-stuttgart",
@@ -14281,6 +14345,14 @@
     "careers_url": "https://www.tqgg.com/de/jobs/"
   },
   {
+    "id": "radio-7",
+    "slug": "radio-7",
+    "name": "Radio 7 Hörfunk GmbH + Co. KG",
+    "website": "https://www.radio7.de/",
+    "careers_url": "https://www.radio7.de/radio-7/jobs-bei-radio-7",
+    "employer_type": "publishing"
+  },
+  {
     "id": "raisin",
     "name": "Raisin",
     "slug": "raisin",
@@ -14297,12 +14369,28 @@
     "employer_type": "manufacturing"
   },
   {
+    "id": "rayher-hobby",
+    "slug": "rayher-hobby",
+    "name": "Rayher Hobby GmbH",
+    "website": "https://www.rayher.com/",
+    "careers_url": "https://www.rayher.com/de/karriere",
+    "employer_type": "consumer_brand"
+  },
+  {
     "id": "re-cap",
     "name": "re:cap",
     "slug": "re-cap",
     "employer_type": "fintech",
     "website": "https://www.re-cap.com/",
     "careers_url": "https://www.re-cap.com/careers"
+  },
+  {
+    "id": "rehm",
+    "slug": "rehm",
+    "name": "Rehm Thermal Systems GmbH",
+    "website": "https://www.rehm-group.com/",
+    "careers_url": "https://www.rehm-group.com/karriereportal/stellenangebote.html",
+    "employer_type": "manufacturing"
   },
   {
     "id": "reishunger",
@@ -14409,6 +14497,14 @@
     "careers_url": "https://gruppe.seeberger.de/de/karriere/"
   },
   {
+    "id": "seifert-logistics",
+    "slug": "seifert-logistics",
+    "name": "Seifert Logistics Group",
+    "website": "https://seifert-logistics.com/",
+    "careers_url": "https://seifert-logistics.com/de/arbeitswelt/stellenangebote/",
+    "employer_type": "logistics"
+  },
+  {
     "id": "serviceplan-group",
     "name": "House of Communication / Serviceplan Group",
     "slug": "house-of-communication-serviceplan-group",
@@ -14462,6 +14558,14 @@
     "slug": "sosafe",
     "employer_type": "saas",
     "careers_url": "https://sosafe-awareness.com/careers/jobs/"
+  },
+  {
+    "id": "sport-sohn",
+    "slug": "sport-sohn",
+    "name": "SPORT-SOHN Handel GmbH & Co. KG",
+    "website": "https://www.sportsohn.de/",
+    "careers_url": "https://www.sportsohn.de/karriere/",
+    "employer_type": "retail"
   },
   {
     "id": "stackfuel",
@@ -14518,6 +14622,14 @@
     "employer_type": "saas",
     "website": "https://supabase.com/",
     "careers_url": "https://supabase.com/careers"
+  },
+  {
+    "id": "surftown",
+    "slug": "surftown",
+    "name": "Surftown GmbH",
+    "website": "https://surftown.de/",
+    "careers_url": "https://surftown.de/de/jobs",
+    "employer_type": "digital_services"
   },
   {
     "id": "syzygy",

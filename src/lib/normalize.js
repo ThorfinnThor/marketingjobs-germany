@@ -50,6 +50,8 @@ export function normalizeJob(raw, source, now = new Date().toISOString()) {
   if (raw.closed || (job.valid_through && job.valid_through < now)) job.status='closed';
   if (!germanyEligible(job)) job.classification = {...classification,decision:'reject',reasons:[...classification.reasons,'Beschäftigung in Deutschland nicht belegt']};
   if(source.withheld_job_ids?.includes(String(raw.id)))job.classification={...job.classification,decision:'review',reasons:[...job.classification.reasons,source.withheld_job_reasons?.[String(raw.id)]||'Widersprüchliche Statusangabe auf offizieller Karriereseite; manuelle Prüfung erforderlich']};
+  if(raw.needs_detail_review===true)job.classification={...job.classification,decision:'review',
+    reasons:['Stellenkarte mit möglichem Marketingbezug. Aufgaben, Arbeitsort und Bewerbungsstatus vor Veröffentlichung prüfen.']};
   job.content_hash = hash(publicContent(job));
   return job;
 }

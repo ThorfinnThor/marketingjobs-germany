@@ -11772,9 +11772,9 @@
   {
     "company_id": "rehm",
     "name": "Rehm Thermal Systems GmbH",
-    "status": "complete_native_search_no_matching_marketing",
-    "publication_mode": "withheld",
-    "verified_at": "2026-10-28T09:31:55.892Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "verified_at": "2026-12-25T12:07:51.995Z",
     "latest_regional_research": {
       "id": "rehm",
       "priority": 3,
@@ -11893,6 +11893,52 @@
       "unique_postings": 6,
       "marketing_title_candidates": 0,
       "verified_at": "2026-10-28T09:31:55.892Z"
+    },
+    "employer_type": "manufacturing",
+    "official_website": "https://www.rehm-group.com/",
+    "careers_url": "https://www.rehm-group.com/karriereportal/stellenangebote.html",
+    "ats": "bite-public",
+    "board_identifier": "rehm-thermal-systems:alle-stellenangebote-rts-v5",
+    "board_url": "https://www.rehm-group.com/karriereportal/stellenangebote.html",
+    "endpoint": "https://cs-assets.b-ite.com/rehm-thermal-systems/jobs-api/alle-stellenangebote-rts-v5.min.js",
+    "source_id": "rehm-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.rehm-group.com/karriereportal/stellenangebote.html",
+      "target": "https://cs-assets.b-ite.com/rehm-thermal-systems/jobs-api/alle-stellenangebote-rts-v5.min.js",
+      "method": "Rehm public BITE loader binds the rts/Stellenangebote filter, German channel 0, title order to its official collection. Validated company, details, application and actual Blaubeuren address."
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:07:51.995Z",
+      "urls": [
+        "https://www.rehm-group.com/impressum.html"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Blaubeuren-Seissen",
+      "url": "https://www.rehm-group.com/karriereportal/stellenangebote.html"
+    },
+    "example_role": {
+      "title": "Ausbildung Fachkraft (m/w/d) für Lagerlogistik",
+      "evidence_url": "https://karriere.rehm-group.com/jobposting/8c0fbd671f40d035c4605f61e516ca1a38297d4f0",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "rehm-direct",
+      "registry_company_id": "rehm",
+      "checked_at": "2026-12-25T12:07:51.995Z",
+      "board_size": 11,
+      "eligible_before_dedup": 0
     }
   },
   {
@@ -12546,9 +12592,9 @@
   {
     "company_id": "axians",
     "name": "Axians Deutschland",
-    "status": "complete-current-feed-zero-marketing-title-candidates",
-    "publication_mode": "withheld",
-    "verified_at": "2026-10-28T09:31:55.892Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "verified_at": "2026-12-25T12:07:51.995Z",
     "latest_regional_research": {
       "id": "axians",
       "name": "Axians Deutschland",
@@ -12607,6 +12653,54 @@
       },
       "rights": "Provenance verified; full terms not newly probed after zero role match. Parent fetched feed through safe HTTP/robots.",
       "previous_result": "242 was previous observation; current243 is real current total, not marketing count."
+    },
+    "employer_type": "software",
+    "official_website": "https://www.axians.de/",
+    "careers_url": "https://www.axians.de/karriere/",
+    "ats": "native-approved",
+    "board_identifier": "axians",
+    "board_url": "https://jobs.axians.de/",
+    "endpoint": "https://jobs.axians.de/jobs.feed.json",
+    "source_id": "axians-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.axians.de/karriere/",
+      "target": "https://jobs.axians.de/",
+      "method": "Official Axians Germany careers page links this job site. It advertises the complete machine-readable jobs.feed.json. Verified count, IDs, direct job URLs and role headings."
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:07:51.995Z",
+      "urls": [
+        "https://www.axians.de/agb/",
+        "https://www.axians.de/impressum/",
+        "https://www.axians.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://jobs.axians.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm und weitere Standorte in Deutschland",
+      "url": "https://www.axians.de/karriere/"
+    },
+    "example_role": {
+      "title": "(Junior) IT Business Analyst / Requirements Engineer (w/m/d) - Standort Ulm ",
+      "evidence_url": "https://jobs.axians.de/jobs/57598678/-Junior-IT-Business-Analyst-Requirements-Engineer-w-m-d---Standort-Ulm-/",
+      "status": "Ulm example, not a marketing role"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "axians-direct",
+      "registry_company_id": "axians",
+      "checked_at": "2026-12-25T12:07:51.995Z",
+      "board_size": 252,
+      "eligible_before_dedup": 0
     }
   },
   {
@@ -12837,8 +12931,8 @@
   },
   {
     "company_id": "rayher-hobby",
-    "name": "Rayher Hobby",
-    "publication_mode": "withheld",
+    "name": "Rayher Hobby GmbH",
+    "publication_mode": "metadata-only-approved",
     "latest_regional_round3_research": {
       "name": "Rayher Hobby",
       "careers_url": "https://www.rayher.com/de/karriere",
@@ -12846,8 +12940,55 @@
       "marketing_jobs": 0,
       "evidence": "Own current collection only online-warehouse,2027 apprenticeships and generic internships. Old indexed marketingPDF not in current collection, excluded. Do not confuse REYHER Hamburg with Rayher Laupheim."
     },
-    "verified_at": "2026-10-28T09:31:55.892Z",
-    "status": "verified_current_zero_marketing"
+    "verified_at": "2026-12-25T12:12:19.159Z",
+    "status": "active_metadata_only",
+    "employer_type": "consumer_brand",
+    "official_website": "https://www.rayher.com/",
+    "careers_url": "https://www.rayher.com/de/karriere",
+    "ats": "native-approved",
+    "board_identifier": "rayher-hobby",
+    "board_url": "https://www.rayher.com/de/karriere",
+    "endpoint": "https://www.rayher.com/de/karriere",
+    "source_id": "rayher-hobby-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.rayher.com/de/karriere",
+      "target": "https://www.rayher.com/de/karriere",
+      "method": "Native employer listing, checked card identity and completeness markers. Discovery only. New possible marketing roles require detail, application and location review before public display."
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:12:19.159Z",
+      "urls": [
+        "https://www.rayher.com/de/impressum",
+        "https://www.rayher.com/de/agb"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.rayher.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Laupheim",
+      "url": "https://www.rayher.com/de/karriere"
+    },
+    "example_role": {
+      "title": "Mitarbeiter für unser Online-Lager (m/w/d) in Teil- oder Vollzeit",
+      "evidence_url": "https://media.rayher.com/content/jobs/mitarbeiter-onlinelager_.pdf",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "rayher-hobby-direct",
+      "registry_company_id": "rayher-hobby",
+      "checked_at": "2026-12-25T12:12:19.159Z",
+      "board_size": 1,
+      "eligible_before_dedup": 0
+    }
   },
   {
     "company_id": "linzmeier",
@@ -13583,10 +13724,10 @@
   },
   {
     "company_id": "honold",
-    "name": "Honold Logistik & Immobilien Gruppe GmbH & Co. KG",
-    "status": "bounded_current_list_no_marketing_found_not_global_zero",
-    "verified_at": "2026-10-28T14:05:10.173Z",
-    "publication_mode": "withheld",
+    "name": "Honold Logistik Gruppe",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T12:07:51.995Z",
+    "publication_mode": "metadata-only-approved",
     "latest_regional_round5_research": {
       "name": "Honold Logistik & Immobilien Gruppe GmbH & Co. KG",
       "official_website": "https://honold.net/",
@@ -13631,14 +13772,60 @@
         ],
         "id": "honold"
       }
+    },
+    "employer_type": "logistics",
+    "official_website": "https://honold.net/",
+    "careers_url": "https://honold.net/unternehmen/",
+    "ats": "native-approved",
+    "board_identifier": "honold",
+    "board_url": "https://jobs.honold.net/stellenangebote.html",
+    "endpoint": "https://jobs.honold.net/stellenangebote.html",
+    "source_id": "honold-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://honold.net/unternehmen/",
+      "target": "https://jobs.honold.net/stellenangebote.html",
+      "method": "Employer public careers link. Verified unfiltered Rexx list, load-more script, form, cumulative results, actual detail and application link. Only complete count with matching IDs accepted."
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:07:51.995Z",
+      "urls": [
+        "https://honold.net/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://jobs.honold.net/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Neu-Ulm, mehrere Logistikstandorte",
+      "url": "https://honold.net/unternehmen/"
+    },
+    "example_role": {
+      "title": "Berufskraftfahrer (m/w/d) CE",
+      "evidence_url": "https://jobs.honold.net/Berufskraftfahrer-mwd-CE-de-j111.html",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "honold-direct",
+      "registry_company_id": "honold",
+      "checked_at": "2026-12-25T12:07:51.995Z",
+      "board_size": 53,
+      "eligible_before_dedup": 0
     }
   },
   {
     "company_id": "seifert-logistics",
     "name": "Seifert Logistics Group",
-    "status": "verified_visible_complete_current_list_no_marketing",
-    "verified_at": "2026-10-28T14:05:10.173Z",
-    "publication_mode": "withheld",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T12:12:19.159Z",
+    "publication_mode": "metadata-only-approved",
     "latest_regional_round5_research": {
       "name": "Seifert Logistics Group",
       "official_website": "https://seifert-logistics.com/",
@@ -13657,6 +13844,53 @@
         "runtime_robots_before_any_future_activation"
       ],
       "id": "seifert-logistics"
+    },
+    "employer_type": "logistics",
+    "official_website": "https://seifert-logistics.com/",
+    "careers_url": "https://seifert-logistics.com/de/arbeitswelt/stellenangebote/",
+    "ats": "native-approved",
+    "board_identifier": "seifert-logistics",
+    "board_url": "https://seifert-logistics.com/de/arbeitswelt/stellenangebote/",
+    "endpoint": "https://seifert-logistics.com/de/arbeitswelt/stellenangebote/",
+    "source_id": "seifert-logistics-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://seifert-logistics.com/de/arbeitswelt/stellenangebote/",
+      "target": "https://seifert-logistics.com/de/arbeitswelt/stellenangebote/",
+      "method": "Native employer listing, checked card identity and completeness markers. Discovery only. New possible marketing roles require detail, application and location review before public display."
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:12:19.159Z",
+      "urls": [
+        "https://seifert-logistics.com/de/agb.php",
+        "https://seifert-logistics.com/de/impressum.php"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://seifert-logistics.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm, Vöhringen und weitere Standorte",
+      "url": "https://seifert-logistics.com/de/arbeitswelt/stellenangebote/"
+    },
+    "example_role": {
+      "title": "Staplerfahrer (m/w/d)",
+      "evidence_url": "https://hr-portal-02.pi-asp.de/bewerber-web?company=*-FIRMA-ID&tenant=LOGA1502&lang=D#position,id=2701e732-f1a6-431c-81e9-ad2b03e99707,jobportalid=7d51b858-e466-400d-8696-5e01d3b26140",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "seifert-logistics-direct",
+      "registry_company_id": "seifert-logistics",
+      "checked_at": "2026-12-25T12:12:19.159Z",
+      "board_size": 55,
+      "eligible_before_dedup": 0
     }
   },
   {
@@ -13816,9 +14050,9 @@
   {
     "company_id": "sport-sohn",
     "name": "SPORT-SOHN Handel GmbH & Co. KG",
-    "status": "verified_current_native_collection_no_marketing",
-    "verified_at": "2026-10-28T14:05:10.173Z",
-    "publication_mode": "withheld",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T12:12:19.159Z",
+    "publication_mode": "metadata-only-approved",
     "latest_regional_round5_research": {
       "name": "SPORT-SOHN Handel GmbH & Co. KG",
       "official_website": "https://www.sportsohn.de/",
@@ -13837,6 +14071,53 @@
         "robots_before_future_activation"
       ],
       "id": "sport-sohn"
+    },
+    "employer_type": "retail",
+    "official_website": "https://www.sportsohn.de/",
+    "careers_url": "https://www.sportsohn.de/karriere/",
+    "ats": "native-approved",
+    "board_identifier": "sport-sohn",
+    "board_url": "https://www.sportsohn.de/karriere/",
+    "endpoint": "https://www.sportsohn.de/karriere/",
+    "source_id": "sport-sohn-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.sportsohn.de/karriere/",
+      "target": "https://www.sportsohn.de/karriere/",
+      "method": "Native employer listing, checked card identity and completeness markers. Discovery only. New possible marketing roles require detail, application and location review before public display."
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:12:19.159Z",
+      "urls": [
+        "https://www.sportsohn.de/agb/",
+        "https://www.sportsohn.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.sportsohn.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm",
+      "url": "https://www.sportsohn.de/karriere/"
+    },
+    "example_role": {
+      "title": "Kaufmann im Einzelhandel (m/w/d) & Verkäufer (m/w/d)",
+      "evidence_url": "https://www.sportsohn.de/karriere/",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "sport-sohn-direct",
+      "registry_company_id": "sport-sohn",
+      "checked_at": "2026-12-25T12:12:19.159Z",
+      "board_size": 2,
+      "eligible_before_dedup": 0
     }
   },
   {
@@ -13939,10 +14220,10 @@
   },
   {
     "company_id": "bader-gruppe",
-    "name": "Bader Holding GmbH / Bader Gruppe",
-    "status": "verified_complete7_current_jobs_no_marketing",
-    "verified_at": "2026-10-28T14:05:10.173Z",
-    "publication_mode": "withheld",
+    "name": "Bader Gruppe",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T12:12:19.159Z",
+    "publication_mode": "metadata-only-approved",
     "latest_regional_round5_research": {
       "name": "Bader Holding GmbH / Bader Gruppe",
       "official_website": "https://badergruppe.com/",
@@ -13961,6 +14242,53 @@
         "runtime_robots_before_future_activation"
       ],
       "id": "bader-gruppe"
+    },
+    "employer_type": "manufacturing",
+    "official_website": "https://badergruppe.com/",
+    "careers_url": "https://badergruppe.com/karriere/offene-stellen/",
+    "ats": "native-approved",
+    "board_identifier": "bader-gruppe",
+    "board_url": "https://badergruppe.com/karriere/offene-stellen/",
+    "endpoint": "https://badergruppe.com/karriere/offene-stellen/",
+    "source_id": "bader-gruppe-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://badergruppe.com/karriere/offene-stellen/",
+      "target": "https://badergruppe.com/karriere/offene-stellen/",
+      "method": "Native employer listing, checked card identity and completeness markers. Verified employer detail template with structured job and visible title, workplace and application identity."
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:12:19.159Z",
+      "urls": [
+        "https://badergruppe.com/impressum/",
+        "https://badergruppe.com/agb/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://badergruppe.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Kirchberg an der Iller, außerdem Wachau und Pécs",
+      "url": "https://badergruppe.com/karriere/offene-stellen/"
+    },
+    "example_role": {
+      "title": "CNC-Abkanter (m/w/d)",
+      "evidence_url": "https://badergruppe.com/karriere/stellenangebote/BAW-CNC-Abkanter-m-w-d.php",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "bader-gruppe-direct",
+      "registry_company_id": "bader-gruppe",
+      "checked_at": "2026-12-25T12:12:19.159Z",
+      "board_size": 8,
+      "eligible_before_dedup": 0
     }
   },
   {
@@ -14198,10 +14526,10 @@
   },
   {
     "company_id": "ingenics",
-    "name": "Ingenics AG / Ingenics Consulting",
-    "status": "verified-current-list-no-marketing",
-    "verified_at": "2026-10-28T14:05:10.173Z",
-    "publication_mode": "withheld",
+    "name": "Ingenics AG",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T12:12:19.159Z",
+    "publication_mode": "metadata-only-approved",
     "latest_regional_round5_research": {
       "id": "ingenics",
       "name": "Ingenics AG / Ingenics Consulting",
@@ -14217,14 +14545,60 @@
         "status": "Not expanded after0matching. Footer exposes exact legal/AGB/AEBlinks; not activated."
       },
       "robots": "Not batch-probed after0matching."
+    },
+    "employer_type": "consultancy",
+    "official_website": "https://www.ingenics.com/",
+    "careers_url": "https://career.ingenics.com/de/jobboerse/",
+    "ats": "native-approved",
+    "board_identifier": "ingenics",
+    "board_url": "https://career.ingenics.com/de/jobboerse/",
+    "endpoint": "https://career.ingenics.com/de/jobboerse/",
+    "source_id": "ingenics-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://career.ingenics.com/de/jobboerse/",
+      "target": "https://career.ingenics.com/de/jobboerse/",
+      "method": "Native employer listing, checked card identity and completeness markers. Verified employer detail template with structured job and visible title, workplace and application identity."
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:12:19.159Z",
+      "urls": [
+        "https://www.ingenics.com/de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://career.ingenics.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm und weitere deutsche Standorte",
+      "url": "https://career.ingenics.com/de/jobboerse/"
+    },
+    "example_role": {
+      "title": "(Senior) Consultant (m/w/d) Digital Transformation & IT-Strategy",
+      "evidence_url": "https://career.ingenics.com/de/jobboerse/job/4294/digitale-transformation-amp-industrie-40-senior-consultant-m-w-d-digital-transformation-it-strategy/",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "ingenics-direct",
+      "registry_company_id": "ingenics",
+      "checked_at": "2026-12-25T12:12:19.159Z",
+      "board_size": 74,
+      "eligible_before_dedup": 0
     }
   },
   {
     "company_id": "it-sure",
     "name": "IT sure GmbH",
-    "status": "verified-current-list-no-marketing",
-    "verified_at": "2026-10-28T14:05:10.173Z",
-    "publication_mode": "withheld",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T12:12:19.159Z",
+    "publication_mode": "metadata-only-approved",
     "latest_regional_round5_research": {
       "id": "it-sure",
       "name": "IT sure GmbH",
@@ -14241,6 +14615,53 @@
         "status": "Not expanded after0matching"
       },
       "robots": "Not batch-probed after0matching."
+    },
+    "employer_type": "software",
+    "official_website": "https://www.it-sure.de/",
+    "careers_url": "https://www.it-sure.de/karriere/",
+    "ats": "native-approved",
+    "board_identifier": "it-sure",
+    "board_url": "https://www.it-sure.de/karriere/",
+    "endpoint": "https://www.it-sure.de/karriere/",
+    "source_id": "it-sure-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.it-sure.de/karriere/",
+      "target": "https://www.it-sure.de/karriere/",
+      "method": "Native employer listing, checked card identity and completeness markers. Discovery only. New possible marketing roles require detail, application and location review before public display."
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:12:19.159Z",
+      "urls": [
+        "https://www.it-sure.de/agb/",
+        "https://www.it-sure.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.it-sure.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Neu-Ulm",
+      "url": "https://www.it-sure.de/karriere/"
+    },
+    "example_role": {
+      "title": "Initiativ bewerben",
+      "evidence_url": "https://www.it-sure.de/initiativbewerbung/",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "it-sure-direct",
+      "registry_company_id": "it-sure",
+      "checked_at": "2026-12-25T12:12:19.159Z",
+      "board_size": 1,
+      "eligible_before_dedup": 0
     }
   },
   {
@@ -18314,6 +18735,380 @@
       "checked_at": "2026-12-25T11:57:27.808Z",
       "board_size": 9,
       "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "surftown",
+    "name": "Surftown GmbH",
+    "employer_type": "digital_services",
+    "official_website": "https://surftown.de/",
+    "careers_url": "https://surftown.de/de/jobs",
+    "ats": "personio",
+    "board_identifier": "surftown",
+    "board_url": "https://surftown.jobs.personio.de/",
+    "endpoint": "https://surftown.jobs.personio.de/xml",
+    "source_id": "surftown-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://surftown.de/de/jobs",
+      "target": "https://surftown.jobs.personio.de/job/2834552",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:07:51.995Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:07:51.995Z",
+      "urls": [
+        "https://surftown.de/de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://surftown.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Hallbergmoos bei München",
+      "url": "https://surftown.de/de/jobs"
+    },
+    "example_role": {
+      "title": "Social Media Manager:in (a)",
+      "evidence_url": "https://surftown.jobs.personio.de/job/2829386",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "surftown-direct",
+      "registry_company_id": "surftown",
+      "checked_at": "2026-12-25T12:07:51.995Z",
+      "board_size": 7,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "feed-3129d1924a0131b4",
+    "name": "Taxfix",
+    "employer_type": "fintech",
+    "official_website": "https://taxfix.de/",
+    "careers_url": "https://taxfix.de/en/job-openings/",
+    "ats": "ashby",
+    "board_identifier": "taxfix.com",
+    "board_url": "https://jobs.ashbyhq.com/taxfix.com",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/taxfix.com",
+    "source_id": "taxfix-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://taxfix.de/en/job-openings/",
+      "target": "https://jobs.ashbyhq.com/taxfix.com/form/talent-pool-careers-page",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:07:51.995Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:07:51.995Z",
+      "urls": [
+        "https://taxfix.de/agb/",
+        "https://taxfix.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://taxfix.de/en/job-openings/"
+    },
+    "example_role": {
+      "title": "Senior Growth Marketing Manager (d/f/m)",
+      "evidence_url": "https://jobs.ashbyhq.com/taxfix.com/3b3bbb3a-451d-4bcb-ac80-3d2fc49b5b5e",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "taxfix-direct",
+      "registry_company_id": "feed-3129d1924a0131b4",
+      "checked_at": "2026-12-25T12:07:51.995Z",
+      "board_size": 13,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "feed-20dfa0485a7da9f4",
+    "name": "RobCo GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.rob.co/",
+    "careers_url": "https://www.rob.co/de/karriere",
+    "ats": "ashby",
+    "board_identifier": "robco",
+    "board_url": "https://jobs.ashbyhq.com/robco",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/robco",
+    "source_id": "robco-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.rob.co/de/karriere",
+      "target": "https://jobs.ashbyhq.com/robco/embed?version=2",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:07:51.995Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:07:51.995Z",
+      "urls": [
+        "https://www.rob.co/de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://www.rob.co/de/karriere"
+    },
+    "example_role": {
+      "title": "Speculative Application – Create your own dream job! (m/f/d)",
+      "evidence_url": "https://jobs.ashbyhq.com/robco/f5a182f9-30c6-4567-89b2-f30983c1d090",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "robco-direct",
+      "registry_company_id": "feed-20dfa0485a7da9f4",
+      "checked_at": "2026-12-25T12:07:51.995Z",
+      "board_size": 24,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "mistral-ai",
+    "name": "Mistral AI",
+    "employer_type": "software",
+    "official_website": "https://mistral.ai/",
+    "careers_url": "https://mistral.ai/careers/",
+    "ats": "ashby",
+    "board_identifier": "mistral.ai",
+    "board_url": "https://jobs.ashbyhq.com/mistral.ai",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/mistral.ai",
+    "source_id": "mistral-ai-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://mistral.ai/careers/",
+      "target": "https://jobs.ashbyhq.com/mistral.ai",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:07:51.995Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:07:51.995Z",
+      "urls": [
+        "https://mistral.ai/legal/",
+        "https://legal.mistral.ai/terms"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin, München",
+      "url": "https://mistral.ai/careers/"
+    },
+    "example_role": {
+      "title": "Engineering Manager, Fleet Delivery",
+      "evidence_url": "https://jobs.ashbyhq.com/mistral.ai/647826f5-37f4-48b7-b5b8-5b7bee6d8e23",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "mistral-ai-direct",
+      "registry_company_id": "mistral-ai",
+      "checked_at": "2026-12-25T12:07:51.995Z",
+      "board_size": 289,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "eura-mobil",
+    "name": "Eura Mobil GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.euramobil.de/",
+    "careers_url": "https://www.euramobil.de/stellenangebote/",
+    "ats": "native-approved",
+    "board_identifier": "eura",
+    "board_url": "https://www.euramobil.de/stellenangebote/",
+    "endpoint": "https://www.euramobil.de/stellenangebote/",
+    "source_id": "eura-mobil-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.euramobil.de/stellenangebote/",
+      "target": "https://www.euramobil.de/stellenangebote/",
+      "method": "Employer public careers link. Verified unfiltered Rexx list, load-more script, form, cumulative results, actual detail and application link. Only complete count with matching IDs accepted."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:07:51.995Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:07:51.995Z",
+      "urls": [
+        "https://www.euramobil.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.euramobil.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Sprendlingen, Rheinland-Pfalz",
+      "url": "https://www.euramobil.de/stellenangebote/"
+    },
+    "example_role": {
+      "title": "Marketing Manager (m/w/d)",
+      "evidence_url": "https://www.euramobil.de/stellenangebote/Marketing-Manager-mwd-de-j163.html",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "eura-mobil-direct",
+      "registry_company_id": "eura-mobil",
+      "checked_at": "2026-12-25T12:07:51.995Z",
+      "board_size": 17,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "carl-walther",
+    "name": "Carl Walther GmbH & Co. Produktions KG",
+    "employer_type": "manufacturing",
+    "official_website": "https://carl-walther.de/",
+    "careers_url": "https://carl-walther.de/unternehmen/karriere",
+    "ats": "native-approved",
+    "board_identifier": "carl-walther",
+    "board_url": "https://carl-walther.de/unternehmen/karriere",
+    "endpoint": "https://carl-walther.de/unternehmen/karriere",
+    "source_id": "carl-walther-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://carl-walther.de/unternehmen/karriere",
+      "target": "https://carl-walther.de/unternehmen/karriere",
+      "method": "Native employer listing, checked card identity and completeness markers. Verified employer detail template with structured job and visible title, workplace and application identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:12:19.159Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:12:19.159Z",
+      "urls": [
+        "https://carl-walther.de/unternehmen/impressum",
+        "https://carl-walther.de/unternehmen/agb"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://carl-walther.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm",
+      "url": "https://carl-walther.de/unternehmen/karriere"
+    },
+    "example_role": {
+      "title": "Fachkraft für Lagerlogistik (m/w/d)",
+      "evidence_url": "https://carl-walther.de/unternehmen/karriere/detail/896f96af-2d43-4acd-bd07-27b0321eb7a8",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "carl-walther-direct",
+      "registry_company_id": "carl-walther",
+      "checked_at": "2026-12-25T12:12:19.159Z",
+      "board_size": 7,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "radio-7",
+    "name": "Radio 7 Hörfunk GmbH + Co. KG",
+    "employer_type": "publishing",
+    "official_website": "https://www.radio7.de/",
+    "careers_url": "https://www.radio7.de/radio-7/jobs-bei-radio-7",
+    "ats": "native-approved",
+    "board_identifier": "radio-7",
+    "board_url": "https://www.radio7.de/radio-7/jobs-bei-radio-7",
+    "endpoint": "https://www.radio7.de/radio-7/jobs-bei-radio-7",
+    "source_id": "radio-7-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.radio7.de/radio-7/jobs-bei-radio-7",
+      "target": "https://www.radio7.de/radio-7/jobs-bei-radio-7",
+      "method": "Native employer listing, checked card identity and completeness markers. Discovery only. New possible marketing roles require detail, application and location review before public display."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:12:19.159Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:12:19.159Z",
+      "urls": [
+        "https://www.radio7.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.radio7.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm",
+      "url": "https://www.radio7.de/radio-7/jobs-bei-radio-7"
+    },
+    "example_role": {
+      "title": "Praktikanten/-innen Ulm",
+      "evidence_url": "https://www.radio7.de/radio-7-jobs-praktikanten/innen-ulm/aalen/ravensburg/tuttlingen",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "radio-7-direct",
+      "registry_company_id": "radio-7",
+      "checked_at": "2026-12-25T12:12:19.159Z",
+      "board_size": 1,
+      "eligible_before_dedup": 0
     }
   }
 ]

@@ -7324,5 +7324,534 @@
     "robots_url": "https://corporate.aboutyou.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T11:57:27.808Z",
     "verified_at": "2026-12-25T11:57:27.808Z"
+  },
+  {
+    "id": "surftown-direct",
+    "company_id": "surftown",
+    "ats": "personio",
+    "board_identifier": "surftown",
+    "board_url": "https://surftown.jobs.personio.de/",
+    "endpoint": "https://surftown.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "surftown.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://surftown.de/de/jobs",
+      "target": "https://surftown.jobs.personio.de/job/2834552",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:07:51.995Z",
+    "terms_reviewed_at": "2026-12-25T12:07:51.995Z",
+    "terms_urls": [
+      "https://surftown.de/de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://surftown.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:07:51.995Z",
+    "verified_at": "2026-12-25T12:07:51.995Z",
+    "role_sections": {
+      "2829386": {
+        "tasks": "DEINE TO DO'S",
+        "profile": "WAS DU MITBRINGEN SOLLTEST"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-25T12:07:51.995Z",
+      "urls": [
+        "https://surftown.jobs.personio.de/job/2829386"
+      ],
+      "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
+    }
+  },
+  {
+    "id": "taxfix-direct",
+    "company_id": "feed-3129d1924a0131b4",
+    "ats": "ashby",
+    "board_identifier": "taxfix.com",
+    "board_url": "https://jobs.ashbyhq.com/taxfix.com",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/taxfix.com",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://taxfix.de/en/job-openings/",
+      "target": "https://jobs.ashbyhq.com/taxfix.com/form/talent-pool-careers-page",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:07:51.995Z",
+    "terms_reviewed_at": "2026-12-25T12:07:51.995Z",
+    "terms_urls": [
+      "https://taxfix.de/agb/",
+      "https://taxfix.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:07:51.995Z",
+    "verified_at": "2026-12-25T12:07:51.995Z"
+  },
+  {
+    "id": "robco-direct",
+    "company_id": "feed-20dfa0485a7da9f4",
+    "ats": "ashby",
+    "board_identifier": "robco",
+    "board_url": "https://jobs.ashbyhq.com/robco",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/robco",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.rob.co/de/karriere",
+      "target": "https://jobs.ashbyhq.com/robco/embed?version=2",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:07:51.995Z",
+    "terms_reviewed_at": "2026-12-25T12:07:51.995Z",
+    "terms_urls": [
+      "https://www.rob.co/de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:07:51.995Z",
+    "verified_at": "2026-12-25T12:07:51.995Z"
+  },
+  {
+    "id": "mistral-ai-direct",
+    "company_id": "mistral-ai",
+    "ats": "ashby",
+    "board_identifier": "mistral.ai",
+    "board_url": "https://jobs.ashbyhq.com/mistral.ai",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/mistral.ai",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://mistral.ai/careers/",
+      "target": "https://jobs.ashbyhq.com/mistral.ai",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:07:51.995Z",
+    "terms_reviewed_at": "2026-12-25T12:07:51.995Z",
+    "terms_urls": [
+      "https://mistral.ai/legal/",
+      "https://legal.mistral.ai/terms"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:07:51.995Z",
+    "verified_at": "2026-12-25T12:07:51.995Z"
+  },
+  {
+    "id": "honold-direct",
+    "company_id": "honold",
+    "ats": "native-approved",
+    "detail_template": "honold-rexx",
+    "board_identifier": "honold",
+    "board_url": "https://jobs.honold.net/stellenangebote.html",
+    "endpoint": "https://jobs.honold.net/stellenangebote.html",
+    "allowed_hosts": [
+      "honold.net",
+      "jobs.honold.net"
+    ],
+    "official_link_evidence": {
+      "url": "https://honold.net/unternehmen/",
+      "target": "https://jobs.honold.net/stellenangebote.html",
+      "method": "Employer public careers link. Verified unfiltered Rexx list, load-more script, form, cumulative results, actual detail and application link. Only complete count with matching IDs accepted."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:07:51.995Z",
+    "terms_reviewed_at": "2026-12-25T12:07:51.995Z",
+    "terms_urls": [
+      "https://honold.net/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://jobs.honold.net/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:07:51.995Z",
+    "verified_at": "2026-12-25T12:07:51.995Z"
+  },
+  {
+    "id": "eura-mobil-direct",
+    "company_id": "eura-mobil",
+    "ats": "native-approved",
+    "detail_template": "eura-rexx",
+    "board_identifier": "eura",
+    "board_url": "https://www.euramobil.de/stellenangebote/",
+    "endpoint": "https://www.euramobil.de/stellenangebote/",
+    "allowed_hosts": [
+      "www.euramobil.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.euramobil.de/stellenangebote/",
+      "target": "https://www.euramobil.de/stellenangebote/",
+      "method": "Employer public careers link. Verified unfiltered Rexx list, load-more script, form, cumulative results, actual detail and application link. Only complete count with matching IDs accepted."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:07:51.995Z",
+    "terms_reviewed_at": "2026-12-25T12:07:51.995Z",
+    "terms_urls": [
+      "https://www.euramobil.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.euramobil.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:07:51.995Z",
+    "verified_at": "2026-12-25T12:07:51.995Z"
+  },
+  {
+    "id": "axians-direct",
+    "company_id": "axians",
+    "ats": "native-approved",
+    "detail_template": "axians-feed",
+    "board_identifier": "axians",
+    "board_url": "https://jobs.axians.de/",
+    "endpoint": "https://jobs.axians.de/jobs.feed.json",
+    "allowed_hosts": [
+      "www.axians.de",
+      "jobs.axians.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.axians.de/karriere/",
+      "target": "https://jobs.axians.de/",
+      "method": "Official Axians Germany careers page links this job site. It advertises the complete machine-readable jobs.feed.json. Verified count, IDs, direct job URLs and role headings."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:07:51.995Z",
+    "terms_reviewed_at": "2026-12-25T12:07:51.995Z",
+    "terms_urls": [
+      "https://www.axians.de/agb/",
+      "https://www.axians.de/impressum/",
+      "https://www.axians.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://jobs.axians.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:07:51.995Z",
+    "verified_at": "2026-12-25T12:07:51.995Z"
+  },
+  {
+    "id": "rehm-direct",
+    "company_id": "rehm",
+    "ats": "bite-public",
+    "detail_template": "rehm-listing",
+    "board_identifier": "rehm-thermal-systems:alle-stellenangebote-rts-v5",
+    "board_url": "https://www.rehm-group.com/karriereportal/stellenangebote.html",
+    "endpoint": "https://cs-assets.b-ite.com/rehm-thermal-systems/jobs-api/alle-stellenangebote-rts-v5.min.js",
+    "allowed_hosts": [
+      "www.rehm-group.com",
+      "static.b-ite.com",
+      "cs-assets.b-ite.com",
+      "jobs.b-ite.com",
+      "karriere.rehm-group.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.rehm-group.com/karriereportal/stellenangebote.html",
+      "target": "https://cs-assets.b-ite.com/rehm-thermal-systems/jobs-api/alle-stellenangebote-rts-v5.min.js",
+      "method": "Rehm public BITE loader binds the rts/Stellenangebote filter, German channel 0, title order to its official collection. Validated company, details, application and actual Blaubeuren address."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:07:51.995Z",
+    "terms_reviewed_at": "2026-12-25T12:07:51.995Z",
+    "terms_urls": [
+      "https://www.rehm-group.com/impressum.html"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://cs-assets.b-ite.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:07:51.995Z",
+    "verified_at": "2026-12-25T12:07:51.995Z"
+  },
+  {
+    "id": "carl-walther-direct",
+    "company_id": "carl-walther",
+    "ats": "native-approved",
+    "detail_template": "walther-cards",
+    "board_identifier": "carl-walther",
+    "board_url": "https://carl-walther.de/unternehmen/karriere",
+    "endpoint": "https://carl-walther.de/unternehmen/karriere",
+    "allowed_hosts": [
+      "carl-walther.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://carl-walther.de/unternehmen/karriere",
+      "target": "https://carl-walther.de/unternehmen/karriere",
+      "method": "Native employer listing, checked card identity and completeness markers. Verified employer detail template with structured job and visible title, workplace and application identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:12:19.159Z",
+    "terms_reviewed_at": "2026-12-25T12:12:19.159Z",
+    "terms_urls": [
+      "https://carl-walther.de/unternehmen/impressum",
+      "https://carl-walther.de/unternehmen/agb"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://carl-walther.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:12:19.159Z",
+    "verified_at": "2026-12-25T12:12:19.159Z"
+  },
+  {
+    "id": "bader-gruppe-direct",
+    "company_id": "bader-gruppe",
+    "ats": "native-approved",
+    "detail_template": "bader-cards",
+    "board_identifier": "bader-gruppe",
+    "board_url": "https://badergruppe.com/karriere/offene-stellen/",
+    "endpoint": "https://badergruppe.com/karriere/offene-stellen/",
+    "allowed_hosts": [
+      "badergruppe.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://badergruppe.com/karriere/offene-stellen/",
+      "target": "https://badergruppe.com/karriere/offene-stellen/",
+      "method": "Native employer listing, checked card identity and completeness markers. Verified employer detail template with structured job and visible title, workplace and application identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:12:19.159Z",
+    "terms_reviewed_at": "2026-12-25T12:12:19.159Z",
+    "terms_urls": [
+      "https://badergruppe.com/impressum/",
+      "https://badergruppe.com/agb/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://badergruppe.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:12:19.159Z",
+    "verified_at": "2026-12-25T12:12:19.159Z"
+  },
+  {
+    "id": "ingenics-direct",
+    "company_id": "ingenics",
+    "ats": "native-approved",
+    "detail_template": "ingenics-list",
+    "board_identifier": "ingenics",
+    "board_url": "https://career.ingenics.com/de/jobboerse/",
+    "endpoint": "https://career.ingenics.com/de/jobboerse/",
+    "allowed_hosts": [
+      "career.ingenics.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://career.ingenics.com/de/jobboerse/",
+      "target": "https://career.ingenics.com/de/jobboerse/",
+      "method": "Native employer listing, checked card identity and completeness markers. Verified employer detail template with structured job and visible title, workplace and application identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:12:19.159Z",
+    "terms_reviewed_at": "2026-12-25T12:12:19.159Z",
+    "terms_urls": [
+      "https://www.ingenics.com/de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://career.ingenics.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:12:19.159Z",
+    "verified_at": "2026-12-25T12:12:19.159Z"
+  },
+  {
+    "id": "radio-7-direct",
+    "company_id": "radio-7",
+    "ats": "native-approved",
+    "detail_template": "radio7-list",
+    "board_identifier": "radio-7",
+    "board_url": "https://www.radio7.de/radio-7/jobs-bei-radio-7",
+    "endpoint": "https://www.radio7.de/radio-7/jobs-bei-radio-7",
+    "allowed_hosts": [
+      "www.radio7.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.radio7.de/radio-7/jobs-bei-radio-7",
+      "target": "https://www.radio7.de/radio-7/jobs-bei-radio-7",
+      "method": "Native employer listing, checked card identity and completeness markers. Discovery only. New possible marketing roles require detail, application and location review before public display."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:12:19.159Z",
+    "terms_reviewed_at": "2026-12-25T12:12:19.159Z",
+    "terms_urls": [
+      "https://www.radio7.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.radio7.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:12:19.159Z",
+    "verified_at": "2026-12-25T12:12:19.159Z",
+    "discovery_only": true
+  },
+  {
+    "id": "rayher-hobby-direct",
+    "company_id": "rayher-hobby",
+    "ats": "native-approved",
+    "detail_template": "rayher-list",
+    "board_identifier": "rayher-hobby",
+    "board_url": "https://www.rayher.com/de/karriere",
+    "endpoint": "https://www.rayher.com/de/karriere",
+    "allowed_hosts": [
+      "www.rayher.com",
+      "media.rayher.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.rayher.com/de/karriere",
+      "target": "https://www.rayher.com/de/karriere",
+      "method": "Native employer listing, checked card identity and completeness markers. Discovery only. New possible marketing roles require detail, application and location review before public display."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:12:19.159Z",
+    "terms_reviewed_at": "2026-12-25T12:12:19.159Z",
+    "terms_urls": [
+      "https://www.rayher.com/de/impressum",
+      "https://www.rayher.com/de/agb"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.rayher.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:12:19.159Z",
+    "verified_at": "2026-12-25T12:12:19.159Z",
+    "discovery_only": true
+  },
+  {
+    "id": "seifert-logistics-direct",
+    "company_id": "seifert-logistics",
+    "ats": "native-approved",
+    "detail_template": "seifert-list",
+    "board_identifier": "seifert-logistics",
+    "board_url": "https://seifert-logistics.com/de/arbeitswelt/stellenangebote/",
+    "endpoint": "https://seifert-logistics.com/de/arbeitswelt/stellenangebote/",
+    "allowed_hosts": [
+      "seifert-logistics.com",
+      "hr-portal-02.pi-asp.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://seifert-logistics.com/de/arbeitswelt/stellenangebote/",
+      "target": "https://seifert-logistics.com/de/arbeitswelt/stellenangebote/",
+      "method": "Native employer listing, checked card identity and completeness markers. Discovery only. New possible marketing roles require detail, application and location review before public display."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:12:19.159Z",
+    "terms_reviewed_at": "2026-12-25T12:12:19.159Z",
+    "terms_urls": [
+      "https://seifert-logistics.com/de/agb.php",
+      "https://seifert-logistics.com/de/impressum.php"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://seifert-logistics.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:12:19.159Z",
+    "verified_at": "2026-12-25T12:12:19.159Z",
+    "discovery_only": true
+  },
+  {
+    "id": "sport-sohn-direct",
+    "company_id": "sport-sohn",
+    "ats": "native-approved",
+    "detail_template": "sportsohn-list",
+    "board_identifier": "sport-sohn",
+    "board_url": "https://www.sportsohn.de/karriere/",
+    "endpoint": "https://www.sportsohn.de/karriere/",
+    "allowed_hosts": [
+      "www.sportsohn.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.sportsohn.de/karriere/",
+      "target": "https://www.sportsohn.de/karriere/",
+      "method": "Native employer listing, checked card identity and completeness markers. Discovery only. New possible marketing roles require detail, application and location review before public display."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:12:19.159Z",
+    "terms_reviewed_at": "2026-12-25T12:12:19.159Z",
+    "terms_urls": [
+      "https://www.sportsohn.de/agb/",
+      "https://www.sportsohn.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.sportsohn.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:12:19.159Z",
+    "verified_at": "2026-12-25T12:12:19.159Z",
+    "discovery_only": true
+  },
+  {
+    "id": "it-sure-direct",
+    "company_id": "it-sure",
+    "ats": "native-approved",
+    "detail_template": "itsure-list",
+    "board_identifier": "it-sure",
+    "board_url": "https://www.it-sure.de/karriere/",
+    "endpoint": "https://www.it-sure.de/karriere/",
+    "allowed_hosts": [
+      "www.it-sure.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.it-sure.de/karriere/",
+      "target": "https://www.it-sure.de/karriere/",
+      "method": "Native employer listing, checked card identity and completeness markers. Discovery only. New possible marketing roles require detail, application and location review before public display."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:12:19.159Z",
+    "terms_reviewed_at": "2026-12-25T12:12:19.159Z",
+    "terms_urls": [
+      "https://www.it-sure.de/agb/",
+      "https://www.it-sure.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.it-sure.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:12:19.159Z",
+    "verified_at": "2026-12-25T12:12:19.159Z",
+    "discovery_only": true
   }
 ]

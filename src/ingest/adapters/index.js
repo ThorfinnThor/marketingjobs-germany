@@ -19,6 +19,9 @@ import {fetchJobicy} from './jobicy.js';
 import {fetchBite} from './bite.js';
 import {fetchRegional} from './regional-native.js';
 import {fetchSouthern} from './southern-expansion.js';
+import {fetchRexx,rexxBoards} from './rexx-collections.js';
+import {fetchRehm} from './rehm.js';
+import {fetchUlm,ulmBoards} from './ulm-employers.js';
 import {collections,fetchCollection} from './employer-collections.js';
 import {fetchEmployer} from './employer-native.js';
 import {fetchTrade} from './trade-industry.js';
@@ -32,11 +35,17 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   // provenance is checked on onboarding; don't fetch the home page every day.
   if(source.ats==='regional-commerce'&&source.detail_template==='decathlon-public')return fetchCommerce(source,client,null,checkRobots,previous,now);
   const headers={};
-  const completeFeed=source.ats==='native-approved'&&['bergzeit-feed','rapunzel-feed'].includes(source.detail_template);
+  const completeFeed=source.ats==='native-approved'&&['bergzeit-feed','rapunzel-feed','axians-feed'].includes(source.detail_template);
   const detailBoard=!completeFeed&&['personio-html','smarketer-html','softgarden','united-internet-html','native-approved','regional-native','bite-public','employer-native','trade-industry','regional-commerce'].includes(source.ats);
   if(!detailBoard&&previous.complete_snapshot && previous.etag) headers['if-none-match']=previous.etag;
   else if(!detailBoard&&previous.complete_snapshot && previous.last_modified) headers['if-modified-since']=previous.last_modified;
   const response=await client.get(source.endpoint,{hosts:source.allowed_hosts,headers});
+  if(source.ats==='native-approved'&&Object.hasOwn(ulmBoards,source.detail_template))
+    return fetchUlm(source,client,response,checkRobots,previous,now);
+  if(source.ats==='bite-public'&&source.company_id==='rehm')
+    return fetchRehm(source,client,response,checkRobots,previous,now);
+  if(source.ats==='native-approved'&&Object.hasOwn(rexxBoards,source.detail_template))
+    return fetchRexx(source,client,response,checkRobots,previous,now);
   if(source.ats==='native-approved'&&Object.hasOwn(collections,source.detail_template))
     return fetchCollection(source,client,response,checkRobots,previous,now);
   if(source.ats==='bite-public')return source.company_id==='roma'?fetchRoma(source,client,response,checkRobots,previous,now):fetchBite(source,client,response,checkRobots);
