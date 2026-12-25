@@ -5220,100 +5220,47 @@
     "name": "Rosental Organics",
     "employer_type": "ecommerce",
     "official_website": "https://rosental.de/",
-    "careers_url": "https://rosental.de/pages/karriere-1",
-    "ats": "personio-html",
-    "board_identifier": "rosental-organics-gmbh",
-    "board_url": "https://rosental-organics-gmbh.jobs.personio.de/",
-    "endpoint": "https://rosental-organics-gmbh.jobs.personio.de/",
-    "endpoint_candidate": "https://rosental-organics-gmbh.jobs.personio.de/",
+    "careers_url": "https://rosental.de/pages/karriere",
+    "ats": "recruitee",
+    "board_identifier": "rosentalorganicsgmbh",
+    "board_url": "https://rosentalorganicsgmbh.recruitee.com/",
+    "endpoint": "https://rosentalorganicsgmbh.recruitee.com/api/offers.xml",
+    "endpoint_candidate": "https://rosentalorganicsgmbh.recruitee.com/api/offers.xml",
     "endpoint_verified": true,
     "official_link_verified": true,
     "official_link_evidence": {
-      "url": "https://rosental.de/pages/karriere-1",
-      "target": "https://rosental-organics-gmbh.jobs.personio.de/",
-      "method": "Visible official anchor/iframe inspected with web tool on 2026-10-26"
+      "url": "https://rosental.de/pages/karriere",
+      "target": "https://rosentalorganicsgmbh.recruitee.com/",
+      "method": "Employer links directly to the Recruitee board. Checked employer identity, public XML board, locations and posting URLs."
     },
     "de_connection": {
-      "evidence": "Berlin hybrid",
-      "url": "https://rosental-organics-gmbh.jobs.personio.de/job/2571045?language=de"
+      "evidence": "Berlin, Deutschland",
+      "url": "https://rosentalorganicsgmbh.recruitee.com/o/head-of-performance-marketing-mwd"
     },
     "example_role": {
-      "title": "Performance Marketing Manager - UGC Cooperations (m/w/d)",
-      "evidence_url": "https://rosental-organics-gmbh.jobs.personio.de/job/2571045?language=de",
-      "status": "observed_on_public_source; needs live feed confirmation"
+      "title": "Head of Performance Marketing (m/w/d)",
+      "evidence_url": "https://rosentalorganicsgmbh.recruitee.com/o/head-of-performance-marketing-mwd",
+      "status": "verified on new board"
     },
-    "verified_at": "2026-10-26T21:58:23.953053Z",
-    "verification_scope": "manual research; not import/republication approval",
+    "verified_at": "2026-12-25T15:02:10.377Z",
+    "verification_scope": "Current public Recruitee XML from employer-linked board. Only individual posting facts.",
     "status": "active",
     "publication_mode": "metadata-only-approved",
     "robots": {
-      "url": "https://rosental-organics-gmbh.jobs.personio.de/robots.txt",
-      "status": "unverified"
+      "url": "https://rosentalorganicsgmbh.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
     },
     "terms": {
-      "reviewed_at": "2026-10-26T22:14:13.210Z",
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:02:10.377Z",
       "urls": [
-        "https://rosental.de/pages/karriere-1"
+        "https://rosental.de/policies/terms-of-service",
+        "https://rosental.de/policies/legal-notice"
       ],
-      "scope": "Structured facts and original short summaries only; no full-description republication license asserted",
-      "full_description_republication": false,
-      "status": "reviewed-metadata-only"
+      "review_method": "Current employer link on careers page now points to Recruitee. Only public vacancy facts, never shop materials, photos or ad copy. Shop terms address sales and automated order receipts. Retired former Personio channel after employer changed boards. Historical source key retained for continuity.",
+      "full_description_republication": false
     },
-    "blockers": [],
-    "technical_verification": {
-      "company_id": "rosental-organics",
-      "checked_at": "2026-10-26T22:14:13.210Z",
-      "robots_allowed": true,
-      "robots_excerpt": "User-agent: *\nAllow: /\n",
-      "endpoint": "https://rosental-organics-gmbh.jobs.personio.de/",
-      "raw_count": 15,
-      "technical_verified": true,
-      "official_target_present": false,
-      "terms_urls": [
-        "https://rosental.de/pages/karriere-1"
-      ],
-      "restriction_matches": [],
-      "terms_reviewed": true,
-      "roles": [
-        {
-          "id": "2674061",
-          "title": "CRM Manager - Retention & Engagement (m/w/d) – Data & CLV",
-          "url": "https://rosental-organics-gmbh.jobs.personio.de/job/2674061",
-          "locations": []
-        },
-        {
-          "id": "2598864",
-          "title": "Senior CRM Manager - Klaviyo & Automation/ E-Mail Marketing Manager (m/w/d)",
-          "url": "https://rosental-organics-gmbh.jobs.personio.de/job/2598864",
-          "locations": []
-        },
-        {
-          "id": "2742931",
-          "title": "Team Lead CRM - Klaviyo (m/w/d)",
-          "url": "https://rosental-organics-gmbh.jobs.personio.de/job/2742931",
-          "locations": []
-        },
-        {
-          "id": "2858617",
-          "title": "Werkstudent:in Influencer Marketing & Affiliate (m/w/d)",
-          "url": "https://rosental-organics-gmbh.jobs.personio.de/job/2858617",
-          "locations": []
-        },
-        {
-          "id": "2840968",
-          "title": "(Senior) Paid Social Manager (m/w/d)",
-          "url": "https://rosental-organics-gmbh.jobs.personio.de/job/2840968",
-          "locations": []
-        },
-        {
-          "id": "2571045",
-          "title": "Performance Marketing Manager - UGC Cooperations (m/w/d)",
-          "url": "https://rosental-organics-gmbh.jobs.personio.de/job/2571045",
-          "locations": []
-        }
-      ],
-      "metadata_only_candidate": true
-    }
+    "blockers": []
   },
   {
     "company_id": "saas-group",
@@ -9385,7 +9332,7 @@
     "official_link_evidence": {
       "url": "https://jobs.emilfrey.de/",
       "target": "https://jobs.emilfrey.de/jobs.feed.json",
-      "method": "Employer-owned list explicitly links Machine-readable job feed (JSON). DataFeed numberOfItems219 equals all219 DataFeedItem/JobPosting rows. Actual Schwabengarage Neu-Ulm67964552 included at group level; no alleged Stuttgart Performance opening absent from current feed."
+      "method": "Employer list links Machine-readable job feed (JSON). All 248 DataFeedItem entries matched total at review. Verified syndicated @id pages on the same employer host with distinct requisition IDs against their structured job details. No URL synthesis."
     },
     "verified_at": "2026-10-27T17:18:30.770Z",
     "status": "active",
@@ -15160,11 +15107,13 @@
     "requires_current_marketing_job": false,
     "terms": {
       "status": "metadata-only-reviewed",
-      "reviewed_at": "2026-12-25T14:44:34.385Z",
+      "reviewed_at": "2026-12-25T15:02:10.377Z",
       "urls": [
-        "https://schapfenmuehle.de/impressum"
+        "https://schapfenmuehle.de/impressum",
+        "https://schapfenmuehle.de/nutzungsbedingungen",
+        "https://schapfenmuehle.de/agb"
       ],
-      "review_method": "Checked employer career page, imprint and applicable usage notices. Employer web notice and job-specific structured posting checked. No indicated restriction on independent vacancy facts. Main job list returns 406 in the scheduled client, so do not crawl that website. Daily verification of this one named position against its public job-specific posting only. Keep original date, current deadline and link to employer. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "review_method": "The company website limits document reproduction to non-commercial use. No copying, indexing or reuse of its pages or texts. Employer link for readers only. Independently published structured job facts from a separate BITE vacancy are the sole automated source. No full-board coverage, no copying of job descriptions or images.",
       "full_description_republication": false
     },
     "robots": {
@@ -23751,6 +23700,383 @@
       "checked_at": "2026-12-25T14:52:51.085Z",
       "board_size": 40,
       "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "khadi",
+    "name": "Khadi Naturprodukte GmbH & Co. KG",
+    "employer_type": "ecommerce",
+    "official_website": "https://www.khadi.de/",
+    "careers_url": "https://www.khadi.de/pages/karriere",
+    "ats": "personio",
+    "board_identifier": "khadi-naturprodukte-gmbh-co-kg-1",
+    "board_url": "https://khadi-naturprodukte-gmbh-co-kg-1.jobs.personio.de/",
+    "endpoint": "https://khadi-naturprodukte-gmbh-co-kg-1.jobs.personio.de/xml",
+    "source_id": "khadi-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.khadi.de/pages/karriere",
+      "target": "https://khadi-naturprodukte-gmbh-co-kg-1.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:02:10.014Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:02:10.014Z",
+      "urls": [
+        "https://www.khadi.de/pages/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://khadi-naturprodukte-gmbh-co-kg-1.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin, Bückeburg und Porta Westfalica",
+      "url": "https://www.khadi.de/pages/karriere"
+    },
+    "example_role": {
+      "title": "CRM- & Community-Manager:in (w/m/d) – Schwerpunkt E-Mail-Marketing & Kundenbindung",
+      "evidence_url": "https://khadi-naturprodukte-gmbh-co-kg-1.jobs.personio.de/job/2942527",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "khadi-direct",
+      "registry_company_id": "khadi",
+      "checked_at": "2026-12-25T15:02:10.014Z",
+      "board_size": 6,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "edurino",
+    "name": "Edurino GmbH",
+    "employer_type": "education",
+    "official_website": "https://www.edurino.com/",
+    "careers_url": "https://www.edurino.com/pages/career-at-edurino",
+    "ats": "personio",
+    "board_identifier": "edurino",
+    "board_url": "https://edurino.jobs.personio.de/",
+    "endpoint": "https://edurino.jobs.personio.de/xml",
+    "source_id": "edurino-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.edurino.com/pages/career-at-edurino",
+      "target": "https://edurino.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:02:10.014Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:02:10.014Z",
+      "urls": [
+        "https://www.edurino.com/policies/legal-notice",
+        "https://www.edurino.com/policies/terms-of-service"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://edurino.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://www.edurino.com/pages/career-at-edurino"
+    },
+    "example_role": {
+      "title": "Junior E-Commerce Manager (m/w/d) - Fokus Webshop",
+      "evidence_url": "https://edurino.jobs.personio.de/job/2947245",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "edurino-direct",
+      "registry_company_id": "edurino",
+      "checked_at": "2026-12-25T15:02:10.014Z",
+      "board_size": 4,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "gestalten",
+    "name": "Die Gestalten Verlag GmbH & Co. KG",
+    "employer_type": "publishing",
+    "official_website": "https://gestalten.com/",
+    "careers_url": "https://gestalten.com/pages/career",
+    "ats": "personio",
+    "board_identifier": "gestalten",
+    "board_url": "https://gestalten.jobs.personio.de/",
+    "endpoint": "https://gestalten.jobs.personio.de/xml",
+    "source_id": "gestalten-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://gestalten.com/pages/career",
+      "target": "https://gestalten.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:02:10.014Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:02:10.014Z",
+      "urls": [
+        "https://gestalten.com/pages/imprint",
+        "https://gestalten.com/pages/terms-conditions-for-raffles",
+        "https://gestalten.com/pages/terms-conditions"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://gestalten.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://gestalten.com/pages/career"
+    },
+    "example_role": {
+      "title": "Digital Commerce Manager (m/w/d)",
+      "evidence_url": "https://gestalten.jobs.personio.de/job/2875542",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "gestalten-direct",
+      "registry_company_id": "gestalten",
+      "checked_at": "2026-12-25T15:02:10.014Z",
+      "board_size": 2,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "juskys",
+    "name": "Juskys Gruppe GmbH",
+    "employer_type": "ecommerce",
+    "official_website": "https://juskys.de/",
+    "careers_url": "https://juskys.de/pages/karriere-seite",
+    "ats": "personio",
+    "board_identifier": "juskys-gruppe-gmbh",
+    "board_url": "https://juskys-gruppe-gmbh.jobs.personio.de/",
+    "endpoint": "https://juskys-gruppe-gmbh.jobs.personio.de/xml",
+    "source_id": "juskys-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://juskys.de/pages/karriere-seite",
+      "target": "https://juskys-gruppe-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:02:10.014Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:02:10.014Z",
+      "urls": [
+        "https://juskys.de/policies/legal-notice",
+        "https://juskys.de/policies/terms-of-service"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://juskys-gruppe-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Holle (Grasdorf)",
+      "url": "https://juskys.de/pages/karriere-seite"
+    },
+    "example_role": {
+      "title": "Praktikum E-Commerce & Online Marketing (m/w/d)",
+      "evidence_url": "https://juskys-gruppe-gmbh.jobs.personio.de/job/1562061",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "juskys-direct",
+      "registry_company_id": "juskys",
+      "checked_at": "2026-12-25T15:02:10.014Z",
+      "board_size": 12,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "nucompany",
+    "name": "the nu company GmbH",
+    "employer_type": "consumer",
+    "official_website": "https://www.the-nu-company.com/",
+    "careers_url": "https://www.the-nu-company.com/pages/karriere",
+    "ats": "personio",
+    "board_identifier": "the-nu-company-gmbh",
+    "board_url": "https://the-nu-company-gmbh.jobs.personio.de/",
+    "endpoint": "https://the-nu-company-gmbh.jobs.personio.de/xml",
+    "source_id": "nucompany-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.the-nu-company.com/pages/karriere",
+      "target": "https://the-nu-company-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:02:10.014Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:02:10.014Z",
+      "urls": [
+        "https://www.the-nu-company.com/policies/terms-of-service",
+        "https://www.the-nu-company.com/policies/legal-notice"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://the-nu-company-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Leipzig, München, Augsburg und weitere deutsche Standorte",
+      "url": "https://www.the-nu-company.com/pages/karriere"
+    },
+    "example_role": {
+      "title": "Field Marketing Manager Berlin (m/w/d) – Vollzeit",
+      "evidence_url": "https://the-nu-company-gmbh.jobs.personio.de/job/2931424",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "nucompany-direct",
+      "registry_company_id": "nucompany",
+      "checked_at": "2026-12-25T15:02:10.014Z",
+      "board_size": 19,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "jehle-gruppe",
+    "name": "Jehle-Gruppe GmbH",
+    "employer_type": "engineering",
+    "official_website": "https://www.jehle-gruppe.de/",
+    "careers_url": "https://www.jehle-gruppe.de/",
+    "ats": "personio",
+    "board_identifier": "jehle-gruppe",
+    "board_url": "https://jehle-gruppe.jobs.personio.de/",
+    "endpoint": "https://jehle-gruppe.jobs.personio.de/xml",
+    "source_id": "jehle-gruppe-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.jehle-gruppe.de/",
+      "target": "https://jehle-gruppe.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:02:10.014Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:02:10.014Z",
+      "urls": [
+        "https://www.jehle-gruppe.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://jehle-gruppe.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Wolfschlugen und Göppingen",
+      "url": "https://www.jehle-gruppe.de/"
+    },
+    "example_role": {
+      "title": "LKW-Fahrer (m/w/d) mit handwerklichem Geschick – Tankschutz & Montage",
+      "evidence_url": "https://jehle-gruppe.jobs.personio.de/job/2901784",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "jehle-gruppe-direct",
+      "registry_company_id": "jehle-gruppe",
+      "checked_at": "2026-12-25T15:02:10.014Z",
+      "board_size": 5,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "feed-d817900831c041b8",
+    "name": "Gusti Leder GmbH",
+    "employer_type": "ecommerce",
+    "official_website": "https://www.gusti-leder.de/",
+    "careers_url": "https://www.gusti-leder.de/pages/karriere",
+    "ats": "recruitee",
+    "board_identifier": "gustileder",
+    "board_url": "https://gustileder.recruitee.com/",
+    "endpoint": "https://gustileder.recruitee.com/api/offers.xml",
+    "source_id": "gusti-leder-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.gusti-leder.de/pages/karriere",
+      "target": "https://gustileder.recruitee.com/",
+      "method": "Employer links directly to the Recruitee board. Checked employer identity, public XML board, locations and posting URLs."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:02:10.014Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:02:10.014Z",
+      "urls": [
+        "https://www.gusti-leder.de/policies/legal-notice",
+        "https://www.gusti-leder.de/policies/terms-of-service"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://gustileder.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Rostock, Bamberg, Freiburg und weitere Standorte",
+      "url": "https://www.gusti-leder.de/pages/karriere"
+    },
+    "example_role": {
+      "title": "Graphic Designer | Remote",
+      "evidence_url": "https://gustileder.recruitee.com/o/graphic-designer-remote",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "gusti-leder-direct",
+      "registry_company_id": "feed-d817900831c041b8",
+      "checked_at": "2026-12-25T15:02:10.014Z",
+      "board_size": 76,
+      "eligible_before_dedup": 4
     }
   }
 ]

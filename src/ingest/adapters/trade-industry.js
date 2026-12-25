@@ -16,7 +16,23 @@ const schema=h=>[...h.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([
 
 export function parseEmilFeed(data,s){
  if(data['@type']!=='DataFeed'||!Array.isArray(data.dataFeedElement)||!Number.isInteger(data.numberOfItems)||data.numberOfItems!==data.dataFeedElement.length||data.next)fail('Emil Frey: unvollständiger Jobfeed');
- return unique(data.dataFeedElement.map(e=>{const j=e.item,id=j?.identifier?.value;if(e['@type']!=='DataFeedItem'||j?.['@type']!=='JobPosting'||!id||!j.jobLocation)fail('Emil Frey: JobPosting fehlt');const r=record(id,j.title,j.url,s);if(!new URL(r.url).pathname.startsWith('/jobs/'+id+'/'))fail('Emil Frey: abweichende URL/Job-ID');
+ const pages=new Set();
+ return unique(data.dataFeedElement.map(e=>{
+  const j=e.item,id=j?.identifier?.value;
+  if(e['@type']!=='DataFeedItem'||j?.['@type']!=='JobPosting'||!id||!j.jobLocation)fail('Emil Frey: JobPosting fehlt');
+  // Syndicated group postings have separate landing-page and requisition IDs.
+  // Use only the absolute structured link, never build a path from an ID.
+  let url=j.url;
+  if(url===undefined){
+   if(s.board_url!=='https://jobs.emilfrey.de/'||data.meta?.source!==s.board_url||data.meta.schema!=='https://schema.org/JobPosting'||
+      !/^\d+$/.test(String(id))||j.directApply!==true||!j.identifier.name||j.hiringOrganization?.name!==j.identifier.name||
+      !/^https:\/\/jobs\.emilfrey\.de\/jobs\/\d+\/[^/?#]+\/#jobposting$/.test(j['@id']))fail('Emil Frey: strukturierte Zielseite ungeprüft');
+   url=j['@id'].slice(0,-'#jobposting'.length);
+  }else if(j['@id']&&j['@id']!==url+'#jobposting')fail('Emil Frey: widersprüchliche Zielseite');
+  const r=record(id,j.title,url,s),path=new URL(r.url).pathname;
+  if(j.url?!path.startsWith('/jobs/'+id+'/'):!/^\/jobs\/\d+\/[^/]+\/$/.test(path))fail('Emil Frey: abweichende URL/Job-ID');
+  if(pages.has(r.url))fail('Emil Frey: doppelte Zielseite');
+  pages.add(r.url);
   if(!shouldFetchMarketingDetail(r.title))return r;
   const body=text(j.description),tasks=between(body,/Ihre Aufgaben\s*:*/i,/Ihr Profil/i),profile=between(body,/Ihr Profil\s*:*/i,/Ihre Perspektive bei uns/i);
   return {...r,description:'Deine Aufgaben:\n'+tasks+'\nDein Profil:\n'+profile,locations:array(j.jobLocation).map(l=>{const a=l.address;if(!a?.addressLocality||!a.addressCountry)fail('Emil Frey: Arbeitsort fehlt');return{label:a.addressLocality,city:a.addressLocality,region:a.addressRegion,country:a.addressCountry};}),employment_type:({FULL_TIME:'Vollzeit',PART_TIME:'Teilzeit'})[j.employmentType]||null,date_posted:j.datePosted||null,valid_through:j.validThrough||null};

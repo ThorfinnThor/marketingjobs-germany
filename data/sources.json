@@ -1330,9 +1330,9 @@
     "official_link_evidence": {
       "url": "https://jobs.emilfrey.de/",
       "target": "https://jobs.emilfrey.de/jobs.feed.json",
-      "method": "Employer-owned list explicitly links Machine-readable job feed (JSON). DataFeed numberOfItems219 equals all219 DataFeedItem/JobPosting rows. Actual Schwabengarage Neu-Ulm67964552 included at group level; no alleged Stuttgart Performance opening absent from current feed."
+      "method": "Employer list links Machine-readable job feed (JSON). All 248 DataFeedItem entries matched total at review. Verified syndicated @id pages on the same employer host with distinct requisition IDs against their structured job details. No URL synthesis."
     },
-    "endpoint_verified_at": "2026-10-27T17:18:30.770Z",
+    "endpoint_verified_at": "2026-12-25T15:02:10.377Z",
     "terms_reviewed_at": "2026-10-27T17:18:30.770Z",
     "terms_urls": [
       "https://emilfrey.softgarden.io/de/imprint"
@@ -3742,30 +3742,33 @@
   {
     "id": "rosental-organics-personio-html",
     "company_id": "rosental-organics",
-    "ats": "personio-html",
-    "board_identifier": "rosental-organics-gmbh",
-    "board_url": "https://rosental-organics-gmbh.jobs.personio.de/",
-    "endpoint": "https://rosental-organics-gmbh.jobs.personio.de/",
+    "ats": "recruitee",
+    "board_identifier": "rosentalorganicsgmbh",
+    "board_url": "https://rosentalorganicsgmbh.recruitee.com/",
+    "endpoint": "https://rosentalorganicsgmbh.recruitee.com/api/offers.xml",
     "allowed_hosts": [
-      "rosental-organics-gmbh.jobs.personio.de"
+      "rosentalorganicsgmbh.recruitee.com"
     ],
     "enabled": true,
     "approval": "metadata-only-approved",
     "reuse": "metadata-only",
     "official_link_verified": true,
     "official_link_evidence": {
-      "url": "https://rosental.de/pages/karriere-1",
-      "target": "https://rosental-organics-gmbh.jobs.personio.de/",
-      "method": "Visible official anchor/iframe inspected with web tool on 2026-10-26"
+      "url": "https://rosental.de/pages/karriere",
+      "target": "https://rosentalorganicsgmbh.recruitee.com/",
+      "method": "Employer links directly to the Recruitee board. Checked employer identity, public XML board, locations and posting URLs."
     },
-    "endpoint_verified_at": "2026-10-26T22:14:13.210Z",
-    "terms_reviewed_at": "2026-10-26T22:14:13.210Z",
+    "endpoint_verified_at": "2026-12-25T15:02:10.377Z",
+    "terms_reviewed_at": "2026-12-25T15:02:10.377Z",
     "terms_urls": [
-      "https://rosental.de/pages/karriere-1"
+      "https://rosental.de/policies/terms-of-service",
+      "https://rosental.de/policies/legal-notice"
     ],
-    "robots_url": "https://rosental-organics-gmbh.jobs.personio.de/robots.txt",
-    "robots_reviewed_at": "2026-10-26T22:14:13.210Z",
-    "verified_at": "2026-10-26T22:14:13.210Z"
+    "robots_url": "https://rosentalorganicsgmbh.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:02:10.377Z",
+    "verified_at": "2026-12-25T15:02:10.377Z",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "terms_review_method": "Current employer link on careers page now points to Recruitee. Only public vacancy facts, never shop materials, photos or ad copy. Shop terms address sales and automated order receipts. Retired former Personio channel after employer changed boards. Historical source key retained for continuity."
   },
   {
     "id": "saphirsolution-personio",
@@ -10797,11 +10800,13 @@
     "reuse": "metadata-only",
     "official_link_verified": true,
     "endpoint_verified_at": "2026-12-25T14:44:34.385Z",
-    "terms_reviewed_at": "2026-12-25T14:44:34.385Z",
+    "terms_reviewed_at": "2026-12-25T15:02:10.377Z",
     "terms_urls": [
-      "https://schapfenmuehle.de/impressum"
+      "https://schapfenmuehle.de/impressum",
+      "https://schapfenmuehle.de/nutzungsbedingungen",
+      "https://schapfenmuehle.de/agb"
     ],
-    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Employer web notice and job-specific structured posting checked. No indicated restriction on independent vacancy facts. Main job list returns 406 in the scheduled client, so do not crawl that website. Daily verification of this one named position against its public job-specific posting only. Keep original date, current deadline and link to employer. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "terms_review_method": "The company website limits document reproduction to non-commercial use. No copying, indexing or reuse of its pages or texts. Employer link for readers only. Independently published structured job facts from a separate BITE vacancy are the sole automated source. No full-board coverage, no copying of job descriptions or images.",
     "robots_url": "https://bewerbermanagement.net/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
     "verified_at": "2026-12-25T14:44:34.385Z"
@@ -10933,5 +10938,251 @@
     "robots_url": "https://boards-api.greenhouse.io/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:52:51.085Z",
     "verified_at": "2026-12-25T14:52:51.085Z"
+  },
+  {
+    "id": "khadi-direct",
+    "company_id": "khadi",
+    "ats": "personio",
+    "board_identifier": "khadi-naturprodukte-gmbh-co-kg-1",
+    "board_url": "https://khadi-naturprodukte-gmbh-co-kg-1.jobs.personio.de/",
+    "endpoint": "https://khadi-naturprodukte-gmbh-co-kg-1.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "khadi-naturprodukte-gmbh-co-kg-1.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.khadi.de/pages/karriere",
+      "target": "https://khadi-naturprodukte-gmbh-co-kg-1.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:02:10.014Z",
+    "terms_reviewed_at": "2026-12-25T15:02:10.014Z",
+    "terms_urls": [
+      "https://www.khadi.de/pages/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://khadi-naturprodukte-gmbh-co-kg-1.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:02:10.014Z",
+    "verified_at": "2026-12-25T15:02:10.014Z"
+  },
+  {
+    "id": "edurino-direct",
+    "company_id": "edurino",
+    "ats": "personio",
+    "board_identifier": "edurino",
+    "board_url": "https://edurino.jobs.personio.de/",
+    "endpoint": "https://edurino.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "edurino.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.edurino.com/pages/career-at-edurino",
+      "target": "https://edurino.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:02:10.014Z",
+    "terms_reviewed_at": "2026-12-25T15:02:10.014Z",
+    "terms_urls": [
+      "https://www.edurino.com/policies/legal-notice",
+      "https://www.edurino.com/policies/terms-of-service"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://edurino.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:02:10.014Z",
+    "verified_at": "2026-12-25T15:02:10.014Z"
+  },
+  {
+    "id": "gestalten-direct",
+    "company_id": "gestalten",
+    "ats": "personio",
+    "board_identifier": "gestalten",
+    "board_url": "https://gestalten.jobs.personio.de/",
+    "endpoint": "https://gestalten.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "gestalten.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://gestalten.com/pages/career",
+      "target": "https://gestalten.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:02:10.014Z",
+    "terms_reviewed_at": "2026-12-25T15:02:10.014Z",
+    "terms_urls": [
+      "https://gestalten.com/pages/imprint",
+      "https://gestalten.com/pages/terms-conditions-for-raffles",
+      "https://gestalten.com/pages/terms-conditions"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://gestalten.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:02:10.014Z",
+    "verified_at": "2026-12-25T15:02:10.014Z"
+  },
+  {
+    "id": "juskys-direct",
+    "company_id": "juskys",
+    "ats": "personio",
+    "board_identifier": "juskys-gruppe-gmbh",
+    "board_url": "https://juskys-gruppe-gmbh.jobs.personio.de/",
+    "endpoint": "https://juskys-gruppe-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "juskys-gruppe-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://juskys.de/pages/karriere-seite",
+      "target": "https://juskys-gruppe-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:02:10.014Z",
+    "terms_reviewed_at": "2026-12-25T15:02:10.014Z",
+    "terms_urls": [
+      "https://juskys.de/policies/legal-notice",
+      "https://juskys.de/policies/terms-of-service"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://juskys-gruppe-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:02:10.014Z",
+    "verified_at": "2026-12-25T15:02:10.014Z",
+    "role_sections": {
+      "1562061": {
+        "tasks": "DAS MACHST DU BEI UNS:",
+        "profile": "DAS BRINGST DU OPTIMALERWEISE MIT:"
+      }
+    },
+    "location_evidence": [
+      {
+        "label": "Head Office Grasdorf",
+        "city": "Holle",
+        "region": "Niedersachsen",
+        "country": "DE",
+        "verified_at": "2026-12-25T15:02:10.019Z",
+        "evidence_url": "https://juskys-gruppe-gmbh.jobs.personio.de/job/1562061",
+        "reason": "The posting for this office explicitly states Head Office in Holle. The employer imprint corroborates the German headquarters at 31188 Holle."
+      }
+    ],
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-25T15:02:10.014Z",
+      "urls": [
+        "https://juskys-gruppe-gmbh.jobs.personio.de/job/2722068",
+        "https://juskys-gruppe-gmbh.jobs.personio.de/job/2934692",
+        "https://juskys-gruppe-gmbh.jobs.personio.de/job/1633314",
+        "https://juskys-gruppe-gmbh.jobs.personio.de/job/1633374",
+        "https://juskys-gruppe-gmbh.jobs.personio.de/job/2746024",
+        "https://juskys-gruppe-gmbh.jobs.personio.de/job/2716923",
+        "https://juskys-gruppe-gmbh.jobs.personio.de/job/2517246",
+        "https://juskys-gruppe-gmbh.jobs.personio.de/job/2746029",
+        "https://juskys-gruppe-gmbh.jobs.personio.de/job/1617465",
+        "https://juskys-gruppe-gmbh.jobs.personio.de/job/2556074",
+        "https://juskys-gruppe-gmbh.jobs.personio.de/job/2650341",
+        "https://juskys-gruppe-gmbh.jobs.personio.de/job/1562061"
+      ],
+      "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
+    }
+  },
+  {
+    "id": "nucompany-direct",
+    "company_id": "nucompany",
+    "ats": "personio",
+    "board_identifier": "the-nu-company-gmbh",
+    "board_url": "https://the-nu-company-gmbh.jobs.personio.de/",
+    "endpoint": "https://the-nu-company-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "the-nu-company-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.the-nu-company.com/pages/karriere",
+      "target": "https://the-nu-company-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:02:10.014Z",
+    "terms_reviewed_at": "2026-12-25T15:02:10.014Z",
+    "terms_urls": [
+      "https://www.the-nu-company.com/policies/terms-of-service",
+      "https://www.the-nu-company.com/policies/legal-notice"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://the-nu-company-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:02:10.014Z",
+    "verified_at": "2026-12-25T15:02:10.014Z"
+  },
+  {
+    "id": "jehle-gruppe-direct",
+    "company_id": "jehle-gruppe",
+    "ats": "personio",
+    "board_identifier": "jehle-gruppe",
+    "board_url": "https://jehle-gruppe.jobs.personio.de/",
+    "endpoint": "https://jehle-gruppe.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "jehle-gruppe.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.jehle-gruppe.de/",
+      "target": "https://jehle-gruppe.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:02:10.014Z",
+    "terms_reviewed_at": "2026-12-25T15:02:10.014Z",
+    "terms_urls": [
+      "https://www.jehle-gruppe.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://jehle-gruppe.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:02:10.014Z",
+    "verified_at": "2026-12-25T15:02:10.014Z"
+  },
+  {
+    "id": "gusti-leder-direct",
+    "company_id": "feed-d817900831c041b8",
+    "ats": "recruitee",
+    "board_url": "https://gustileder.recruitee.com/",
+    "endpoint": "https://gustileder.recruitee.com/api/offers.xml",
+    "board_identifier": "gustileder",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "allowed_hosts": [
+      "gustileder.recruitee.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.gusti-leder.de/pages/karriere",
+      "target": "https://gustileder.recruitee.com/",
+      "method": "Employer links directly to the Recruitee board. Checked employer identity, public XML board, locations and posting URLs."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:02:10.014Z",
+    "terms_reviewed_at": "2026-12-25T15:02:10.014Z",
+    "terms_urls": [
+      "https://www.gusti-leder.de/policies/legal-notice",
+      "https://www.gusti-leder.de/policies/terms-of-service"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://gustileder.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:02:10.014Z",
+    "verified_at": "2026-12-25T15:02:10.014Z"
   }
 ]

@@ -9,6 +9,25 @@ test('Emil first-party feed requires declared complete count, unique IDs and mat
  assert.throws(()=>parseEmilFeed({...f,numberOfItems:2},s),/unvollständig/);assert.throws(()=>parseEmilFeed({...f,numberOfItems:2,dataFeedElement:[...f.dataFeedElement,...f.dataFeedElement]},s),/doppelte/);assert.throws(()=>parseEmilFeed({...f,dataFeedElement:[{'@type':'DataFeedItem',item:{...item,url:'https://employer.example/jobs/43/marketing'}}]},s),/URL\/Job-ID/);
 });
 const stihlRow=id=>({jobId:id,jobTitle:'Sales Manager',jobApplyUrl:'https://employer.example/apply?jobId='+id+'&company=TEST',jobLocation:'Waiblingen',jobLevel:'Berufserfahren',jobWorkingTimes:'Vollzeit'});
+test('Emil Frey accepts a distinct landing ID only from its verified structured feed',()=>{
+ const origin='https://jobs.emilfrey.de/', url=origin+'jobs/83/Kampagnen/';
+ const source={...s,board_url:origin,allowed_hosts:['jobs.emilfrey.de']};
+ const item={'@type':'JobPosting','@id':url+'#jobposting',title:'Marketing Manager',directApply:true,
+  identifier:{name:'Beispiel',value:'42'},hiringOrganization:{name:'Beispiel'},
+  jobLocation:{address:{addressLocality:'Stuttgart',addressCountry:'DE'}},
+  description:'Ihre Aufgaben: Kampagnen und Newsletter planen und gestalten. Ihr Profil: Mehrjährige einschlägige Erfahrung und Organisationstalent. Ihre Perspektive bei uns: Urlaub.'};
+ const feed=(...items)=>({'@type':'DataFeed',meta:{source:origin,schema:'https://schema.org/JobPosting'},numberOfItems:items.length,
+  dataFeedElement:items.map(item=>({'@type':'DataFeedItem',item}))});
+ const [row]=parseEmilFeed(feed(item),source);
+ assert.equal(row.url,url);
+ assert.equal(row.id,'42');
+ for(const change of [{'@id':url},{'@id':url.replace('emilfrey.de','example.org')+'#jobposting'},
+  {'@id':url+'#other'},{hiringOrganization:{name:'Andere'}},{directApply:false},{url:origin+'jobs/42/Test/'}]){
+  assert.throws(()=>parseEmilFeed(feed({...item,...change}),source),/Zielseite/);
+ }
+ assert.throws(()=>parseEmilFeed({...feed(item),meta:{}},source),/ungeprüft/);
+ assert.throws(()=>parseEmilFeed(feed(item,{...item,identifier:{name:'Beispiel',value:'43'}}),source),/doppelte/);
+});
 test('STIHL traverses all pages and rejects missing, duplicate or changing pagination',async()=>{
  const source={...s,detail_template:'stihl-public'},first={body:JSON.stringify({total:31,count:30,results:Array.from({length:30},(_,i)=>stihlRow(String(i)))})},page=(total,id,count=1)=>({body:JSON.stringify({total,count,results:[stihlRow(id)]})}),calls=[];
  const r=await fetchTrade(source,{get:async u=>{calls.push(u);return page(31,'30');}},first,async()=>{},{});assert.equal(r.raw_count,31);assert.equal(new URL(calls[0]).searchParams.get('offset'),'30');assert.ok(r.jobs[0].url.includes('company=TEST'));
