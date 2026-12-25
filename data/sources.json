@@ -21091,5 +21091,37 @@
     "robots_url": "https://bayerwaldzahn-mvz.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T21:16:16.022Z",
     "verified_at": "2026-12-25T21:16:16.022Z"
+  },
+  {
+    "id": "hws-holding-direct",
+    "company_id": "hws-holding",
+    "ats": "native-approved",
+    "detail_template": "hws-careers",
+    "board_identifier": "hws-holding",
+    "board_url": "https://www.hws.de/karriere",
+    "endpoint": "https://www.hws.de/karriere",
+    "allowed_hosts": [
+      "www.hws.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.hws.de/",
+      "target": "https://www.hws.de/karriere",
+      "method": "Employer link to official HWS job board, nine pages and 83 unique job IDs verified. Locations include Ulm and Stuttgart. Confirmed detail URL and internal application route. No external tenant guessed. Only detect potential roles for manual review."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T21:24:22.279Z",
+    "terms_reviewed_at": "2026-12-25T21:24:22.279Z",
+    "terms_urls": [
+      "https://www.hws.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.hws.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T21:24:22.279Z",
+    "verified_at": "2026-12-25T21:24:22.279Z",
+    "discovery_only": true
   }
 ]

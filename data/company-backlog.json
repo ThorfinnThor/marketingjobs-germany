@@ -40037,5 +40037,58 @@
       "board_size": 1,
       "eligible_before_dedup": 1
     }
+  },
+  {
+    "company_id": "hws-holding",
+    "name": "HWS Holding Verwaltungs GmbH",
+    "employer_type": "consulting",
+    "official_website": "https://www.hws.de/",
+    "careers_url": "https://www.hws.de/",
+    "ats": "native-approved",
+    "board_identifier": "hws-holding",
+    "board_url": "https://www.hws.de/karriere",
+    "endpoint": "https://www.hws.de/karriere",
+    "source_id": "hws-holding-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.hws.de/",
+      "target": "https://www.hws.de/karriere",
+      "method": "Employer link to official HWS job board, nine pages and 83 unique job IDs verified. Locations include Ulm and Stuttgart. Confirmed detail URL and internal application route. No external tenant guessed. Only detect potential roles for manual review."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T21:24:22.279Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T21:24:22.279Z",
+      "urls": [
+        "https://www.hws.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.hws.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm und Stuttgart",
+      "url": "https://www.hws.de/"
+    },
+    "example_role": {
+      "title": "Ausbildung Steuerfachangestellter (m/w/d) 2027 Ulm",
+      "evidence_url": "https://www.hws.de/karriere/stellenangebot?tx_nspersonio_pi2%5Baction%5D=detail&tx_nspersonio_pi2%5Bcontroller%5D=Jobs&tx_nspersonio_pi2%5Bjob%5D=165055&cHash=be4e7cf6c8958b83f9048c03f57f60a7",
+      "status": "Board sample for the Ulm location only, no current marketing vacancy."
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "hws-holding-direct",
+      "registry_company_id": "hws-holding",
+      "checked_at": "2026-12-25T21:24:22.279Z",
+      "board_size": 83,
+      "eligible_before_dedup": 0
+    }
   }
 ]

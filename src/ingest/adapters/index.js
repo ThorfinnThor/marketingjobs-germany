@@ -1,6 +1,7 @@
 import {fetchDfa,fetchHensoldt} from './donau-marketing.js';
 import {fetchMahle} from './mahle.js';
 import {fetchSouthAgency,langenauJobs,alpJobs,karlsruheJobs} from './south-agencies.js';
+import {fetchHws} from './hws.js';
 import {fetchMediaJobs} from './media-jobs.js';
 import {fetchEyes} from './eyes-more.js';
 import {fetchInnovationsregion} from './innovationsregion.js';
@@ -67,6 +68,7 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   if(source.ats==='native-approved'&&source.detail_template==='dfa-jobs')return fetchDfa(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='hensoldt-de')return fetchHensoldt(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='agency-south')return fetchSouthAgency(source,client,response,checkRobots);
+  if(source.ats==='native-approved'&&source.detail_template==='hws-careers')return fetchHws(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='media-jobs')return fetchMediaJobs(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='eyes-more')return fetchEyes(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='innovationsregion')return fetchInnovationsregion(source,client,response,checkRobots);

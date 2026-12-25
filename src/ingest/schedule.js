@@ -23,7 +23,7 @@ export function dailyGroup({ats,detail_template,board_identifier}){
   if(networks.has(ats))return 'networks';
   // Reserve room for Arbeitnow's full traversal (up to 40 pages + robots).
   // Its same-day cache can hide this cost during a manual run.
-  if(ats==='arbeitnow-api'||ats==='yubhub-api'||ats==='native-approved'&&['agency-south','retail-media-de','innovationsregion','karlsruhe-inline'].includes(detail_template))return 'discovery';
+  if(ats==='arbeitnow-api'||ats==='yubhub-api'||ats==='native-approved'&&['agency-south','retail-media-de','innovationsregion','karlsruhe-inline','hws-careers'].includes(detail_template))return 'discovery';
   // Keep the small independent HTML lists away from detail-heavy widgets.
   if(ats==='native-approved'&&['iller-positions','aplantis-positions','swabia-watch','rewe-marketing','tchibo-list','dfa-jobs','hensoldt-de'].includes(detail_template))return 'employers';
   if(regional.has(ats))return 'regional';
