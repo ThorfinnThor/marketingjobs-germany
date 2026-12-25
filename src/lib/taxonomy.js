@@ -62,6 +62,8 @@ export function classify(title, description = '') {
     titleHits.push(categories.find(c=>c.id==='demand-generation'));
   if(/e-commerce content expert/i.test(t)&&/amazon brand store/i.test(tasks)&&/a\/b-tests/i.test(tasks)&&/KPIs/i.test(tasks))
     titleHits.push(categories.find(c=>c.id==='cro-experimentation'));
+  if(/A\/B-Tests im Webshop/i.test(t)&&/A\/B Testing/i.test(tasks)&&/E-Commerce/i.test(tasks)&&/Auswertung/i.test(tasks)&&/Landingpages/i.test(tasks))
+    titleHits.push(categories.find(c=>c.id==='cro-experimentation'));
   if(/content (?:creative|lead)\b/i.test(t)&&/social media/i.test(tasks)&&/kampagnen|campaigns/i.test(tasks)&&/Instagram|YouTube/i.test(tasks))
     titleHits.push(categories.find(c=>c.id==='content-marketing'));
   const editorialPerformance=/Redaktionspl[aä]n/i.test(tasks)&&/Auswertung der Performance/i.test(tasks)&&/social media/i.test(tasks);

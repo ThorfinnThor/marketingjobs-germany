@@ -47,7 +47,8 @@ function porsche(row,html) {
     html.includes('Job-Code: J'+id.padStart(9,'0')+'</div>')&&
     decode(html).includes('href="/index.php?ac=application&jobad_id='+id+'"'),'Porsche Detail oder Bewerbung');
   const tasks=text(html.match(/<h2[^>]*>Was erwartet (?:dich|Sie)\?<\/h2>([\s\S]*?)<h2\b/i)?.[1]);
-  const field=factualRole(title,tasks);
+  const field=/Sonderwunsch.*Marketing/i.test(title)&&/markenadäquater Kommunikationsstrategien/i.test(tasks)&&/Markteinführungen/i.test(tasks)
+    ?'Markenmarketing für Sondermodelle und Klassiker':factualRole(title,tasks);
   const own=labelFor(title,field);
   return {id,url,corporate_entity:entity,title:own||'Marketing – Aufgaben prüfen',needs_detail_review:!own,
     locations:[{city:city==='Zuffenhausen'||city==='Stuttgart-Zuffenhausen'?'Stuttgart':city,country:'DE'}],

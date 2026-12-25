@@ -5,6 +5,7 @@ import { locations, germanyEligible, explicitGermanRemote } from './geo.js';
 export function normalizeJob(raw, source, now = new Date().toISOString()) {
   if(raw.corporate_entity){
     const entities=source.detail_template==='porsche-de'?['porsche-ag','porsche-leipzig']:
+      source.detail_template==='industrial-groups'?['liebherr-native','liebherr-electronics','liebherr-ochsenhausen','liebherr-ehingen','liebherr-rostock']:
       source.detail_template==='daimler-truck-de'?['daimler-truck','daimler-buses']:[];
     if(source.ats!=='native-approved'||source.company_id!==entities[0]||!entities.includes(raw.corporate_entity))
       throw new Error('Ungeprüfte Konzerngesellschaft');

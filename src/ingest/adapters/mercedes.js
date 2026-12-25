@@ -17,6 +17,8 @@ export function mercedesList(xml) {
 }
 
 function subject(title,tasks) {
+  if(/martech content creation/i.test(title)&&/content-pipeline/i.test(tasks)&&/marketingtechnologien/i.test(tasks))
+    return 'MarTech und Content Management für digitale Marketingprozesse';
   if(/digital marketing.*performance management/i.test(title)&&/website-analysen/i.test(tasks)&&/paid.kampagnen/i.test(tasks))
     return 'Digital Marketing mit Webanalyse und Paid-Kampagnen';
   if(/kampagnenentwicklung/i.test(title)&&/entwicklung von kampagnen/i.test(tasks))return 'Marketing für Fahrzeugkampagnen';

@@ -7274,6 +7274,21 @@
     "last_modified": null,
     "error": null
   },
+  "bsh-hausgeraete-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:31:57.879Z",
+    "last_success": "2026-12-25T22:31:57.879Z",
+    "complete_snapshot": true,
+    "raw_count": 4,
+    "accepted_count": 1,
+    "observed_ids": [
+      "46550",
+      "46383",
+      "46238"
+    ],
+    "processing_version": "e07aceded7842359759dfb4e29c6ada61806d0eef5fe2ddcb4e4d81c02737842",
+    "error": null
+  },
   "buddybrand-personio": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:08:08.720Z",
@@ -15993,6 +16008,23 @@
     "error": null,
     "detail_cache": {}
   },
+  "liebherr-native-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:31:57.879Z",
+    "last_success": "2026-12-25T22:31:57.879Z",
+    "complete_snapshot": true,
+    "raw_count": 8,
+    "accepted_count": 4,
+    "observed_ids": [
+      "86138",
+      "86089",
+      "85798",
+      "85789",
+      "85637"
+    ],
+    "processing_version": "777d9c9ade8d246f086d9bcadfada9c6c1ad9a0ca9b0dea7f39c1c56020bcc7d",
+    "error": null
+  },
   "light-inc-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:05:36.552Z",
@@ -16804,11 +16836,11 @@
   },
   "mercedes-benz-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-25T22:02:51.874Z",
-    "last_success": "2026-12-25T22:02:51.874Z",
+    "last_attempt": "2026-12-25T22:31:57.879Z",
+    "last_success": "2026-12-25T22:31:57.879Z",
     "complete_snapshot": true,
     "raw_count": 923,
-    "accepted_count": 8,
+    "accepted_count": 9,
     "observed_ids": [
       "mer0004agn",
       "mer0004c73",
@@ -16836,7 +16868,7 @@
       "mer0003ugf",
       "mer0004btq"
     ],
-    "processing_version": "0400e948834d119cf30636e790c37207feb185613ab4084d51b5b192097bae00",
+    "processing_version": "78b2b7a0d95f256d6f53bd441c145013b5af5b2ffa7745beb05eea0fc74c40ee",
     "error": null
   },
   "messe-friedrichshafen-direct": {
@@ -20553,11 +20585,11 @@
   },
   "porsche-ag-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-25T22:02:51.874Z",
-    "last_success": "2026-12-25T22:02:51.874Z",
+    "last_attempt": "2026-12-25T22:31:57.879Z",
+    "last_success": "2026-12-25T22:31:57.879Z",
     "complete_snapshot": true,
     "raw_count": 591,
-    "accepted_count": 4,
+    "accepted_count": 5,
     "observed_ids": [
       "18598",
       "22122",
@@ -20566,7 +20598,7 @@
       "18742",
       "18122"
     ],
-    "processing_version": "f550ee520752a3b82138c5a97a9cc8c943f8818917f6be4b99e1c73b071ff261",
+    "processing_version": "4b715159db5a1f0b1ff80bbdaea1e0b68790805edf5072bc2fc6b739d288a766",
     "error": null
   },
   "port-neo-regional": {

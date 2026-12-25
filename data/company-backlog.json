@@ -7925,21 +7925,23 @@
   {
     "company_id": "liebherr-native",
     "name": "Liebherr Group",
-    "official_website": null,
+    "official_website": "https://www.liebherr.com/",
     "careers_url": "https://www.liebherr.com/de-int/karriere/karriere-5370600",
-    "ats": null,
-    "status": "pending",
-    "verified_at": "2026-10-27T12:26:01.971038+00:00",
-    "publication_mode": "not-approved",
-    "official_link_verified": false,
+    "ats": "native-approved",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T22:31:56.847Z",
+    "publication_mode": "metadata-only-approved",
+    "official_link_verified": true,
     "terms": {
-      "urls": [],
-      "review_method": "See source-expansion-1000.md; runtime and rights verification still required.",
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:31:56.847Z",
+      "urls": [
+        "https://www.liebherr.com/de-de/firmengruppe/disclaimer/impressum-3705178"
+      ],
+      "review_method": "Liebherr copyright notice checked. No redistribution of employer copy, images or original headlines. Read only the public job index and structured schema facts transiently, publish independently derived labels and links. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
       "full_description_republication": false
     },
-    "blockers": [
-      "Not approved for production import; estimates are not published jobs."
-    ],
+    "blockers": [],
     "latest_local_research": {
       "name": "Liebherr Group",
       "official_website": "https://www.liebherr.com/",
@@ -7986,6 +7988,38 @@
         "parent_evidence": "Parent supplied own robots-checked raw copy of current list. This lane safe HttpClient failed DNS, not a confirmed robots denial."
       },
       "pagination": "Native10perpage, observed p=2. Complete four-job filtered collection was not fetched because of rights hold; do not claim all4 eligible."
+    },
+    "previous_review": {
+      "status": "pending",
+      "blockers": [
+        "Not approved for production import; estimates are not published jobs."
+      ],
+      "verified_at": "2026-10-27T12:26:01.971038+00:00"
+    },
+    "employer_type": "manufacturing",
+    "board_identifier": "liebherr-native",
+    "board_url": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609",
+    "endpoint": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609?filter=2344617153%3B1013841648",
+    "source_id": "liebherr-native-direct",
+    "official_link_evidence": {
+      "url": "https://www.liebherr.com/de-int/karriere/karriere-5370600",
+      "target": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609",
+      "method": "Linked public listings, Germany and Marketing / PR / Kommunikation selected in the public career form. Require exact active facet IDs and total, visible vacancy link, DE JobPosting facts, matching employer, location, posting date and application requisition. Company-specific allowlist."
+    },
+    "endpoint_verified": true,
+    "requires_current_marketing_job": false,
+    "robots": {
+      "url": "https://www.liebherr.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm, Biberach und Ehingen (Donau)",
+      "url": "https://www.liebherr.com/de-int/karriere/karriere-5370600"
+    },
+    "example_role": {
+      "title": "Webshop-Experimente in Ulm",
+      "evidence_url": "https://www.liebherr.com/de-int/j/karriere/offene-stellen/85789-de-5370610",
+      "status": "checked listing"
     }
   },
   {
@@ -40794,6 +40828,216 @@
       "title": "ZEISS-Stellenindex",
       "evidence_url": "https://zeissgroup.wd3.myworkdayjobs.com/en-US/External",
       "status": "recent URLs only"
+    }
+  },
+  {
+    "company_id": "bsh-hausgeraete",
+    "name": "BSH Hausgeräte GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.bsh-group.com/",
+    "careers_url": "https://www.bsh-group.com/de/karriere",
+    "ats": "native-approved",
+    "board_identifier": "bsh-hausgeraete",
+    "board_url": "https://jobs.bsh-group.de/index",
+    "endpoint": "https://jobs.bsh-group.de/index?scopes%5Bvacancy.task_area%5D%5B%5D=marketing",
+    "source_id": "bsh-hausgeraete-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.bsh-group.com/de/karriere",
+      "target": "https://jobs.bsh-group.de/index",
+      "method": "Corporate BSH careers page links the German jobs board, public Marketing selector and same-host individual listings. Match JobPosting to list, date, place, employer and application reference."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T22:31:56.847Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:31:56.847Z",
+      "urls": [
+        "https://www.bsh-group.com/de/de/impressum/"
+      ],
+      "review_method": "BSH corporate notice reviewed. No copying of commercial content, job text or images. Independently derived factual labels and links from public structured metadata only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://jobs.bsh-group.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://www.bsh-group.com/de/karriere"
+    },
+    "example_role": {
+      "title": "Website-Optimierung für Suchmaschinen",
+      "evidence_url": "https://jobs.bsh-group.de/46383-werkstudent-in-ce-website-management-m-w-d/de/job.html",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "liebherr-electronics",
+    "name": "Liebherr-Electronics and Drives GmbH",
+    "status": "active_shared_board",
+    "source_id": "liebherr-native-direct",
+    "official_website": "https://www.liebherr.com/",
+    "careers_url": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609",
+    "employer_type": "manufacturing",
+    "ats": "native-approved",
+    "endpoint": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609?filter=2344617153%3B1013841648",
+    "board_url": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609",
+    "verified_at": "2026-12-25T22:31:56.847Z",
+    "publication_mode": "metadata-only-approved",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.liebherr.com/de-int/karriere/karriere-5370600",
+      "target": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609",
+      "method": "Linked public listings, Germany and Marketing / PR / Kommunikation selected in the public career form. Require exact active facet IDs and total, visible vacancy link, DE JobPosting facts, matching employer, location, posting date and application requisition. Company-specific allowlist."
+    },
+    "blockers": [],
+    "example_role": {
+      "title": "Marketing für Energiespeicher",
+      "evidence_url": "https://www.liebherr.com/de-int/j/karriere/offene-stellen/85798-de-5370610",
+      "status": "checked listing"
+    },
+    "de_connection": {
+      "evidence": "Biberach",
+      "url": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609"
+    },
+    "terms": {
+      "urls": [
+        "https://www.liebherr.com/de-de/firmengruppe/disclaimer/impressum-3705178"
+      ],
+      "review_method": "Liebherr copyright notice checked. No redistribution of employer copy, images or original headlines. Read only the public job index and structured schema facts transiently, publish independently derived labels and links. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "reviewed_at": "2026-12-25T22:31:56.847Z"
+    },
+    "robots": {
+      "url": "https://www.liebherr.com/robots.txt",
+      "policy": "checked_at_import"
+    }
+  },
+  {
+    "company_id": "liebherr-ochsenhausen",
+    "name": "Liebherr-Hausgeräte Ochsenhausen GmbH",
+    "status": "active_shared_board",
+    "source_id": "liebherr-native-direct",
+    "official_website": "https://www.liebherr.com/",
+    "careers_url": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609",
+    "employer_type": "manufacturing",
+    "ats": "native-approved",
+    "endpoint": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609?filter=2344617153%3B1013841648",
+    "board_url": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609",
+    "verified_at": "2026-12-25T22:31:56.847Z",
+    "publication_mode": "metadata-only-approved",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.liebherr.com/de-int/karriere/karriere-5370600",
+      "target": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609",
+      "method": "Linked public listings, Germany and Marketing / PR / Kommunikation selected in the public career form. Require exact active facet IDs and total, visible vacancy link, DE JobPosting facts, matching employer, location, posting date and application requisition. Company-specific allowlist."
+    },
+    "blockers": [],
+    "example_role": {
+      "title": "A/B-Tests im Ulmer Webshop-Team",
+      "evidence_url": "https://www.liebherr.com/de-int/j/karriere/offene-stellen/85789-de-5370610",
+      "status": "checked listing"
+    },
+    "de_connection": {
+      "evidence": "Ulm und Ochsenhausen",
+      "url": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609"
+    },
+    "terms": {
+      "urls": [
+        "https://www.liebherr.com/de-de/firmengruppe/disclaimer/impressum-3705178"
+      ],
+      "review_method": "Liebherr copyright notice checked. No redistribution of employer copy, images or original headlines. Read only the public job index and structured schema facts transiently, publish independently derived labels and links. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "reviewed_at": "2026-12-25T22:31:56.847Z"
+    },
+    "robots": {
+      "url": "https://www.liebherr.com/robots.txt",
+      "policy": "checked_at_import"
+    }
+  },
+  {
+    "company_id": "liebherr-ehingen",
+    "name": "Liebherr-Werk Ehingen GmbH",
+    "status": "active_shared_board",
+    "source_id": "liebherr-native-direct",
+    "official_website": "https://www.liebherr.com/",
+    "careers_url": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609",
+    "employer_type": "manufacturing",
+    "ats": "native-approved",
+    "endpoint": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609?filter=2344617153%3B1013841648",
+    "board_url": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609",
+    "verified_at": "2026-12-25T22:31:56.847Z",
+    "publication_mode": "metadata-only-approved",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.liebherr.com/de-int/karriere/karriere-5370600",
+      "target": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609",
+      "method": "Linked public listings, Germany and Marketing / PR / Kommunikation selected in the public career form. Require exact active facet IDs and total, visible vacancy link, DE JobPosting facts, matching employer, location, posting date and application requisition. Company-specific allowlist."
+    },
+    "blockers": [],
+    "example_role": {
+      "title": "Social Media und Video",
+      "evidence_url": "https://www.liebherr.com/de-int/j/karriere/offene-stellen/86138-de-5370610",
+      "status": "checked listing"
+    },
+    "de_connection": {
+      "evidence": "Ehingen (Donau)",
+      "url": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609"
+    },
+    "terms": {
+      "urls": [
+        "https://www.liebherr.com/de-de/firmengruppe/disclaimer/impressum-3705178"
+      ],
+      "review_method": "Liebherr copyright notice checked. No redistribution of employer copy, images or original headlines. Read only the public job index and structured schema facts transiently, publish independently derived labels and links. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "reviewed_at": "2026-12-25T22:31:56.847Z"
+    },
+    "robots": {
+      "url": "https://www.liebherr.com/robots.txt",
+      "policy": "checked_at_import"
+    }
+  },
+  {
+    "company_id": "liebherr-rostock",
+    "name": "Liebherr-Rostock GmbH",
+    "status": "active_shared_board",
+    "source_id": "liebherr-native-direct",
+    "official_website": "https://www.liebherr.com/",
+    "careers_url": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609",
+    "employer_type": "manufacturing",
+    "ats": "native-approved",
+    "endpoint": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609?filter=2344617153%3B1013841648",
+    "board_url": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609",
+    "verified_at": "2026-12-25T22:31:56.847Z",
+    "publication_mode": "metadata-only-approved",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.liebherr.com/de-int/karriere/karriere-5370600",
+      "target": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609",
+      "method": "Linked public listings, Germany and Marketing / PR / Kommunikation selected in the public career form. Require exact active facet IDs and total, visible vacancy link, DE JobPosting facts, matching employer, location, posting date and application requisition. Company-specific allowlist."
+    },
+    "blockers": [],
+    "example_role": {
+      "title": "Newsletter und Marketingdaten",
+      "evidence_url": "https://www.liebherr.com/de-int/j/karriere/offene-stellen/86089-de-5370610",
+      "status": "checked listing"
+    },
+    "de_connection": {
+      "evidence": "Rostock",
+      "url": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609"
+    },
+    "terms": {
+      "urls": [
+        "https://www.liebherr.com/de-de/firmengruppe/disclaimer/impressum-3705178"
+      ],
+      "review_method": "Liebherr copyright notice checked. No redistribution of employer copy, images or original headlines. Read only the public job index and structured schema facts transiently, publish independently derived labels and links. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "reviewed_at": "2026-12-25T22:31:56.847Z"
+    },
+    "robots": {
+      "url": "https://www.liebherr.com/robots.txt",
+      "policy": "checked_at_import"
     }
   }
 ]

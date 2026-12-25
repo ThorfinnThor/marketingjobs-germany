@@ -21600,5 +21600,67 @@
     "robots_reviewed_at": "2026-12-25T22:23:53.207Z",
     "verified_at": "2026-12-25T22:23:53.207Z",
     "discovery_only": true
+  },
+  {
+    "id": "bsh-hausgeraete-direct",
+    "company_id": "bsh-hausgeraete",
+    "ats": "native-approved",
+    "detail_template": "industrial-groups",
+    "board_identifier": "bsh-hausgeraete",
+    "board_url": "https://jobs.bsh-group.de/index",
+    "endpoint": "https://jobs.bsh-group.de/index?scopes%5Bvacancy.task_area%5D%5B%5D=marketing",
+    "allowed_hosts": [
+      "jobs.bsh-group.de"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.bsh-group.com/de/karriere",
+      "target": "https://jobs.bsh-group.de/index",
+      "method": "Corporate BSH careers page links the German jobs board, public Marketing selector and same-host individual listings. Match JobPosting to list, date, place, employer and application reference."
+    },
+    "endpoint_verified_at": "2026-12-25T22:31:56.847Z",
+    "terms_reviewed_at": "2026-12-25T22:31:56.847Z",
+    "terms_urls": [
+      "https://www.bsh-group.com/de/de/impressum/"
+    ],
+    "terms_review_method": "BSH corporate notice reviewed. No copying of commercial content, job text or images. Independently derived factual labels and links from public structured metadata only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://jobs.bsh-group.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T22:31:56.847Z",
+    "verified_at": "2026-12-25T22:31:56.847Z"
+  },
+  {
+    "id": "liebherr-native-direct",
+    "company_id": "liebherr-native",
+    "ats": "native-approved",
+    "detail_template": "industrial-groups",
+    "board_identifier": "liebherr-native",
+    "board_url": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609",
+    "endpoint": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609?filter=2344617153%3B1013841648",
+    "allowed_hosts": [
+      "www.liebherr.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.liebherr.com/de-int/karriere/karriere-5370600",
+      "target": "https://www.liebherr.com/de-int/karriere/offene-stellen-5370609",
+      "method": "Linked public listings, Germany and Marketing / PR / Kommunikation selected in the public career form. Require exact active facet IDs and total, visible vacancy link, DE JobPosting facts, matching employer, location, posting date and application requisition. Company-specific allowlist."
+    },
+    "endpoint_verified_at": "2026-12-25T22:31:56.847Z",
+    "terms_reviewed_at": "2026-12-25T22:31:56.847Z",
+    "terms_urls": [
+      "https://www.liebherr.com/de-de/firmengruppe/disclaimer/impressum-3705178"
+    ],
+    "terms_review_method": "Liebherr copyright notice checked. No redistribution of employer copy, images or original headlines. Read only the public job index and structured schema facts transiently, publish independently derived labels and links. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://www.liebherr.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T22:31:56.847Z",
+    "verified_at": "2026-12-25T22:31:56.847Z"
   }
 ]
