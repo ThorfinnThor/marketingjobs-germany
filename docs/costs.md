@@ -1,10 +1,10 @@
 # Kosten der täglichen JSON-Aktualisierung
 
-Stand: 27.10.2026. Dies beschreibt die Architektur und Listenpreise, keine Prüfung
-der gesamten Cloudflare-/GitHub-Rechnung des Kontos.
+Die Laufzeitmessungen stammen vom 25.12.2026. Die historischen Preisbeispiele
+vom 27.10.2026 sind keine Prüfung der Cloudflare- oder GitHub-Rechnung.
 
 Die App speichert ihre geprüften Jobs, Firmen und Quellen als JSON-Snapshots im
-privaten GitHub-Repository. GitHub Actions importiert täglich um 03:17 UTC,
+privaten GitHub-Repository. GitHub Actions importiert täglich um 03:17 und 15:17 UTC verschiedene Quellengruppen,
 prüft und versioniert Änderungen und baut vollständige HTML-Seiten sowie einen
 kleinen JSON-Suchindex. Cloudflare veröffentlicht ausschließlich `dist/` als
 Workers Static Assets, ohne Worker-Script, SSR, Datenbank oder Storage-Bindings.
@@ -24,6 +24,17 @@ Dateianzahl geprüft; das Suchindex-Budget von 500 KB gzip wird bereits im Build
 erzwungen. JSON-Dateien zählen als statische Assets ebenso wie HTML und CSS.
 
 ## GitHub Actions
+
+Im [Messlauf vom 25.12.2026](employer-onboarding-2026-12-25.md) benötigten die
+beiden lokalen Importe zusammen 184,218 Sekunden. Bei unveränderter Laufzeit
+ergäben sich 92,109 reine Importminuten in 30 Tagen. Zusammen mit den gemessenen
+21 und 24 Sekunden für Prüfung und Deployment des letzten Code-Laufs ergibt
+das Modell mit Einzelaufrundung 210 Runner-Minuten für 30 Tage. Der zweite
+Import erreichte das Abruflimit. Nachläufe und Änderungen am Quellenbestand
+können die Rechnung verändern. Neun separate Veröffentlichungen während der
+Erweiterung ergeben nach derselben Rundung 19 Minuten zusätzlich.
+
+## Historisches Rechenbeispiel vom 27.10.2026
 
 GitHub Free umfasst 2.000 Standard-Runner-Minuten pro Monat für private Repos,
 GitHub Pro 3.000. Dieses Kontingent wird mit anderen Repositories und Workflows

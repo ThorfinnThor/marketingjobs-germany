@@ -1,5 +1,15 @@
 # Current handoff
 
+## Veröffentlichung vom 25.12.2026
+
+[593 aktive Jobs bei 290 Arbeitgebern](https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/) nach dem Abgleich mit dem vorherigen Live-Stand. 85 zusätzliche direkte Arbeitgeberquellen, darunter acht mit interner Prüfung vor der Veröffentlichung. 118 neue Stellen und 50 Abgänge ergeben 68 zusätzliche Angebote. Die Region Ulm/Stuttgart steigt von 61 auf 74 Treffer.
+
+Der tägliche JSON-Import läuft in zwei getrennten Gruppen um 03:17 und 15:17 UTC. Je Lauf gelten weiterhin 300 Requests und acht Minuten. 32 Quellen werden auch ohne Treffer täglich eingeplant. Die übrigen leeren Quellen werden gestaffelt geprüft. Bei den bestehenden Quellen Emil Frey und Rosental sind noch Fehler offen.
+
+[Prüfbericht und Messwerte](docs/employer-onboarding-2026-12-25.md) · [Cloudflare-Veröffentlichung](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/51790208531)
+
+## Frühere Stände
+
 ## Arbeitgeber-Onboarding, 06.12.2026
 
 13 zuletzt genannte Arbeitgeber geprüft: Wiedenmann, centrotherm und SÜDPACK als Quellen aktiviert, auch ohne aktuelle Marketingtreffer. Sieben ausdrückliche Nutzungsbeschränkungen, drei technische Blocker bleiben dokumentiert. Rentschler ist weiterhin nicht aktiv. Neue Social-Media-/E-Learning-Stelle in Blaubeuren; aktueller geprüfter Gesamtbestand692. Keine aktuelle Marketingstelle als Onboarding-Voraussetzung. Für die drei neuen Quellen tägliche leere Wiederentdeckung markiert, unveränderte Budgets. Wiedenmann PDF-Entdeckung meldet neue Marketing-PDFs zur Detailprüfung; keine automatische ungeprüfte Veröffentlichung.
@@ -55,7 +65,7 @@ pagination with offset/total/unique-ID checks. Same SSRF, TLS, rate, timeout, re
 8 MiB response and 300-request/eight-minute budgets. POST redirects rejected,
 request bodies capped at64KiB. No universal BITE customer crawler.
 
-Daily 03:17 UTC (04:17 MEZ / 05:17 MESZ). Previous full refresh: 300 requests,
+Historical single-group schedule before 25 Dec. Previous full refresh: 300 requests,
 127864ms; 134/135 attempted sources successful, 1 failed.
 Open lists daily; empty boards staggered weekly. New/changed details immediately,
 unchanged details staggered weekly. Jobicy older IDs batch active/closed/unknown;

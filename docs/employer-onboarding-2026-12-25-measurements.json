@@ -1,0 +1,2120 @@
+{
+  "baseline": "3fa4e7a",
+  "published": "914b33e",
+  "hash": "b3eded689b731cfdb92c6e5fdd9aabbc0248614d5708ef848ab89f45192348c0",
+  "verified_at": "2026-12-25T13:12:10.244Z",
+  "before": 525,
+  "total": 593,
+  "net": 68,
+  "companies_before": 255,
+  "companies": 290,
+  "added_sources": 85,
+  "distinct_direct_employers": 85,
+  "first_time_company_records": 68,
+  "added_sources_hiring": 56,
+  "jobs_new_sources": 95,
+  "source_upgrades": 13,
+  "other_removed": 50,
+  "new_jobs": 118,
+  "new_specialist": 57,
+  "new_south": 64,
+  "new_local_region": 15,
+  "new_munich_region": 28,
+  "checks": 145,
+  "additional_detail_checks": 462,
+  "additional_detail_checks_at": "2026-12-25T13:13:18.206Z",
+  "additional_detail_errors": 0,
+  "total_live_requests_checked": 607,
+  "hiring_companies_entered": 66,
+  "hiring_companies_left": 31,
+  "registry_before": 1633,
+  "registry_after": 1707,
+  "unique_new_on_added_sources": 91,
+  "discovery_only": 8,
+  "removed_by_source": {
+    "arbeitnow-api": 46,
+    "serviceplan-group-softgarden": 3,
+    "zollsoft-personio": 1
+  },
+  "regions": {
+    "focus": {
+      "before": 281,
+      "after": 321,
+      "new": 57
+    },
+    "south": {
+      "before": 203,
+      "after": 257,
+      "new": 64
+    },
+    "ulm_stuttgart": {
+      "before": 61,
+      "after": 74,
+      "new": 15
+    },
+    "munich": {
+      "before": 108,
+      "after": 130,
+      "new": 28
+    },
+    "Ulm": {
+      "before": 12,
+      "after": 15,
+      "new": 3
+    },
+    "Neu-Ulm": {
+      "before": 6,
+      "after": 6,
+      "new": 0
+    },
+    "Biberach an der Riß": {
+      "before": 2,
+      "after": 2,
+      "new": 0
+    },
+    "Laupheim": {
+      "before": 0,
+      "after": 0,
+      "new": 0
+    },
+    "Blaustein": {
+      "before": 0,
+      "after": 0,
+      "new": 0
+    },
+    "Nersingen": {
+      "before": 0,
+      "after": 3,
+      "new": 3
+    },
+    "Bad Saulgau": {
+      "before": 0,
+      "after": 3,
+      "new": 3
+    },
+    "München": {
+      "before": 103,
+      "after": 124,
+      "new": 27
+    },
+    "Stuttgart": {
+      "before": 29,
+      "after": 30,
+      "new": 3
+    }
+  },
+  "enabled_before": 178,
+  "enabled_after": 263,
+  "daily_groups": {
+    "platforms": 176,
+    "employers": 87
+  },
+  "daily_even_if_empty": 32,
+  "current_errors": [
+    "emil-frey-trade",
+    "rosental-organics-personio-html"
+  ],
+  "research_pages_saved": 1157,
+  "research_hostnames": 480,
+  "measured_imports": {
+    "requests": 940,
+    "duration_ms": 452823,
+    "successful": 291,
+    "failed": 17
+  },
+  "manual_publication_rounded_minutes": 19,
+  "model_30_days_minutes": 210,
+  "ci_job_seconds": [
+    {
+      "run": 51778877728,
+      "snapshot": 24,
+      "deploy": 84
+    },
+    {
+      "run": 51780956199,
+      "snapshot": 27,
+      "deploy": 29
+    },
+    {
+      "run": 51781580344,
+      "snapshot": 25,
+      "deploy": 32
+    },
+    {
+      "run": 51783379280,
+      "snapshot": 31,
+      "deploy": 29
+    },
+    {
+      "run": 51785387575,
+      "snapshot": 21,
+      "deploy": 31
+    },
+    {
+      "run": 51786721579,
+      "snapshot": 24,
+      "deploy": 30
+    },
+    {
+      "run": 51789403578,
+      "snapshot": 30,
+      "deploy": 26
+    },
+    {
+      "run": 51789986202,
+      "snapshot": 22,
+      "deploy": 37
+    },
+    {
+      "run": 51790208531,
+      "snapshot": 21,
+      "deploy": 24
+    }
+  ],
+  "import_runs": [
+    {
+      "run": "agencies",
+      "requests": 20,
+      "duration_ms": 12489,
+      "configured": 3,
+      "skipped_empty": 0,
+      "attempted": 3,
+      "successful": 3,
+      "failed": 0
+    },
+    {
+      "run": "agencygroup",
+      "requests": 7,
+      "duration_ms": 6515,
+      "configured": 1,
+      "skipped_empty": 0,
+      "attempted": 1,
+      "successful": 1,
+      "failed": 0
+    },
+    {
+      "run": "cold-recovery",
+      "requests": 90,
+      "duration_ms": 135295,
+      "configured": 14,
+      "skipped_empty": 0,
+      "attempted": 14,
+      "successful": 14,
+      "failed": 0
+    },
+    {
+      "run": "eighth",
+      "requests": 5,
+      "duration_ms": 2230,
+      "configured": 3,
+      "skipped_empty": 0,
+      "attempted": 3,
+      "successful": 3,
+      "failed": 0
+    },
+    {
+      "run": "eleven",
+      "requests": 6,
+      "duration_ms": 1378,
+      "configured": 3,
+      "skipped_empty": 0,
+      "attempted": 3,
+      "successful": 3,
+      "failed": 0
+    },
+    {
+      "run": "fifth",
+      "requests": 20,
+      "duration_ms": 6070,
+      "configured": 8,
+      "skipped_empty": 0,
+      "attempted": 8,
+      "successful": 8,
+      "failed": 0
+    },
+    {
+      "run": "final-south",
+      "requests": 22,
+      "duration_ms": 21895,
+      "configured": 5,
+      "skipped_empty": 0,
+      "attempted": 5,
+      "successful": 5,
+      "failed": 0
+    },
+    {
+      "run": "first",
+      "requests": 49,
+      "duration_ms": 10397,
+      "configured": 28,
+      "skipped_empty": 0,
+      "attempted": 28,
+      "successful": 28,
+      "failed": 0
+    },
+    {
+      "run": "fourth",
+      "requests": 23,
+      "duration_ms": 6362,
+      "configured": 8,
+      "skipped_empty": 0,
+      "attempted": 8,
+      "successful": 8,
+      "failed": 0
+    },
+    {
+      "run": "messenger",
+      "requests": 9,
+      "duration_ms": 13227,
+      "configured": 1,
+      "skipped_empty": 0,
+      "attempted": 1,
+      "successful": 1,
+      "failed": 0
+    },
+    {
+      "run": "next",
+      "requests": 4,
+      "duration_ms": 1407,
+      "configured": 2,
+      "skipped_empty": 0,
+      "attempted": 2,
+      "successful": 2,
+      "failed": 0
+    },
+    {
+      "run": "phase18",
+      "requests": 5,
+      "duration_ms": 4216,
+      "configured": 4,
+      "skipped_empty": 0,
+      "attempted": 4,
+      "successful": 4,
+      "failed": 0
+    },
+    {
+      "run": "refresh-burda",
+      "requests": 9,
+      "duration_ms": 8220,
+      "configured": 1,
+      "skipped_empty": 0,
+      "attempted": 1,
+      "successful": 1,
+      "failed": 0
+    },
+    {
+      "run": "repairs",
+      "requests": 38,
+      "duration_ms": 13058,
+      "configured": 10,
+      "skipped_empty": 0,
+      "attempted": 10,
+      "successful": 10,
+      "failed": 0
+    },
+    {
+      "run": "role-confirmations",
+      "requests": 6,
+      "duration_ms": 1239,
+      "configured": 3,
+      "skipped_empty": 0,
+      "attempted": 3,
+      "successful": 3,
+      "failed": 0
+    },
+    {
+      "run": "second",
+      "requests": 10,
+      "duration_ms": 2401,
+      "configured": 5,
+      "skipped_empty": 0,
+      "attempted": 5,
+      "successful": 5,
+      "failed": 0
+    },
+    {
+      "run": "sixth",
+      "requests": 13,
+      "duration_ms": 5192,
+      "configured": 4,
+      "skipped_empty": 0,
+      "attempted": 4,
+      "successful": 4,
+      "failed": 0
+    },
+    {
+      "run": "squadt-on",
+      "requests": 4,
+      "duration_ms": 4125,
+      "configured": 1,
+      "skipped_empty": 0,
+      "attempted": 1,
+      "successful": 1,
+      "failed": 0
+    },
+    {
+      "run": "ten",
+      "requests": 6,
+      "duration_ms": 3253,
+      "configured": 2,
+      "skipped_empty": 0,
+      "attempted": 2,
+      "successful": 2,
+      "failed": 0
+    },
+    {
+      "run": "third",
+      "requests": 24,
+      "duration_ms": 7384,
+      "configured": 5,
+      "skipped_empty": 0,
+      "attempted": 5,
+      "successful": 5,
+      "failed": 0
+    },
+    {
+      "run": "twelve",
+      "requests": 8,
+      "duration_ms": 2252,
+      "configured": 4,
+      "skipped_empty": 0,
+      "attempted": 4,
+      "successful": 4,
+      "failed": 0
+    },
+    {
+      "run": "measure/platforms",
+      "requests": 262,
+      "duration_ms": 57522,
+      "configured": 176,
+      "skipped_empty": 55,
+      "attempted": 121,
+      "successful": 120,
+      "failed": 1
+    },
+    {
+      "run": "measure/employers",
+      "requests": 300,
+      "duration_ms": 126696,
+      "configured": 82,
+      "skipped_empty": 10,
+      "attempted": 72,
+      "successful": 56,
+      "failed": 16
+    }
+  ],
+  "boards": [
+    {
+      "id": "dreicad-direct",
+      "employer": "DREICAD GmbH",
+      "first_company_record": true,
+      "careers": "https://dreicad-gmbh.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "innolizer-direct",
+      "employer": "Innolizer GmbH",
+      "first_company_record": true,
+      "careers": "https://innolizer-gmbh.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "liqui-moly-direct",
+      "employer": "LIQUI MOLY GmbH",
+      "first_company_record": true,
+      "careers": "https://liqui-moly-gmbh.jobs.personio.com/",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "academia-genetikum-direct",
+      "employer": "Academia Gruppe",
+      "first_company_record": true,
+      "careers": "https://academia-holding-gmbh.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "suedwestmetall-direct",
+      "employer": "Südwestmetall",
+      "first_company_record": true,
+      "careers": "https://suedwestmetall.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "iconic-sales-direct",
+      "employer": "ICONIC GmbH",
+      "first_company_record": true,
+      "careers": "https://iconic-sales.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "meinlschmidt-direct",
+      "employer": "Meinlschmidt Unternehmensgruppe",
+      "first_company_record": true,
+      "careers": "https://meinlschmidt.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "tasko-direct",
+      "employer": "tasko Products GmbH",
+      "first_company_record": true,
+      "careers": "https://tasko.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "newboxes-direct",
+      "employer": "newboxes GmbH",
+      "first_company_record": true,
+      "careers": "https://newboxes.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "digital-loop-direct",
+      "employer": "Digital Loop GmbH",
+      "first_company_record": false,
+      "careers": "https://digital-loop.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "justplay-direct",
+      "employer": "JustPlay GmbH",
+      "first_company_record": true,
+      "careers": "https://jobs.ashbyhq.com/justplay-gmbh",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "staffbase-direct",
+      "employer": "Staffbase",
+      "first_company_record": false,
+      "careers": "https://job-boards.greenhouse.io/staffbase",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T11:34:40.260Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "commercetools-direct",
+      "employer": "commercetools",
+      "first_company_record": true,
+      "careers": "https://job-boards.greenhouse.io/commercetools",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T11:34:40.260Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "apaleo-direct",
+      "employer": "Apaleo GmbH",
+      "first_company_record": false,
+      "careers": "https://job-boards.greenhouse.io/apaleo",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "vaeridion-direct",
+      "employer": "VÆRIDION GmbH",
+      "first_company_record": false,
+      "careers": "https://jobs.ashbyhq.com/vaeridion",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 2,
+      "additions": 2
+    },
+    {
+      "id": "luminovo-direct",
+      "employer": "Luminovo GmbH",
+      "first_company_record": false,
+      "careers": "https://jobs.ashbyhq.com/luminovo",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "online-birds-direct",
+      "employer": "Online Birds GmbH",
+      "first_company_record": true,
+      "careers": "https://job-boards.eu.greenhouse.io/onlinebirdsgmbh",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "fonio-direct",
+      "employer": "fonio GmbH",
+      "first_company_record": true,
+      "careers": "https://jobs.ashbyhq.com/fonio",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 3,
+      "additions": 3
+    },
+    {
+      "id": "aampere-direct",
+      "employer": "Aampere GmbH",
+      "first_company_record": true,
+      "careers": "https://aampere.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T11:34:40.260Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "online-rebellion-direct",
+      "employer": "Rebel GmbH",
+      "first_company_record": true,
+      "careers": "https://online-rebellion.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 5,
+      "additions": 5
+    },
+    {
+      "id": "liqid-direct",
+      "employer": "LIQID Investments GmbH",
+      "first_company_record": false,
+      "careers": "https://jobs.ashbyhq.com/liqid-lig",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 3,
+      "additions": 1
+    },
+    {
+      "id": "leitwerk-direct",
+      "employer": "LeitWerk AG",
+      "first_company_record": true,
+      "careers": "https://leitwerk-ag.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "reviderm-direct",
+      "employer": "REVIDERM AG",
+      "first_company_record": true,
+      "careers": "https://reviderm-ag.jobs.personio.com/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "marketconsultive-direct",
+      "employer": "Marketconsultive GmbH",
+      "first_company_record": true,
+      "careers": "https://marketconsultive.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "investforwomen-direct",
+      "employer": "Investforwomen GmbH",
+      "first_company_record": true,
+      "careers": "https://investforwomen.jobs.personio.com/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "afb-direct",
+      "employer": "AfB gemeinnützige GmbH",
+      "first_company_record": true,
+      "careers": "https://afb-ggmbh.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 3,
+      "additions": 3
+    },
+    {
+      "id": "faaren-direct",
+      "employer": "FAAREN GmbH",
+      "first_company_record": true,
+      "careers": "https://faaren.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "rapunzel-naturkost-gmbh-co-kg-direct",
+      "employer": "Rapunzel Naturkost GmbH & Co. KG",
+      "first_company_record": true,
+      "careers": "https://jobs.rapunzel.de/",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:51:08.910Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "braun-feinwerktechnik-direct",
+      "employer": "BRAUN Feinwerktechnik GmbH",
+      "first_company_record": true,
+      "careers": "https://braun-feinwerktechnik-gmbh.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "getquin-direct",
+      "employer": "QUIN Technologies GmbH (getquin)",
+      "first_company_record": true,
+      "careers": "https://getquin.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "holidaypirates-direct",
+      "employer": "HolidayPirates GmbH",
+      "first_company_record": true,
+      "careers": "https://holidaypirates.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 5,
+      "additions": 5
+    },
+    {
+      "id": "mercanis-direct",
+      "employer": "Mercanis",
+      "first_company_record": true,
+      "careers": "https://mercanis.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 3,
+      "additions": 3
+    },
+    {
+      "id": "7learnings-direct",
+      "employer": "7Learnings GmbH",
+      "first_company_record": false,
+      "careers": "https://7learnings.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "n26-direct",
+      "employer": "N26",
+      "first_company_record": true,
+      "careers": "https://job-boards.greenhouse.io/n26",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "wanzl-direct",
+      "employer": "Wanzl GmbH & Co. KGaA",
+      "first_company_record": true,
+      "careers": "https://www.wanzl.com/de_DE/karriere/Jobs",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:51:08.910Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "mey-direct",
+      "employer": "Mey GmbH & Co. KG",
+      "first_company_record": true,
+      "careers": "https://www.mey.com/de/karriere/karriere-stellenangebote",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:51:08.910Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "flix-direct",
+      "employer": "Flix SE",
+      "first_company_record": false,
+      "careers": "https://flix.careers/jobs",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:51:08.910Z",
+      "open": 2,
+      "additions": 2
+    },
+    {
+      "id": "check24-direct",
+      "employer": "CHECK24",
+      "first_company_record": true,
+      "careers": "https://jobs.check24.de/de/teams/marketing-kommunikation/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:51:08.910Z",
+      "open": 2,
+      "additions": 2
+    },
+    {
+      "id": "aboutyou-direct",
+      "employer": "ABOUT YOU",
+      "first_company_record": true,
+      "careers": "https://corporate.aboutyou.de/de/career/jobs",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:51:08.910Z",
+      "open": 3,
+      "additions": 3
+    },
+    {
+      "id": "surftown-direct",
+      "employer": "Surftown GmbH",
+      "first_company_record": true,
+      "careers": "https://surftown.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "taxfix-direct",
+      "employer": "Taxfix",
+      "first_company_record": false,
+      "careers": "https://jobs.ashbyhq.com/taxfix.com",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "robco-direct",
+      "employer": "RobCo GmbH",
+      "first_company_record": false,
+      "careers": "https://jobs.ashbyhq.com/robco",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:07:52.495Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "mistral-ai-direct",
+      "employer": "Mistral AI",
+      "first_company_record": true,
+      "careers": "https://jobs.ashbyhq.com/mistral.ai",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:07:52.495Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "honold-direct",
+      "employer": "Honold Logistik Gruppe",
+      "first_company_record": true,
+      "careers": "https://jobs.honold.net/stellenangebote.html",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:51:08.910Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "eura-mobil-direct",
+      "employer": "Eura Mobil GmbH",
+      "first_company_record": true,
+      "careers": "https://www.euramobil.de/stellenangebote/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:51:08.910Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "axians-direct",
+      "employer": "Axians Deutschland",
+      "first_company_record": true,
+      "careers": "https://jobs.axians.de/",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:51:08.910Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "rehm-direct",
+      "employer": "Rehm Thermal Systems GmbH",
+      "first_company_record": true,
+      "careers": "https://www.rehm-group.com/karriereportal/stellenangebote.html",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:51:08.910Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "carl-walther-direct",
+      "employer": "Carl Walther GmbH & Co. Produktions KG",
+      "first_company_record": true,
+      "careers": "https://carl-walther.de/unternehmen/karriere",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:51:08.910Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "bader-gruppe-direct",
+      "employer": "Bader Gruppe",
+      "first_company_record": true,
+      "careers": "https://badergruppe.com/karriere/offene-stellen/",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:51:08.910Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "ingenics-direct",
+      "employer": "Ingenics AG",
+      "first_company_record": true,
+      "careers": "https://career.ingenics.com/de/jobboerse/",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:51:08.910Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "radio-7-direct",
+      "employer": "Radio 7 Hörfunk GmbH + Co. KG",
+      "first_company_record": true,
+      "careers": "https://www.radio7.de/radio-7/jobs-bei-radio-7",
+      "discovery_only": true,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:58:53.738Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "rayher-hobby-direct",
+      "employer": "Rayher Hobby GmbH",
+      "first_company_record": true,
+      "careers": "https://www.rayher.com/de/karriere",
+      "discovery_only": true,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:58:53.738Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "seifert-logistics-direct",
+      "employer": "Seifert Logistics Group",
+      "first_company_record": true,
+      "careers": "https://seifert-logistics.com/de/arbeitswelt/stellenangebote/",
+      "discovery_only": true,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:58:53.738Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "sport-sohn-direct",
+      "employer": "SPORT-SOHN Handel GmbH & Co. KG",
+      "first_company_record": true,
+      "careers": "https://www.sportsohn.de/karriere/",
+      "discovery_only": true,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:58:53.738Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "it-sure-direct",
+      "employer": "IT sure GmbH",
+      "first_company_record": true,
+      "careers": "https://www.it-sure.de/karriere/",
+      "discovery_only": true,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:51:08.910Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "amberra-direct",
+      "employer": "amberra GmbH",
+      "first_company_record": true,
+      "careers": "https://amberra.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "logitel-direct",
+      "employer": "LogiTel GmbH",
+      "first_company_record": false,
+      "careers": "https://logitel.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:22:22.278Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "travelworks-direct",
+      "employer": "TravelWorks (Travelplus Group GmbH)",
+      "first_company_record": true,
+      "careers": "https://travelworks.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "bonnier-media-direct",
+      "employer": "Bonnier Media Deutschland GmbH",
+      "first_company_record": true,
+      "careers": "https://bonnier.softgarden.io/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 3,
+      "additions": 3
+    },
+    {
+      "id": "construktiv-direct",
+      "employer": "construktiv GmbH",
+      "first_company_record": true,
+      "careers": "https://construktiv.de/jobs/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:58:53.738Z",
+      "open": 6,
+      "additions": 6
+    },
+    {
+      "id": "scholz-friends-direct",
+      "employer": "Scholz & Friends",
+      "first_company_record": true,
+      "careers": "https://www.s-f.family/jobs",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:58:53.738Z",
+      "open": 3,
+      "additions": 3
+    },
+    {
+      "id": "ommax-direct",
+      "employer": "OMMAX GmbH",
+      "first_company_record": true,
+      "careers": "https://www.ommax.com/de_de/karriere/stellenangebote-bei-ommax",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:58:53.738Z",
+      "open": 2,
+      "additions": 2
+    },
+    {
+      "id": "futrue-neurosciences-direct",
+      "employer": "FUTRUE Neurosciences",
+      "first_company_record": true,
+      "careers": "https://jobs.ashbyhq.com/futrue-neuroscience",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:29:05.441Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "se3-direct",
+      "employer": "SE3",
+      "first_company_record": false,
+      "careers": "https://jobs.ashbyhq.com/se3",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 2,
+      "additions": 2
+    },
+    {
+      "id": "tide-direct",
+      "employer": "Tide",
+      "first_company_record": false,
+      "careers": "https://job-boards.greenhouse.io/tide",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 0
+    },
+    {
+      "id": "riess-ambiente-direct",
+      "employer": "Riess-Ambiente.de GmbH",
+      "first_company_record": true,
+      "careers": "https://riess-ambiente-gmbh.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "clesana-direct",
+      "employer": "Clesana AG",
+      "first_company_record": true,
+      "careers": "https://clesanaag.jobs.personio.com/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 2,
+      "additions": 2
+    },
+    {
+      "id": "denkwerk-direct",
+      "employer": "denkwerk GmbH",
+      "first_company_record": true,
+      "careers": "https://denkwerk-gmbh.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 4,
+      "additions": 4
+    },
+    {
+      "id": "settele-kfz-direct",
+      "employer": "Settele KFZ GmbH & Co. KG",
+      "first_company_record": true,
+      "careers": "https://www.settele-kfz.de/karriere",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:58:53.738Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "sparkasse-ulm-direct",
+      "employer": "Sparkasse Ulm",
+      "first_company_record": true,
+      "careers": "https://jobs.guidecom.de/jobportal/sparkasse-ulm/viewAusschreibungen.html",
+      "discovery_only": false,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:58:53.738Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "vollmer-werke-direct",
+      "employer": "VOLLMER WERKE Maschinenfabrik GmbH",
+      "first_company_record": true,
+      "careers": "https://www.vollmer-group.com/de/unternehmen/karriere/stellenangebote",
+      "discovery_only": true,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T12:58:53.738Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "zebes-direct",
+      "employer": "ZEBES Aktiengesellschaft",
+      "first_company_record": true,
+      "careers": "https://zebes.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "bitgrip-direct",
+      "employer": "Bitgrip GmbH",
+      "first_company_record": true,
+      "careers": "https://bitgrip-gmbh.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "edri-direct",
+      "employer": "E.ON Drive Infrastructure GmbH",
+      "first_company_record": true,
+      "careers": "https://edri.jobs.personio.com/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:40:23.837Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "micronova-direct",
+      "employer": "MicroNova AG",
+      "first_company_record": true,
+      "careers": "https://micronova.jobs.personio.de/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "squadt-direct",
+      "employer": "squadt GmbH",
+      "first_company_record": false,
+      "careers": "https://squadt.com/karriere/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:58:53.738Z",
+      "open": 2,
+      "additions": 2
+    },
+    {
+      "id": "emagine-direct",
+      "employer": "emagine",
+      "first_company_record": true,
+      "careers": "https://jobs.ashbyhq.com/emagine",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:46:49.921Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "codesphere-direct",
+      "employer": "Codesphere",
+      "first_company_record": true,
+      "careers": "https://jobs.ashbyhq.com/codesphere",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:46:49.921Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "abusix-direct",
+      "employer": "Abusix",
+      "first_company_record": true,
+      "careers": "https://jobs.ashbyhq.com/abusix",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:49:57.379Z",
+      "open": 1,
+      "additions": 1
+    },
+    {
+      "id": "fischerappelt-direct",
+      "employer": "fischerAppelt AG",
+      "first_company_record": true,
+      "careers": "https://www.fischerappelt.de/karriere/jobs",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T12:58:53.738Z",
+      "open": 3,
+      "additions": 3
+    },
+    {
+      "id": "klassik-radio-direct",
+      "employer": "Klassik Radio",
+      "first_company_record": false,
+      "careers": "https://jobs.klassikradio.de/de",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T13:02:34.121Z",
+      "open": 3,
+      "additions": 3
+    },
+    {
+      "id": "columbus-interactive-direct",
+      "employer": "Columbus Interactive GmbH",
+      "first_company_record": false,
+      "careers": "https://www.columbus-interactive.de/ueber-uns/stellenangebote",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T13:02:34.121Z",
+      "open": 1,
+      "additions": 0
+    },
+    {
+      "id": "vfb-stuttgart-direct",
+      "employer": "VfB Stuttgart 1893 AG",
+      "first_company_record": true,
+      "careers": "https://www.vfb.de/de/1893/aktuell/jobs/jobs/",
+      "discovery_only": false,
+      "check_empty_daily": false,
+      "checked": "2026-12-25T13:02:34.121Z",
+      "open": 2,
+      "additions": 2
+    },
+    {
+      "id": "hkk-bionics-direct",
+      "employer": "HKK Bionics GmbH",
+      "first_company_record": false,
+      "careers": "https://hkk-bionics.de/ueber-uns/",
+      "discovery_only": true,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T13:02:34.121Z",
+      "open": 0,
+      "additions": 0
+    },
+    {
+      "id": "swu-direct",
+      "employer": "SWU Stadtwerke Ulm/Neu-Ulm",
+      "first_company_record": true,
+      "careers": "https://www.swu.de/privatkunden/karriere/stellenangebote",
+      "discovery_only": true,
+      "check_empty_daily": true,
+      "checked": "2026-12-25T13:02:34.121Z",
+      "open": 0,
+      "additions": 0
+    }
+  ],
+  "added_jobs": [
+    {
+      "id": "vfb-stuttgart-direct:f8826b50305d4a89c747",
+      "title": "Mitarbeiter (m/w/d) Growth Marketing, Social Media & Sales",
+      "company": "VfB Stuttgart 1893 AG",
+      "source": "https://www.vfb.de/?proxy=redaktion%2Fdownloads%2Fverein%2Fjobs%2F2026%2FMitarbeiter-m_w_d-Growth-Marketing-Social-Media-Sales.pdf"
+    },
+    {
+      "id": "iconic-sales-direct:404625",
+      "title": "Junior Performance / Online Marketing Manager (m/w/d) - Amazon Advertising",
+      "company": "ICONIC GmbH",
+      "source": "https://iconic-sales.jobs.personio.de/job/404625"
+    },
+    {
+      "id": "landig-regional:329290",
+      "title": "E-Commerce Operations Manager (m/w/d)",
+      "company": "Landig + Lava GmbH & Co. KG",
+      "source": "https://jobs.landig.com/job-detail/329290/e-commerce-operations-manager-m-w-d/"
+    },
+    {
+      "id": "lucent-studio-native:performance-marketing-manager-ulm",
+      "title": "Performance Marketing Manager",
+      "company": "Lucent Studio",
+      "source": "https://lucent-studio.de/karriere/performance-marketing-manager-ulm/"
+    },
+    {
+      "id": "vfb-stuttgart-direct:facaba0c0a92245be69c",
+      "title": "Mitarbeiter (m/w/d) Partnership Management (Fokus Strategy, Brand Knowledge & Activation)",
+      "company": "VfB Stuttgart 1893 AG",
+      "source": "https://www.vfb.de/?proxy=redaktion%2Fdownloads%2Fverein%2Fjobs%2F2026%2FMitarbeiter-Partnership-Management-Fokus-Strategy-Brand-Knowledge-Activation-.pdf"
+    },
+    {
+      "id": "dreicad-direct:1622624",
+      "title": "Werkstudent Marketing (m/w/d)",
+      "company": "DREICAD GmbH",
+      "source": "https://dreicad-gmbh.jobs.personio.de/job/1622624"
+    },
+    {
+      "id": "tasko-direct:1267023",
+      "title": "Marketing Allrounder im E-Commerce (m/w/d)",
+      "company": "tasko Products GmbH",
+      "source": "https://tasko.jobs.personio.de/job/1267023"
+    },
+    {
+      "id": "landig-regional:317319",
+      "title": "Marketing & Brand Manager (m/w/d)",
+      "company": "Landig + Lava GmbH & Co. KG",
+      "source": "https://jobs.landig.com/job-detail/317319/marketing-brand-manager-m-w-d/"
+    },
+    {
+      "id": "landig-regional:329298",
+      "title": "Senior Manager Trade Marketing, Messen & PR (m/w/d)",
+      "company": "Landig + Lava GmbH & Co. KG",
+      "source": "https://jobs.landig.com/job-detail/329298/senior-manager-trade-marketing-messen-pr-m-w-d/"
+    },
+    {
+      "id": "lucent-studio-native:social-media-manager-ulm",
+      "title": "Social Media Manager",
+      "company": "Lucent Studio",
+      "source": "https://lucent-studio.de/karriere/social-media-manager-ulm/"
+    },
+    {
+      "id": "lucent-studio-native:werkstudent-social-media-content-ulm",
+      "title": "Werkstudent Social Media & Content",
+      "company": "Lucent Studio",
+      "source": "https://lucent-studio.de/karriere/werkstudent-social-media-content-ulm/"
+    },
+    {
+      "id": "fischerappelt-direct:senior-account-managerin-social-media-m-w-d-2",
+      "title": "Social Media Manager:in (m/w/d)",
+      "company": "PUK agency",
+      "source": "https://www.fischerappelt.de/jobs/senior-account-managerin-social-media-m-w-d-2"
+    },
+    {
+      "id": "unimess-round4:1140",
+      "title": "Projektmanager / Projektassistenz (m/w/d)",
+      "company": "unimess GmbH",
+      "source": "https://www.unimess.de/karriere/projektmanager-projektassistenz-(mwd)-1140.html"
+    },
+    {
+      "id": "compassio-regional:766-200-127",
+      "title": "Marketing Manager Social Media / Ramp-up w/m/d",
+      "company": "compassio Gruppe B.V. & Co. KG",
+      "source": "https://karriere.compassio.de/stellen/marketing-manager-social-media-ramp-up-w-m-d_766-200-127/"
+    },
+    {
+      "id": "metzler-commerce:c3d991cb91a31a1c",
+      "title": "Werkstudent*in für Content Erstellung / Optimierung (m/w/d)",
+      "company": "Metzler GmbH",
+      "source": "https://metzlergmbh.de/jobs#werkstudent-content"
+    },
+    {
+      "id": "bikeleasing-personio:2930238",
+      "title": "Digital Marketing Manager Paid (gn) 12 Monate Elternzeitvertretung mit Option auf Verlängerung",
+      "company": "Bikeleasing Gruppe",
+      "source": "https://bikeleasing.jobs.personio.de/job/2930238"
+    },
+    {
+      "id": "arbeitnow-api:senior-product-marketing-manager-berlin-306418",
+      "title": "Senior Product Marketing Manager (f/m/d)",
+      "company": "SPREAD GmbH",
+      "source": "https://www.arbeitnow.com/jobs/companies/spread-gmbh/senior-product-marketing-manager-berlin-306418"
+    },
+    {
+      "id": "bitgrip-direct:2825447",
+      "title": "Digital Marketing Manager (m/w/d)",
+      "company": "Bitgrip GmbH",
+      "source": "https://bitgrip-gmbh.jobs.personio.de/job/2825447"
+    },
+    {
+      "id": "micronova-direct:2849559",
+      "title": "(Senior) Online Marketing Manager (m/w/x) IT-Solutions",
+      "company": "MicroNova AG",
+      "source": "https://micronova.jobs.personio.de/job/2849559"
+    },
+    {
+      "id": "denkwerk-direct:2653237",
+      "title": "Senior Marketing Data Analyst (all genders)",
+      "company": "denkwerk GmbH",
+      "source": "https://denkwerk-gmbh.jobs.personio.de/job/2653237"
+    },
+    {
+      "id": "denkwerk-direct:2796833",
+      "title": "Senior Paid Media Manager (all genders)",
+      "company": "denkwerk GmbH",
+      "source": "https://denkwerk-gmbh.jobs.personio.de/job/2796833"
+    },
+    {
+      "id": "denkwerk-direct:2799897",
+      "title": "Senior Digital Marketing Manager SEO/GEO (all genders)",
+      "company": "denkwerk GmbH",
+      "source": "https://denkwerk-gmbh.jobs.personio.de/job/2799897"
+    },
+    {
+      "id": "denkwerk-direct:2894597",
+      "title": "Marketing Data Analyst (all genders)",
+      "company": "denkwerk GmbH",
+      "source": "https://denkwerk-gmbh.jobs.personio.de/job/2894597"
+    },
+    {
+      "id": "riess-ambiente-direct:1166936",
+      "title": "SEO Manager (m/w/d)",
+      "company": "Riess-Ambiente.de GmbH",
+      "source": "https://riess-ambiente-gmbh.jobs.personio.de/job/1166936"
+    },
+    {
+      "id": "ommax-direct:intern-digital-marketing-m-w-d-2027",
+      "title": "Intern Digital Marketing (m/w/d) (2027)",
+      "company": "OMMAX GmbH",
+      "source": "https://www.ommax.com/de_de/karriere/stellenangebote-bei-ommax/intern-digital-marketing-m-w-d-2027"
+    },
+    {
+      "id": "amberra-direct:2602918",
+      "title": "Senior Growth Manager:in - all genders welcome",
+      "company": "amberra GmbH",
+      "source": "https://amberra.jobs.personio.de/job/2602918"
+    },
+    {
+      "id": "aboutyou-direct:junior-marketing-manager-crm-all-genders-hamburg-germany",
+      "title": "Junior Marketing Manager - CRM (all genders)",
+      "company": "ABOUT YOU",
+      "source": "https://corporate.aboutyou.de/de/career/jobs/junior-marketing-manager-crm-all-genders-hamburg-germany"
+    },
+    {
+      "id": "flix-direct:8928205002",
+      "title": "CRM Manager m/f/d",
+      "company": "Flix SE",
+      "source": "https://flix.careers/job/?jobid=8928205002"
+    },
+    {
+      "id": "7learnings-direct:2921999",
+      "title": "Growth Marketing Manager (m/f/d) - Berlin",
+      "company": "7Learnings GmbH",
+      "source": "https://7learnings.jobs.personio.de/job/2921999"
+    },
+    {
+      "id": "getquin-direct:1237455",
+      "title": "Head of Growth (AI-first) (f/m/d)",
+      "company": "QUIN Technologies GmbH (getquin)",
+      "source": "https://getquin.jobs.personio.de/job/1237455"
+    },
+    {
+      "id": "holidaypirates-direct:2870940",
+      "title": "Senior Performance Marketing Manager (f/m/d)",
+      "company": "HolidayPirates GmbH",
+      "source": "https://holidaypirates.jobs.personio.de/job/2870940"
+    },
+    {
+      "id": "holidaypirates-direct:2888409",
+      "title": "Team Lead CRM - DACH and NL (f/m/d)",
+      "company": "HolidayPirates GmbH",
+      "source": "https://holidaypirates.jobs.personio.de/job/2888409"
+    },
+    {
+      "id": "mercanis-direct:2750492",
+      "title": "Growth Marketing Manager (m/f/d)",
+      "company": "Mercanis",
+      "source": "https://mercanis.jobs.personio.de/job/2750492"
+    },
+    {
+      "id": "mercanis-direct:2946153",
+      "title": "Product Marketing Manager (f/m/d)",
+      "company": "Mercanis",
+      "source": "https://mercanis.jobs.personio.de/job/2946153"
+    },
+    {
+      "id": "afb-direct:2886356",
+      "title": "Digital Marketing Specialist (m/w/d)",
+      "company": "AfB gemeinnützige GmbH",
+      "source": "https://afb-ggmbh.jobs.personio.de/job/2886356"
+    },
+    {
+      "id": "digital-loop-direct:2875621",
+      "title": "Senior GEO/ SEO Consultant",
+      "company": "Digital Loop GmbH",
+      "source": "https://digital-loop.jobs.personio.de/job/2875621"
+    },
+    {
+      "id": "faaren-direct:2907822",
+      "title": "Senior Performance Marketing Manager (m/w/d)",
+      "company": "FAAREN GmbH",
+      "source": "https://faaren.jobs.personio.de/job/2907822"
+    },
+    {
+      "id": "marketconsultive-direct:1924349",
+      "title": "E-Commerce-Manager (m/w/d) für Shopify Brands",
+      "company": "Marketconsultive GmbH",
+      "source": "https://marketconsultive.jobs.personio.de/job/1924349"
+    },
+    {
+      "id": "meinlschmidt-direct:2784707",
+      "title": "Marketing Mitarbeiter – Leadgenerierung & Online-Marketing (m/w/d) in Vollzeit",
+      "company": "Meinlschmidt Unternehmensgruppe",
+      "source": "https://meinlschmidt.jobs.personio.de/job/2784707"
+    },
+    {
+      "id": "online-rebellion-direct:1377424",
+      "title": "Senior Webdesigner/in WordPress / CRO (m/w/d)",
+      "company": "Rebel GmbH",
+      "source": "https://online-rebellion.jobs.personio.de/job/1377424"
+    },
+    {
+      "id": "online-rebellion-direct:1377429",
+      "title": "Senior Online Marketing Manager SEO (m/w/d)",
+      "company": "Rebel GmbH",
+      "source": "https://online-rebellion.jobs.personio.de/job/1377429"
+    },
+    {
+      "id": "online-rebellion-direct:1377435",
+      "title": "Senior Online Marketing Manager Paid Advertising/SEA (m/w/d)",
+      "company": "Rebel GmbH",
+      "source": "https://online-rebellion.jobs.personio.de/job/1377435"
+    },
+    {
+      "id": "online-rebellion-direct:2390237",
+      "title": "Senior Online Marketing Manager Social Media (m/w/d)",
+      "company": "Rebel GmbH",
+      "source": "https://online-rebellion.jobs.personio.de/job/2390237"
+    },
+    {
+      "id": "online-rebellion-direct:2704111",
+      "title": "Senior Online Marketing Manager E-Mail Marketing/CRM (m/w/d)",
+      "company": "Rebel GmbH",
+      "source": "https://online-rebellion.jobs.personio.de/job/2704111"
+    },
+    {
+      "id": "reviderm-direct:2888358",
+      "title": "Head of Digital Marketing & E-Commerce (m/w/d)",
+      "company": "REVIDERM AG",
+      "source": "https://reviderm-ag.jobs.personio.com/job/2888358"
+    },
+    {
+      "id": "rapunzel-naturkost-gmbh-co-kg-direct:69211122",
+      "title": "Mitarbeiter (m/w/d) Marketing Schwerpunkt: Performance Marketing & E-Commerce",
+      "company": "Rapunzel Naturkost GmbH & Co. KG",
+      "source": "https://jobs.rapunzel.de/jobs/69211122/Mitarbeiter-m-w-d-Marketing-Schwerpunkt-Performance-Marketing-E-Commerce/"
+    },
+    {
+      "id": "luminovo-direct:a94c768b-d07d-491f-a794-c37e05382322",
+      "title": "Product Marketing Manager | AI-native (d/f/m)",
+      "company": "Luminovo GmbH",
+      "source": "https://jobs.ashbyhq.com/luminovo/a94c768b-d07d-491f-a794-c37e05382322"
+    },
+    {
+      "id": "bonnier-media-direct:68841195",
+      "title": "Performance Marketing Manager*in (m/w/d) bei der Münchner Verlagsgruppe",
+      "company": "Münchner Verlagsgruppe",
+      "source": "https://bonnier.softgarden.io/job/68841195/Performance-Marketing-Manager-in-m-w-d-bei-der-M%C3%BCnchner-Verlagsgruppe?jobDbPVId=294181083&l=en"
+    },
+    {
+      "id": "united-internet-html:I-1734",
+      "title": "Advisor Paid Social Media (w/m/d)",
+      "company": "United Internet Gruppe",
+      "source": "https://www.united-internet.de/jobs-karriere/stellenangebot/5081441101-advisor-paid-social-media-wmd/"
+    },
+    {
+      "id": "online-birds-direct:5079025101",
+      "title": "Tracking & Web Analytics Manager:in (m/w/d) - München",
+      "company": "Online Birds GmbH",
+      "source": "https://job-boards.eu.greenhouse.io/onlinebirdsgmbh/jobs/5079025101"
+    },
+    {
+      "id": "burda-native:13498",
+      "title": "E-Commerce Manager Website & Marketplaces (m/w/d)",
+      "company": "Hubert Burda Media",
+      "source": "https://www.burda.com/de/karriere/jobs-bewerbung/jobsuche/detail/e-commerce-manager-website-marketplaces-m-w-d-13498"
+    },
+    {
+      "id": "clesana-direct:2897222",
+      "title": "Senior Performance Marketing Manager (m/w/d)",
+      "company": "Clesana AG",
+      "source": "https://clesanaag.jobs.personio.com/job/2897222"
+    },
+    {
+      "id": "getyourguide-greenhouse:f7f992de-509d-4d6b-8d76-a38ac122c606",
+      "title": "B2B Product Marketing Lead, Supply",
+      "company": "GetYourGuide",
+      "source": "https://jobs.ashbyhq.com/GetYourGuide/f7f992de-509d-4d6b-8d76-a38ac122c606"
+    },
+    {
+      "id": "justplay-direct:4bb55423-a393-4793-a1d6-57df94d7da51",
+      "title": "Growth Strategist – Rewarded, CTV & New Channels (all genders)",
+      "company": "JustPlay GmbH",
+      "source": "https://jobs.ashbyhq.com/justplay-gmbh/4bb55423-a393-4793-a1d6-57df94d7da51"
+    },
+    {
+      "id": "united-internet-html:M-366",
+      "title": "Werkstudent Online-Journalismus, SEO & Reichweite (w/m/d)",
+      "company": "United Internet Gruppe",
+      "source": "https://www.united-internet.de/jobs-karriere/stellenangebot/4939640101-werkstudent-online-journalismus-seo-reichweite-wmd/"
+    },
+    {
+      "id": "n26-direct:8364836",
+      "title": "Senior Product Marketing Manager",
+      "company": "N26",
+      "source": "https://n26.com/en-eu/careers/positions/8364836?gh_jid=8364836"
+    },
+    {
+      "id": "liqid-direct:d5354b4b-c2e9-4ab8-aed2-8d0aa0ec2f09",
+      "title": "Senior CRM Manager (w/m/d)",
+      "company": "LIQID Investments GmbH",
+      "source": "https://jobs.ashbyhq.com/liqid-lig/d5354b4b-c2e9-4ab8-aed2-8d0aa0ec2f09"
+    },
+    {
+      "id": "taxfix-direct:3b3bbb3a-451d-4bcb-ac80-3d2fc49b5b5e",
+      "title": "Senior Growth Marketing Manager (d/f/m)",
+      "company": "Taxfix",
+      "source": "https://jobs.ashbyhq.com/taxfix.com/3b3bbb3a-451d-4bcb-ac80-3d2fc49b5b5e"
+    },
+    {
+      "id": "fonio-direct:fd152dac-fac9-48b1-a594-a9530342a4a6",
+      "title": "SEO Manager",
+      "company": "fonio GmbH",
+      "source": "https://jobs.ashbyhq.com/fonio/fd152dac-fac9-48b1-a594-a9530342a4a6"
+    },
+    {
+      "id": "united-internet-html:SF-5848",
+      "title": "Online Marketing Manager (w/m/d)",
+      "company": "United Internet Gruppe",
+      "source": "https://www.united-internet.de/jobs-karriere/stellenangebot/sf-5848-online-marketing-manager-wmd/"
+    },
+    {
+      "id": "travelworks-direct:2724101",
+      "title": "Performance Marketing Manager (m/w/d)",
+      "company": "TravelWorks (Travelplus Group GmbH)",
+      "source": "https://travelworks.jobs.personio.de/job/2724101"
+    },
+    {
+      "id": "united-internet-html:SF-5687",
+      "title": "Performance Marketing Analyst (w/m/d)",
+      "company": "United Internet Gruppe",
+      "source": "https://www.united-internet.de/jobs-karriere/stellenangebot/sf-5687-performance-marketing-analyst-wmd/"
+    },
+    {
+      "id": "united-internet-html:SF-5748",
+      "title": "(Senior) GEO/SEO Manager - Generative Engine Optimization (w/m/d)",
+      "company": "United Internet Gruppe",
+      "source": "https://www.united-internet.de/jobs-karriere/stellenangebot/sf-5748-senior-geoseo-manager-generative-engine-optimization-wmd/"
+    },
+    {
+      "id": "construktiv-direct:2624388",
+      "title": "(Senior) SEO Manager (m/w/d)",
+      "company": "construktiv GmbH",
+      "source": "https://construktiv.de/jobs/2624388-senior-seo-manager-m-w-d/"
+    },
+    {
+      "id": "fonio-direct:cb317a2c-5e38-4d10-b407-ab5355c94e8d",
+      "title": "Head of Growth",
+      "company": "fonio GmbH",
+      "source": "https://jobs.ashbyhq.com/fonio/cb317a2c-5e38-4d10-b407-ab5355c94e8d"
+    },
+    {
+      "id": "construktiv-direct:2434598",
+      "title": "Werkstudent (m/w/d) SEO & Content Marketing - Czech/Slovak/Hungarian & German speaking (m/w/d)",
+      "company": "construktiv GmbH",
+      "source": "https://construktiv.de/jobs/2434598-werkstudent-m-w-d-seo-content-marketing-czech-slovak-hungarian-german-speaking-m-w-d/"
+    },
+    {
+      "id": "squadt-direct:online-marketing-manager-projektmanagement-consulting",
+      "title": "Projektmanager/Consultant im Online Marketing (m/w/d)",
+      "company": "squadt GmbH",
+      "source": "https://squadt.com/karriere/online-marketing-manager-projektmanagement-consulting/"
+    },
+    {
+      "id": "squadt-direct:sea-manager",
+      "title": "(Senior) Online Marketing Manager Schwerpunkt SEA / SEA Manager (m/w/d)",
+      "company": "squadt GmbH",
+      "source": "https://squadt.com/karriere/sea-manager/"
+    },
+    {
+      "id": "jung-von-matt-personio:1571490",
+      "title": "Intern Social Media (d/f/m)",
+      "company": "Jung von Matt",
+      "source": "https://jungvonmatt.jobs.personio.de/job/1571490"
+    },
+    {
+      "id": "peakace-personio:1957999",
+      "title": "Digital Analyst - Marketing Technology (m/w/d)",
+      "company": "Peak Ace AG",
+      "source": "https://peakace.jobs.personio.de/job/1957999"
+    },
+    {
+      "id": "arbeitnow-api:senior-field-marketing-manager-emea-uk-germany-30585",
+      "title": "Senior Field Marketing Manager, EMEA & UK",
+      "company": "Cohere",
+      "source": "https://www.arbeitnow.com/jobs/companies/cohere/senior-field-marketing-manager-emea-uk-germany-30585"
+    },
+    {
+      "id": "arbeitnow-api:social-media-managerin-cologne-118030",
+      "title": "Social Media - Manager:in",
+      "company": "AirTaxi Express AG",
+      "source": "https://www.arbeitnow.com/jobs/companies/airtaxi-express-ag/social-media-managerin-cologne-118030"
+    },
+    {
+      "id": "zebes-direct:2806041",
+      "title": "Social Media Marketing Minijob (m/w/d)",
+      "company": "ZEBES Aktiengesellschaft",
+      "source": "https://zebes.jobs.personio.de/job/2806041"
+    },
+    {
+      "id": "ommax-direct:manager-marketing-technology-e-commerce-m-w-d",
+      "title": "Manager Marketing Technology & E-Commerce (m/w/d)",
+      "company": "OMMAX GmbH",
+      "source": "https://www.ommax.com/de_de/karriere/stellenangebote-bei-ommax/manager-marketing-technology-e-commerce-m-w-d"
+    },
+    {
+      "id": "scholz-friends-direct:2898315",
+      "title": "Student Assistant – CIRCUS Content Creation (all genders)",
+      "company": "Scholz & Friends",
+      "source": "https://www.s-f.family/jobs/student-assistant-circus-content-creation-all-genders-2898315"
+    },
+    {
+      "id": "scholz-friends-direct:2898569",
+      "title": "(Junior) Content Creator – Circus by Scholz & Friends (all genders)",
+      "company": "Scholz & Friends",
+      "source": "https://www.s-f.family/jobs/junior-content-creator-circus-by-scholz-friends-all-genders-2898569"
+    },
+    {
+      "id": "scholz-friends-direct:2898595",
+      "title": "Director Social & Culture Marketing (all genders) - Circus by Scholz & Friends",
+      "company": "Scholz & Friends",
+      "source": "https://www.s-f.family/jobs/director-social-culture-marketing-all-genders---circus-by-scholz-friends-2898595"
+    },
+    {
+      "id": "surftown-direct:2829386",
+      "title": "Social Media Manager:in (a)",
+      "company": "Surftown GmbH",
+      "source": "https://surftown.jobs.personio.de/job/2829386"
+    },
+    {
+      "id": "aboutyou-direct:junior-graphic-designer-editor-social-media-all-genders-hamburg-germany",
+      "title": "Junior Graphic Designer & Editor - Social Media (all genders)",
+      "company": "ABOUT YOU",
+      "source": "https://corporate.aboutyou.de/de/career/jobs/junior-graphic-designer-editor-social-media-all-genders-hamburg-germany"
+    },
+    {
+      "id": "aboutyou-direct:trainee-marketing-all-genders-hamburg-germany",
+      "title": "Trainee Marketing (all genders)",
+      "company": "ABOUT YOU",
+      "source": "https://corporate.aboutyou.de/de/career/jobs/trainee-marketing-all-genders-hamburg-germany"
+    },
+    {
+      "id": "check24-direct:REF664Y",
+      "title": "Praktikum Social Media – neues Produkt",
+      "company": "CHECK24",
+      "source": "https://jobs.check24.de/de/jobs/marketing-kommunikation/ref664y-praktikum-social-media-neues-produkt?categories=marketing-kommunikation"
+    },
+    {
+      "id": "check24-direct:REF694M",
+      "title": "Praktikum Content Management E-Commerce - neues Produkt",
+      "company": "CHECK24",
+      "source": "https://jobs.check24.de/de/jobs/marketing-kommunikation/ref694m-praktikum-content-management-e-commerce-neues-produkt?categories=marketing-kommunikation"
+    },
+    {
+      "id": "flix-direct:8973960002",
+      "title": "Praktikant Brand Management (m/w/d)",
+      "company": "Flix SE",
+      "source": "https://flix.careers/job/?jobid=8973960002"
+    },
+    {
+      "id": "mey-direct:50614",
+      "title": "CONTENT CREATOR VIDEO & BRAND STORYTELLING (m/w/d)",
+      "company": "Mey GmbH & Co. KG",
+      "source": "https://mey.dvinci-hr.com/de/jobs/50614/content-creator-video-brand-storytelling-mwd-mey-gmbh-co-kg-albstadt-lautlingen"
+    },
+    {
+      "id": "holidaypirates-direct:2820865",
+      "title": "Team Lead Social Media DACH (f/m/d)",
+      "company": "HolidayPirates GmbH",
+      "source": "https://holidaypirates.jobs.personio.de/job/2820865"
+    },
+    {
+      "id": "holidaypirates-direct:2848917",
+      "title": "Senior Global Social Strategist – Facebook Organic (f/m/d)",
+      "company": "HolidayPirates GmbH",
+      "source": "https://holidaypirates.jobs.personio.de/job/2848917"
+    },
+    {
+      "id": "holidaypirates-direct:2942965",
+      "title": "Content & Social Marketing Manager (m/f/d) – US Market",
+      "company": "HolidayPirates GmbH",
+      "source": "https://holidaypirates.jobs.personio.de/job/2942965"
+    },
+    {
+      "id": "mercanis-direct:2932034",
+      "title": "Field Marketing Manager (m/f/d)",
+      "company": "Mercanis",
+      "source": "https://mercanis.jobs.personio.de/job/2932034"
+    },
+    {
+      "id": "afb-direct:2869488",
+      "title": "Social Media Content Creator & Community Manager (m/w/d)",
+      "company": "AfB gemeinnützige GmbH",
+      "source": "https://afb-ggmbh.jobs.personio.de/job/2869488"
+    },
+    {
+      "id": "afb-direct:2869523",
+      "title": "Trade Marketing Manager (m/w/d)",
+      "company": "AfB gemeinnützige GmbH",
+      "source": "https://afb-ggmbh.jobs.personio.de/job/2869523"
+    },
+    {
+      "id": "investforwomen-direct:2597776",
+      "title": "Senior Social Media Manager (m/w/d)",
+      "company": "Investforwomen GmbH",
+      "source": "https://investforwomen.jobs.personio.com/job/2597776"
+    },
+    {
+      "id": "leitwerk-direct:2808031",
+      "title": "Praktikant im Bereich Marketing (m/w/d) in Augsburg",
+      "company": "LeitWerk AG",
+      "source": "https://leitwerk-ag.jobs.personio.de/job/2808031"
+    },
+    {
+      "id": "newboxes-direct:2885769",
+      "title": "Head of Marketing - Industrial B2B (m/w/d)",
+      "company": "newboxes GmbH",
+      "source": "https://newboxes.jobs.personio.de/job/2885769"
+    },
+    {
+      "id": "klassik-radio-direct:24b4ee",
+      "title": "Social Media Content Creator (m/w/d)",
+      "company": "Klassik Radio",
+      "source": "https://jobs.klassikradio.de/de?id=24b4ee"
+    },
+    {
+      "id": "klassik-radio-direct:75b9d4",
+      "title": "Marketing Manager (m/w/d)",
+      "company": "Klassik Radio",
+      "source": "https://jobs.klassikradio.de/de?id=75b9d4"
+    },
+    {
+      "id": "klassik-radio-direct:e9be97",
+      "title": "Werkstudent Marketing Streaming-Plattform K+ (m/w/d)",
+      "company": "Klassik Radio",
+      "source": "https://jobs.klassikradio.de/de?id=e9be97"
+    },
+    {
+      "id": "burda-native:13499",
+      "title": "Werkstudent Direktmarketing / Social Media (m/w/d)",
+      "company": "Hubert Burda Media",
+      "source": "https://www.burda.com/de/karriere/jobs-bewerbung/jobsuche/detail/werkstudent-direktmarketing-social-media-m-w-d-13499"
+    },
+    {
+      "id": "construktiv-direct:2942676",
+      "title": "Social Media Manager (m/w/d)",
+      "company": "construktiv GmbH",
+      "source": "https://construktiv.de/jobs/2942676-social-media-manager-m-w-d/"
+    },
+    {
+      "id": "abusix-direct:39c67db1-53a0-415f-8c6d-26daf2bfc8d1",
+      "title": "Senior Content & Customer Marketing Specialist in Cybersecuirty (Remote in EU or UK) - Germany",
+      "company": "Abusix",
+      "source": "https://jobs.ashbyhq.com/abusix/39c67db1-53a0-415f-8c6d-26daf2bfc8d1"
+    },
+    {
+      "id": "bonnier-media-direct:69322842",
+      "title": "Werkstudent*in im Marketing (Fokus Kinderbuch)",
+      "company": "CARLSEN Verlag GmbH",
+      "source": "https://bonnier.softgarden.io/job/69322842/Werkstudent-in-im-Marketing-Fokus-Kinderbuch-?jobDbPVId=293203492&l=en"
+    },
+    {
+      "id": "bonnier-media-direct:69317717",
+      "title": "Werkstudent*in im Marketing (Fokus Sprechblasen)",
+      "company": "CARLSEN Verlag GmbH",
+      "source": "https://bonnier.softgarden.io/job/69317717/Werkstudent-in-im-Marketing-Fokus-Sprechblasen-?jobDbPVId=293143282&l=en"
+    },
+    {
+      "id": "clesana-direct:2897194",
+      "title": "Werkstudent Content & PR (m/w/d)",
+      "company": "Clesana AG",
+      "source": "https://clesanaag.jobs.personio.com/job/2897194"
+    },
+    {
+      "id": "se3-direct:cf1e123f-98af-47f0-9793-8dbe6b05249a",
+      "title": "Marketing Manager",
+      "company": "SE3",
+      "source": "https://jobs.ashbyhq.com/se3/cf1e123f-98af-47f0-9793-8dbe6b05249a"
+    },
+    {
+      "id": "apaleo-direct:8226554003",
+      "title": "Marketing Working Student (f/m/d)",
+      "company": "Apaleo GmbH",
+      "source": "https://job-boards.greenhouse.io/apaleo/jobs/8226554003"
+    },
+    {
+      "id": "fischerappelt-direct:trainee-marketing-pr-m-w-d",
+      "title": "Trainee Marketing & PR im Group Marketing (m/w/d)",
+      "company": "fischerAppelt AG",
+      "source": "https://www.fischerappelt.de/jobs/trainee-marketing-pr-m-w-d"
+    },
+    {
+      "id": "diehl-native:werkstudent-m-w-d-im-bereich-operatives-marketing",
+      "title": "Werkstudent (m/w/d) im Bereich Operatives Marketing",
+      "company": "Diehl Gruppe",
+      "source": "https://new.diehl.com/career/de/jobs-bewerbung/stellenboerse/vacancies/werkstudent-m-w-d-im-bereich-operatives-marketing"
+    },
+    {
+      "id": "arbeitnow-api:marketing-manager-berlin-43208",
+      "title": "Marketing Manager (m/w/d)",
+      "company": "AMACURO",
+      "source": "https://www.arbeitnow.com/jobs/companies/amacuro/marketing-manager-berlin-43208"
+    },
+    {
+      "id": "se3-direct:69824dfb-aaf6-4d62-9ced-198a8242ae83",
+      "title": "Head of Marketing",
+      "company": "SE3",
+      "source": "https://jobs.ashbyhq.com/se3/69824dfb-aaf6-4d62-9ced-198a8242ae83"
+    },
+    {
+      "id": "fischerappelt-direct:trainee-pr-und-social-media-m-w-d",
+      "title": "Trainee PR & Social Media (m/w/d)",
+      "company": "fischerAppelt, relations",
+      "source": "https://www.fischerappelt.de/jobs/trainee-pr-und-social-media-m-w-d"
+    },
+    {
+      "id": "burda-native:13460",
+      "title": "Pflichtpraktikum Social Media bei freundin.de ab Januar (m/w/d)",
+      "company": "Hubert Burda Media",
+      "source": "https://www.burda.com/de/karriere/jobs-bewerbung/jobsuche/detail/pflichtpraktikum-social-media-bei-freundinde-ab-januar-m-w-d-13460"
+    },
+    {
+      "id": "burda-native:13452",
+      "title": "Brandmanager (m/w/d)",
+      "company": "Hubert Burda Media",
+      "source": "https://www.burda.com/de/karriere/jobs-bewerbung/jobsuche/detail/projekt-und-brandmanager-m-w-d-13452"
+    },
+    {
+      "id": "fonio-direct:24b4db87-8fc5-4fcb-88f0-5652dce0d371",
+      "title": "Content Creator (DACH)",
+      "company": "fonio GmbH",
+      "source": "https://jobs.ashbyhq.com/fonio/24b4db87-8fc5-4fcb-88f0-5652dce0d371"
+    },
+    {
+      "id": "construktiv-direct:2869363",
+      "title": "Social Media Manager (m/w/d) – Schwerpunkt Messenger Marketing",
+      "company": "construktiv GmbH",
+      "source": "https://construktiv.de/jobs/2869363-social-media-manager-m-w-d-schwerpunkt-messenger-marketing/"
+    },
+    {
+      "id": "construktiv-direct:2869518",
+      "title": "Trainee Messenger Marketing (m/w/d)",
+      "company": "construktiv GmbH",
+      "source": "https://construktiv.de/jobs/2869518-trainee-messenger-marketing-m-w-d/"
+    },
+    {
+      "id": "vaeridion-direct:55666787-85fe-454a-b17c-35bfe212c2ef",
+      "title": "Head of Marketing (all genders)",
+      "company": "VÆRIDION GmbH",
+      "source": "https://jobs.ashbyhq.com/vaeridion/55666787-85fe-454a-b17c-35bfe212c2ef"
+    },
+    {
+      "id": "eura-mobil-direct:163",
+      "title": "Marketing Manager (m/w/d)",
+      "company": "Eura Mobil GmbH",
+      "source": "https://www.euramobil.de/stellenangebote/Marketing-Manager-mwd-de-j163.html"
+    },
+    {
+      "id": "vaeridion-direct:138bb24f-21cb-43d6-90f4-85199bf0ef6a",
+      "title": "Working Student Marketing and Communications (all genders)",
+      "company": "VÆRIDION GmbH",
+      "source": "https://jobs.ashbyhq.com/vaeridion/138bb24f-21cb-43d6-90f4-85199bf0ef6a"
+    },
+    {
+      "id": "construktiv-direct:2619756",
+      "title": "Trainee Social Media Marketing (m/w/d)",
+      "company": "construktiv GmbH",
+      "source": "https://construktiv.de/jobs/2619756-trainee-social-media-marketing-m-w-d/"
+    }
+  ],
+  "removed": [
+    "arbeitnow-api:field-marketing-manager-stuttgart-334679",
+    "arbeitnow-api:pflichtpraktikum-corporate-communication-social-media-pr-ab-marz-2027-stuttgart-87654",
+    "serviceplan-group-softgarden:68216491",
+    "arbeitnow-api:creative-strategist-cologne-215250",
+    "arbeitnow-api:crm-subscription-managerin-cologne-239080",
+    "arbeitnow-api:e-commerce-managerin-siegburg-163231",
+    "arbeitnow-api:e-commerce-performance-marketing-manager-d2c-lead-remote-berlin-214967",
+    "arbeitnow-api:online-marketing-projektmanagerin-hamburg-73424",
+    "arbeitnow-api:sea-trainee-human-schwerpunkt-google-ads-dusseldorf-23630",
+    "arbeitnow-api:senior-performance-marketing-elternzeitvertretung-berlin-337713",
+    "arbeitnow-api:werkstudentin-social-media-performance-marketing-all-genders-munich-291827",
+    "arbeitnow-api:performance-marketing-manager-frankfurt-am-main-328208",
+    "arbeitnow-api:praktikum-im-online-marketing-berlin-477194",
+    "arbeitnow-api:senior-paid-social-advertising-specialist-berlin-163764",
+    "arbeitnow-api:seo-content-experience-manager-hanover-141734",
+    "arbeitnow-api:seo-growth-manager-hanover-295459",
+    "arbeitnow-api:digital-marketing-manager-berlin-38306",
+    "arbeitnow-api:growth-manager-acquisition-performance-berlin-227020",
+    "arbeitnow-api:online-marketing-manager-erlangen-103632",
+    "arbeitnow-api:ausbildung-zum-marketingkaufmann-frau-dusseldorf-127653",
+    "arbeitnow-api:content-creator-im-bereich-social-media-siegburg-340407",
+    "arbeitnow-api:director-brand-marketing-community-berlin-389099",
+    "arbeitnow-api:entrepreneur-in-residence-marketing-events-internship-munich-336470",
+    "arbeitnow-api:influencer-marketing-managerin-werkstudentin-siegburg-18019",
+    "arbeitnow-api:junior-campaign-manager-prevention-berlin-499701",
+    "arbeitnow-api:partner-growth-manager-dach-cee-munich-69121",
+    "arbeitnow-api:pflichtpraktikum-social-media-content-creation-asthetische-medizin-berlin-399967",
+    "arbeitnow-api:praktikum-newsletter-schreiben-medical-writing-content-marketing-asthetische-medizin-berlin-150258",
+    "arbeitnow-api:senior-marketing-managerin-siegburg-257",
+    "arbeitnow-api:senior-social-media-managerin-all-genders-munich-163729",
+    "arbeitnow-api:senior-social-media-managerin-cologne-171972",
+    "arbeitnow-api:social-media-manager-videograf-vollzeit-schwerte-337292",
+    "arbeitnow-api:werkstudent-brand-communications-dach-all-genders-dusseldorf-32576",
+    "arbeitnow-api:junior-social-media-managerin-dresden-183071",
+    "arbeitnow-api:praktikum-marketing-growth-cologne-265038",
+    "arbeitnow-api:senior-associate-influencer-marketing-factor-us-all-genders-berlin-berlin-367555",
+    "arbeitnow-api:senior-marketing-science-partner-dach-berlin-388046",
+    "arbeitnow-api:senior-partner-investment-media-investment-mensch-dusseldorf-304337",
+    "arbeitnow-api:social-media-community-manager-munich-312510",
+    "arbeitnow-api:social-media-managerin-content-creator-hamburg-135960",
+    "arbeitnow-api:werkstudent-fur-social-media-content-creation-oberhausen-381599",
+    "arbeitnow-api:werkstudentin-fur-social-media-marketing-kiel-492959",
+    "arbeitnow-api:werkstudentin-marketing-social-media-dresden-445517",
+    "arbeitnow-api:junior-social-media-manager-berlin-78384",
+    "arbeitnow-api:social-commerce-brand-growth-manager-berlin-493951",
+    "arbeitnow-api:social-media-manager-und-content-creator-berlin-177270",
+    "arbeitnow-api:pflichtpraktikum-influencer-marketing-berlin-90958",
+    "serviceplan-group-softgarden:66954090",
+    "serviceplan-group-softgarden:63612789",
+    "zollsoft-personio:2841093"
+  ],
+  "replaced": [
+    "arbeitnow-api:senior-sea-manager-paid-search-berlin-306501",
+    "arbeitnow-api:senior-seo-geo-manager-berlin-255728",
+    "hirschen-public:15915",
+    "hirschen-public:15932",
+    "hirschen-public:15934",
+    "hirschen-public:15940",
+    "hirschen-public:15943",
+    "arbeitnow-api:director-of-performance-marketing-social-display-and-video-berlin-26222",
+    "arbeitnow-api:seo-manager-berlin-188032",
+    "omr-jobs-native:performance-marketing-manager-m-w-d-columbus-interactive-gmbh-ravensburg",
+    "hirschen-public:15916",
+    "hirschen-public:15920",
+    "hirschen-public:15942"
+  ]
+}

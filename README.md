@@ -1,5 +1,15 @@
 # MarketingJob Atlas
 
+## Veröffentlichung vom 25.12.2026
+
+[593 aktive Jobs bei 290 Arbeitgebern](https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/) nach dem Abgleich mit dem vorherigen Live-Stand. 85 zusätzliche direkte Arbeitgeberquellen, darunter acht mit interner Prüfung vor der Veröffentlichung. 118 neue Stellen und 50 Abgänge ergeben 68 zusätzliche Angebote. Die Region Ulm/Stuttgart steigt von 61 auf 74 Treffer.
+
+Der tägliche JSON-Import läuft in zwei getrennten Gruppen um 03:17 und 15:17 UTC. Je Lauf gelten weiterhin 300 Requests und acht Minuten. 32 Quellen werden auch ohne Treffer täglich eingeplant. Die übrigen leeren Quellen werden gestaffelt geprüft. Bei den bestehenden Quellen Emil Frey und Rosental sind noch Fehler offen.
+
+[Prüfbericht und Messwerte](docs/employer-onboarding-2026-12-25.md) · [Cloudflare-Veröffentlichung](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/51790208531)
+
+## Frühere Stände
+
 ## Arbeitgeber-Onboarding, 06.12.2026
 
 13 zuletzt genannte Arbeitgeber geprüft: Wiedenmann, centrotherm und SÜDPACK als Quellen aktiviert, auch ohne aktuelle Marketingtreffer. Sieben ausdrückliche Nutzungsbeschränkungen, drei technische Blocker bleiben dokumentiert. Rentschler ist weiterhin nicht aktiv. Neue Social-Media-/E-Learning-Stelle in Blaubeuren; aktueller geprüfter Gesamtbestand692. Keine aktuelle Marketingstelle als Onboarding-Voraussetzung. Für die drei neuen Quellen tägliche leere Wiederentdeckung markiert, unveränderte Budgets. Wiedenmann PDF-Entdeckung meldet neue Marketing-PDFs zur Detailprüfung; keine automatische ungeprüfte Veröffentlichung.
@@ -22,7 +32,7 @@ Statischer Deutschland-Atlas für Marketing-Stellen aus geprüften Arbeitgeberqu
 Node 24 LTS für Import/Tests/Build, Vanilla JS/CSS im Browser. Keine Datenbank und
 kein Produktionsserver. Ein privates Repository macht die Website nicht privat.
 
-Aktuell veröffentlicht und geprüft (28.10.2026): **677 eindeutige aktive Jobs bei
+Archivstand vom 28.10.2026 mit **677 eindeutigen aktiven Jobs bei
 299 Arbeitgebern**, davon 358 Performance/Growth und verwandte Rollen.
 172 aktivierte Quellen, täglich 03:17 UTC, Ulm/Stuttgart-, München/Umgebung-, Süddeutschland- und Skillfilter.
 201 Tests und 70 Live-Prüfungen bestanden; Quellenabgleich mit gezielten Nachprüfungen veröffentlicht.
@@ -106,8 +116,8 @@ Offene Stellenlisten werden täglich geprüft. Unveränderte HTML-/Vodafone-/Hir
 Details werden anhand eines Fingerprints aus den aktuellen Listendaten zwischengespeichert;
 neue/geänderte Einträge sofort, unveränderte Details gestaffelt wöchentlich geprüft.
 Die private Cache-Datei enthält Fingerprints/Zeitpunkte, keine fremden Volltexte.
-Quellen ohne offene/passende Stellen werden zur Neuentdeckung wöchentlich über
-Wochentage verteilt abgerufen. So bleibt das Limit von 300 Requests/8 Minuten erhalten.
+Leere Quellen mit `check_empty_daily` werden täglich eingeplant, alle anderen
+gestaffelt wöchentlich. Für jede Gruppe gelten 300 Requests und acht Minuten.
 Klassifikations-/Parseränderungen verwerfen betroffene Caches. Ein großer kalter
 Erstimport kann mehrere gezielte, jeweils begrenzte Läufe benötigen; bei Budgetende
 bleibt jeder unvollständige Quell-Snapshot unverändert.
@@ -186,7 +196,8 @@ gh run list --repo ThorfinnThor/marketingjobs-germany --workflow publish.yml --l
 ```
 
 `ci.yml`: PRs, offline, keine Secrets/Deployments. `publish.yml`: main-Code-Push
-baut vorhandene Daten; manuell mit Refresh oder täglich **03:17 UTC**
+baut vorhandene Daten. Manuell mit Refresh oder täglich **03:17 UTC** für
+`platforms` und **15:17 UTC** für `employers` die jeweilige Gruppe
 importieren, testen, nur geänderte Daten committen und in derselben Pipeline
 deployen. Nur der Snapshot-Job hat `contents:write`; Publish ist serialisiert.
 Überholter main-Stand wird abgewiesen, kein Force-Push. Öffentliche Build-Hashes
@@ -204,7 +215,7 @@ Redirects/DNS werden geprüft, die Verbindung verwendet validierte IPs. Partial/
 Parserfehler gelten nie als erfolgreich leer. Eigene initiale JS-Dateien maximal
 80.000 Bytes gzip, Suchindex ohne Vollbeschreibungen maximal 500.000 Bytes gzip;
 sonst blockiert die Budgetprüfung. Messwerte: `docs/measurements.json`.
-Jahresprojektion: gemessene Importsekunden × 365 geplante Läufe / 60 Minuten.
+Jahresprojektion als Summe der Importsekunden beider Gruppen × 365 / 60 in Minuten.
 Installation/CI/Build/Deployment sowie zusätzliche PR-/Code-Läufe separat rechnen.
 Lokale Messung ist keine GitHub-Abrechnung; keine Gratis-/Indexierungsgarantie.
 Die Kosteneinordnung für tägliche JSON-Updates steht in `docs/costs.md`.
