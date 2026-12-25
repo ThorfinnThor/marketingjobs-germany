@@ -50,7 +50,7 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   else if(!detailBoard&&previous.complete_snapshot && previous.last_modified) headers['if-modified-since']=previous.last_modified;
   const response=await client.get(source.endpoint,{hosts:source.allowed_hosts,headers});
   if(source.ats==='bite-public'&&source.detail_template==='esta-positions')return fetchEsta(source,client,response,checkRobots);
-  if(source.ats==='native-approved'&&source.detail_template==='iller-positions')return fetchIller(source,client,response,checkRobots);
+  if(source.ats==='native-approved'&&['iller-positions','swabia-watch'].includes(source.detail_template))return fetchIller(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='sixt-marketing')return fetchSixt(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='ventis-list')return fetchVentis(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&Object.hasOwn(southernBoards,source.detail_template))

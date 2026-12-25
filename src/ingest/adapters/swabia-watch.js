@@ -1,0 +1,65 @@
+import {decode,hash,plain} from '../../lib/safe.js';
+import {PartialError} from '../http.js';
+
+// These lists establish which positions warrant a manual check, never the
+// job location, deadline, tasks or publication status. Each profile is tied
+// to one reviewed employer URL. A changed card must not look like a closure.
+const boards={
+ 'ulrich-medical':['https://www.ulrichmedical.com/de/karriere/stellenangebote',/ulrich medical/i,
+  /class="c-event-card-title"/g,/<h3\b[^>]*>([\s\S]+?)<\/h3>/, /href="([^"]+)"/,/^\/de\/jobs\/requisition\/[a-f0-9-]{36}$/],
+ 'jaus-bakery':['https://www.jaus-bakery.de/karriere/',/jaus Bakery/i,
+  /<h3 class="cd-job-name">/g,/^([^<]+)<\/h3>/,/<p href="([^"]+)"/,/^\/karriere\/[\w-]+\/$/],
+ 'oetinger-aluminium':['https://www.oetinger.net/karriere/',/Oetinger Aluminium/i,
+  /<p class="section-process__excerpt">/g,/^([\s\S]+?)<\/p>/,/<a href="([^"]+)" class="button">\s*Zum Stellenangebot\s*<\/a>/,/^\/job\/[\w-]+\/$/],
+ 'adlatus-robotics':['https://www.adlatus.eu/karriere/',/Adlatus Robotics/i,
+  /class="fusion-rollover-link"/g,/>((?:[^<]|<br\s*\/?>)+)<\/a>/,/href="([^"]+)"/,/^\/[\w-]+\/$/],
+ 'mayer-laichingen':['https://www.mayer-laichingen.de/karriere',/Mayer Group/i,
+  /<a href="(?=https:\/\/www\.mayer-laichingen\.de\/karriere\/)/g,/<h6\b[^>]*>([\s\S]+?)<\/h6>/,/^([^"]+)"/,/^\/karriere\/[\w-]+$/],
+ 'wetzel-oblaten':['https://www.wetzel-oblaten.de/karriere',/Karriere bei Wetzel/i,
+  /<h3 class="w-heading w-heading--card">/g,/<a [^>]+>([\s\S]+?)<\/a>/,/href="([^"]+)"/,/^\/karriere\/[\w-]+$/],
+ 'rimmele-formentechnik':['https://formentechnik.com/karriere/',/RIMMELE Formentechnik/i,
+  /class="job-content"/g,/<h5>([\s\S]+?)<\/h5>/,/href="([^"]+)"/,/^\/job\/[\w-]+\/$/],
+ 'hermann-medizintechnik':['https://hermann-medizintechnik.de/karriere',/HERMANN Medizintechnik/i,
+  /data-framer-name="Stellenkarte"/g,/<h3\b[^>]*>([\s\S]+?)<\/h3>/,/href="([^"]+)"/,/^\/karriere\/stellen\/[\w%()-]+$/],
+ 'cellofoam':['https://www.cellofoam.de/unternehmen/jobs/offene-stellen/',/^Offene Stellen$/i,
+  /class="card-title mt-3"/g,/<a [^>]*>([\s\S]+?)<\/a>/,/href="([^"]+)"/,/^\/unternehmen\/jobs\/job-details\/$/],
+ 'eberhardt-modulbau':['https://eberhardt.eu/unternehmen/karriere/',/EBERHARDT Modulbau/i,
+  /<hr class="hrstyle2" \/>\s*<h1>/g,/^([\s\S]+?)<\/h1>/,null,/^\/unternehmen\/karriere\/$/]
+};
+const fail=message=>{throw new PartialError('Schwaben: '+message);};
+const label=value=>plain(value||'').replace(/\s+/g,' ').trim();
+export function swabiaList(html,s){
+ const key=s.company_id,profile=Object.hasOwn(boards,key)&&boards[key];
+ if(!profile||!s.discovery_only||s.endpoint!==profile[0]||s.board_url!==profile[0]||
+    !profile[1].test(label(html.match(/<title\b[^>]*>([\s\S]+?)<\/title>/i)?.[1]))||
+    !html.includes('</html>')||/rel=["']next["']|weitere Stellen laden|mehr Stellen anzeigen/i.test(html))
+   fail('Portal nicht bestätigt oder unvollständig');
+ const h=html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi,'');
+ if(key==='adlatus-robotics'&&!h.includes('fusion-blog-rollover" data-pages="1"'))fail('weitere Seiten');
+ if(key==='cellofoam'&&label(h.match(/<ul class="pagination[^"]*">([\s\S]*?)<\/ul>/)?.[1])!=='1')fail('Seitenzahl');
+ const cards=h.split(profile[2]).slice(1),ids=new Set();
+ if(key==='eberhardt-modulbau'){
+  if(!label(cards[0]?.match(profile[3])?.[1]).startsWith('Karriere bei EBERHARDT'))fail('Abschnitt fehlt');
+  cards.shift();
+ }
+ if(!cards.length||cards.length>100)fail('Anzahl der Stellen');
+ return cards.map(card=>{
+  const title=label(card.match(profile[3])?.[1]);
+  const href=profile[4]?decode(card.match(profile[4])?.[1]||''):s.board_url;
+  if(!title||title.length>220||!href)fail('unvollständige Stellenkarte');
+  const u=new URL(href,s.board_url);
+  if(u.origin!==new URL(s.board_url).origin||u.username||u.password||u.hash||!profile[5].test(u.pathname)||
+     key!=='cellofoam'&&u.search)fail('unerwartetes Stellenziel');
+  let id=hash(profile[4]?u.href:title).slice(0,20);
+  if(key==='cellofoam'){
+   const q=u.searchParams;
+   id=q.get('tx_jobapplications_detailview[posting]');
+   if(q.size!==4||q.get('tx_jobapplications_detailview[action]')!=='show'||
+      q.get('tx_jobapplications_detailview[controller]')!=='Posting'||!/^\d+$/.test(id)||
+      !/^[a-f0-9]{64}$/.test(q.get('cHash')))fail('Stellenkennung');
+  }
+  if(ids.has(id))fail('doppelte Karte');
+  ids.add(id);
+  return {id,title,url:u.href,locations:[],description:'',needs_detail_review:true};
+ });
+}

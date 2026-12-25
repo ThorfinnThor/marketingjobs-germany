@@ -11,7 +11,7 @@ import {normalizeJob} from '../src/lib/normalize.js';
 test('daily workflow crons partition enabled sources exactly once and use one bounded refresh step',async()=>{
  const workflow=await readFile(new URL('../.github/workflows/publish.yml',import.meta.url),'utf8');
  const times=[...workflow.matchAll(/- cron: '([^']+)'/g)].map(m=>m[1]);
- assert.deepEqual(times.map(t=>resolveGroup(t)),['platforms','networks','employers','regional']);
+ assert.deepEqual(times.map(t=>resolveGroup(t)),['platforms','platforms-mz','networks','employers','regional']);
  for(const t of times){
    const group=resolveGroup(t);
    assert.ok(workflow.includes('          - '+group+'\n'));
@@ -33,6 +33,17 @@ test('daily workflow crons partition enabled sources exactly once and use one bo
  assert.equal(resolveGroup(''),'all');
  assert.throws(()=>resolveGroup('17 2 * * *'));
  assert.throws(()=>resolveGroup('','other'));
+});
+
+test('XML slots are stable by board name and have room for a full robots and feed pass',async()=>{
+ const group=board_identifier=>dailyGroup({ats:'personio',board_identifier});
+ for(const name of ['1-team','alpha','Laden'])assert.equal(group(name),'platforms');
+ for(const name of ['markt','Zentrale'])assert.equal(group(name),'platforms-mz');
+ const sources=JSON.parse(await readFile(new URL('../data/sources.json',import.meta.url),'utf8'));
+ for(const slot of ['platforms','platforms-mz']){
+  const boards=sources.filter(s=>s.enabled&&dailyGroup(s)===slot);
+  assert.ok(boards.length>0&&boards.length*2<=300,slot+' cannot accommodate all board and robots checks');
+ }
 });
 
 test('scoped import retains other group jobs, states, and review queue, respects empty rotation',async()=>{

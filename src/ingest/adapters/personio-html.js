@@ -1,11 +1,15 @@
 import { plain } from '../../lib/safe.js';
 // Only the observed Personio career-page template. Never follow arbitrary links.
 export function parsePersonioBoard(html,source) {
-  // The Götz board currently has an explicit empty state. A missing group,
+  // Verified portals with an explicit empty state. A missing group,
   // translated message in a script, or conflicting job card is not enough.
-  if(source.company_id==='carl-goetz-gmbh'&&source.board_url==='https://carl-goetz-gmbh.jobs.personio.de/'&&
+  const goetz=source.company_id==='carl-goetz-gmbh'&&source.board_url==='https://carl-goetz-gmbh.jobs.personio.de/'&&
      html.includes('<title>Jobs bei Carl Götz Unternehmensgruppe</title>')&&
-     html.includes('href="https://www.carlgoetz.de/impressum"')&&
+     html.includes('href="https://www.carlgoetz.de/impressum"');
+  const riss=source.company_id==='ewa-riss'&&source.board_url==='https://e-wa-riss-gmbhundcokg.jobs.personio.com/'&&
+     html.includes('<title>Jobs bei e.wa riss GmbH &amp; Co. KG</title>')&&html.includes('</html>')&&
+     html.includes('href="https://www.ewa-riss.de/impressum"')&&html.includes('href="https://www.ewa-riss.de/jobs"');
+  if((goetz||riss)&&
      /<p class="[^"]*\bno-jobs-title">Derzeit keine offenen Positionen<\/p>/.test(html)&&
      !/<(?:a|span)\b[^>]*(?:job-box|jobsGroupCount|href="\/job\/)/i.test(html))return [];
   const counts=[...html.matchAll(/<span\b[^>]*class="[^"]*jobsGroupCount[^"]*"[^>]*>(\d+)<\/span>/gi)].map(m=>+m[1]);

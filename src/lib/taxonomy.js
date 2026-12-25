@@ -27,10 +27,10 @@ export const categories = [
 export function roleTasks(description) {
   const text = plain(description);
   const start = /(?:your (?:responsibilities|tasks|mission|role)|what you(?:'|’)ll do|what you will do|the role|deine? (?:aufgaben?|rolle|mission|job\b)|in dieser rolle wirst du|in this role,? you will|ihre aufgaben|das erwartet dich|aufgaben\s*:|was dich (?:bei uns )?erwartet|was zu tun ist|was erwartet dich bei uns|was du bei uns machst|wo du mit anpacken)/i.exec(text);
-  const heading = start||/(?:^|\n)\s*(?:Aufgaben|Responsibilities|Dein Aufgabenbereich|Deine Tätigkeiten|Das sind deine Aufgaben|So sieht dein Aufgabenbereich aus|Was du machst|Was du bewegst|Was du tust)\s*:?\s*(?=\n|$)/i.exec(text);
+  const heading = start||/(?:^|\n)\s*(?:Aufgaben|(?:Key )?Responsibilities|Dein Aufgabenbereich|Deine Tätigkeiten|Das sind deine Aufgaben|So sieht dein Aufgabenbereich aus|Was du machst|Was du bewegst|Was du tust)\s*:?\s*(?=\n|$)/i.exec(text);
   if(!heading)return '';
   const rest = text.slice(heading.index + heading[0].length);
-  const end = /(?:about us|über uns|was wir bieten|what we offer|dein profil|darum (?:du|wir)|was benötigst du|what you need|was wir von dir erwarten|was solltest du mitbringen|was du mitbringst|das bringst du mit|what you bring|what you(?:'|’)ll bring|about you|your profile|your qualifications|benefits|about the company)/i.exec(rest);
+  const end = /(?:about us|über uns|was wir bieten|what we offer|dein profil|darum (?:du|wir)|was benötigst du|what you need|was wir von dir erwarten|was solltest du mitbringen|was du mitbringst|das bringst du mit|what you bring|what you(?:'|’)ll bring|about you|your profile|your qualifications|\n\s*qualifications\s*:?(?=\s*\n)|benefits|about the company)/i.exec(rest);
   return rest.slice(0, end?.index ?? 6500);
 }
 

@@ -1,18 +1,20 @@
 // Every enabled board belongs to exactly one daily import. Keep high-volume
 // APIs together so their host-level robots requests can be shared.
-// Personio XML uses two requests per tenant incl. robots. Leave enough
-// room in the other groups to refill detail caches after parser changes.
+// Personio XML uses two requests per tenant incl. robots. Split tenants by
+// their permanent board name, so adding a source cannot move other boards
+// between daily slots and a burst of new vacancies stays within the limit.
 const networks=new Set(['personio-html','ashby','greenhouse','softgarden','recruitee']);
 const regional=new Set(['native-approved','bite-public']);
 const schedules=new Map([
-  ['17 3 * * *','platforms'],['17 9 * * *','networks'],
+  ['17 3 * * *','platforms'],['17 6 * * *','platforms-mz'],
+  ['17 9 * * *','networks'],
   ['17 15 * * *','employers'],['17 21 * * *','regional']
 ]);
-export function dailyGroup({ats,detail_template}){
-  if(ats==='personio')return 'platforms';
+export function dailyGroup({ats,detail_template,board_identifier}){
+  if(ats==='personio')return /^[m-z]/i.test(board_identifier||'')?'platforms-mz':'platforms';
   if(networks.has(ats))return 'networks';
   // Keep the small independent HTML lists away from detail-heavy widgets.
-  if(ats==='native-approved'&&['iller-positions','aplantis-positions'].includes(detail_template))return 'employers';
+  if(ats==='native-approved'&&['iller-positions','aplantis-positions','swabia-watch'].includes(detail_template))return 'employers';
   if(regional.has(ats))return 'regional';
   return 'employers';
 }

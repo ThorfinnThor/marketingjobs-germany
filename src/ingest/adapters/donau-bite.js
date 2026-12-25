@@ -12,6 +12,9 @@ const rule=(widget,host,names,signature,extra={})=>({
   origin:'https://'+host,names,signature,channel:0,sort:asc('title'),filter:{},...extra
 });
 const rules={
+ 'autohaus-reisacher':rule('autohaus-reisacher:fach-fuehrugnskraefte-listing','karriere.reisacher.de',
+   ['Autohaus Reisacher GmbH'],'o=0,b="homepage",n="fach_fuehrungskraefte",',
+   {filter:{'custom.zuordnung_homepage':{in:['fach_fuehrungskraefte']}}}),
  'cortex-biophysik':rule('htp-maximum:main-listing','jobs.htp-maximum.de',
    ['CORTEX Biophysik GmbH','MBRC the ocean GmbH','HTP Maximum GmbH & Co. KG'],
    'i=0,n="homepage",r="htp",',{filter:{'custom.zuordnung':{in:['htp']}}}),

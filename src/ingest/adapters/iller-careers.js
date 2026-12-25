@@ -1,6 +1,7 @@
 import {plain,hash} from '../../lib/safe.js';
 import {shouldFetchMarketingDetail} from '../../lib/taxonomy.js';
 import {PartialError} from '../http.js';
+import {swabiaList} from './swabia-watch.js';
 
 const fail=m=>{throw new PartialError('Donau-Iller: '+m);};
 const text=v=>plain(v||'').replaceAll('&uuml;','ü').replace(/\s+/g,' ').trim();
@@ -144,6 +145,7 @@ export async function fetchAplantis(s,client,robots){
  return result;
 }
 export async function fetchIller(s,client,first,robots){
+ if(s.detail_template==='swabia-watch')return reviewList(swabiaList(first.body,s));
  const result=reviewList(illerList(first.body,s));
  if(s.discovery_only||!['burka-metallbau','denkinger'].includes(s.company_id))return result;
  for(const [i,r] of result.jobs.entries()){
