@@ -22,6 +22,17 @@ function detail(r){
 }
 const job=raw();
 const page=(j=job,offset=0,total=1)=>({page:{offset,total},jobPostings:[j]});
+test('Wenger boards keep true deadlines, never expose an end-of-2100 placeholder',()=>{
+ const company_id='wenger-engineering',tenant={...s,company_id,endpoint:'https://cs-assets.b-ite.com/wenger-engineering/jobs-api/main-listing.min.js'};
+ const item=raw(),origin='https://karriere.wenger-engineering.com';
+ Object.assign(item,{employer:{name:'Wenger Engineering GmbH'},address:{city:'Ulm',country:'de'},
+   url:origin+'/jobposting/'+item.id+'0',applyUrl:origin+'/de/jobposting/'+item.id+'0/apply',endsOn:'2100-12-30T23:00:00Z'});
+ const [row]=localBitePage(page(item),0,tenant);
+ const html=detail(item).replace('2027-02-01T10:00:00Z',item.endsOn);
+ assert.equal(localBiteDetail(html,row).valid_through,null);
+ assert.equal(localBiteDetail(detail(item),row).valid_through,'2027-02-01T10:00:00.000Z');
+ assert.throws(()=>localBitePage(page({...item,employer:{name:'Other'}}),0,tenant));
+});
 test('Regional BITE profiles verify the tenant, job number, channel and exact employer',()=>{
  for(const bad of [{rootHash:'a'}, {url:job.url.replace('net','org')},{applyUrl:job.applyUrl.replace('5/apply','0/apply')},{employer:{name:'other'}}])
     assert.throws(()=>localBitePage(page({...job,...bad}),0,s));

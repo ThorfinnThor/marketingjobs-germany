@@ -12,6 +12,12 @@ const rule=(widget,host,names,signature,extra={})=>({
   origin:'https://'+host,names,signature,channel:0,sort:asc('title'),filter:{},...extra
 });
 const rules={
+ 'wenger-engineering':rule('wenger-engineering:main-listing','karriere.wenger-engineering.com',
+   ['Wenger Engineering GmbH'],'i=0,n="homepage",'),
+ 'systeex':rule('systeex-brandschutzsysteme:main-listing','bewerbung.systeex.de',
+   ['Systeex Brandschutzsysteme GmbH','Callies Brandschutzsysteme GmbH','Systeex Elektrotechnik Roegels',
+    'GAMA-TRONIK Brandschutzsysteme GmbH','Roediger Vacuum GmbH','Systeex Elektrotechnik Schuster GmbH','HKE Systeex GmbH'],
+   'o=0,n="homepage",',{filter:{'custom.standort':{in:[]},'custom.beschaeftigungsart':{in:[]},'custom.firma':{in:[]},'custom.abteilung':{in:[]}}}),
  'harder-logistics':rule('harder-logistics:stellen','bewerbermanagement.net',['HARDER logistics GmbH & Co. KG'],
    'e=5,i="stellen",',{channel:5,filter:{'custom.zuordnung':{in:['stellen']}}}),
  'incatec':rule('incatec-gruppe:main-listing','bewerbermanagement.net',['InCaTec Gruppe GmbH'],'o=0,n="homepage",'),
@@ -71,7 +77,9 @@ export function localBiteDetail(h,row){
  // Neither date may extend the lifetime supplied by the other.
  const deadlines=[j.validThrough,row.valid_through].filter(Boolean).map(d=>Date.parse(d));
  if(deadlines.some(d=>!Number.isFinite(d)))fail('ungültige Frist');
- const dates={date_posted:j.datePosted||null,valid_through:deadlines.length?new Date(Math.min(...deadlines)).toISOString():null};
+ // Wenger uses a technical end-of-2100 marker for evergreen positions.
+ const end=deadlines.length?new Date(Math.min(...deadlines)).toISOString():null;
+ const dates={date_posted:j.datePosted||null,valid_through:row.boardEmployer==='Wenger Engineering GmbH'&&end?.startsWith('2100-12-30')?null:end};
  // Some employers use free-form sections or omit the profile. Never use
  // benefits or the company presentation to qualify such a vacancy.
  if(tasks.length<35)return {...row,...dates,needs_detail_review:true};
@@ -98,7 +106,8 @@ export async function fetchLocalBite(s,client,first,robots,previous={},now){
  const detail_cache={},reused_ids=[],jobs=[];
  for(const r of rows){
    if(!shouldFetchMarketingDetail(r.title)||/ausbildung|duales studium/i.test(r.title))continue;
-   if(s.discovery_only||s.company_id==='butzbach-gmbh-industrietore'||!r.locations.length){
+   if(s.discovery_only||s.company_id==='butzbach-gmbh-industrietore'||!r.locations.length||
+      s.company_id==='systeex'&&r.boardEmployer!=='Systeex Brandschutzsysteme GmbH'){
      jobs.push({...r,needs_detail_review:true});continue;
    }
    if(reusableDetail(previous,r,s.id,now)){reused_ids.push(r.id);detail_cache[r.id]=previous.detail_cache[r.id];continue;}

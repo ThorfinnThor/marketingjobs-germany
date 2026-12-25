@@ -10805,5 +10805,133 @@
     "robots_url": "https://bewerbermanagement.net/robots.txt",
     "robots_reviewed_at": "2026-12-25T14:44:34.385Z",
     "verified_at": "2026-12-25T14:44:34.385Z"
+  },
+  {
+    "id": "wenger-engineering-direct",
+    "company_id": "wenger-engineering",
+    "ats": "bite-public",
+    "board_identifier": "wenger-engineering:main-listing",
+    "board_url": "https://wenger-engineering.com/de/karriere/",
+    "endpoint": "https://cs-assets.b-ite.com/wenger-engineering/jobs-api/main-listing.min.js",
+    "detail_template": "donau-widget",
+    "allowed_hosts": [
+      "cs-assets.b-ite.com",
+      "jobs.b-ite.com",
+      "karriere.wenger-engineering.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://wenger-engineering.com/de/karriere/",
+      "target": "https://cs-assets.b-ite.com/wenger-engineering/jobs-api/main-listing.min.js",
+      "method": "Employer page embeds wenger-engineering:main-listing. The linked listing loader https://static.b-ite.com/jobs-api/loader-v1/api-loader-v1.min.js selects this configuration, which loads the public v5 SDK. Read-only search with the published channel and filters, complete count and matching structured details. Do not assign subsidiary vacancies to the parent."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:52:51.085Z",
+    "terms_reviewed_at": "2026-12-25T14:52:51.085Z",
+    "terms_urls": [
+      "https://wenger-engineering.com/de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Official recruitment widget. Individual role metadata only. Exclude original texts, applicant data, graphics and benefits. Validate employer, deadline, office and job identity on detail. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://cs-assets.b-ite.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:52:51.085Z",
+    "verified_at": "2026-12-25T14:52:51.085Z"
+  },
+  {
+    "id": "systeex-direct",
+    "company_id": "systeex",
+    "ats": "bite-public",
+    "board_identifier": "systeex-brandschutzsysteme:main-listing",
+    "board_url": "https://www.systeex.de/de/stellenangebote.php",
+    "endpoint": "https://cs-assets.b-ite.com/systeex-brandschutzsysteme/jobs-api/main-listing.min.js",
+    "detail_template": "donau-widget",
+    "allowed_hosts": [
+      "cs-assets.b-ite.com",
+      "jobs.b-ite.com",
+      "bewerbung.systeex.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.systeex.de/de/stellenangebote.php",
+      "target": "https://cs-assets.b-ite.com/systeex-brandschutzsysteme/jobs-api/main-listing.min.js",
+      "method": "Employer page embeds systeex-brandschutzsysteme:main-listing. The linked listing loader https://static.b-ite.com/jobs-api/loader-v1/api-loader-v1.min.js selects this configuration, which loads the public v5 SDK. Read-only search with the published channel and filters, complete count and matching structured details. Do not assign subsidiary vacancies to the parent."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:52:51.085Z",
+    "terms_reviewed_at": "2026-12-25T14:52:51.085Z",
+    "terms_urls": [
+      "https://www.systeex.de/de/impressum.php"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Official recruitment widget. Individual role metadata only. Exclude original texts, applicant data, graphics and benefits. Validate employer, deadline, office and job identity on detail. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://cs-assets.b-ite.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:52:51.085Z",
+    "verified_at": "2026-12-25T14:52:51.085Z"
+  },
+  {
+    "id": "bliro-direct",
+    "company_id": "feed-2713b48c31e54ea6",
+    "ats": "ashby",
+    "board_identifier": "bliro",
+    "board_url": "https://jobs.ashbyhq.com/bliro",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/bliro",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.bliro.io/",
+      "target": "https://jobs.ashbyhq.com/bliro",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:52:51.085Z",
+    "terms_reviewed_at": "2026-12-25T14:52:51.085Z",
+    "terms_urls": [
+      "https://www.bliro.io/de/imprint",
+      "https://www.bliro.io/de/terms-and-conditions"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Bliro terms on SaaS product, customer data and support checked. No application or data extraction from SaaS. Only metadata of public recruiting feed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:52:51.085Z",
+    "verified_at": "2026-12-25T14:52:51.085Z"
+  },
+  {
+    "id": "avimedical-direct",
+    "company_id": "avimedical",
+    "ats": "greenhouse",
+    "board_identifier": "avimedical",
+    "board_url": "https://job-boards.eu.greenhouse.io/avimedical",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/avimedical/jobs?content=true",
+    "allowed_hosts": [
+      "boards-api.greenhouse.io",
+      "job-boards.eu.greenhouse.io"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.avimedical.com/en/jobs/",
+      "target": "https://job-boards.eu.greenhouse.io/avimedical",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T14:52:51.085Z",
+    "terms_reviewed_at": "2026-12-25T14:52:51.085Z",
+    "terms_urls": [
+      "https://www.avimedical.com/impressum/",
+      "https://www.avimedical.com/en/terms/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Portal imprint, usage conditions of medical services and separate public recruiting board checked. Use individual vacancy facts only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://boards-api.greenhouse.io/robots.txt",
+    "robots_reviewed_at": "2026-12-25T14:52:51.085Z",
+    "verified_at": "2026-12-25T14:52:51.085Z"
   }
 ]
