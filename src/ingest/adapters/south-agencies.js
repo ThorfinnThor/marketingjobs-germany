@@ -6,6 +6,14 @@ const label=x=>plain(x||'').replace(/[\u200b\u00ad]/g,'').replace(/\s+/g,' ').tr
 const visible=h=>h.replace(/<(script|svg|style)\b[^>]*>[\s\S]*?<\/\1>/gi,'');
 const fail=m=>{throw new PartialError('Agenturportal: '+m);};
 const profiles={
+ ajaska:{url:'https://ajaska.de/karriere/',city:'München',name:/Ajaska/,apply:/Jetzt bewerben/,
+   marker:/class="jobcard__title"/g,link:/class="jobcard__title">([^<]+)<\/div><div class="jobcard__meta"><span class="jobcard__chip is-live">Live<\/span><span class="jobcard__chip">München<\/span><span class="jobcard__chip">[^<]+<\/span><\/div><\/div><div class="jobcard__cta"><a href="([^"]+)"/g},
+ trustfactory:{url:'https://trustfactory.de/karriere/',city:'Mannheim',name:/Trustfactory/,employer:/^Trustfactory$/,apply:/Jetzt bewerben/,
+   marker:/class="kr-job"/g,link:/<a class="kr-job" href="([^"]+)"><span class="kr-job-dept">[^<]+<\/span><span class="kr-job-title">([^<]+)<\/span>/g},
+ tprime:{url:'https://www.tprime.de/karriere/',city:'Augsburg',name:/tprime/,employer:/^tprime IT GmbH$/,apply:/Jetzt bewerben, dein Lebenslauf reicht/,
+   marker:/<a href="\/karriere\/[^"]+" class="group flex flex-col gap-2/g,link:/<a href="(\/karriere\/[^"]+)" class="group flex flex-col gap-2[^"]+">\s*<span class="min-w-0">\s*<span class="block font-aeonik[^"]+">([^<]+)<\/span>/g},
+ dreikon:{url:'https://www.dreikon.de/agentur/karriere/',city:'Münster',name:/Werbeagentur Münster/,employer:/^DREIKON GmbH & Co\. KG$/,apply:/So sieht der Bewerbungsprozess/,
+   marker:/class="teaser--image-link"/g,link:/<a href="(https:\/\/www\.dreikon\.de\/agentur\/karriere\/[^"]+)" title="([^"]+)" class="teaser--image-link">/g},
  proficio:{url:'https://proficio.de/karriere/',city:'München',name:/Proficio/,apply:/Jetzt bewerben als/i,
    marker:/class="stretched-link inline focus-visible:outline-none"/g,link:/<a href="([^"]+)" class="stretched-link inline focus-visible:outline-none">([\s\S]*?)<\/a>/g},
  analyticaa:{url:'https://www.analyticaa.com/online-marketing-karriere/',city:'München',name:/AnalyticaA/i,employer:/^AnalyticaA( GmbH)?$/,apply:/jetzt bewerben/i,
@@ -29,10 +37,11 @@ export function southAgencyCards(html,s){
  if(!p.name.test(label(h.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]))||
     !h.includes('</html>')||/rel="next"|weitere Stellen laden|mehr Stellen anzeigen/i.test(h))fail('Liste nicht bestätigt');
  const cards=[...h.matchAll(p.link)].map(([,href,text])=>{
+   if(s.company_id==='ajaska')[text,href]=[href,text];
    const url=new URL(decode(href),p.url),id=url.pathname.split('/').filter(Boolean).at(-1);
    const title=label(text);
    if(!title||!id||ids.has(id)||url.origin!==new URL(p.url).origin||url.search||url.hash||url.username||url.password||
-      !/^\/(?:karriere\/|jobs?\/)?[a-z0-9-]+\/?$/.test(url.pathname))fail('Stellenkarte geändert');
+      !/^\/(?:(?:agentur\/)?karriere\/|jobs?\/)?[a-z0-9-]+\/?$/.test(url.pathname))fail('Stellenkarte geändert');
    ids.add(id);
    // Nakaryu's image grid has slugs only. Use these for selection, never as job titles.
    return {id,title:s.company_id==='nakaryu'?title.replaceAll('-',' '):title,url:url.href};
@@ -43,6 +52,10 @@ export function southAgencyCards(html,s){
 
 function sections(company,id,t){
  const formats={
+   ajaska:/Das sind deine Aufgaben (.+?) Das erwarten wir von dir (.+?) (?:Nice to have|Deine Bewerbung|Tech-Stack)/,
+   tprime:/Was sind deine Aufgaben\? (.+?) Was bringst du mit\? (.+?) Was bieten wir dir\?/,
+   trustfactory:/Deine Aufgaben (.+?) Dein Profil Passt du zu uns\? Das bringst du mit (.+?) Warum Trustfactory/,
+   dreikon:/(?:Deine Aufgaben als|So läuft deine 12-monatige Ausbildung als) (.+?) (?:Dir fehlt es noch an Erfahrung.+? )?Das bringst du mit (.+?) So sieht der Bewerbungsprozess/,
    proficio:/Deine Aufgaben (.+?) Deine Qualifikationen (.+?) Was wir bieten/,
    echomotion:/Deine Aufgaben (.+?) Dein Profil (.+?) Was wir bieten/,
    nakaryu:/Deine Aufgaben im Praktikum (.+?) Was du mitbringst (.+?) Was dich erwartet/,
@@ -66,15 +79,28 @@ export function southAgencyJob(html,card,s){
     .flatMap(m=>{const x=JSON.parse(m[1]);return x['@graph']||x;}).filter(j=>j['@type']==='JobPosting');
  const j=records[0],address=j?.jobLocation?.address;
  if((canonical||j?.url)!==card.url||j?.url&&j.url!==card.url)fail('Detailziel unbestätigt');
- let title=card.title;
- if(company==='proficio'){
+ let title=card.title,verified_agency,employment;
+ if(company==='ajaska'){
+   const work=t.match(/Aktiv · live 📍 München (Vollzeit|Werkstudent|Praktikum)(?: · vor Ort)? (Ajaska GmbH|Einfach zum Angebot GmbH) /);
+   if(records.length||heading!==title||!work||!h.includes('mailto:jobs@ajaska.de')||!s.agency_companies?.[work[2]])fail('Ajaska: Status oder Gesellschaft');
+   [,employment,verified_agency]=work;
+ }else if(company==='proficio'){
    if(records.length||heading!==title||!t.includes('Ort: München')||!h.includes('mailto:'))fail('Proficio: Titel oder Ort');
  }else{
    if(records.length!==1||!p.employer.test(j.hiringOrganization?.name)||!j.title||address?.addressLocality!==p.city||
       !['DE','Deutschland'].includes(address.addressCountry)||!Number.isFinite(Date.parse(j.datePosted))||
       (j.validThrough&&!Number.isFinite(Date.parse(j.validThrough))))fail('Stellen-Metadaten prüfen');
    const schema=label(j.title);
-   if(company==='analyticaa'){
+   if(company==='trustfactory'){
+     if(!heading.endsWith(title)||schema!==title||!j.validThrough||!h.includes('<form')||!t.match(/Standort (?:Raum )?Mannheim/))fail('Trustfactory: Bewerbung');
+   }else if(company==='tprime'){
+     if(heading!==title||schema!==title||!t.includes('Standort Augsburg')||!h.includes('mailto:'))fail('tprime: Standort');
+   }else if(company==='dreikon'){
+     if(schema!==title||!(heading===title||title==='SEO / GEO Manager (m/w/d)'&&heading==='Senior SEO /GEO Manager (m/w/d)')||
+        !t.includes('in Münster')||!h.includes('<form'))fail('DREIKON: Titel');
+     title=heading;
+     if(Array.isArray(j.employmentType))employment=j.employmentType.includes('PART_TIME')?'Voll- oder Teilzeit':'Vollzeit';
+   }else if(company==='analyticaa'){
      // The employer uses SEA Manager in schema, SEA Consultant in the list and H1.
      if(!heading.startsWith(title)||schema!==title&&!(title==='SEA Consultant (m/w/d)'&&schema==='SEA Manager (m/w/d)'))fail('AnalyticaA: Titel');
    }else if(company==='purple-people'){
@@ -91,13 +117,16 @@ export function southAgencyJob(html,card,s){
  }
  return {id:card.id,title,url:card.url,locations:[{city:p.city,country:'DE'}],language:'de',
    date_posted:j?.datePosted||null,valid_through:j?.validThrough||null,
-   employment_type:company==='nakaryu'?'Praktikum':j?.employmentType==='FULL_TIME'||company==='properform'?'Vollzeit':null,
-   remote_type:/Arbeitsmodell: hybrid|hybrides Arbeiten möglich/i.test(t)?'Hybrid':null,
+   ...(verified_agency?{verified_agency}:{}),
+   employment_type:employment||(company==='nakaryu'?'Praktikum':j?.employmentType==='FULL_TIME'||company==='properform'?'Vollzeit':null),
+   remote_type:j?.jobLocationType==='TELECOMMUTE'?'Remote':/Arbeitsmodell: hybrid|hybrides Arbeiten möglich/i.test(t)?'Hybrid':null,
    description:sections(company,card.id,t)};
 }
 export async function fetchSouthAgency(s,client,response,robots){
  const cards=southAgencyCards(response.body,s),jobs=[];
  for(const card of cards.filter(c=>shouldFetchMarketingDetail(c.title))){
+   // This apprenticeship is for phone sales, as stated on tprime's card.
+   if(s.company_id==='tprime'&&card.id==='ausbildung-kaufmann-dialogmarketing')continue;
    await robots(s,card.url);
    jobs.push(southAgencyJob((await client.get(card.url,{hosts:s.allowed_hosts})).body,card,s));
  }

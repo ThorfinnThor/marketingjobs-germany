@@ -4,7 +4,8 @@ import { locations, germanyEligible, explicitGermanRemote } from './geo.js';
 
 export function normalizeJob(raw, source, now = new Date().toISOString()) {
   if(raw.verified_agency){
-    if(source.detail_template!=='fischerappelt-group'||!Object.hasOwn(source.agency_companies,raw.verified_agency))
+    const ajaska=source.detail_template==='agency-south'&&source.company_id==='ajaska';
+    if((source.detail_template!=='fischerappelt-group'&&!ajaska)||!Object.hasOwn(source.agency_companies||{},raw.verified_agency))
       throw new Error('Ungeprüfte Agenturzuordnung');
     source={...source,company_id:source.agency_companies[raw.verified_agency]};
   }

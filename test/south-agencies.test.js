@@ -2,8 +2,29 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {southAgencyCards,southAgencyJob,fetchSouthAgency} from '../src/ingest/adapters/south-agencies.js';
 import {normalizeJob} from '../src/lib/normalize.js';
+import {classify} from '../src/lib/taxonomy.js';
 
 const endpoint='https://www.analyticaa.com/online-marketing-karriere/';
+test('Content and general marketing require actual duties, never qualifications alone',()=>{
+  const tasks='Aufgabenbereich:\nSocial Media mit Redaktionsplänen, Auswertung der Performance. Abstimmung mit der Performance-Agentur zu CTR und Conversion.';
+  for(const name of ['Praktikant Content Creation','Werkstudent Marketing','Videographer & Social Content Producer']){
+    assert.equal(classify(name,tasks).decision,'publish');
+    assert.notEqual(classify(name,tasks.replace(':\n',':\nOrganisation.\nVoraussetzungen:\n')).decision,'publish');
+  }
+});
+test('Ajaska requires a live Munich card, application and verified hiring company',()=>{
+  const endpoint='https://ajaska.de/karriere/',title='Online Marketing Manager (m/w/d)';
+  const source={company_id:'ajaska',id:'ajaska-test',board_url:endpoint,endpoint,detail_template:'agency-south',agency_companies:{'Einfach zum Angebot GmbH':'einfach-zum-angebot'}};
+  const list='<html><title>Ajaska</title><div class="jobcard__title">'+title+'</div><div class="jobcard__meta"><span class="jobcard__chip is-live">Live</span><span class="jobcard__chip">München</span><span class="jobcard__chip">Vollzeit</span></div></div><div class="jobcard__cta"><a href="/karriere/ads/">Ansehen</a></div></html>';
+  const [tile]=southAgencyCards(list,source);
+  const html='<html><link rel="canonical" href="'+endpoint+'ads/"><h1>'+title+'</h1>Aktiv · live 📍 München Vollzeit Einfach zum Angebot GmbH Das sind deine Aufgaben Planung und Monitoring von Google Ads Kampagnen. Das erwarten wir von dir Erfahrung im Bereich SEA. Tech-Stack Jetzt bewerben <a href="mailto:jobs@ajaska.de">Bewerbung</a></html>';
+  const raw=southAgencyJob(html,tile,source);
+  assert.equal(normalizeJob(raw,source).company_id,'einfach-zum-angebot');
+  assert.throws(()=>normalizeJob(raw,{...source,company_id:'other'}));
+  assert.throws(()=>southAgencyCards(list.replace('Live','Old'),source));
+  for(const t of ['Aktiv','mailto','Einfach zum Angebot GmbH','München'])
+    assert.throws(()=>southAgencyJob(html.replace(t,'X'),tile,source));
+});
 const s={company_id:'analyticaa',id:'example',board_url:endpoint,endpoint};
 const title='SEA Consultant (m/w/d)',url='https://www.analyticaa.com/sea-consultant-ads/';
 const list='<html><title>AnalyticaA Karriere</title><a class="job" href="'+url+'"><span>'+title+'</span></a></html>';

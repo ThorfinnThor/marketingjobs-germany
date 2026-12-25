@@ -27,11 +27,11 @@ export const categories = [
 export function roleTasks(description) {
   const text = plain(description);
   const start = /(?:your (?:responsibilities|tasks|mission|role)|what you(?:'|’)ll do|what you will do|the role|deine? (?:aufgaben?|rolle|mission|job\b)|in dieser rolle wirst du|in this role,? you will|ihre aufgaben|das erwartet dich|aufgaben\s*:|was dich (?:bei uns )?erwartet|was zu tun ist|was erwartet dich bei uns|was du bei uns machst|wo du mit anpacken)/i.exec(text);
-  const heading = start||/(?:^|\n)\s*(?:Aufgaben|(?:Key )?Responsibilities|Dein Aufgabenbereich|Deine Tätigkeiten|Das sind deine Aufgaben|So sieht dein Aufgabenbereich aus|Was du machst|Was du bewegst|Was du tust)\s*:?\s*(?=\n|$)/i.exec(text);
+  const heading = start||/(?:^|\n)\s*(?:Aufgaben|(?:Key )?Responsibilities|(?:Dein )?Aufgabenbereich|Deine Tätigkeiten|Das sind deine Aufgaben|So sieht dein Aufgabenbereich aus|Was du machst|Was du bewegst|Was du tust)\s*:?\s*(?=\n|$)/i.exec(text);
   if(!heading)return '';
   const rest = text.slice(heading.index + heading[0].length);
   const end = /(?:about us|über uns|was wir bieten|what we offer|dein profil|darum (?:du|wir)|was benötigst du|what you need|was wir von dir erwarten|was solltest du mitbringen|was du mitbringst|das bringst du mit|what you bring|what you(?:'|’)ll bring|about you|your profile|your qualifications|\n\s*qualifications\s*:?(?=\s*\n)|benefits|about the company)/i.exec(rest);
-  return rest.slice(0, end?.index ?? 6500);
+  return rest.slice(0, end?.index ?? 6500).split(/\n\s*Voraussetzungen\s*:?\s*(?=\n|$)/i)[0];
 }
 
 export function classify(title, description = '') {
@@ -53,7 +53,11 @@ export function classify(title, description = '') {
   const titleHits = categories.filter(c => c.pattern.test(t) && (c.id!=='crm-lifecycle'||/\bCRM\b|(?:customer|user|marketing|email) lifecycle|lifecycle marketing|retention marketing/i.test(t)));
   if(/\bcontent\s*&\s*pr\b/i.test(t)&&/social media/i.test(tasks)&&/newsletter/i.test(tasks)&&/website/i.test(tasks))
     titleHits.push(categories.find(c=>c.id==='content-marketing'));
-  if(/\bcontent creation\b/i.test(t)&&/\bbrands?\b/i.test(tasks)&&/social|tiktok|instagram/i.test(tasks))
+  const editorialPerformance=/Redaktionspl[aä]n/i.test(tasks)&&/Auswertung der Performance/i.test(tasks)&&/social media/i.test(tasks);
+  if(/\bsocial content producer\b/i.test(t)&&/social.media/i.test(tasks)&&/performance.agentur/i.test(tasks)&&
+      /\bCTR\b/i.test(tasks)&&/conversion/i.test(tasks))
+    titleHits.push(categories.find(c=>c.id==='content-marketing'));
+  if(/\bcontent creation\b/i.test(t)&&(editorialPerformance||/\bbrands?\b/i.test(tasks)&&/social|tiktok|instagram/i.test(tasks)))
     titleHits.push(categories.find(c=>c.id==='content-marketing'));
   if(/\bpartnership management\b/i.test(t)&&/brand knowledge & activation/i.test(t)&&
      /sponsoring/i.test(tasks)&&/markenkampagnen/i.test(tasks)&&/aktivierung/i.test(tasks))
@@ -115,6 +119,7 @@ export function extractSkills(title, description) {
   });
 }
 export function shouldFetchMarketingDetail(title) {
+  if(/^Praktikant(?:in)? Content Creation\b/i.test(title))return true;
   if(/sales support\s*&\s*marketingkommunikation/i.test(title))return true;
   const result=classify(title);
   if(result.decision!=='reject')return true;
