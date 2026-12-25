@@ -22001,5 +22001,212 @@
     "robots_reviewed_at": "2026-12-25T23:12:43.556Z",
     "verified_at": "2026-12-25T23:12:43.556Z",
     "focus_fulltime": true
+  },
+  {
+    "id": "beyond-products-direct",
+    "company_id": "beyond-products",
+    "ats": "native-approved",
+    "detail_template": "south-acquisition",
+    "board_identifier": "beyond-products",
+    "board_url": "https://beyond-products.de/karriere",
+    "endpoint": "https://beyond-products.de/karriere",
+    "allowed_hosts": [
+      "beyond-products.de"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://beyond-products.de/karriere",
+      "target": "https://beyond-products.de/karriere",
+      "method": "Direct careers list links to reviewed role pages. Require current list membership, exact job headings, explicit full-time evidence, location, active application route and duties. No external tenant guessed."
+    },
+    "endpoint_verified_at": "2026-12-25T23:22:29.039Z",
+    "terms_reviewed_at": "2026-12-25T23:22:29.039Z",
+    "terms_urls": [
+      "https://beyond-products.de/impressum"
+    ],
+    "terms_review_method": "Imprint checked. Protected texts and media excluded. Direct first-party facts only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://beyond-products.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:22:29.039Z",
+    "verified_at": "2026-12-25T23:22:29.039Z",
+    "focus_fulltime": true
+  },
+  {
+    "id": "lang-consulting-direct",
+    "company_id": "feed-75c2585bb415e951",
+    "ats": "native-approved",
+    "detail_template": "south-acquisition",
+    "board_identifier": "feed-75c2585bb415e951",
+    "board_url": "https://www.langconsulting.de/karriere",
+    "endpoint": "https://www.langconsulting.de/karriere",
+    "allowed_hosts": [
+      "www.langconsulting.de"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.langconsulting.de/karriere",
+      "target": "https://www.langconsulting.de/karriere",
+      "method": "Direct careers list links to reviewed role pages. Require current list membership, exact job headings, explicit full-time evidence, location, active application route and duties. No external tenant guessed."
+    },
+    "endpoint_verified_at": "2026-12-25T23:22:29.039Z",
+    "terms_reviewed_at": "2026-12-25T23:22:29.039Z",
+    "terms_urls": [
+      "https://www.langconsulting.de/impressum",
+      "https://www.langconsulting.de/agb"
+    ],
+    "terms_review_method": "Imprint and customer terms checked. Respect private page copying limitation. No page or text copies. Only employment facts with own role labels and original links. Employer career entries selected over a third-party feed without a confirmed link. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://www.langconsulting.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:22:29.039Z",
+    "verified_at": "2026-12-25T23:22:29.039Z",
+    "focus_fulltime": true
+  },
+  {
+    "id": "growsta-direct",
+    "company_id": "growsta",
+    "ats": "native-approved",
+    "detail_template": "south-acquisition",
+    "board_identifier": "growsta",
+    "board_url": "https://growsta.de/karriere/",
+    "endpoint": "https://growsta.de/karriere/",
+    "allowed_hosts": [
+      "growsta.de"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://growsta.de/karriere/",
+      "target": "https://growsta.de/karriere/",
+      "method": "Direct careers list links to reviewed role pages. Require current list membership, exact job headings, explicit full-time evidence, location, active application route and duties. No external tenant guessed."
+    },
+    "endpoint_verified_at": "2026-12-25T23:22:29.039Z",
+    "terms_reviewed_at": "2026-12-25T23:22:29.039Z",
+    "terms_urls": [
+      "https://growsta.de/impressum/"
+    ],
+    "terms_review_method": "German site imprint reviewed. Growsta brand of Amoenitas d.o.o. No full text reuse. Remote country confirmed from applicantLocationRequirements, not company address. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://growsta.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:22:29.039Z",
+    "verified_at": "2026-12-25T23:22:29.039Z",
+    "focus_fulltime": true
+  },
+  {
+    "id": "wirduzen-direct",
+    "company_id": "wirduzen",
+    "ats": "native-approved",
+    "detail_template": "south-acquisition",
+    "board_identifier": "wirduzen",
+    "board_url": "https://wirduzen.de/karriere/",
+    "endpoint": "https://wirduzen.de/karriere/",
+    "allowed_hosts": [
+      "wirduzen.de"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://wirduzen.de/karriere/",
+      "target": "https://wirduzen.de/karriere/",
+      "method": "Direct careers list links to reviewed role pages. Require current list membership, exact job headings, explicit full-time evidence, location, active application route and duties. No external tenant guessed."
+    },
+    "endpoint_verified_at": "2026-12-25T23:22:29.039Z",
+    "terms_reviewed_at": "2026-12-25T23:22:29.039Z",
+    "terms_urls": [
+      "https://wirduzen.de/impressum/"
+    ],
+    "terms_review_method": "Imprint checked. Page copies restricted to private use. Only structured machine-readable JobPosting facts with independent role name, no website copies or original content. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://wirduzen.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:22:29.039Z",
+    "verified_at": "2026-12-25T23:22:29.039Z",
+    "focus_fulltime": true
+  },
+  {
+    "id": "everlast-consulting-direct",
+    "company_id": "everlast-consulting",
+    "ats": "native-approved",
+    "detail_template": "south-acquisition",
+    "board_identifier": "everlast-consulting",
+    "board_url": "https://career.kiberatung.de/karriere",
+    "endpoint": "https://career.kiberatung.de/karriere",
+    "allowed_hosts": [
+      "career.kiberatung.de",
+      "everlastconsulting.jobs.personio.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://career.kiberatung.de/karriere",
+      "target": "https://career.kiberatung.de/karriere",
+      "method": "Company site links career.kiberatung.de. Its rendered remote marketing list links to the role page with the same Personio position ID as the verified DE posting. Require the exact full-time card, role and application option on the employer site."
+    },
+    "endpoint_verified_at": "2026-12-25T23:22:29.039Z",
+    "terms_reviewed_at": "2026-12-25T23:22:29.039Z",
+    "terms_urls": [
+      "https://kiberatung.de/impressum/",
+      "https://kiberatung.de/agb"
+    ],
+    "terms_review_method": "Imprint and customer terms checked including public web reading of terms. Website page copying restriction. Only structured vacancy facts and own label, no page copy, creative assets or descriptions. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://career.kiberatung.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:22:29.039Z",
+    "verified_at": "2026-12-25T23:22:29.039Z",
+    "focus_fulltime": true,
+    "location_evidence": [
+      {
+        "job_id": "1506500",
+        "label": "Remote",
+        "country": "DE",
+        "city": null,
+        "region": null,
+        "verified_at": "2026-12-25T23:00:25.036Z",
+        "evidence_url": "https://everlastconsulting.jobs.personio.com/job/1506500",
+        "reason": "JobPosting.jobLocation.address confirms this German location for this exact position."
+      }
+    ]
+  },
+  {
+    "id": "everdrop-direct",
+    "company_id": "feed-2b79d024dcccb9e3",
+    "ats": "recruitee",
+    "board_identifier": "everdrop",
+    "board_url": "https://everdrop.recruitee.com/",
+    "endpoint": "https://everdrop.recruitee.com/api/offers.xml",
+    "allowed_hosts": [
+      "everdrop.recruitee.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.everdrop.de/about-us/jobs",
+      "target": "https://everdrop.recruitee.com/",
+      "method": "Verified the rendered Recruitee widget on the official careers page. Paid Social in Munich carries offer 2185033, identical to the Recruitee XML and live public vacancy."
+    },
+    "endpoint_verified_at": "2026-12-25T23:22:29.039Z",
+    "terms_reviewed_at": "2026-12-25T23:22:29.039Z",
+    "terms_urls": [
+      "https://www.everdrop.de/policies/legal-notice",
+      "https://www.everdrop.de/policies/terms-of-service"
+    ],
+    "terms_review_method": "Imprint and consumer shop terms reviewed. Public ATS metadata only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://everdrop.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:22:29.039Z",
+    "verified_at": "2026-12-25T23:22:29.039Z",
+    "focus_fulltime": true
   }
 ]

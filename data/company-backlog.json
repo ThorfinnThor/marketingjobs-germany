@@ -8566,20 +8566,57 @@
   },
   {
     "company_id": "everlast-consulting",
-    "name": "Everlast Consulting",
-    "careers_url": "https://www.everlastconsulting.de/karriere",
-    "verified_at": "2026-10-27T14:11:16.193Z",
-    "status": "held-policy",
-    "reason": "Explicit private/noncommercial page-copy restriction; not automated.",
-    "blockers": [
-      "explicit_use_restriction"
-    ],
+    "name": "Everlast Consulting GmbH",
+    "careers_url": "https://career.kiberatung.de/karriere",
+    "verified_at": "2026-12-25T23:22:29.039Z",
+    "status": "active_metadata_only",
+    "blockers": [],
     "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:22:29.039Z",
       "urls": [
-        "https://www.everlastconsulting.de/impressum"
+        "https://kiberatung.de/impressum/",
+        "https://kiberatung.de/agb"
       ],
-      "reviewed_at": "2026-10-27T14:11:16.193Z",
-      "note": "Explicit private/noncommercial page-copy restriction; not automated."
+      "review_method": "Imprint and customer terms checked including public web reading of terms. Website page copying restriction. Only structured vacancy facts and own label, no page copy, creative assets or descriptions. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "previous_review": {
+      "status": "held-policy",
+      "blockers": [
+        "explicit_use_restriction"
+      ],
+      "reason": "Explicit private/noncommercial page-copy restriction; not automated.",
+      "verified_at": "2026-10-27T14:11:16.193Z"
+    },
+    "employer_type": "consulting",
+    "official_website": "https://kiberatung.de/",
+    "ats": "native-approved",
+    "board_identifier": "everlast-consulting",
+    "board_url": "https://career.kiberatung.de/karriere",
+    "endpoint": "https://career.kiberatung.de/karriere",
+    "source_id": "everlast-consulting-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://career.kiberatung.de/karriere",
+      "target": "https://career.kiberatung.de/karriere",
+      "method": "Company site links career.kiberatung.de. Its rendered remote marketing list links to the role page with the same Personio position ID as the verified DE posting. Require the exact full-time card, role and application option on the employer site."
+    },
+    "endpoint_verified": true,
+    "publication_mode": "metadata-only-approved",
+    "requires_current_marketing_job": false,
+    "robots": {
+      "url": "https://career.kiberatung.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Biberach an der Riß registered address. Remote country DE from employer FAQ and posting 1506500 only. No office inferred.",
+      "url": "https://career.kiberatung.de/karriere"
+    },
+    "example_role": {
+      "title": "Performance Marketing – Paid Ads",
+      "evidence_url": "https://career.kiberatung.de/performance-marketer-v2",
+      "status": "checked listing"
     }
   },
   {
@@ -41465,6 +41502,238 @@
     "example_role": {
       "title": "Performance Marketing – SEA",
       "evidence_url": "https://allnatura-vertriebs-gmbh-co-kg.jobs.personio.com/job/2332116",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "beyond-products",
+    "name": "beyond products GmbH",
+    "employer_type": "ecommerce",
+    "official_website": "https://beyond-products.de/",
+    "careers_url": "https://beyond-products.de/karriere",
+    "ats": "native-approved",
+    "board_identifier": "beyond-products",
+    "board_url": "https://beyond-products.de/karriere",
+    "endpoint": "https://beyond-products.de/karriere",
+    "source_id": "beyond-products-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://beyond-products.de/karriere",
+      "target": "https://beyond-products.de/karriere",
+      "method": "Direct careers list links to reviewed role pages. Require current list membership, exact job headings, explicit full-time evidence, location, active application route and duties. No external tenant guessed."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:22:29.039Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:22:29.039Z",
+      "urls": [
+        "https://beyond-products.de/impressum"
+      ],
+      "review_method": "Imprint checked. Protected texts and media excluded. Direct first-party facts only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://beyond-products.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ravensburg, Baden-Württemberg",
+      "url": "https://beyond-products.de/karriere"
+    },
+    "example_role": {
+      "title": "Performance Marketing – E-Commerce",
+      "evidence_url": "https://beyond-products.de/karriere/performance-marketing-manager",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "feed-75c2585bb415e951",
+    "name": "Lang Consulting GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.langconsulting.de/",
+    "careers_url": "https://www.langconsulting.de/karriere",
+    "ats": "native-approved",
+    "board_identifier": "feed-75c2585bb415e951",
+    "board_url": "https://www.langconsulting.de/karriere",
+    "endpoint": "https://www.langconsulting.de/karriere",
+    "source_id": "lang-consulting-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.langconsulting.de/karriere",
+      "target": "https://www.langconsulting.de/karriere",
+      "method": "Direct careers list links to reviewed role pages. Require current list membership, exact job headings, explicit full-time evidence, location, active application route and duties. No external tenant guessed."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:22:29.039Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:22:29.039Z",
+      "urls": [
+        "https://www.langconsulting.de/impressum",
+        "https://www.langconsulting.de/agb"
+      ],
+      "review_method": "Imprint and customer terms checked. Respect private page copying limitation. No page or text copies. Only employment facts with own role labels and original links. Employer career entries selected over a third-party feed without a confirmed link. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.langconsulting.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Freiburg im Breisgau, Baden-Württemberg",
+      "url": "https://www.langconsulting.de/karriere"
+    },
+    "example_role": {
+      "title": "Performance Marketing – SEA",
+      "evidence_url": "https://www.langconsulting.de/karriere/performance-marketer--in-vollzeit-m-w-d",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "growsta",
+    "name": "Growsta",
+    "employer_type": "agency",
+    "official_website": "https://growsta.de/",
+    "careers_url": "https://growsta.de/karriere/",
+    "ats": "native-approved",
+    "board_identifier": "growsta",
+    "board_url": "https://growsta.de/karriere/",
+    "endpoint": "https://growsta.de/karriere/",
+    "source_id": "growsta-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://growsta.de/karriere/",
+      "target": "https://growsta.de/karriere/",
+      "method": "Direct careers list links to reviewed role pages. Require current list membership, exact job headings, explicit full-time evidence, location, active application route and duties. No external tenant guessed."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:22:29.039Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:22:29.039Z",
+      "urls": [
+        "https://growsta.de/impressum/"
+      ],
+      "review_method": "German site imprint reviewed. Growsta brand of Amoenitas d.o.o. No full text reuse. Remote country confirmed from applicantLocationRequirements, not company address. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://growsta.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Employer lists a Stuttgart location, position is DACH remote with DE explicitly listed. No inferred city.",
+      "url": "https://growsta.de/karriere/"
+    },
+    "example_role": {
+      "title": "Senior SEA – Google Ads und Meta Ads",
+      "evidence_url": "https://growsta.de/karriere/senior-sea-manager/",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "wirduzen",
+    "name": "WIRDUZEN.DIGITAL GmbH",
+    "employer_type": "agency",
+    "official_website": "https://wirduzen.de/",
+    "careers_url": "https://wirduzen.de/karriere/",
+    "ats": "native-approved",
+    "board_identifier": "wirduzen",
+    "board_url": "https://wirduzen.de/karriere/",
+    "endpoint": "https://wirduzen.de/karriere/",
+    "source_id": "wirduzen-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://wirduzen.de/karriere/",
+      "target": "https://wirduzen.de/karriere/",
+      "method": "Direct careers list links to reviewed role pages. Require current list membership, exact job headings, explicit full-time evidence, location, active application route and duties. No external tenant guessed."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:22:29.039Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:22:29.039Z",
+      "urls": [
+        "https://wirduzen.de/impressum/"
+      ],
+      "review_method": "Imprint checked. Page copies restricted to private use. Only structured machine-readable JobPosting facts with independent role name, no website copies or original content. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://wirduzen.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Gößweinstein, Bayern",
+      "url": "https://wirduzen.de/karriere/"
+    },
+    "example_role": {
+      "title": "Performance Marketing – Industrie",
+      "evidence_url": "https://wirduzen.de/karriere/performance-marketing/",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "feed-2b79d024dcccb9e3",
+    "name": "everdrop GmbH",
+    "employer_type": "consumer_brand",
+    "official_website": "https://www.everdrop.de/",
+    "careers_url": "https://www.everdrop.de/about-us/jobs",
+    "ats": "recruitee",
+    "board_identifier": "everdrop",
+    "board_url": "https://everdrop.recruitee.com/",
+    "endpoint": "https://everdrop.recruitee.com/api/offers.xml",
+    "source_id": "everdrop-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.everdrop.de/about-us/jobs",
+      "target": "https://everdrop.recruitee.com/",
+      "method": "Verified the rendered Recruitee widget on the official careers page. Paid Social in Munich carries offer 2185033, identical to the Recruitee XML and live public vacancy."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:22:29.039Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:22:29.039Z",
+      "urls": [
+        "https://www.everdrop.de/policies/legal-notice",
+        "https://www.everdrop.de/policies/terms-of-service"
+      ],
+      "review_method": "Imprint and consumer shop terms reviewed. Public ATS metadata only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://everdrop.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München, Bayern",
+      "url": "https://www.everdrop.de/about-us/jobs"
+    },
+    "example_role": {
+      "title": "Paid Social und Analytics",
+      "evidence_url": "https://everdrop.recruitee.com/o/paid-social-analytics-manager-mwd",
       "status": "checked listing"
     }
   }

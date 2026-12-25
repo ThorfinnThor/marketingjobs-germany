@@ -6748,6 +6748,19 @@
     "error": null,
     "detail_cache": {}
   },
+  "beyond-products-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:22:29.152Z",
+    "last_success": "2026-12-25T23:22:29.152Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 1,
+    "observed_ids": [
+      "performance"
+    ],
+    "processing_version": "02983f7bc87ccbc7e33821a0540167fd075c01f63c23c7b130fa0f1011ba02de",
+    "error": null
+  },
   "bike-components-personio-html": {
     "status": "complete",
     "last_attempt": "2026-12-25T10:27:04.535Z",
@@ -11403,6 +11416,39 @@
     "last_modified": null,
     "error": null
   },
+  "everdrop-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:22:29.152Z",
+    "last_success": "2026-12-25T23:22:29.152Z",
+    "complete_snapshot": true,
+    "raw_count": 6,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2885557",
+      "2843212",
+      "2726278",
+      "2633443",
+      "2619317",
+      "2185033"
+    ],
+    "processing_version": "7677ee794400373c682e9fc87b071957acd66eb8a044c1a2d03bd0d739bd4bea",
+    "etag": null,
+    "last_modified": null,
+    "error": null
+  },
+  "everlast-consulting-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:22:29.152Z",
+    "last_success": "2026-12-25T23:22:29.152Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 1,
+    "observed_ids": [
+      "1506500"
+    ],
+    "processing_version": "5de1efb63e37a2dc3f2be62f53594c45221bc5ae7003f0b04eb0c63af1d7a336",
+    "error": null
+  },
   "every-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:09:18.001Z",
@@ -12928,6 +12974,19 @@
     "processing_version": "1da00a2482ed8088138bc45304aa032f1f06ca5bcb19ed2c27d0655d46b177e1",
     "etag": null,
     "last_modified": null,
+    "error": null
+  },
+  "growsta-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:22:29.152Z",
+    "last_success": "2026-12-25T23:22:29.152Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 1,
+    "observed_ids": [
+      "sea"
+    ],
+    "processing_version": "6c0f1d08c762fb0a6ad6f6e4d9d787b4e72aa7706502470a7b163b7f7fa192c2",
     "error": null
   },
   "gruma-direct": {
@@ -15859,6 +15918,20 @@
         "verified_at": "2026-12-25T21:02:33.399Z"
       }
     }
+  },
+  "lang-consulting-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:22:29.152Z",
+    "last_success": "2026-12-25T23:22:29.152Z",
+    "complete_snapshot": true,
+    "raw_count": 2,
+    "accepted_count": 2,
+    "observed_ids": [
+      "sea",
+      "email"
+    ],
+    "processing_version": "9254fd2365b5b65a8da75156fbcce377b45686d5f031a752d0c786a580640b19",
+    "error": null
   },
   "laserhub-direct": {
     "status": "complete",
@@ -27088,6 +27161,19 @@
     "last_modified": null,
     "error": null,
     "detail_cache": {}
+  },
+  "wirduzen-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:22:29.152Z",
+    "last_success": "2026-12-25T23:22:29.152Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 1,
+    "observed_ids": [
+      "performance"
+    ],
+    "processing_version": "2389f7da7df1125e7ff02724dd91265f14e0d37d97a5b2bb04226b3a8f2ff3d4",
+    "error": null
   },
   "wob-direct": {
     "status": "complete",
