@@ -4,7 +4,7 @@ Die Laufzeitmessungen stammen vom 25.12.2026. Die historischen Preisbeispiele
 vom 27.10.2026 sind keine Prüfung der Cloudflare- oder GitHub-Rechnung.
 
 Die App speichert ihre geprüften Jobs, Firmen und Quellen als JSON-Snapshots im
-privaten GitHub-Repository. GitHub Actions importiert täglich um 03:17, 06:17, 09:17, 12:17, 15:17 und 21:17 UTC jeweils eine eigene Quellengruppe,
+privaten GitHub-Repository. GitHub Actions importiert täglich um 03:17, 06:17, 09:17, 12:17, 15:17, 18:17 und 21:17 UTC jeweils eine eigene Quellengruppe,
 prüft und versioniert Änderungen und baut vollständige HTML-Seiten sowie einen
 kleinen JSON-Suchindex. Cloudflare veröffentlicht ausschließlich `dist/` als
 Workers Static Assets, ohne Worker-Script, SSR, Datenbank oder Storage-Bindings.
@@ -19,32 +19,36 @@ Das sagt nichts über andere kostenpflichtige Dienste im selben Konto aus.
 
 Die Free-Grenzen liegen bei 20.000 Dateien pro Worker-Version und 25 MiB pro
 Datei. Der aktuelle Build liegt weit darunter; gemessene Dateianzahl und Bytes
-stehen in `measurements.json`. Bei stark wachsender Stellenzahl wird die
+stehen in `employer-onboarding-2026-12-25-r4-measurements.json`. Bei stark wachsender Stellenzahl wird die
 Dateianzahl geprüft; das Suchindex-Budget von 500 KB gzip wird bereits im Build
 erzwungen. JSON-Dateien zählen als statische Assets ebenso wie HTML und CSS.
 
 ## GitHub Actions
 
-Im [dritten Messlauf am 25.12.2026](employer-onboarding-2026-12-25-r3.md)
-waren 458 von 523 Quellen fällig. Sechs lokale Importe benötigten zusammen
-1.362 HTTP-Abrufe in 517,117 Sekunden. Eine vollständige Traversierung von
-Arbeitnow war bereits erfolgt und wurde am selben UTC-Tag nicht wiederholt.
-Sieben später ergänzte Quellen benötigten beim Erstimport zusammen weitere
-14 Abrufe in 3,945 Sekunden. Arbeitnow ist jetzt der Gruppe um 12:17 UTC
-zugeordnet, damit sein nächster Lauf neben den übrigen Abrufen Platz hat.
+Im [vierten Messlauf am 25.12.2026](employer-onboarding-2026-12-25-r4.md)
+verarbeiteten sieben lokale Importe 558 fällige Quellen von 624. Alle antworteten
+erfolgreich. 64 leere Listen waren noch nicht fällig. Jobicy und Arbeitnow wurden
+innerhalb ihres Aktualisierungsintervalls kein zweites Mal abgerufen.
+Die Messung umfasste 1.617 Abrufe in 596,319 Sekunden. Die 10 anschließend
+ergänzten Quellen benötigten beim erfolgreichen Erstimport separat 36 Abrufe in
+20,974 Sekunden.
 
-517,117 Sekunden pro Tagesmessung ergeben auf 30 Tage hochgerechnet
-258,56 Minuten reine Importzeit. Die elf Veröffentlichungen aus dieser
-Runde brauchten im Median 30 Sekunden für die Snapshot-Prüfung ohne Import
-und 28 Sekunden im Deploy-Job. Addiert man die 30 Sekunden einmal je
-Import, zählt je einen Deploy-Job dazu und rundet jeden Job einzeln auf
-volle Minuten auf, ergibt das 630 Runner-Minuten pro 30 Tage. Separat
-entfallen nach derselben Rundung 22 Minuten auf die elf Code-Veröffentlichungen.
+Die reine Importzeit ergibt hochgerechnet 298,16 Minuten in 30 Tagen.
+Mit einem täglichen Zuschlag in Höhe der gemessenen späteren Erstimporte
+wären es 308,65 Minuten. Das ist eine Projektion. Ein vollständiger
+Arbeitnow-Durchlauf, rotierende leere Portale und Cacheänderungen können die
+Dauer verändern.
 
-Die Projektion beschreibt den gemessenen Ablauf. Zusätzlich anfallende Seiten,
-die Rotation leerer Portale, ein vollständiger Arbeitnow-Lauf, spätere
-Ergänzungen, Pull Requests und Wiederholungen können den Verbrauch verändern.
-Die tatsächliche Abrechnung und verbleibende Freikontingente wurden nicht geprüft.
+Die 11 Code-Veröffentlichungen dieser Runde benötigten im Median
+28 Sekunden für die Prüfung ohne Import und 32 Sekunden für die Veröffentlichung.
+Für die Projektion wird je Gruppe die Importzeit um die mediane Prüfzeit erhöht.
+Hinzu kommt jeweils ein Deploy-Job. Mit minutengenauer Aufrundung pro Job
+ergeben sich 690 Runner-Minuten pro 30 Tage. Separat entfallen bei gleicher
+Rundung 22 Minuten auf diese 11 Code-Veröffentlichungen, fünf auf einen
+veralteten geplanten Lauf und fünf auf dessen manuelle Wiederholung.
+
+Die tatsächliche Abrechnung, verbleibende Freikontingente und weitere
+PR-Läufe sind hierin nicht geprüft. Die Werte sind keine Kostengarantie.
 
 ## Historisches Rechenbeispiel vom 27.10.2026
 
