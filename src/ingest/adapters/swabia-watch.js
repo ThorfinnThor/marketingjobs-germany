@@ -5,6 +5,8 @@ import {PartialError} from '../http.js';
 // job location, deadline, tasks or publication status. Each profile is tied
 // to one reviewed employer URL. A changed card must not look like a closure.
 const boards={
+ 'hauff-technik':['https://www.hauff-technik.de/karriere',/^Hauff-Technik GmbH & Co\. KG$/,
+  /<td class="real_table_col1">/g,/^\s*<a target="_self" href="[^"]+">([^<]+)<\/a>/,/^\s*<a target="_self" href="([^"]+)"/,/^\/karriere\/[\w-]+-de-j\d+\.html$/],
  'scheppach':['https://www.scheppach.com/karriere/',/^Karriere \| Scheppach$/,
   /<li class="sp-job" /g,/<h3 class="sp-job-title">([^<]+)<\/h3>/,/class="sp-job-link" href="([^"]+)"/,/^\/karriere\/stelle\/[A-F0-9-]{36}$/],
  'braun-steine':['https://karriere.braun-steine.de/jobs/',/^Jobs \| Karriere \| braun-steine$/,
@@ -58,6 +60,8 @@ export function swabiaList(html,s){
  if(key==='adlatus-robotics'&&!h.includes('fusion-blog-rollover" data-pages="1"'))fail('weitere Seiten');
  if(key==='cellofoam'&&label(h.match(/<ul class="pagination[^"]*">([\s\S]*?)<\/ul>/)?.[1])!=='1')fail('Seitenzahl');
  const cards=h.split(profile[2]).slice(1),ids=new Set();
+ if(key==='hauff-technik'&&(!h.includes('<table id="joboffers" class="real_table">')||
+    /loadMoreVacancy|class="pagination/.test(h)||cards.length!==(h.match(/<div id="job_teaser">/g)||[]).length))fail('Hauff: Stellenliste unvollständig');
  if(key==='molino'&&cards.length!==(h.match(/<a\b[^>]*\bjob-link\b/gi)||[]).length)fail('Stellenkarte geändert');
  if(key==='peg-ulm'&&label(cards[0]?.match(profile[3])?.[1])==='Karriere bei der PEG')cards.shift();
  if(key==='mantz'){
@@ -74,6 +78,8 @@ export function swabiaList(html,s){
   const href=profile[4]?decode(card.match(profile[4])?.[1]||''):s.board_url;
   if(!title||title.length>220||!href)fail('unvollständige Stellenkarte');
   const u=new URL(href,s.board_url);
+  // The job URL works without the transient selector. Never store that selector.
+  if(key==='hauff-technik'&&/^\?sid=[a-f0-9]{32}$/.test(u.search))u.search='';
   if(key==='julius-gaiser'&&/^#c\d+$/.test(u.hash))u.hash='';
   if(u.origin!==new URL(s.board_url).origin||u.username||u.password||u.hash||!profile[5].test(u.pathname)||
      key!=='cellofoam'&&u.search)fail('unerwartetes Stellenziel');

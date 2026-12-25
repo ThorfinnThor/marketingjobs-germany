@@ -4,6 +4,18 @@ import {createHash} from 'node:crypto';
 import {parsePersonioDetail} from '../src/ingest/adapters/personio-html.js';
 import {parseSouthernList,reviewedVfbPosting} from '../src/ingest/adapters/southern-careers.js';
 import {swabiaList} from '../src/ingest/adapters/swabia-watch.js';
+test('Hermaringen review listing only keeps the stable Rexx link',()=>{
+ const endpoint='https://www.hauff-technik.de/karriere',s={endpoint,board_url:endpoint,company_id:'hauff-technik',discovery_only:true};
+ const url=endpoint+'/Marketing-de-j222.html',sid='?sid='+'b'.repeat(32);
+ const page='<title>Hauff-Technik GmbH & Co. KG</title><table id="joboffers" class="real_table">'+
+    '<tr><td class="real_table_col1"><a target="_self" href="'+url+sid+'">Marketing</a><div id="job_teaser"></div></td></tr></table></html>';
+ const [row]=swabiaList(page,s);
+ assert.equal(row.url,url);
+ assert.equal(row.needs_detail_review,true);
+ assert.throws(()=>swabiaList(page.replace(sid,'?invalid=1'),s));
+ assert.throws(()=>swabiaList(page.replace('job_teaser','more'),s));
+ assert.throws(()=>swabiaList(page.replace('</table>','</table><a href="loadMoreVacancy()">'),s));
+});
 import {langenauJobs,alpJobs} from '../src/ingest/adapters/south-agencies.js';
 test('ALPSTÜRMER requires job-specific remote eligibility, matching public anchor and application',()=>{
  const url='https://alpstuermer.de/jobs/',s={company_id:'alpstuermer',board_url:url,endpoint:url,allow_source_sections:true};

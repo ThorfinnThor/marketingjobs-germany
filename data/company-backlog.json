@@ -13782,7 +13782,7 @@
   },
   {
     "company_id": "hauff-technik",
-    "name": "Hauff-Technik",
+    "name": "Hauff-Technik GmbH & Co. KG",
     "latest_regional_round4_research": {
       "name": "Hauff-Technik",
       "careers_url": "https://www.hauff-technik.de/karriere",
@@ -13790,9 +13790,55 @@
       "marketing_jobs": 0,
       "evidence": "Own visible complete career section lists engineering/production/controller/sales and school/student programs; no actual marketing opening. Profile/testimonial mentions not counted."
     },
-    "verified_at": "2026-10-28T10:45:01.687Z",
-    "status": "verified_current_visible_list_zero_marketing",
-    "publication_mode": "withheld"
+    "verified_at": "2026-12-25T20:23:30.765Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.hauff-technik.de/",
+    "careers_url": "https://www.hauff-technik.de/",
+    "ats": "native-approved",
+    "board_identifier": "hauff-technik",
+    "board_url": "https://www.hauff-technik.de/karriere",
+    "endpoint": "https://www.hauff-technik.de/karriere",
+    "source_id": "hauff-technik-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.hauff-technik.de/",
+      "target": "https://www.hauff-technik.de/karriere",
+      "method": "Company links directly to the jobs overview. Check actual job links internally, review all potential marketing roles before publication."
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:23:30.765Z",
+      "urls": [
+        "https://www.hauff-technik.de/f/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.hauff-technik.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Hermaringen bei Giengen",
+      "url": "https://www.hauff-technik.de/"
+    },
+    "example_role": {
+      "title": "Area Sales Manager (w/m/d) Austria - Vertriebsgebiet: Tirol/Vorarlberg",
+      "evidence_url": "https://www.hauff-technik.de/karriere/Area-Sales-Manager-wmd-Austria-Vertriebsgebiet-TirolVorarl-de-j429.html",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "hauff-technik-direct",
+      "registry_company_id": "hauff-technik",
+      "checked_at": "2026-12-25T20:23:30.765Z",
+      "board_size": 7,
+      "eligible_before_dedup": 0
+    }
   },
   {
     "company_id": "butzbach-gmbh-industrietore",
@@ -14906,9 +14952,9 @@
   {
     "company_id": "inway-systems",
     "name": "Inway Systems GmbH",
-    "status": "verified-current-list-no-marketing",
-    "verified_at": "2026-10-28T14:05:10.173Z",
-    "publication_mode": "withheld",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T20:28:42.346Z",
+    "publication_mode": "metadata-only-approved",
     "latest_regional_round5_research": {
       "id": "inway-systems",
       "name": "Inway Systems GmbH",
@@ -14946,6 +14992,53 @@
         "status": "Exact footer links observed but webtool cachemiss; unnecessary expansion stopped after0matchingcurrent."
       },
       "robots": "Not batch-probed because no eligible role."
+    },
+    "employer_type": "technology",
+    "official_website": "https://www.inway.de/",
+    "careers_url": "https://www.inway.de/karriere/jobs",
+    "ats": "softgarden",
+    "board_identifier": "inway-systems",
+    "board_url": "https://inway-systems.softgarden.io/vacancies",
+    "endpoint": "https://inway-systems.softgarden.io/vacancies",
+    "source_id": "inway-systems-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.inway.de/karriere/jobs",
+      "target": "https://inway-systems.softgarden.io/widgets/jobs",
+      "method": "Embedded Softgarden listing on Inway Systems career page links to specific jobs. Job imprint links to this full public /vacancies portal. Both lists have the same IDs and a detail confirmed the employer."
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:28:42.346Z",
+      "urls": [
+        "https://inway-systems.softgarden.io/imprint",
+        "https://www.inway.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://inway-systems.softgarden.io/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Neu-Ulm und weitere deutsche Standorte",
+      "url": "https://www.inway.de/karriere/jobs"
+    },
+    "example_role": {
+      "title": "Presales Consultant Microsoft Dynamics Finance & Operations (w/m/d)",
+      "evidence_url": "https://inway-systems.softgarden.io/job/67191740/Presales-Consultant-Microsoft-Dynamics-Finance-Operations-w-m-d-?jobDbPVId=293781883&l=de",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "inway-systems-direct",
+      "registry_company_id": "inway-systems",
+      "checked_at": "2026-12-25T20:28:42.346Z",
+      "board_size": 8,
+      "eligible_before_dedup": 0
     }
   },
   {
@@ -37746,6 +37839,431 @@
       "registry_company_id": "alpstuermer",
       "checked_at": "2026-12-25T20:17:11.067Z",
       "board_size": 3,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "innoit",
+    "name": "INNOIT GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.weareinnoit.com/",
+    "careers_url": "https://www.weareinnoit.com/",
+    "ats": "native-approved",
+    "board_identifier": "innoit",
+    "board_url": "https://www.weareinnoit.com/jobs",
+    "endpoint": "https://www.weareinnoit.com/jobs",
+    "source_id": "innoit-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.weareinnoit.com/",
+      "target": "https://www.weareinnoit.com/jobs",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:23:33.223Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:23:33.223Z",
+      "urls": [
+        "https://www.weareinnoit.com/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.weareinnoit.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Augsburg",
+      "url": "https://www.weareinnoit.com/"
+    },
+    "example_role": {
+      "title": "Social Media Manager/Strategist (m/w/d)",
+      "evidence_url": "https://www.weareinnoit.com/stellenausschreibung-social-media-manager",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "innoit-direct",
+      "registry_company_id": "innoit",
+      "checked_at": "2026-12-25T20:23:33.223Z",
+      "board_size": 2,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "bms-digital",
+    "name": "Bayerische Marketing Schmiede (S2 Digital GmbH)",
+    "employer_type": "agency",
+    "official_website": "https://bms-digital.de/",
+    "careers_url": "https://bms-digital.de/",
+    "ats": "native-approved",
+    "board_identifier": "bms-digital",
+    "board_url": "https://bms-digital.de/karriere",
+    "endpoint": "https://bms-digital.de/karriere",
+    "source_id": "bms-digital-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://bms-digital.de/",
+      "target": "https://bms-digital.de/karriere",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:23:33.223Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:23:33.223Z",
+      "urls": [
+        "https://bms-digital.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://bms-digital.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München und Straubing",
+      "url": "https://bms-digital.de/"
+    },
+    "example_role": {
+      "title": "Social Media Manager (m/w/d)",
+      "evidence_url": "https://bms-digital.de/stellenangebote/social-media-manager-m-w-d",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "bms-digital-direct",
+      "registry_company_id": "bms-digital",
+      "checked_at": "2026-12-25T20:23:33.223Z",
+      "board_size": 3,
+      "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "letsads",
+    "name": "Let’s Ads GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.letsads.de/",
+    "careers_url": "https://www.letsads.de/",
+    "ats": "native-approved",
+    "board_identifier": "letsads",
+    "board_url": "https://www.letsads.de/jobs/",
+    "endpoint": "https://www.letsads.de/jobs/",
+    "source_id": "letsads-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.letsads.de/",
+      "target": "https://www.letsads.de/jobs/",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:23:33.223Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:23:33.223Z",
+      "urls": [
+        "https://www.letsads.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.letsads.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Leipzig",
+      "url": "https://www.letsads.de/"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager - Fokus Social Media (gn)",
+      "evidence_url": "https://www.letsads.de/jobs/performance-marketing-manager-sma/",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "letsads-direct",
+      "registry_company_id": "letsads",
+      "checked_at": "2026-12-25T20:23:33.223Z",
+      "board_size": 3,
+      "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "feed-77d4c6f4d8eb4e34",
+    "name": "adslab GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.adslab.de/",
+    "careers_url": "https://www.adslab.de/",
+    "ats": "native-approved",
+    "board_identifier": "adslab",
+    "board_url": "https://www.adslab.de/karriere",
+    "endpoint": "https://www.adslab.de/karriere",
+    "source_id": "adslab-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.adslab.de/",
+      "target": "https://www.adslab.de/karriere",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:23:33.223Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:23:33.223Z",
+      "urls": [
+        "https://www.adslab.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.adslab.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://www.adslab.de/"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager – Paid Social (all genders)",
+      "evidence_url": "https://www.adslab.de/karriere/performance-marketing-manager",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "adslab-direct",
+      "registry_company_id": "feed-77d4c6f4d8eb4e34",
+      "checked_at": "2026-12-25T20:23:33.223Z",
+      "board_size": 1,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "feed-6d31659ae5e7870b",
+    "name": "SPCTR. GmbH",
+    "employer_type": "agency",
+    "official_website": "https://spctr.agency/",
+    "careers_url": "https://spctr.agency/",
+    "ats": "native-approved",
+    "board_identifier": "spctr",
+    "board_url": "https://spctr.agency/karriere/",
+    "endpoint": "https://spctr.agency/karriere/",
+    "source_id": "spctr-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://spctr.agency/",
+      "target": "https://spctr.agency/karriere/",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:23:33.223Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:23:33.223Z",
+      "urls": [
+        "https://spctr.agency/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://spctr.agency/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Köln",
+      "url": "https://spctr.agency/"
+    },
+    "example_role": {
+      "title": "Account Manager Performance Marketing (m/w/d)",
+      "evidence_url": "https://spctr.agency/karriere/account-manager-performance-marketing/",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "spctr-direct",
+      "registry_company_id": "feed-6d31659ae5e7870b",
+      "checked_at": "2026-12-25T20:23:33.223Z",
+      "board_size": 1,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "gekko-marketing",
+    "name": "GEKKO Marketing GmbH",
+    "employer_type": "agency",
+    "official_website": "https://gekkomarketing.de/",
+    "careers_url": "https://gekkomarketing.de/",
+    "ats": "native-approved",
+    "board_identifier": "gekko-marketing",
+    "board_url": "https://gekkomarketing.de/karriere",
+    "endpoint": "https://gekkomarketing.de/karriere",
+    "source_id": "gekko-marketing-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://gekkomarketing.de/",
+      "target": "https://gekkomarketing.de/karriere",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:23:33.223Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:23:33.223Z",
+      "urls": [
+        "https://gekkomarketing.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://gekkomarketing.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Düsseldorf",
+      "url": "https://gekkomarketing.de/"
+    },
+    "example_role": {
+      "title": "(Junior) Performance Marketing Manager (m/w/d)",
+      "evidence_url": "https://gekkomarketing.de/karriere/stelle/performance-marketing-manager",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "gekko-marketing-direct",
+      "registry_company_id": "gekko-marketing",
+      "checked_at": "2026-12-25T20:23:33.223Z",
+      "board_size": 1,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "second-elements",
+    "name": "Second Elements GmbH & Co. KG",
+    "employer_type": "agency",
+    "official_website": "https://www.second-elements.de/",
+    "careers_url": "https://www.second-elements.de/",
+    "ats": "native-approved",
+    "board_identifier": "second-elements",
+    "board_url": "https://www.second-elements.de/jobs",
+    "endpoint": "https://www.second-elements.de/jobs",
+    "source_id": "second-elements-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.second-elements.de/",
+      "target": "https://www.second-elements.de/jobs",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:23:33.223Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:23:33.223Z",
+      "urls": [
+        "https://www.second-elements.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.second-elements.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Hamburg und Berlin",
+      "url": "https://www.second-elements.de/"
+    },
+    "example_role": {
+      "title": "Digital Marketing Consultant SEO (w/m/d)",
+      "evidence_url": "https://www.second-elements.de/seo-und-sea-jobs/digital-consultant-seo",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "second-elements-direct",
+      "registry_company_id": "second-elements",
+      "checked_at": "2026-12-25T20:23:33.223Z",
+      "board_size": 2,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "eyes-and-more",
+    "name": "eyes and more GmbH",
+    "employer_type": "retail",
+    "official_website": "https://www.eyesandmore.de/",
+    "careers_url": "https://www.eyesandmore.de/",
+    "ats": "native-approved",
+    "board_identifier": "eyes-and-more",
+    "board_url": "https://career.eyesandmore.de/jobs/",
+    "endpoint": "https://career.eyesandmore.de/jobs/",
+    "source_id": "eyes-and-more-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.eyesandmore.de/",
+      "target": "https://career.eyesandmore.de/jobs/",
+      "method": "Retailer links to the public jobs list. Verified count and ID references, direct URL, JobPosting, marketing department, Hamburg and application iframe on the job page."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:28:42.346Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:28:42.346Z",
+      "urls": [
+        "https://www.eyesandmore.de/impressum/",
+        "https://career.eyesandmore.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://career.eyesandmore.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Hamburg und deutschlandweite Filialen",
+      "url": "https://www.eyesandmore.de/"
+    },
+    "example_role": {
+      "title": "CRM Specialist (m/w/d)",
+      "evidence_url": "https://career.eyesandmore.de/jobs/8538729-crm-specialist-m-w-d/",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "eyes-and-more-direct",
+      "registry_company_id": "eyes-and-more",
+      "checked_at": "2026-12-25T20:28:42.346Z",
+      "board_size": 1,
       "eligible_before_dedup": 1
     }
   }

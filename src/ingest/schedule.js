@@ -14,7 +14,7 @@ const schedules=new Map([
 export function dailyGroup({ats,detail_template,board_identifier}){
   if(ats==='bite-public'&&['gustav-gerster','fritz-stiefel','gloria-garten','hamburg-media-school','prophete'].includes(board_identifier))return 'additional';
   if(ats==='recruitee'||ats==='personio'&&/^[e-grs]/i.test(board_identifier||'')||
-    ats==='native-approved'&&['mahle-de','solidus-pdf','langenau-inline','alp-inline'].includes(detail_template))return 'additional';
+    ats==='native-approved'&&['mahle-de','solidus-pdf','langenau-inline','eyes-more','alp-inline','media-jobs'].includes(detail_template))return 'additional';
   if(ats==='personio')return /^[m-z]/i.test(board_identifier||'')?'platforms-mz':'platforms';
   if(networks.has(ats))return 'networks';
   // Reserve room for Arbeitnow's full traversal (up to 40 pages + robots).

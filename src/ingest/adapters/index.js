@@ -1,6 +1,8 @@
 import {fetchDfa,fetchHensoldt} from './donau-marketing.js';
 import {fetchMahle} from './mahle.js';
 import {fetchSouthAgency,langenauJobs,alpJobs} from './south-agencies.js';
+import {fetchMediaJobs} from './media-jobs.js';
+import {fetchEyes} from './eyes-more.js';
 import {fetchTchibo} from './tchibo.js';
 import {fetchRewe} from './rewe.js';
 import {fetchSixt} from './sixt.js';
@@ -64,6 +66,8 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   if(source.ats==='native-approved'&&source.detail_template==='dfa-jobs')return fetchDfa(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='hensoldt-de')return fetchHensoldt(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='agency-south')return fetchSouthAgency(source,client,response,checkRobots);
+  if(source.ats==='native-approved'&&source.detail_template==='media-jobs')return fetchMediaJobs(source,client,response,checkRobots);
+  if(source.ats==='native-approved'&&source.detail_template==='eyes-more')return fetchEyes(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&['langenau-inline','alp-inline'].includes(source.detail_template)){
     const jobs=source.detail_template==='alp-inline'?alpJobs(response.body,source):langenauJobs(response.body,source);
     return {status:'complete',jobs,raw_count:jobs.length};

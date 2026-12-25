@@ -19591,5 +19591,317 @@
     "robots_reviewed_at": "2026-12-25T20:17:11.067Z",
     "verified_at": "2026-12-25T20:17:11.067Z",
     "allow_source_sections": true
+  },
+  {
+    "id": "hauff-technik-direct",
+    "company_id": "hauff-technik",
+    "ats": "native-approved",
+    "board_identifier": "hauff-technik",
+    "board_url": "https://www.hauff-technik.de/karriere",
+    "endpoint": "https://www.hauff-technik.de/karriere",
+    "detail_template": "swabia-watch",
+    "allowed_hosts": [
+      "www.hauff-technik.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.hauff-technik.de/",
+      "target": "https://www.hauff-technik.de/karriere",
+      "method": "Company links directly to the jobs overview. Check actual job links internally, review all potential marketing roles before publication."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:23:30.765Z",
+    "terms_reviewed_at": "2026-12-25T20:23:30.765Z",
+    "terms_urls": [
+      "https://www.hauff-technik.de/f/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.hauff-technik.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:23:30.765Z",
+    "verified_at": "2026-12-25T20:23:30.765Z",
+    "discovery_only": true
+  },
+  {
+    "id": "innoit-direct",
+    "company_id": "innoit",
+    "ats": "native-approved",
+    "detail_template": "media-jobs",
+    "board_identifier": "innoit",
+    "board_url": "https://www.weareinnoit.com/jobs",
+    "endpoint": "https://www.weareinnoit.com/jobs",
+    "allowed_hosts": [
+      "www.weareinnoit.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.weareinnoit.com/",
+      "target": "https://www.weareinnoit.com/jobs",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:23:33.223Z",
+    "terms_reviewed_at": "2026-12-25T20:23:33.223Z",
+    "terms_urls": [
+      "https://www.weareinnoit.com/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.weareinnoit.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:23:33.223Z",
+    "verified_at": "2026-12-25T20:23:33.223Z"
+  },
+  {
+    "id": "bms-digital-direct",
+    "company_id": "bms-digital",
+    "ats": "native-approved",
+    "detail_template": "media-jobs",
+    "board_identifier": "bms-digital",
+    "board_url": "https://bms-digital.de/karriere",
+    "endpoint": "https://bms-digital.de/karriere",
+    "allowed_hosts": [
+      "bms-digital.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://bms-digital.de/",
+      "target": "https://bms-digital.de/karriere",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:23:33.223Z",
+    "terms_reviewed_at": "2026-12-25T20:23:33.223Z",
+    "terms_urls": [
+      "https://bms-digital.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://bms-digital.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:23:33.223Z",
+    "verified_at": "2026-12-25T20:23:33.223Z"
+  },
+  {
+    "id": "letsads-direct",
+    "company_id": "letsads",
+    "ats": "native-approved",
+    "detail_template": "media-jobs",
+    "board_identifier": "letsads",
+    "board_url": "https://www.letsads.de/jobs/",
+    "endpoint": "https://www.letsads.de/jobs/",
+    "allowed_hosts": [
+      "www.letsads.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.letsads.de/",
+      "target": "https://www.letsads.de/jobs/",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:23:33.223Z",
+    "terms_reviewed_at": "2026-12-25T20:23:33.223Z",
+    "terms_urls": [
+      "https://www.letsads.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.letsads.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:23:33.223Z",
+    "verified_at": "2026-12-25T20:23:33.223Z"
+  },
+  {
+    "id": "adslab-direct",
+    "company_id": "feed-77d4c6f4d8eb4e34",
+    "ats": "native-approved",
+    "detail_template": "media-jobs",
+    "board_identifier": "adslab",
+    "board_url": "https://www.adslab.de/karriere",
+    "endpoint": "https://www.adslab.de/karriere",
+    "allowed_hosts": [
+      "www.adslab.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.adslab.de/",
+      "target": "https://www.adslab.de/karriere",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:23:33.223Z",
+    "terms_reviewed_at": "2026-12-25T20:23:33.223Z",
+    "terms_urls": [
+      "https://www.adslab.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.adslab.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:23:33.223Z",
+    "verified_at": "2026-12-25T20:23:33.223Z"
+  },
+  {
+    "id": "spctr-direct",
+    "company_id": "feed-6d31659ae5e7870b",
+    "ats": "native-approved",
+    "detail_template": "media-jobs",
+    "board_identifier": "spctr",
+    "board_url": "https://spctr.agency/karriere/",
+    "endpoint": "https://spctr.agency/karriere/",
+    "allowed_hosts": [
+      "spctr.agency"
+    ],
+    "official_link_evidence": {
+      "url": "https://spctr.agency/",
+      "target": "https://spctr.agency/karriere/",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:23:33.223Z",
+    "terms_reviewed_at": "2026-12-25T20:23:33.223Z",
+    "terms_urls": [
+      "https://spctr.agency/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://spctr.agency/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:23:33.223Z",
+    "verified_at": "2026-12-25T20:23:33.223Z"
+  },
+  {
+    "id": "gekko-marketing-direct",
+    "company_id": "gekko-marketing",
+    "ats": "native-approved",
+    "detail_template": "media-jobs",
+    "board_identifier": "gekko-marketing",
+    "board_url": "https://gekkomarketing.de/karriere",
+    "endpoint": "https://gekkomarketing.de/karriere",
+    "allowed_hosts": [
+      "gekkomarketing.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://gekkomarketing.de/",
+      "target": "https://gekkomarketing.de/karriere",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:23:33.223Z",
+    "terms_reviewed_at": "2026-12-25T20:23:33.223Z",
+    "terms_urls": [
+      "https://gekkomarketing.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://gekkomarketing.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:23:33.223Z",
+    "verified_at": "2026-12-25T20:23:33.223Z"
+  },
+  {
+    "id": "second-elements-direct",
+    "company_id": "second-elements",
+    "ats": "native-approved",
+    "detail_template": "media-jobs",
+    "board_identifier": "second-elements",
+    "board_url": "https://www.second-elements.de/jobs",
+    "endpoint": "https://www.second-elements.de/jobs",
+    "allowed_hosts": [
+      "www.second-elements.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.second-elements.de/",
+      "target": "https://www.second-elements.de/jobs",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:23:33.223Z",
+    "terms_reviewed_at": "2026-12-25T20:23:33.223Z",
+    "terms_urls": [
+      "https://www.second-elements.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.second-elements.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:23:33.223Z",
+    "verified_at": "2026-12-25T20:23:33.223Z"
+  },
+  {
+    "id": "inway-systems-direct",
+    "company_id": "inway-systems",
+    "ats": "softgarden",
+    "board_identifier": "inway-systems",
+    "board_url": "https://inway-systems.softgarden.io/vacancies",
+    "endpoint": "https://inway-systems.softgarden.io/vacancies",
+    "allowed_hosts": [
+      "inway-systems.softgarden.io"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.inway.de/karriere/jobs",
+      "target": "https://inway-systems.softgarden.io/widgets/jobs",
+      "method": "Embedded Softgarden listing on Inway Systems career page links to specific jobs. Job imprint links to this full public /vacancies portal. Both lists have the same IDs and a detail confirmed the employer."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:28:42.346Z",
+    "terms_reviewed_at": "2026-12-25T20:28:42.346Z",
+    "terms_urls": [
+      "https://inway-systems.softgarden.io/imprint",
+      "https://www.inway.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://inway-systems.softgarden.io/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:28:42.346Z",
+    "verified_at": "2026-12-25T20:28:42.346Z"
+  },
+  {
+    "id": "eyes-and-more-direct",
+    "company_id": "eyes-and-more",
+    "ats": "native-approved",
+    "detail_template": "eyes-more",
+    "board_identifier": "eyes-and-more",
+    "board_url": "https://career.eyesandmore.de/jobs/",
+    "endpoint": "https://career.eyesandmore.de/jobs/",
+    "allowed_hosts": [
+      "career.eyesandmore.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.eyesandmore.de/",
+      "target": "https://career.eyesandmore.de/jobs/",
+      "method": "Retailer links to the public jobs list. Verified count and ID references, direct URL, JobPosting, marketing department, Hamburg and application iframe on the job page."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:28:42.346Z",
+    "terms_reviewed_at": "2026-12-25T20:28:42.346Z",
+    "terms_urls": [
+      "https://www.eyesandmore.de/impressum/",
+      "https://career.eyesandmore.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://career.eyesandmore.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:28:42.346Z",
+    "verified_at": "2026-12-25T20:28:42.346Z"
   }
 ]
