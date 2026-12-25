@@ -5,6 +5,8 @@ import {PartialError} from '../http.js';
 // job location, deadline, tasks or publication status. Each profile is tied
 // to one reviewed employer URL. A changed card must not look like a closure.
 const boards={
+ 'day4solutions':['https://day4solutions.de/jobs',/^Jobs - Day4Solutions$/,
+  /<h3>/g,/^([\s\S]*?)<\/h3>/,null,/^\/jobs$/],
  'aurivus':['https://aurivus.com/careers/',/^Careers . aurivus$/i,
   /<li class="post-\d+ job_listing type-job_listing [^>]+>/g,/<div class="position">\s*<h3>([\s\S]*?)<\/h3>/,/^\s*<a href="([^"]+)"/,/^\/job\/[\w-]+\/$/],
  'aristaflow':['https://www.aristaflow.com/karriere.html',/^Jobs Softwareentwicklung in Ulm und Berlin$/,

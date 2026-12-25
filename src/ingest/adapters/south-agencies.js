@@ -52,7 +52,36 @@ export function alpJobs(html,s){
      description:'Deine Aufgaben:\n'+duties[1]+'\nDein Profil:\n'+duties[2]};
  });
 }
+export function karlsruheJobs(html,s){
+ const root='https://we-make-marketing.com/karriere',h=visible(html);
+ if(s.company_id!=='we-make-marketing'||s.board_url!==root||s.endpoint!==root||!s.allow_source_sections||
+    !h.includes('rel="canonical" href="'+root+'"')||!h.includes('id="bewerbung"')||
+    !h.includes('Offene Stellen')||!h.includes('</html>')||h.includes('rel="next"'))fail('Karlsruhe: Jobseite verändert');
+ const cards=[...h.matchAll(/<details class="wk-job" id="([a-z0-9-]+)">([\s\S]*?)<\/details>/g)];
+ if(!cards.length||new Set(cards.map(m=>m[1])).size!==cards.length||
+    cards.length!==(h.match(/class="wk-job-title /g)||[]).length)fail('Karlsruhe: unvollständige Stellenliste');
+ return cards.map(([,id,body])=>{
+   const title=label(body.match(/class="wk-job-title [^"]+">([^<]+)<\/span>/)?.[1]);
+   const choice=label(body.match(/href="#bewerbung" data-wk-job="([^"]+)"/)?.[1]);
+   if(!title||!choice||!h.includes('data-input="Stelle" data-value="'+choice+'"'))fail('Karlsruhe: Bewerbungsoption fehlt');
+   const card={id,title,url:root+'#'+id,section_id:id,locations:[],description:''};
+   if(!shouldFetchMarketingDetail(title))return card;
+   const t=label(body),parts=t.match(/Was Du bei uns machst (.+?) Was Du mitbringst (.+?) Gehalt /);
+   if(title!==choice+' (m/w/d)'||!parts||parts[1].length<40||parts[2].length<20||
+      !t.includes('Vollzeit oder Teilzeit · Remote möglich')||
+      !t.includes('Arbeitsort Remote oder im Büro in Karlsruhe Start Ab sofort'))fail('Karlsruhe: neues Stellenprofil prüfen');
+   return {...card,locations:[{city:'Karlsruhe',country:'DE'}],language:'de',
+     employment_type:'Voll- oder Teilzeit',remote_type:'Remote',
+     description:'Deine Aufgaben:\n'+parts[1]+'\nDein Profil:\n'+parts[2]};
+ });
+}
 const profiles={
+ 'boutique-agency':{url:'https://www.the-boutique-agency.de/de/karriere',city:'München',name:/The Boutique Agency/,apply:/Jetzt bewerben!/,
+   marker:/<a href="\/de\/karriere\/stellenangebote\//g,
+   link:/<a href="(\/de\/karriere\/stellenangebote\/[a-z-]+)"\s+class="level-3\s*"\s*>\s*· ([^<]+)<\/a>/g},
+ ironshark:{url:'https://www.ironshark.de/karriere/',city:'Jena',name:/IronShark/,employer:/^IronShark GmbH$/,apply:/So sieht der Bewerbungsprozess aus/,
+   marker:/<a class="ubtn-link /g,
+   link:/<h2 style="font-size: (?:18|20)px;text-align: center" class="vc_custom_heading[^"]*"[^>]*>([^<]+)<\/h2>(?:(?!<h2|<a class="ubtn-link )[\s\S]){1,1100}<a class="ubtn-link [^"]+" href="([^"]+)"/g},
  onetwosocial:{url:'https://www.1-2-social.de/karriere/',city:'München',name:/OneTwoSocial/,apply:/Wir freuen uns auf deine Bewerbung!/,
    marker:/job type-job status-publish/g,link:/<a class="darken embed-responsive-item" href="(https:\/\/www\.1-2-social\.de\/jobs\/[^"]+)"[^>]*>\s*<div class="entry-summary">\s*<h3 class="entry-title">([^<]+)<span class="gender">/g},
  yaez:{url:'https://yaez.com/jobs',city:'Stuttgart',name:/Agentur YAEZ/,employer:/^YAEZ GmbH$/,apply:/Jetzt bewerben/,
@@ -88,9 +117,19 @@ export function southAgencyCards(html,s){
  if(!p.name.test(label(h.match(/<title[^>]*>([\s\S]*?)<\/title>/i)?.[1]))||
     !h.includes('</html>')||/rel="next"|weitere Stellen laden|mehr Stellen anzeigen/i.test(h))fail('Liste nicht bestätigt');
  const cards=[...h.matchAll(p.link)].map(([,href,text])=>{
-   if(s.company_id==='ajaska')[text,href]=[href,text];
+   if(['ajaska','ironshark'].includes(s.company_id))[text,href]=[href,text];
    const url=new URL(decode(href),p.url),id=url.pathname.split('/').filter(Boolean).at(-1);
    const title=label(text);
+   if(s.company_id==='boutique-agency'){
+     if(!title||!id||ids.has(id))fail('München: Jobnavigation verändert');
+     ids.add(id);
+     return {id,title,url:url.href};
+   }
+   if(s.company_id==='ironshark'&&url.href==='https://www.ironshark.de/wp-content/uploads/2018/08/softwaretester-qa-2018-8-17.pdf'&&title==='Software-Tester QA'){
+     if(ids.has(id))fail('IronShark: doppelter PDF-Verweis');
+     ids.add(id);
+     return {id,title,url:url.href};
+   }
    if(!title||!id||ids.has(id)||url.origin!==new URL(p.url).origin||url.search||url.hash||url.username||url.password||
       !/^\/(?:(?:agentur\/)?karriere\/|jobs?\/)?[a-z0-9-]+\/?$/.test(url.pathname))fail('Stellenkarte geändert');
    ids.add(id);
@@ -102,7 +141,15 @@ export function southAgencyCards(html,s){
 }
 
 function sections(company,id,t){
+ if(company==='boutique-agency'){
+   const trainee=id==='seo-geo-trainee';
+   const m=trainee?t.match(/Das erwartet dich in der Rolle: (.+?) was wir suchen Das bringst du mit: (.+?) WARUM ZU THE BOUTIQUE AGENCY\?/):
+     t.match(/Das bringst du mit (.+?) Bewirb dich jetzt! Das erwartet dich in der Rolle (.+?) WARUM ZU THE BOUTIQUE AGENCY\?/);
+   if(!m||m[1].length<60||m[2].length<60)fail('München: Aufgaben und Profil prüfen');
+   return 'Deine Aufgaben:\n'+m[trainee?1:2]+'\nDein Profil:\n'+m[trainee?2:1];
+ }
  const formats={
+   ironshark:/Dein Aufgabenbereich bei uns (.+?) Das solltest du mitbringen (.+?) Weiterbildungsbudget/,
    onetwosocial:/WAS DU BEI UNS MACHST (.+?) WAS DU MITBRINGST (.+?) WAS DICH BEI UNS ERWARTET/,
    yaez:/Das sind deine Aufgaben: (.+?) Das bringst du mit: (.+?) Das bieten wir dir:/,
    ajaska:/Das sind deine Aufgaben (.+?) Das erwarten wir von dir (.+?) (?:Nice to have|Deine Bewerbung|Tech-Stack)/,
@@ -133,7 +180,18 @@ export function southAgencyJob(html,card,s){
  const j=records[0],address=j?.jobLocation?.address;
  if((canonical||j?.url)!==card.url||j?.url&&j.url!==card.url)fail('Detailziel unbestätigt');
  let title=card.title,verified_agency,employment;
- if(company==='onetwosocial'){
+ if(company==='boutique-agency'){
+   // Use the listing and the visible H1. The SEO trainee page still has an older HTML title.
+   const trainee=card.id==='seo-geo-trainee';
+   const expected=trainee?'Trainee SEO & GEO':'(Senior) SEA Consultant Data & Tracking';
+   const line=trainee?'in München | Vollzeit':'in München/hybrid möglich | Vollzeit oder Teilzeit';
+   if(records.length||(!trainee&&card.id!=='sea-consultant-data-tracking')||expected!==title||
+      heading!==title+' (m/w/d)'||!t.includes(heading+' '+line)||
+      !h.includes('job-apply__button"><a href="mailto:jobs@the-boutique-agency.de?subject='))fail('München: Titel, Bewerbung oder Arbeitsort');
+   return {id:card.id,title:heading,url:card.url,locations:[{city:p.city,country:'DE'}],language:'de',
+     employment_type:trainee?'Vollzeit':'Voll- oder Teilzeit',remote_type:!trainee||t.includes('Homeoffice-Option')?'Hybrid':null,
+     description:sections(company,card.id,t)};
+ }else if(company==='onetwosocial'){
    if(records.length||heading!=='Job im Social Media '+title||!t.includes('Standort: München')||
       !h.includes('href="mailto:working@1-2-social.de"'))fail('OneTwoSocial: Titel, Bewerbung oder Ort');
  }else if(company==='ajaska'){
@@ -147,7 +205,12 @@ export function southAgencyJob(html,card,s){
       !['DE','Deutschland'].includes(address.addressCountry)||!Number.isFinite(Date.parse(j.datePosted))||
       (j.validThrough&&!Number.isFinite(Date.parse(j.validThrough))))fail('Stellen-Metadaten prüfen');
    const schema=label(j.title);
-   if(company==='yaez'){
+   if(company==='ironshark'){
+     if(schema!==title||heading!==title||!j.validThrough||!t.includes('Büro in Jena oder Homeoffice')||
+        !h.includes('<form action="'+new URL(card.url).pathname+'#wpcf7-')||!h.includes('type="file"')||
+        !t.includes('Voll- oder Teilzeit')||j.employmentType!=='FULL_TIME, PART_TIME')fail('IronShark: Titel, Ort oder Bewerbung');
+     employment='Voll- oder Teilzeit';
+   }else if(company==='yaez'){
      if(heading!==title||schema!==title||!t.includes('· Stuttgart')||!decode(h).includes('href="mailto:jobs@yaez.com"'))fail('YAEZ: Bewerbung oder Ort');
      if(t.includes('Pflichtpraktikum'))employment='Praktikum';
    }else if(company==='trustfactory'){
@@ -186,6 +249,7 @@ export async function fetchSouthAgency(s,client,response,robots){
  for(const card of cards.filter(c=>shouldFetchMarketingDetail(c.title))){
    // This apprenticeship is for phone sales, as stated on tprime's card.
    if(s.company_id==='tprime'&&card.id==='ausbildung-kaufmann-dialogmarketing')continue;
+   if(s.company_id==='boutique-agency'&&card.id==='initiativbewerbung-online-marketing')continue;
    await robots(s,card.url);
    jobs.push(southAgencyJob((await client.get(card.url,{hosts:s.allowed_hosts})).body,card,s));
  }

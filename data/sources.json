@@ -20804,5 +20804,131 @@
       ],
       "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
     }
+  },
+  {
+    "id": "ironshark-direct",
+    "company_id": "ironshark",
+    "ats": "native-approved",
+    "detail_template": "agency-south",
+    "board_identifier": "ironshark",
+    "board_url": "https://www.ironshark.de/karriere/",
+    "endpoint": "https://www.ironshark.de/karriere/",
+    "allowed_hosts": [
+      "www.ironshark.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.ironshark.de/",
+      "target": "https://www.ironshark.de/karriere/",
+      "method": "Employer links directly to the jobs overview. Verified both listed marketing job links, exact titles, canonical URLs, application paths and job locations."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T21:12:47.845Z",
+    "terms_reviewed_at": "2026-12-25T21:12:47.845Z",
+    "terms_urls": [
+      "https://www.ironshark.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.ironshark.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T21:12:47.845Z",
+    "verified_at": "2026-12-25T21:12:47.845Z"
+  },
+  {
+    "id": "day4solutions-direct",
+    "company_id": "day4solutions",
+    "ats": "native-approved",
+    "board_identifier": "day4solutions",
+    "board_url": "https://day4solutions.de/jobs",
+    "endpoint": "https://day4solutions.de/jobs",
+    "detail_template": "swabia-watch",
+    "allowed_hosts": [
+      "day4solutions.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://day4solutions.de/",
+      "target": "https://day4solutions.de/jobs",
+      "method": "The official employer jobs page lists a general marketing profile. No detailed job-specific workplace and deadline. Discovery only until verified."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T21:12:47.845Z",
+    "terms_reviewed_at": "2026-12-25T21:12:47.845Z",
+    "terms_urls": [
+      "https://day4solutions.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://day4solutions.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T21:12:47.845Z",
+    "verified_at": "2026-12-25T21:12:47.845Z",
+    "discovery_only": true
+  },
+  {
+    "id": "boutique-agency-direct",
+    "company_id": "boutique-agency",
+    "ats": "native-approved",
+    "board_identifier": "boutique-agency",
+    "board_url": "https://www.the-boutique-agency.de/de/karriere",
+    "endpoint": "https://www.the-boutique-agency.de/de/karriere",
+    "detail_template": "agency-south",
+    "allowed_hosts": [
+      "www.the-boutique-agency.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.the-boutique-agency.de/",
+      "target": "https://www.the-boutique-agency.de/de/karriere",
+      "method": "Employer lists Munich positions in careers menu. Confirmed each title via the visible heading, role, location and application link. Use actual SEO trainee heading and scope instead of the outdated HTML title. Exclude unsolicited applications."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T21:12:51.729Z",
+    "terms_reviewed_at": "2026-12-25T21:12:51.729Z",
+    "terms_urls": [
+      "https://www.the-boutique-agency.de/de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.the-boutique-agency.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T21:12:51.729Z",
+    "verified_at": "2026-12-25T21:12:51.729Z"
+  },
+  {
+    "id": "we-make-marketing-direct",
+    "company_id": "we-make-marketing",
+    "ats": "native-approved",
+    "board_identifier": "we-make-marketing",
+    "board_url": "https://we-make-marketing.com/karriere",
+    "endpoint": "https://we-make-marketing.com/karriere",
+    "detail_template": "karlsruhe-inline",
+    "allowed_hosts": [
+      "we-make-marketing.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://we-make-marketing.com/",
+      "target": "https://we-make-marketing.com/karriere",
+      "method": "Employer lists open positions with stable section IDs, matching role choices in the application and explicit working location for each position. Only online marketing, SEO and social advertising roles with concrete tasks."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T21:12:51.729Z",
+    "terms_reviewed_at": "2026-12-25T21:12:51.729Z",
+    "terms_urls": [
+      "https://we-make-marketing.com/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://we-make-marketing.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T21:12:51.729Z",
+    "verified_at": "2026-12-25T21:12:51.729Z",
+    "allow_source_sections": true
   }
 ]

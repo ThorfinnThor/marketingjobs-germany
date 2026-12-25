@@ -7,6 +7,15 @@ import { locations,germanyEligible } from '../src/lib/geo.js';
 import { mergeSource } from '../src/lib/store.js';
 import { canonicalJobUrl,escapeHtml,jsonLd } from '../src/lib/safe.js';
 
+test('Remote German partner copies share a scope with or without a country-only location',()=>{
+  const a={...job(),source_type:'partner-feed',id:'a',remote_type:'Remote',eligible_countries:['DE'],locations:[]};
+  const b={...a,id:'b',locations:[{country:'DE',city:null,region:null}],source_url:'https://example.org/other'};
+  for(const rows of [[a,b],[b,a]])assert.deepEqual(dedupeJobs(rows).map(j=>j.id),['b']);
+  assert.equal(dedupeJobs([b,{...a,source_type:'direct'}])[0].id,'a');
+  for(const variant of [{locations:locations(['Ulm'])},{locations:[{country:'DE',region:'Bayern'}]},
+      {eligible_countries:['DE','AT']},{remote_type:'Hybrid'},{company_id:'different'}])
+    assert.equal(dedupeJobs([a,{...b,...variant}]).length,2);
+});
 test('CRM in SAP implementation consulting needs independent marketing evidence',()=>{
   for(const name of ['Senior Consultant SAP Customer Engagement / CRM Utilities','Teamlead S/4HANA Customer Management & CRM Consultant'])
     assert.equal(classify(name,'Deine Aufgaben: CRM-Customizing und Datenmodellierung.').decision,'review');

@@ -14,7 +14,7 @@ const schedules=new Map([
 export function dailyGroup({ats,detail_template,board_identifier}){
   if(ats==='bite-public'&&board_identifier==='werdich'||
      ats==='native-approved'&&detail_template==='swabia-watch'&&
-       ['aurivus','aristaflow','blautalbau','uldo','hirsch-finningen'].includes(board_identifier))return 'discovery';
+       ['aurivus','aristaflow','blautalbau','uldo','hirsch-finningen','day4solutions'].includes(board_identifier))return 'discovery';
   if(ats==='bite-public'&&['gustav-gerster','fritz-stiefel','gloria-garten','hamburg-media-school','prophete','bohnacker-studium'].includes(board_identifier))return 'additional';
   if(ats==='recruitee'||ats==='personio'&&/^[e-grs]/i.test(board_identifier||'')||
     ats==='native-approved'&&['mahle-de','solidus-pdf','langenau-inline','eyes-more','alp-inline','media-jobs'].includes(detail_template))return 'additional';
@@ -22,7 +22,7 @@ export function dailyGroup({ats,detail_template,board_identifier}){
   if(networks.has(ats))return 'networks';
   // Reserve room for Arbeitnow's full traversal (up to 40 pages + robots).
   // Its same-day cache can hide this cost during a manual run.
-  if(ats==='arbeitnow-api'||ats==='yubhub-api'||ats==='native-approved'&&['agency-south','retail-media-de','innovationsregion'].includes(detail_template))return 'discovery';
+  if(ats==='arbeitnow-api'||ats==='yubhub-api'||ats==='native-approved'&&['agency-south','retail-media-de','innovationsregion','karlsruhe-inline'].includes(detail_template))return 'discovery';
   // Keep the small independent HTML lists away from detail-heavy widgets.
   if(ats==='native-approved'&&['iller-positions','aplantis-positions','swabia-watch','rewe-marketing','tchibo-list','dfa-jobs','hensoldt-de'].includes(detail_template))return 'employers';
   if(regional.has(ats))return 'regional';

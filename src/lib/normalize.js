@@ -80,14 +80,25 @@ export function publicContent(job) {
   const {first_seen,last_seen,missing_count,content_hash,...content}=job;
   return content;
 }
+// Germany-wide remote roles can arrive with an empty location list in one
+// feed and just a country in another. Never discard an actual city or region.
+function remoteGermany(job) {
+  return job.remote_type==='Remote'&&job.eligible_countries?.length===1&&job.eligible_countries[0]==='DE'&&
+    job.locations.every(l=>l.country==='DE'&&!l.city&&!l.region);
+}
+function sourceOrder(job) {
+  if(job.source_type!=='partner-feed')return 0;
+  return remoteGermany(job)&&!job.locations.length?2:1;
+}
 export function dedupeJobs(jobs) {
   const accepted=[], ids=new Map(), urls=new Map(), signatures=new Map(),positions=new Map(),directByTitle=new Map();
-  for (const job of [...jobs].sort((a,b)=>Number(a.source_type==='partner-feed')-Number(b.source_type==='partner-feed')||a.id.localeCompare(b.id))) {
+  for (const job of [...jobs].sort((a,b)=>sourceOrder(a)-sourceOrder(b)||a.id.localeCompare(b.id))) {
     const url = canonicalJobUrl(job.source_url)+(job.source_section?'#'+job.source_section:'')+(job.source_inline_id?'|inline:'+job.source_inline_id:'');
     const title=keyText(job.title).replace(/\((?:[mfwadx]\s*[/|]\s*){1,2}[mfwadx]\)|\(all genders\)/g,'')
       .replace(/\bmanager[:*]in\b/g,'manager');
     const role=[job.company_id,title.replace(/[^a-z0-9]/g,'')].join('|');
-    const signature = [role,JSON.stringify(job.locations),job.locations.length?'':JSON.stringify(job.eligible_countries)].join('|');
+    const signature = remoteGermany(job)?role+'|remote-DE':
+      [role,JSON.stringify(job.locations),job.locations.length?'':JSON.stringify(job.eligible_countries)].join('|');
     // Partner feeds may list just the first city of a multi-site opening.
     // Keep distinct direct postings, and never merge on country or region alone.
     if(job.source_type==='partner-feed'&&job.locations.length&&directByTitle.get(role)?.some(direct=>

@@ -1,10 +1,67 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {southAgencyCards,southAgencyJob,fetchSouthAgency} from '../src/ingest/adapters/south-agencies.js';
+import {southAgencyCards,southAgencyJob,fetchSouthAgency,karlsruheJobs} from '../src/ingest/adapters/south-agencies.js';
 import {normalizeJob} from '../src/lib/normalize.js';
 import {classify} from '../src/lib/taxonomy.js';
 
 const endpoint='https://www.analyticaa.com/online-marketing-karriere/';
+test('Karlsruhe ties a remote option, city and Meta skills to the exact open role',()=>{
+ const board='https://we-make-marketing.com/karriere',title='Social Media Advertising Manager';
+ const s={company_id:'we-make-marketing',id:'wmm',board_url:board,endpoint:board,allow_source_sections:true};
+ const html='<link rel="canonical" href="'+board+'"><h2>Offene Stellen</h2><details class="wk-job" id="social-media-advertising-manager">'+
+   '<span class="wk-job-title block">'+title+' (m/w/d)</span> Vollzeit oder Teilzeit · Remote möglich SQL '+
+   'Was Du bei uns machst Du erstellst Kampagnen im Meta Werbeanzeigenmanager und prüfst das Tracking. '+
+   'Was Du mitbringst Erfahrung in der Kampagnenplanung Gehalt nach Qualifikation Arbeitsort Remote oder im Büro in Karlsruhe Start Ab sofort '+
+   '<a href="#bewerbung" data-wk-job="'+title+'">Bewerben</a></details>'+
+   '<div id="bewerbung" data-input="Stelle" data-value="'+title+'"></div></html>';
+ const [row]=karlsruheJobs(html,s);
+ const n=normalizeJob(row,s);
+ assert.equal(n.category,'paid-social');
+ assert.equal(n.locations[0].city,'Karlsruhe');
+ assert.equal(n.remote_type,'Remote');
+ assert.equal(n.source_section,'social-media-advertising-manager');
+ assert.ok(n.tags.includes('Meta Ads')&&!n.tags.includes('SQL'));
+ for(const part of ['data-input','Büro in Karlsruhe','Was Du mitbringst','id="bewerbung"','</details>','Remote möglich'])
+   assert.throws(()=>karlsruheJobs(html.replace(part,'changed'),s));
+});
+test('The Boutique Agency requires a visible role with location and an application link, excluding speculative applications',async()=>{
+ const board='https://www.the-boutique-agency.de/de/karriere',title='Trainee SEO &amp; GEO',slug='seo-geo-trainee';
+ const s={company_id:'boutique-agency',board_url:board,endpoint:board,allowed_hosts:['www.the-boutique-agency.de']};
+ const link=(id,text)=>'<a href="/de/karriere/stellenangebote/'+id+'" class="level-3 "> · '+text+'</a>';
+ const body='<title>The Boutique Agency</title>'+link(slug,title)+link('initiativbewerbung-online-marketing','Initiativbewerbung Online Marketing')+'</html>';
+ const [card]=southAgencyCards(body,s);
+ const detail='<link rel="canonical" href="'+board+'/stellenangebote/'+slug+'"><h1>'+title+' (m/w/d)</h1> in München | Vollzeit '+
+   'Das erwartet dich in der Rolle: Mit Tools wie SISTRIX optimierst du selbstständig das Ranking für unsere Kunden. '+
+   'was wir suchen Das bringst du mit: Freude an der analytischen Arbeit mit Webseiten und der Auswertung von Kampagnen '+
+   'WARUM ZU THE BOUTIQUE AGENCY? SQL Jetzt bewerben! <div class="job-apply__button"><a href="mailto:jobs@the-boutique-agency.de?subject=Example">Bewerben</a></div></html>';
+ const seen=[];
+ const result=await fetchSouthAgency(s,{get:async u=>{seen.push(u);return {body:detail}}},{body},async()=>{});
+ assert.deepEqual(seen,[card.url]);assert.equal(result.jobs.length,1);
+ assert.doesNotMatch(result.jobs[0].description,/SQL/);
+ for(const part of ['mailto:',title,'in München','Das bringst du mit','canonical'])
+   assert.throws(()=>southAgencyJob(detail.replace(part,'changed'),card,s));
+});
+test('IronShark requires active listed role, local posting, period, and application form',()=>{
+ const board='https://www.ironshark.de/karriere/',url=board+'online-marketing-managerin-m-w-d/';
+ const s={company_id:'ironshark',endpoint:board,board_url:board},title='Online Marketing Manager (m/w/d)';
+ const card='<h2 style="font-size: 18px;text-align: center" class="vc_custom_heading">Role</h2> <a class="ubtn-link more" href="'+url+'">Mehr</a>';
+ const list='<title>IronShark</title>'+card.replace('Role',title)+'</html>';
+ const [row]=southAgencyCards(list,s);
+ assert.equal(row.url,url);
+ for(const x of [list.replace(url,'https://example.com/role/'),list.replace('18px','8px'),list+card])assert.throws(()=>southAgencyCards(x,s));
+ const job={'@type':'JobPosting',title,hiringOrganization:{name:'IronShark GmbH'},employmentType:'FULL_TIME, PART_TIME',
+   jobLocation:{address:{addressLocality:'Jena',addressCountry:'DE'}},datePosted:'2026-11-25',validThrough:'2027-06-30'};
+ const html='<link rel="canonical" href="'+url+'"><h1>'+title+'</h1><script type="application/ld+json">'+JSON.stringify(job)+'</script>'+
+   '<p>Voll- oder Teilzeit Büro in Jena oder Homeoffice Dein Aufgabenbereich bei uns SEO und Kampagnen für unterschiedliche Kunden Das solltest du mitbringen Erfahrung mit Google Analytics Weiterbildungsbudget SQL So sieht der Bewerbungsprozess aus</p>'+
+   '<form action="'+new URL(url).pathname+'#wpcf7-test"><input type="file"></form></html>';
+ const j=southAgencyJob(html,row,s);
+ assert.equal(j.valid_through,'2027-06-30');
+ assert.equal(j.employment_type,'Voll- oder Teilzeit');
+ assert.equal(j.locations[0].city,'Jena');
+ assert.doesNotMatch(j.description,/SQL/);
+ for(const part of ['Jena','validThrough','type="file"','Büro in Jena','IronShark GmbH','<h1>','Weiterbildungsbudget'])
+   assert.throws(()=>southAgencyJob(html.replace(part,'changed'),row,s));
+});
 test('OneTwoSocial checks the published list, exact role and Munich job location',()=>{
   const url='https://www.1-2-social.de/jobs/example/',title='Performance Marketing';
   const endpoint='https://www.1-2-social.de/karriere/',s={company_id:'onetwosocial',endpoint,board_url:endpoint};
