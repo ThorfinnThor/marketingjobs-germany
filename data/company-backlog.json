@@ -40429,5 +40429,144 @@
       "evidence_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163690467-praktikum-digital-performance-marketing-google-meta-ads",
       "status": "checked listing"
     }
+  },
+  {
+    "company_id": "bmw-group",
+    "name": "BMW Group",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.bmwgroup.com/",
+    "careers_url": "https://jobs.bmwgroup.com/",
+    "ats": "native-approved",
+    "board_identifier": "bmw-group",
+    "board_url": "https://jobs.bmwgroup.com/",
+    "endpoint": "https://jobs.bmwgroup.com/sitemap.xml",
+    "source_id": "bmw-group-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.bmwgroup.com/",
+      "target": "https://jobs.bmwgroup.com/",
+      "method": "Public BMW Group employer portal job sitemap, verified German city, Land and postcode path. Second identity via canonical URL, application number, internal job number and language. City never inferred from benefits."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T22:14:10.766Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:14:10.766Z",
+      "urls": [
+        "https://www.bmwgroup.jobs/de/de/general/rechtliche-hinweise.html"
+      ],
+      "review_method": "BMW corporate legal notice checked separately via public web reader because www.bmwgroup.jobs timed out. Commercial copying restricted. Index only factual job metadata and independently classify roles, no use of creative content, visual assets or vacancy copy. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://jobs.bmwgroup.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München und Stuttgart",
+      "url": "https://jobs.bmwgroup.com/"
+    },
+    "example_role": {
+      "title": "Content Marketing in Stuttgart",
+      "evidence_url": "https://jobs.bmwgroup.com/job/Stuttgart-Praktikant-Social-Media-und-Content-Marketing-BMW-Stuttgart-%28wmx%29-BW-70569/1464597533/",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "puma-se",
+    "name": "PUMA SE",
+    "employer_type": "manufacturing",
+    "official_website": "https://about.puma.com/",
+    "careers_url": "https://about.puma.com/de/careers",
+    "ats": "native-approved",
+    "board_identifier": "puma-se",
+    "board_url": "https://about.puma.com/de/careers",
+    "endpoint": "https://about.puma.com/sitemap.xml",
+    "source_id": "puma-se-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://about.puma.com/de/careers",
+      "target": "https://about.puma.com/de/careers",
+      "method": "Corporate career site and robots sitemap with job permalinks. Canonical graph, German job address and matching Workday requisition ID in the visible application link."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T22:14:10.766Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:14:10.766Z",
+      "urls": [
+        "https://about.puma.com/de/legal"
+      ],
+      "review_method": "Corporate terms and prohibited uses reviewed. No permission assumed for trademark use, creative text or imagery. Employer identification and factual index only. Conflicting posting dates are omitted. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://about.puma.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Herzogenaurach",
+      "url": "https://about.puma.com/de/careers"
+    },
+    "example_role": {
+      "title": "CRM für Europa",
+      "evidence_url": "https://about.puma.com/en/jobs/senior-manager-crm-europe-r43913",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "dm-drogerie-markt",
+    "name": "dm-drogerie markt GmbH + Co. KG",
+    "employer_type": "retail",
+    "official_website": "https://www.dm.de/",
+    "careers_url": "https://www.dm-jobs.de/",
+    "ats": "native-approved",
+    "board_identifier": "dm-drogerie-markt",
+    "board_url": "https://www.dm-jobs.de/",
+    "endpoint": "https://www.dm-jobs.de/sitemap/jobs.xml",
+    "source_id": "dm-drogerie-markt-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.dm-jobs.de/",
+      "target": "https://www.dm-jobs.de/",
+      "method": "Official dm jobs homepage and robots sitemap point to job index. JobPosting identifier, active application, job-specific printed worksite, contract and task sections verified."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T22:14:10.766Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:14:10.766Z",
+      "urls": [
+        "https://www.dm.de/impressum-43984",
+        "https://www.dm-jobs.de/datenschutz/"
+      ],
+      "review_method": "Checked imprint via web reader and employer career privacy notice. No republication of www.dm.de text, data files or imagery. Only factual indexing of specific jobs from separate job portal metadata; explicit role facts override generic telecommute value. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.dm-jobs.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Karlsruhe",
+      "url": "https://www.dm-jobs.de/"
+    },
+    "example_role": {
+      "title": "SEO und Content für Familien",
+      "evidence_url": "https://www.dm-jobs.de/job/praktikant-glueckskind-content-marketing-seo-social-media-marketing-w-m-d/274858/",
+      "status": "checked listing"
+    }
   }
 ]

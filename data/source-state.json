@@ -7002,6 +7002,33 @@
     "processing_version": "66ee686bb62ccec745cc1452cddfb5e7f20caa165d7b06d518e6de2db2df8abd",
     "error": null
   },
+  "bmw-group-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:14:10.877Z",
+    "last_success": "2026-12-25T22:14:10.877Z",
+    "complete_snapshot": true,
+    "raw_count": 909,
+    "accepted_count": 14,
+    "observed_ids": [
+      "202447",
+      "202267",
+      "200076",
+      "203642",
+      "202768",
+      "203604",
+      "203832",
+      "202265",
+      "200674",
+      "203772",
+      "201732",
+      "199198",
+      "202266",
+      "201582",
+      "201000"
+    ],
+    "processing_version": "67372c0b4bc9100bf6eed22ca670d6b36d7c66178093c0a79932adafec563d31",
+    "error": null
+  },
   "bohnacker-studium-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:09:18.001Z",
@@ -9905,6 +9932,22 @@
     "processing_version": "e1b656e8e1c0a5498a4d37e394c50eb73781c83587fc471ac2bd7d87fb23b7fd",
     "etag": "\"c7c68905a6dac382b9bab73baada8ff4\"",
     "last_modified": null,
+    "error": null
+  },
+  "dm-drogerie-markt-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:14:10.877Z",
+    "last_success": "2026-12-25T22:14:10.877Z",
+    "complete_snapshot": true,
+    "raw_count": 4283,
+    "accepted_count": 3,
+    "observed_ids": [
+      "275988",
+      "275619",
+      "274860",
+      "274858"
+    ],
+    "processing_version": "384e867b02a5d467e59f645eb1bd64ed34f128dc7551989f836ec81d42fa0024",
     "error": null
   },
   "docmedico-direct": {
@@ -20802,6 +20845,47 @@
     "processing_version": "29d3dfdeea9f7d2a4ebf6bdb18e7080806c50f15231e4b3f6b42bd01d67b2d84",
     "etag": "\"f65f5c12aab18a3be0be6644db48931b\"",
     "last_modified": null,
+    "error": null
+  },
+  "puma-se-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:14:10.877Z",
+    "last_success": "2026-12-25T22:14:10.877Z",
+    "complete_snapshot": true,
+    "raw_count": 630,
+    "accepted_count": 11,
+    "observed_ids": [
+      "R40213",
+      "R40214",
+      "R41330",
+      "R41878",
+      "R42553",
+      "R43351",
+      "R43536",
+      "R43808",
+      "R43913",
+      "R44067",
+      "R44077",
+      "R44272",
+      "R44286",
+      "R44377",
+      "R44460",
+      "R44489",
+      "R44586",
+      "R44637",
+      "R44735",
+      "R44741",
+      "R44753",
+      "R44825",
+      "R44840",
+      "R44843",
+      "R44853",
+      "R44917",
+      "R44975",
+      "R44994",
+      "R45004"
+    ],
+    "processing_version": "223528cf12716b77f3c0c3921a39f951c6a24eabb6b782c45a55615c1086d3b6",
     "error": null
   },
   "purple-people-direct": {

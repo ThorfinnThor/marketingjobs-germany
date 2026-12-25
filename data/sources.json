@@ -21346,5 +21346,99 @@
         "evidence": "https://jobs.bosch.com/de/job/REF301807T-praktikum-digital-performance-marketing-google-meta-ads"
       }
     ]
+  },
+  {
+    "id": "bmw-group-direct",
+    "company_id": "bmw-group",
+    "ats": "native-approved",
+    "detail_template": "group-sitemap",
+    "board_identifier": "bmw-group",
+    "board_url": "https://jobs.bmwgroup.com/",
+    "endpoint": "https://jobs.bmwgroup.com/sitemap.xml",
+    "allowed_hosts": [
+      "jobs.bmwgroup.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.bmwgroup.com/",
+      "target": "https://jobs.bmwgroup.com/",
+      "method": "Public BMW Group employer portal job sitemap, verified German city, Land and postcode path. Second identity via canonical URL, application number, internal job number and language. City never inferred from benefits."
+    },
+    "endpoint_verified_at": "2026-12-25T22:14:10.766Z",
+    "terms_reviewed_at": "2026-12-25T22:14:10.766Z",
+    "terms_urls": [
+      "https://www.bmwgroup.jobs/de/de/general/rechtliche-hinweise.html"
+    ],
+    "terms_review_method": "BMW corporate legal notice checked separately via public web reader because www.bmwgroup.jobs timed out. Commercial copying restricted. Index only factual job metadata and independently classify roles, no use of creative content, visual assets or vacancy copy. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://jobs.bmwgroup.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T22:14:10.766Z",
+    "verified_at": "2026-12-25T22:14:10.766Z"
+  },
+  {
+    "id": "puma-se-direct",
+    "company_id": "puma-se",
+    "ats": "native-approved",
+    "detail_template": "group-sitemap",
+    "board_identifier": "puma-se",
+    "board_url": "https://about.puma.com/de/careers",
+    "endpoint": "https://about.puma.com/sitemap.xml",
+    "allowed_hosts": [
+      "about.puma.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://about.puma.com/de/careers",
+      "target": "https://about.puma.com/de/careers",
+      "method": "Corporate career site and robots sitemap with job permalinks. Canonical graph, German job address and matching Workday requisition ID in the visible application link."
+    },
+    "endpoint_verified_at": "2026-12-25T22:14:10.766Z",
+    "terms_reviewed_at": "2026-12-25T22:14:10.766Z",
+    "terms_urls": [
+      "https://about.puma.com/de/legal"
+    ],
+    "terms_review_method": "Corporate terms and prohibited uses reviewed. No permission assumed for trademark use, creative text or imagery. Employer identification and factual index only. Conflicting posting dates are omitted. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://about.puma.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T22:14:10.766Z",
+    "verified_at": "2026-12-25T22:14:10.766Z"
+  },
+  {
+    "id": "dm-drogerie-markt-direct",
+    "company_id": "dm-drogerie-markt",
+    "ats": "native-approved",
+    "detail_template": "group-sitemap",
+    "board_identifier": "dm-drogerie-markt",
+    "board_url": "https://www.dm-jobs.de/",
+    "endpoint": "https://www.dm-jobs.de/sitemap/jobs.xml",
+    "allowed_hosts": [
+      "www.dm-jobs.de"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.dm-jobs.de/",
+      "target": "https://www.dm-jobs.de/",
+      "method": "Official dm jobs homepage and robots sitemap point to job index. JobPosting identifier, active application, job-specific printed worksite, contract and task sections verified."
+    },
+    "endpoint_verified_at": "2026-12-25T22:14:10.766Z",
+    "terms_reviewed_at": "2026-12-25T22:14:10.766Z",
+    "terms_urls": [
+      "https://www.dm.de/impressum-43984",
+      "https://www.dm-jobs.de/datenschutz/"
+    ],
+    "terms_review_method": "Checked imprint via web reader and employer career privacy notice. No republication of www.dm.de text, data files or imagery. Only factual indexing of specific jobs from separate job portal metadata; explicit role facts override generic telecommute value. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://www.dm-jobs.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T22:14:10.766Z",
+    "verified_at": "2026-12-25T22:14:10.766Z"
   }
 ]
