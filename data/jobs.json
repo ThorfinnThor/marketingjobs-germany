@@ -124664,7 +124664,7 @@
     "first_seen": "2026-10-26T22:54:14.469Z",
     "last_seen": "2026-10-27T21:57:30.407Z",
     "status": "closed",
-    "missing_count": 21,
+    "missing_count": 22,
     "classification": {
       "decision": "publish",
       "category": "cro-experimentation",
@@ -124748,7 +124748,7 @@
     "first_seen": "2026-10-26T22:54:14.469Z",
     "last_seen": "2026-11-18T11:38:28.310Z",
     "status": "closed",
-    "missing_count": 6,
+    "missing_count": 7,
     "classification": {
       "decision": "publish",
       "category": "crm-lifecycle",
@@ -124759,6 +124759,70 @@
       "version": "marketing-de-en-v5"
     },
     "content_hash": "f7e48f398e36d462c933bd6b5d96bfd754836d3d67b39dc09caa04bceb303eb5"
+  },
+  {
+    "id": "bikeleasing-personio:2930238",
+    "source_job_id": "2930238",
+    "company_id": "bikeleasing",
+    "source_id": "bikeleasing-personio",
+    "title": "Digital Marketing Manager Paid (gn) 12 Monate Elternzeitvertretung mit Option auf Verlängerung",
+    "slug": "digital-marketing-manager-paid-gn-12-monate-elternzeitvertretung-mit-option-auf-verlange-97cd61aa67",
+    "category": "digital-marketing",
+    "focus": "specialist",
+    "tags": [
+      "Google Ads",
+      "ROAS"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Google Ads",
+        "evidence": "Google Ads"
+      },
+      {
+        "tag": "ROAS",
+        "evidence": "ROAS"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": null,
+        "region": null,
+        "country": "DE",
+        "lon": null,
+        "lat": null
+      }
+    ],
+    "remote_type": "Remote",
+    "eligible_countries": [
+      "DE"
+    ],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "Digital Marketing Manager Paid (gn) 12 Monate Elternzeitvertretung mit Option auf Verlängerung. Angegebener Standort: Deutschland. Arbeitsmodell laut Quelle: Remote. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://bikeleasing.jobs.personio.de/job/2930238",
+    "apply_url": "https://bikeleasing.jobs.personio.de/job/2930238",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-12-25T13:08:21.155Z",
+    "last_seen": "2026-12-25T13:08:21.155Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "publish",
+      "category": "digital-marketing",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: Digital / Product Marketing"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "802e8bcd1059b4dba3eb96f0ce7182993810251d7756b4d29781b8147d7b88c1"
   },
   {
     "id": "bisonaire-personio:2729444",
@@ -161244,6 +161308,63 @@
     "content_hash": "31c85d5fc5cc4d74994b349d403710b84dadac031a6d38ff0bafa68530f8c578"
   },
   {
+    "id": "jung-von-matt-personio:1571490",
+    "source_job_id": "1571490",
+    "company_id": "jung-von-matt",
+    "source_id": "jung-von-matt-personio",
+    "title": "Intern Social Media (d/f/m)",
+    "slug": "intern-social-media-d-f-m-5d69d9b589",
+    "category": "social-media-marketing",
+    "focus": "broader",
+    "tags": [
+      "Reporting"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Reporting",
+        "evidence": "reporting"
+      }
+    ],
+    "seniority": "Praktikum",
+    "employment_type": "Praktikum",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Hamburg",
+        "region": "Hamburg",
+        "country": "DE",
+        "lon": 9.994,
+        "lat": 53.551
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "Intern Social Media (d/f/m). Angegebener Standort: Hamburg. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jungvonmatt.jobs.personio.de/job/1571490",
+    "apply_url": "https://jungvonmatt.jobs.personio.de/job/1571490",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-12-25T13:08:21.155Z",
+    "last_seen": "2026-12-25T13:08:21.155Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "publish",
+      "category": "social-media-marketing",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: Social Media / Community Marketing"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "530f2991960192f99cd4206036162e20d8f9401d2c1dacb4a4f7493da01f5a57"
+  },
+  {
     "id": "jung-von-matt-personio:2649135",
     "source_job_id": "2649135",
     "company_id": "jung-von-matt",
@@ -161279,7 +161400,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:01:18.536Z",
-    "last_seen": "2026-12-25T12:49:57.379Z",
+    "last_seen": "2026-12-25T13:08:21.155Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -161336,7 +161457,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:58:27.004Z",
-    "last_seen": "2026-12-25T12:49:57.379Z",
+    "last_seen": "2026-12-25T13:08:21.155Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -161395,7 +161516,7 @@
     "first_seen": "2026-10-27T10:58:27.004Z",
     "last_seen": "2026-11-02T11:00:27.045Z",
     "status": "closed",
-    "missing_count": 26,
+    "missing_count": 27,
     "classification": {
       "decision": "publish",
       "category": "social-media-marketing",
@@ -161452,7 +161573,7 @@
     "first_seen": "2026-10-26T22:54:14.469Z",
     "last_seen": "2026-10-29T09:56:25.278Z",
     "status": "closed",
-    "missing_count": 28,
+    "missing_count": 29,
     "classification": {
       "decision": "publish",
       "category": "social-media-marketing",
@@ -161500,7 +161621,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:58:27.004Z",
-    "last_seen": "2026-12-25T12:49:57.379Z",
+    "last_seen": "2026-12-25T13:08:21.155Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -185754,7 +185875,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-11-27T12:14:42.091Z",
-    "last_seen": "2026-12-25T12:49:57.379Z",
+    "last_seen": "2026-12-25T13:08:21.155Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -185767,6 +185888,103 @@
       "version": "marketing-de-en-v5"
     },
     "content_hash": "e7d7b6215919f4d5637b9057f69e16a6a40ccf1c7c5cdf1e767ee50b836acaf6"
+  },
+  {
+    "id": "peakace-personio:1957999",
+    "source_job_id": "1957999",
+    "company_id": "peakace",
+    "source_id": "peakace-personio",
+    "title": "Digital Analyst - Marketing Technology (m/w/d)",
+    "slug": "digital-analyst-marketing-technology-m-w-d-d1a397d126",
+    "category": "marketing-management",
+    "focus": "broader",
+    "tags": [
+      "GA4",
+      "GTM",
+      "Google Analytics",
+      "Looker Studio",
+      "Reporting",
+      "SEA / Paid Search",
+      "SEO",
+      "SQL",
+      "Tracking"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "SEA / Paid Search",
+        "evidence": "SEA"
+      },
+      {
+        "tag": "SEO",
+        "evidence": "SEO"
+      },
+      {
+        "tag": "GA4",
+        "evidence": "Google Analytics 4"
+      },
+      {
+        "tag": "Google Analytics",
+        "evidence": "Google Analytics"
+      },
+      {
+        "tag": "GTM",
+        "evidence": "Google Tag Manager"
+      },
+      {
+        "tag": "Looker Studio",
+        "evidence": "Google Data Studio"
+      },
+      {
+        "tag": "SQL",
+        "evidence": "SQL"
+      },
+      {
+        "tag": "Reporting",
+        "evidence": "Reporting"
+      },
+      {
+        "tag": "Tracking",
+        "evidence": "Tracking"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "Digital Analyst - Marketing Technology (m/w/d). Angegebener Standort: Berlin. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://peakace.jobs.personio.de/job/1957999",
+    "apply_url": "https://peakace.jobs.personio.de/job/1957999",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-12-25T13:08:21.155Z",
+    "last_seen": "2026-12-25T13:08:21.155Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "publish",
+      "category": "marketing-management",
+      "confidence": 0.9,
+      "reasons": [
+        "Titel: Marketing Management / Strategie"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "a877fe044142fa430365d8f70a2974937cc25ac937f482cc246b3f3fa7361eb5"
   },
   {
     "id": "peakace-personio:2454233",
@@ -185846,7 +186064,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-27T10:36:36.633Z",
-    "last_seen": "2026-12-25T12:49:57.379Z",
+    "last_seen": "2026-12-25T13:08:21.155Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -185923,7 +186141,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-11-07T10:03:56.774Z",
-    "last_seen": "2026-12-25T12:49:57.379Z",
+    "last_seen": "2026-12-25T13:08:21.155Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -186000,7 +186218,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-10-26T22:08:40.063Z",
-    "last_seen": "2026-12-25T12:49:57.379Z",
+    "last_seen": "2026-12-25T13:08:21.155Z",
     "status": "active",
     "missing_count": 0,
     "classification": {
@@ -186074,7 +186292,7 @@
     "first_seen": "2026-10-26T22:08:40.063Z",
     "last_seen": "2026-11-04T10:53:02.059Z",
     "status": "closed",
-    "missing_count": 10,
+    "missing_count": 11,
     "classification": {
       "decision": "publish",
       "category": "seo-organic",
@@ -186129,7 +186347,7 @@
     "date_posted": null,
     "valid_through": null,
     "first_seen": "2026-11-07T10:03:56.774Z",
-    "last_seen": "2026-12-25T12:49:57.379Z",
+    "last_seen": "2026-12-25T13:08:21.155Z",
     "status": "active",
     "missing_count": 0,
     "classification": {

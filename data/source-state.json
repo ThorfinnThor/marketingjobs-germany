@@ -5443,11 +5443,11 @@
   },
   "bikeleasing-personio": {
     "status": "complete",
-    "last_attempt": "2026-12-21T10:29:55.161Z",
-    "last_success": "2026-12-21T10:29:55.161Z",
+    "last_attempt": "2026-12-25T13:08:21.155Z",
+    "last_success": "2026-12-25T13:08:21.155Z",
     "complete_snapshot": true,
-    "raw_count": 14,
-    "accepted_count": 0,
+    "raw_count": 15,
+    "accepted_count": 1,
     "observed_ids": [
       "2871008",
       "2828067",
@@ -5462,10 +5462,11 @@
       "2829587",
       "2628727",
       "2805346",
-      "2870758"
+      "2947276",
+      "2947368"
     ],
-    "processing_version": "8c4626d5264f652b8e5eefde98bd77fea13049a186e1e5b7b3519768f2e21788",
-    "etag": "\"b076fb90a12ffe18233effe83ca06072\"",
+    "processing_version": "f43e7b0a80c509795647bd736354228b6c9c469a934902889bd6a9767fe0072f",
+    "etag": "\"506045df1dae41698a50b7a7553bcb5b\"",
     "last_modified": null,
     "error": null
   },
@@ -9442,11 +9443,11 @@
   },
   "jung-von-matt-personio": {
     "status": "complete",
-    "last_attempt": "2026-12-25T12:49:57.379Z",
-    "last_success": "2026-12-25T12:49:57.379Z",
+    "last_attempt": "2026-12-25T13:08:21.155Z",
+    "last_success": "2026-12-25T13:08:21.155Z",
     "complete_snapshot": true,
     "raw_count": 24,
-    "accepted_count": 3,
+    "accepted_count": 4,
     "observed_ids": [
       "2924725",
       "2937246",
@@ -9473,7 +9474,7 @@
       "2787218",
       "2787222"
     ],
-    "processing_version": "3bebfe87845b6e1d58664718ed68c589e36343750132d8835a3bab5b347854c2",
+    "processing_version": "01109d8241176ec0ffc0fced3ef139fc7b59eb6b8f0d9d5dd9b7147ff9cf5462",
     "etag": "\"68d3788c29750600be14401e89cb543a\"",
     "last_modified": null,
     "error": null
@@ -12617,11 +12618,11 @@
   },
   "peakace-personio": {
     "status": "complete",
-    "last_attempt": "2026-12-25T12:49:57.379Z",
-    "last_success": "2026-12-25T12:49:57.379Z",
+    "last_attempt": "2026-12-25T13:08:21.155Z",
+    "last_success": "2026-12-25T13:08:21.155Z",
     "complete_snapshot": true,
     "raw_count": 8,
-    "accepted_count": 5,
+    "accepted_count": 6,
     "observed_ids": [
       "1957999",
       "2842654",
@@ -12632,7 +12633,7 @@
       "2497682",
       "2879347"
     ],
-    "processing_version": "1ce1645d2ed37d6dff905d879b59a9b0c2882e2536e06072d549988bdcb7f6aa",
+    "processing_version": "5099f0a15da2ee2bb30e7d258062bf0d0b488a45e5573cdd3a1ad966364ecc64",
     "etag": "\"16478f1eadd60be275468774aba8de5f\"",
     "last_modified": null,
     "error": null
