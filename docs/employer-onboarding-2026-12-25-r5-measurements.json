@@ -273,6 +273,16 @@
     "bytes": 21778492,
     "largest": 919629
   },
+  "original_links_check": {
+    "start": "2026-12-25T22:48:16.325Z",
+    "finish": "2026-12-25T22:48:54.160Z",
+    "requests": 86,
+    "duration_ms": 37835,
+    "max_requests": 300,
+    "max_duration_ms": 480000,
+    "confirmed": 61,
+    "issues": []
+  },
   "live_check": {
     "start": "2026-12-25T22:42:57.337Z",
     "finish": "2026-12-25T22:45:28.991Z",

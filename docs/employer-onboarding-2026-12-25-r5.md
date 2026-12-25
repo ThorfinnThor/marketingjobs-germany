@@ -78,6 +78,8 @@ Die Bewertung beschreibt die Entscheidung für diesen Import. Sie ist keine allg
 
 ## Betrieb und Prüfung
 
+- Zum Abschluss wurden alle 61 neu verlinkten Arbeitgeberseiten direkt als HTML abgerufen. Alle lieferten HTTP 200 und sichtbaren Inhalt ohne erkannten Schließungshinweis. Dieser einmalige Test erforderte einschließlich der Prüfungen der robots.txt und Weiterleitungen 86 Abrufe in 37,835 Sekunden. Er ist in der täglichen Zeitprojektion nicht enthalten. Es wurde keine Bewerbung ausgelöst.
+- Alle 3.538 zuvor gespeicherten Jobdatensätze einschließlich der Historie blieben beim Vergleich nach Kennung feldweise unverändert. Die Dateireihenfolge kann sich durch den Import ändern.
 - 398 Tests, Datenvalidierung, Build und Größenprüfung erfolgreich. Alle fünf Code-Veröffentlichungen erfolgreich.
 - Alle 61 neuen Stellen wurden im separaten Testlauf der Konzerngruppe erneut mit übereinstimmenden Quellen und Fristen gefunden. 63 passende Rohdatensätze ergaben nach der Zusammenführung 61 neue öffentliche Einträge.
 - Der Cloudflare-Index stimmte mit dem lokalen Build überein. Alle 1.083 Atlas-Detailseiten lieferten den gespeicherten Originallink, keine abgelaufene hinterlegte Frist und keine doppelte Kombination aus Arbeitgeber und Quellenverweis. Der Build-Hash war vor und nach der Prüfung gleich. Dieser Test prüft die Atlas-Seiten und ersetzt keine Verfügbarkeitsgarantie der Arbeitgeber.
