@@ -6935,6 +6935,27 @@
     "processing_version": "0bbdd8687b8997b47ec99f55a54f2a2f0f123148e36388155963cb532efd3625",
     "error": null
   },
+  "bohnacker-studium-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:50:52.892Z",
+    "last_success": "2026-12-25T20:50:52.892Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 1,
+    "observed_ids": [
+      "3a5b757c4bda957c1f5067a6054a9607e36a2749"
+    ],
+    "processing_version": "61c54ebfcf10570261f0af4cbbb4a8968529aef0f5917ec3fc55cbbbeebabb1c",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {
+      "3a5b757c4bda957c1f5067a6054a9607e36a2749": {
+        "fingerprint": "bdea397ae6ee6563e813ff1b9de408c9c407e6aa001cd642bb9a1c949ef5dcc8",
+        "verified_at": "2026-12-25T20:50:52.892Z"
+      }
+    }
+  },
   "bohnet-ulm-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T20:43:49.601Z",
@@ -10127,9 +10148,9 @@
     "error": null
   },
   "elektromatic-speidel-direct": {
-    "status": "error",
-    "last_attempt": "2026-12-25T20:43:49.601Z",
-    "last_success": "2026-12-25T17:34:25.631Z",
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:48:57.233Z",
+    "last_success": "2026-12-25T20:48:57.233Z",
     "complete_snapshot": true,
     "raw_count": 8,
     "accepted_count": 0,
@@ -10143,10 +10164,10 @@
       "23812a110e676046360b",
       "b71f7f0e90712ae494f8"
     ],
-    "processing_version": "5729640f8747707582385df2ff99f5df027bbafe2e5bd4db4b7e30879a55020e",
+    "processing_version": "7333afd619b822d0b437151eaec99ce2e9f682887375c27364fbef244789b60b",
     "etag": null,
     "last_modified": null,
-    "error": "socket hang up"
+    "error": null
   },
   "elephant-digital-recruitee": {
     "status": "complete",
@@ -13195,10 +13216,23 @@
     "last_modified": null,
     "error": null
   },
+  "hirn-immobilien-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:50:56.608Z",
+    "last_success": "2026-12-25T20:50:56.608Z",
+    "complete_snapshot": true,
+    "raw_count": 2,
+    "accepted_count": 1,
+    "observed_ids": [
+      "3bf132ca52221217964420be42b8ac60016e9ed7"
+    ],
+    "processing_version": "3efe58e9674967a99aeddb36e30d7dce25408c94facd8c6d179257725bf3d289",
+    "error": null
+  },
   "hirschen-public": {
-    "status": "error",
-    "last_attempt": "2026-12-25T20:43:49.601Z",
-    "last_success": "2026-12-25T17:34:25.631Z",
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:48:57.233Z",
+    "last_success": "2026-12-25T20:48:57.233Z",
     "complete_snapshot": true,
     "raw_count": 35,
     "accepted_count": 8,
@@ -13239,42 +13273,42 @@
       "15946",
       "15947"
     ],
-    "processing_version": "2038f98b491f8e144bbe5cd502295ec9933bcdf12155e1b12149706da853499b",
+    "processing_version": "0e99b360addb3001cd486da25a4eaa77a0e6a1068607d06da35781af5b14203b",
     "etag": null,
     "last_modified": null,
-    "error": "",
+    "error": null,
     "detail_cache": {
       "15950": {
         "fingerprint": "06a521b6288389730999f5b1bbf29f4b5dd5138f7224e2d68885db1a2923b08d",
-        "verified_at": "2026-12-25T17:34:25.631Z"
+        "verified_at": "2026-12-25T20:48:57.233Z"
       },
       "15951": {
         "fingerprint": "06a340c8ae9fc7c95c2531d0faad1412230925cae661004ea33e5ca50aa3d920",
-        "verified_at": "2026-12-25T17:34:25.631Z"
+        "verified_at": "2026-12-25T20:48:57.233Z"
       },
       "15955": {
         "fingerprint": "e8bbc660835e3e57b1fb1272704e60558cf6b6e88c9881f4ef6d9bf415c292a6",
-        "verified_at": "2026-12-25T17:34:25.631Z"
+        "verified_at": "2026-12-25T20:48:57.233Z"
       },
       "15967": {
         "fingerprint": "076be0dfa7031746bd2473b54e8b9740cb5691d3f7072efa53fe9cbbd870cc77",
-        "verified_at": "2026-12-25T17:34:25.631Z"
+        "verified_at": "2026-12-25T20:48:57.233Z"
       },
       "15969": {
         "fingerprint": "84a8bf19dadeddb27594d9b31edbbb1653050173740f4f8c19863fc0a5554d49",
-        "verified_at": "2026-12-25T17:34:25.631Z"
+        "verified_at": "2026-12-25T20:48:57.233Z"
       },
       "15975": {
         "fingerprint": "4a2a81ec9824932ce426444f7b12c9602d6afc57ebbaa552e5eb563f15787b34",
-        "verified_at": "2026-12-25T17:34:25.631Z"
+        "verified_at": "2026-12-25T20:48:57.233Z"
       },
       "15977": {
         "fingerprint": "4ce97e600d5e3f425a9285711007eab47721eb1c8bd4c24115492bc7c5204e14",
-        "verified_at": "2026-12-25T17:34:25.631Z"
+        "verified_at": "2026-12-25T20:48:57.233Z"
       },
       "15978": {
         "fingerprint": "63f200faa5ae29a27b18b197d77b35f68c97e58800eeab2a6170bcef003081ba",
-        "verified_at": "2026-12-25T17:34:25.631Z"
+        "verified_at": "2026-12-25T20:48:57.233Z"
       }
     }
   },
@@ -15190,9 +15224,9 @@
     "error": null
   },
   "kupil-direct": {
-    "status": "error",
-    "last_attempt": "2026-12-25T20:43:49.601Z",
-    "last_success": "2026-12-25T17:34:25.631Z",
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:48:57.233Z",
+    "last_success": "2026-12-25T20:48:57.233Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 0,
@@ -15202,10 +15236,10 @@
       "97b70d642d7d7f1fdb1f",
       "ef2a0e5c4bc39996bbb6"
     ],
-    "processing_version": "7f06e16504eaadc3f1767ce71eeeba2a1fc86301121887600bfc3513915c927b",
+    "processing_version": "c57f7b5a9867a7d11709e6f3ac5249c6dc3d2a373aee54a9a927d0279bbc4212",
     "etag": null,
     "last_modified": null,
-    "error": "Request timeout"
+    "error": null
   },
   "kutzschbach-direct": {
     "status": "complete",
@@ -15836,9 +15870,9 @@
     "error": null
   },
   "lucent-studio-native": {
-    "status": "error",
-    "last_attempt": "2026-12-25T20:43:49.601Z",
-    "last_success": "2026-12-25T17:34:25.631Z",
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:48:57.233Z",
+    "last_success": "2026-12-25T20:48:57.233Z",
     "complete_snapshot": true,
     "raw_count": 7,
     "accepted_count": 3,
@@ -15851,10 +15885,10 @@
       "werkstudent-social-media-content-ulm",
       "freelance-videograf-editor"
     ],
-    "processing_version": "3e3617efab24757a47e0e036ce6d54e81308c8fd69261dbe27b29d1d25b80d48",
+    "processing_version": "9703f1a3a56e0c4ea3c94324cd2e93388abd5b1d140003918eaafa3b9f0c794e",
     "etag": null,
     "last_modified": null,
-    "error": "Request timeout",
+    "error": null,
     "detail_cache": {}
   },
   "luminovo-direct": {
@@ -22839,6 +22873,19 @@
     "last_modified": null,
     "error": null
   },
+  "stadt-ulm-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:50:56.608Z",
+    "last_success": "2026-12-25T20:50:56.608Z",
+    "complete_snapshot": true,
+    "raw_count": 106,
+    "accepted_count": 1,
+    "observed_ids": [
+      "71f50b2a8f5697aede266e4f22571aa100b4d199"
+    ],
+    "processing_version": "d2c43f4372de81ee37a1c000149344f47829cf5b3af659d305cb29b6e1feb34e",
+    "error": null
+  },
   "staffbase-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T11:34:40.260Z",
@@ -25094,23 +25141,23 @@
     "error": null
   },
   "userwerk-native": {
-    "status": "error",
-    "last_attempt": "2026-12-25T20:43:49.601Z",
-    "last_success": "2026-12-25T17:34:25.631Z",
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:48:57.233Z",
+    "last_success": "2026-12-25T20:48:57.233Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
     "observed_ids": [
       "senior-marketing-manager"
     ],
-    "processing_version": "219977ed0605c5a3facc25ebd7162a4aaa26bb0a83907a775460d6642e7d9cec",
+    "processing_version": "83277f7e2904d8a49dcd8947603b354e3d1e84a44e52d8e957e1c1877c561121",
     "etag": null,
     "last_modified": null,
-    "error": "socket hang up",
+    "error": null,
     "detail_cache": {
       "senior-marketing-manager": {
         "fingerprint": "a925fc1e35247f10109e1cc7bd56e50bdf23ec198824c34253918a3265ece4d7",
-        "verified_at": "2026-12-25T17:34:25.631Z"
+        "verified_at": "2026-12-25T20:48:57.233Z"
       }
     }
   },
@@ -25823,6 +25870,20 @@
         "verified_at": "2026-12-25T20:43:49.601Z"
       }
     }
+  },
+  "voelk-ulm-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:50:56.608Z",
+    "last_success": "2026-12-25T20:50:56.608Z",
+    "complete_snapshot": true,
+    "raw_count": 3,
+    "accepted_count": 2,
+    "observed_ids": [
+      "26fbbe4138d26b26d030d2dcd2310226786b849d",
+      "13fa0958eb1e646314a4ef6e4bddb5ac6efe4772"
+    ],
+    "processing_version": "110272fc590f2129f2cff353eaf171a93f8c079e1a4c7ac8395b50cb0752092a",
+    "error": null
   },
   "vollmer-werke-direct": {
     "status": "complete",

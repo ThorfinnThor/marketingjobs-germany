@@ -20214,5 +20214,141 @@
     "robots_url": "https://www.deepmedia.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T20:38:07.589Z",
     "verified_at": "2026-12-25T20:38:07.589Z"
+  },
+  {
+    "id": "voelk-ulm-direct",
+    "company_id": "voelk-ulm",
+    "ats": "native-approved",
+    "detail_template": "innovationsregion",
+    "board_identifier": "volk-firmengruppe",
+    "board_url": "https://karriere-innovationsregion.de/employers/volk-firmengruppe",
+    "endpoint": "https://karriere-innovationsregion.de/job-postings?filter-employer=volk-firmengruppe",
+    "partner_label": "Innovationsregion Ulm",
+    "partner_home": "https://karriere-innovationsregion.de/",
+    "allowed_hosts": [
+      "karriere-innovationsregion.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://voelk-ulm.de/unternehmen/karriere/",
+      "target": "https://karriere-innovationsregion.de/job-postings?filter-employer=volk-firmengruppe",
+      "profile_url": "https://karriere-innovationsregion.de/employers/volk-firmengruppe",
+      "method": "Regional publisher, not a direct company feed. Employer profile on the BITE-operated Innovationsregion Ulm portal links to this employer-filtered list and to the corporate domain. Check distinct role ID and employer identifier against the JobPosting, deadline, postcode, application and profile backlink. Both exact titles and Ulm confirmed also in employer career overview. No corporate text republished."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:49:21.197Z",
+    "terms_reviewed_at": "2026-12-25T20:49:21.197Z",
+    "terms_urls": [
+      "https://karriere-innovationsregion.de/legal"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Only public, structured BITE vacancy metadata from the regional publisher. Its legal and privacy notice was reviewed separately. No corporate downloads or reuse of descriptions, contacts, artwork or photos. Employer page is manual corroboration only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://karriere-innovationsregion.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:49:21.197Z",
+    "verified_at": "2026-12-25T20:49:21.197Z"
+  },
+  {
+    "id": "hirn-immobilien-direct",
+    "company_id": "hirn-immobilien",
+    "ats": "native-approved",
+    "detail_template": "innovationsregion",
+    "board_identifier": "hirn-immobilien-gmbh",
+    "board_url": "https://karriere-innovationsregion.de/employers/hirn-immobilien-gmbh",
+    "endpoint": "https://karriere-innovationsregion.de/job-postings?filter-employer=hirn-immobilien-gmbh",
+    "partner_label": "Innovationsregion Ulm",
+    "partner_home": "https://karriere-innovationsregion.de/",
+    "allowed_hosts": [
+      "karriere-innovationsregion.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://hirn.de/unternehmen/jobs/",
+      "target": "https://karriere-innovationsregion.de/job-postings?filter-employer=hirn-immobilien-gmbh",
+      "profile_url": "https://karriere-innovationsregion.de/employers/hirn-immobilien-gmbh",
+      "method": "Regional publisher, not a direct company feed. Employer profile on the BITE-operated Innovationsregion Ulm portal links to this employer-filtered list and to the corporate domain. Check distinct role ID and employer identifier against the JobPosting, deadline, postcode, application and profile backlink. Employer jobs page and current individual page confirm the same marketing internship from March 2027, per visible headings. The legacy corporate schema expired August 2026 and is not imported. The separate BITE vacancy posted December 14 2026 confirms March 2027 and closes February 28 2027.",
+      "corroboration": "https://hirn.de/unternehmen/jobs/semesterpraktiktikum-marketing/"
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:49:21.197Z",
+    "terms_reviewed_at": "2026-12-25T20:49:21.197Z",
+    "terms_urls": [
+      "https://karriere-innovationsregion.de/legal"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Only public, structured BITE vacancy metadata from the regional publisher. Its legal and privacy notice was reviewed separately. No corporate downloads or reuse of descriptions, contacts, artwork or photos. Employer page is manual corroboration only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://karriere-innovationsregion.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:49:21.197Z",
+    "verified_at": "2026-12-25T20:49:21.197Z"
+  },
+  {
+    "id": "stadt-ulm-direct",
+    "company_id": "stadt-ulm",
+    "ats": "native-approved",
+    "detail_template": "innovationsregion",
+    "board_identifier": "stadt-ulm",
+    "board_url": "https://karriere-innovationsregion.de/employers/stadt-ulm",
+    "endpoint": "https://karriere-innovationsregion.de/job-postings?filter-employer=stadt-ulm",
+    "partner_label": "Innovationsregion Ulm",
+    "partner_home": "https://karriere-innovationsregion.de/",
+    "allowed_hosts": [
+      "karriere-innovationsregion.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://bewerbung.ulm.de/jobs/12213-mitarbeiter-im-bereich-marketing-w-m-d-landesgartenschau-ulm-2030/job_application/new?ref=innovationsregion-ulm-karriereportal",
+      "target": "https://karriere-innovationsregion.de/job-postings?filter-employer=stadt-ulm",
+      "profile_url": "https://karriere-innovationsregion.de/employers/stadt-ulm",
+      "method": "Regional publisher, not a direct company feed. Employer profile on the BITE-operated Innovationsregion Ulm portal links to this employer-filtered list and to the corporate domain. Check distinct role ID and employer identifier against the JobPosting, deadline, postcode, application and profile backlink. Confirmed the job title and Landesgartenschau 2030 on the official Stadt Ulm application page. No form submission."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:49:21.197Z",
+    "terms_reviewed_at": "2026-12-25T20:49:21.197Z",
+    "terms_urls": [
+      "https://karriere-innovationsregion.de/legal"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Only public, structured BITE vacancy metadata from the regional publisher. Its legal and privacy notice was reviewed separately. No corporate downloads or reuse of descriptions, contacts, artwork or photos. Employer page is manual corroboration only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://karriere-innovationsregion.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:49:21.197Z",
+    "verified_at": "2026-12-25T20:49:21.197Z"
+  },
+  {
+    "id": "bohnacker-studium-direct",
+    "company_id": "shopdirect-bohnacker",
+    "ats": "bite-public",
+    "detail_template": "donau-widget",
+    "board_identifier": "bohnacker-studium",
+    "board_url": "https://www.bohnacker.com/karriere/",
+    "endpoint": "https://cs-assets.b-ite.com/bohnacker-ladeneinrichtungen/jobs-api/ausbildung-studium-listing.min.js",
+    "allowed_hosts": [
+      "cs-assets.b-ite.com",
+      "jobs.b-ite.com",
+      "karriere.bohnacker.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.bohnacker.com/karriere/",
+      "target": "https://cs-assets.b-ite.com/bohnacker-ladeneinrichtungen/jobs-api/ausbildung-studium-listing.min.js",
+      "method": "Bohnacker corporate page embeds the specific study listing. Verified employer, ShopDirect brand relationship, channel, education filter, title, actual Blaubeuren location and job identifiers against the live BITE posting. Separate from ShopDirect career accordion."
+    },
+    "endpoint_verified_at": "2026-12-25T20:50:52.655Z",
+    "terms_reviewed_at": "2026-12-25T20:50:52.655Z",
+    "terms_urls": [
+      "https://www.bohnacker.com/impressum/"
+    ],
+    "terms_review_method": "Checked employer and job portal, imprint and terms. No reuse of site copy, contacts, images or original descriptions. Only individual factual vacancy metadata from the public job widget and JobPosting.",
+    "robots_url": "https://cs-assets.b-ite.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:50:52.655Z",
+    "verified_at": "2026-12-25T20:50:52.655Z"
   }
 ]

@@ -10803,6 +10803,22 @@
         "job_workplace_not_proven_by_HQ_alone"
       ],
       "verified_at": "2026-10-27T21:08:16Z"
+    },
+    "additional_study_board": {
+      "source_id": "bohnacker-studium-direct",
+      "board_url": "https://www.bohnacker.com/karriere/",
+      "verified_at": "2026-12-25T20:50:52.655Z",
+      "proof": {
+        "url": "https://www.bohnacker.com/karriere/",
+        "target": "https://cs-assets.b-ite.com/bohnacker-ladeneinrichtungen/jobs-api/ausbildung-studium-listing.min.js",
+        "method": "Bohnacker corporate page embeds the specific study listing. Verified employer, ShopDirect brand relationship, channel, education filter, title, actual Blaubeuren location and job identifiers against the live BITE posting. Separate from ShopDirect career accordion."
+      },
+      "example_role": {
+        "title": "Praxissemester im Bereich E-Commerce",
+        "evidence_url": "https://karriere.bohnacker.com/jobposting/3a5b757c4bda957c1f5067a6054a9607e36a27490"
+      },
+      "status": "active_metadata_only",
+      "publication_mode": "metadata-only-approved"
     }
   },
   {
@@ -15500,15 +15516,63 @@
   {
     "company_id": "hirn-immobilien",
     "name": "Hirn Immobilien GmbH",
-    "status": "runtime_403_and_conflicting_dates_held",
-    "verified_at": "2026-10-28T14:05:10.173Z",
-    "publication_mode": "withheld",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T20:49:21.197Z",
+    "publication_mode": "metadata-only-approved",
     "latest_regional_round5_research": {
       "name": "Hirn Immobilien GmbH",
       "careers_url": "https://hirn.de/unternehmen/jobs/",
       "evidence": "Actual native internship discovery but runtime403. Current list says03/2027 while cached detail09/2026 plus contradictory pasted AI-generated schema/dates. No authoritative current complete import. Embedded prompts ignored.",
       "status": "runtime_403_and_conflicting_dates_held",
       "id": "hirn-immobilien"
+    },
+    "employer_type": "real-estate",
+    "official_website": "https://hirn.de/",
+    "careers_url": "https://hirn.de/unternehmen/jobs/",
+    "ats": "native-approved",
+    "board_identifier": "hirn-immobilien-gmbh",
+    "board_url": "https://karriere-innovationsregion.de/employers/hirn-immobilien-gmbh",
+    "endpoint": "https://karriere-innovationsregion.de/job-postings?filter-employer=hirn-immobilien-gmbh",
+    "source_id": "hirn-immobilien-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://hirn.de/unternehmen/jobs/",
+      "target": "https://karriere-innovationsregion.de/job-postings?filter-employer=hirn-immobilien-gmbh",
+      "profile_url": "https://karriere-innovationsregion.de/employers/hirn-immobilien-gmbh",
+      "method": "Regional publisher, not a direct company feed. Employer profile on the BITE-operated Innovationsregion Ulm portal links to this employer-filtered list and to the corporate domain. Check distinct role ID and employer identifier against the JobPosting, deadline, postcode, application and profile backlink. Employer jobs page and current individual page confirm the same marketing internship from March 2027, per visible headings. The legacy corporate schema expired August 2026 and is not imported. The separate BITE vacancy posted December 14 2026 confirms March 2027 and closes February 28 2027.",
+      "corroboration": "https://hirn.de/unternehmen/jobs/semesterpraktiktikum-marketing/"
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:49:21.197Z",
+      "urls": [
+        "https://karriere-innovationsregion.de/legal"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Only public, structured BITE vacancy metadata from the regional publisher. Its legal and privacy notice was reviewed separately. No corporate downloads or reuse of descriptions, contacts, artwork or photos. Employer page is manual corroboration only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://karriere-innovationsregion.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm",
+      "url": "https://hirn.de/unternehmen/jobs/"
+    },
+    "example_role": {
+      "title": "Semesterpraktikum im Bereich Marketing / Grafikdesign (m/w/d) ab 03/2027",
+      "evidence_url": "https://karriere-innovationsregion.de/job-postings/hirn-immobilien-gmbh-semesterpraktikum-im-bereich-marketing-grafikdesign-m-w-d-ab-03-2027",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "hirn-immobilien-direct",
+      "registry_company_id": "hirn-immobilien",
+      "checked_at": "2026-12-25T20:49:21.197Z",
+      "board_size": 1,
+      "eligible_before_dedup": 1
     }
   },
   {
@@ -38798,6 +38862,114 @@
       "checked_at": "2026-12-25T20:38:07.589Z",
       "board_size": 4,
       "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "voelk-ulm",
+    "name": "VÖLK Firmengruppe",
+    "employer_type": "real-estate",
+    "official_website": "https://voelk-ulm.de/",
+    "careers_url": "https://voelk-ulm.de/unternehmen/karriere/",
+    "ats": "native-approved",
+    "board_identifier": "volk-firmengruppe",
+    "board_url": "https://karriere-innovationsregion.de/employers/volk-firmengruppe",
+    "endpoint": "https://karriere-innovationsregion.de/job-postings?filter-employer=volk-firmengruppe",
+    "source_id": "voelk-ulm-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://voelk-ulm.de/unternehmen/karriere/",
+      "target": "https://karriere-innovationsregion.de/job-postings?filter-employer=volk-firmengruppe",
+      "profile_url": "https://karriere-innovationsregion.de/employers/volk-firmengruppe",
+      "method": "Regional publisher, not a direct company feed. Employer profile on the BITE-operated Innovationsregion Ulm portal links to this employer-filtered list and to the corporate domain. Check distinct role ID and employer identifier against the JobPosting, deadline, postcode, application and profile backlink. Both exact titles and Ulm confirmed also in employer career overview. No corporate text republished."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:49:21.197Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:49:21.197Z",
+      "urls": [
+        "https://karriere-innovationsregion.de/legal"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Only public, structured BITE vacancy metadata from the regional publisher. Its legal and privacy notice was reviewed separately. No corporate downloads or reuse of descriptions, contacts, artwork or photos. Employer page is manual corroboration only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://karriere-innovationsregion.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm",
+      "url": "https://voelk-ulm.de/unternehmen/karriere/"
+    },
+    "example_role": {
+      "title": "Social Media & Content Creator (m/w/d)",
+      "evidence_url": "https://karriere-innovationsregion.de/job-postings/volk-firmengruppe-social-media-content-creator-m-w-d",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "voelk-ulm-direct",
+      "registry_company_id": "voelk-ulm",
+      "checked_at": "2026-12-25T20:49:21.197Z",
+      "board_size": 2,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "stadt-ulm",
+    "name": "Stadt Ulm",
+    "employer_type": "public",
+    "official_website": "https://www.ulm.de/",
+    "careers_url": "https://bewerbung.ulm.de/jobs/12213-mitarbeiter-im-bereich-marketing-w-m-d-landesgartenschau-ulm-2030/job_application/new?ref=innovationsregion-ulm-karriereportal",
+    "ats": "native-approved",
+    "board_identifier": "stadt-ulm",
+    "board_url": "https://karriere-innovationsregion.de/employers/stadt-ulm",
+    "endpoint": "https://karriere-innovationsregion.de/job-postings?filter-employer=stadt-ulm",
+    "source_id": "stadt-ulm-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://bewerbung.ulm.de/jobs/12213-mitarbeiter-im-bereich-marketing-w-m-d-landesgartenschau-ulm-2030/job_application/new?ref=innovationsregion-ulm-karriereportal",
+      "target": "https://karriere-innovationsregion.de/job-postings?filter-employer=stadt-ulm",
+      "profile_url": "https://karriere-innovationsregion.de/employers/stadt-ulm",
+      "method": "Regional publisher, not a direct company feed. Employer profile on the BITE-operated Innovationsregion Ulm portal links to this employer-filtered list and to the corporate domain. Check distinct role ID and employer identifier against the JobPosting, deadline, postcode, application and profile backlink. Confirmed the job title and Landesgartenschau 2030 on the official Stadt Ulm application page. No form submission."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:49:21.197Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:49:21.197Z",
+      "urls": [
+        "https://karriere-innovationsregion.de/legal"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Only public, structured BITE vacancy metadata from the regional publisher. Its legal and privacy notice was reviewed separately. No corporate downloads or reuse of descriptions, contacts, artwork or photos. Employer page is manual corroboration only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://karriere-innovationsregion.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm",
+      "url": "https://bewerbung.ulm.de/jobs/12213-mitarbeiter-im-bereich-marketing-w-m-d-landesgartenschau-ulm-2030/job_application/new?ref=innovationsregion-ulm-karriereportal"
+    },
+    "example_role": {
+      "title": "Mitarbeiter im Bereich Marketing (w/m/d) – Landesgartenschau Ulm 2030",
+      "evidence_url": "https://karriere-innovationsregion.de/job-postings/stadt-ulm-mitarbeiter-im-bereich-marketing-w-m-d-landesgartenschau-ulm-2030",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "stadt-ulm-direct",
+      "registry_company_id": "stadt-ulm",
+      "checked_at": "2026-12-25T20:49:21.197Z",
+      "board_size": 1,
+      "eligible_before_dedup": 1
     }
   }
 ]

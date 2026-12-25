@@ -86,9 +86,15 @@ export function classify(title, description = '') {
   if(/\bgrowth strategist\b/i.test(t)&&/acquisition channels/i.test(tasks)&&/\bROAS\b/i.test(tasks)&&/budgets?/i.test(tasks))
     taskHits.unshift(categories.find(c=>c.id==='user-acquisition'));
   const commerce=/\be[ -]?commerce\b/i.test(t)&&/\b(?:manager|specialist|lead|head)\b/i.test(t);
+  if(/^Praxissemester im Bereich E-Commerce$/i.test(t)&&/\bSEO\b/i.test(tasks)&&
+      /Content-Marketing[ -]Kampagnen/i.test(tasks)&&/Social Media/i.test(tasks))
+    titleHits.unshift(categories.find(c=>c.id==='content-marketing'));
   if(commerce&&/\bA\s*\/\s*B[ -]*Tests?\b/i.test(tasks)&&/\bCR\b|conversion[ -]?rate/i.test(tasks)&&!taskHits.some(c=>c.id==='cro-experimentation'))taskHits.push(categories.find(c=>c.id==='cro-experimentation'));
   const commerceMarketing=commerce&&taskHits.some(c=>['seo-organic','cro-experimentation','email-automation','analytics-tracking','paid-search','paid-social','performance-marketing'].includes(c.id));
   const creative=/graphic designer|grafikdesign|creative designer|art director|video editor|videograf|performance designer|creative strategist|performance creative|content creator/i.test(t);
+  if(/praktikum.*marketing.*grafikdesign/i.test(t)&&/zielgruppenorientiert.*Akquise/i.test(tasks)&&
+     /Newsletter/i.test(tasks)&&/Onlinekampagnen/i.test(tasks)&&/Social-Media-Aktivitäten/i.test(tasks))
+    titleHits.unshift(categories.find(c=>c.id==='content-marketing'));
   const coreTask=taskHits.some(c=>c.core);
   const broaderTitle=titleHits.some(c=>c.broader&&c.id!=='marketing-management');
   const adProduction=/operatives marketing/i.test(t)&&/Gestaltung.{0,65}Anzeigen/i.test(tasks)&&/Werbemittel/i.test(tasks);
@@ -151,7 +157,7 @@ export function seniority(title) {
   const t = keyText(title);
   if(/\bjunior\b/.test(t)&&/\bsenior\b/.test(t))return null;
   if (/werkstudent|working student|studentische/.test(t)) return 'Werkstudent';
-  if (/praktik|internship|\bintern\b/.test(t)) return 'Praktikum';
+  if (/praktik|praxissemester|internship|\bintern\b/.test(t)) return 'Praktikum';
   if (/trainee/.test(t)) return 'Trainee';
   if (/junior|\bjr\b/.test(t)) return 'Junior';
   if (/head of|director|vice president|\bvp\b|leitung/.test(t)) return 'Leitung';

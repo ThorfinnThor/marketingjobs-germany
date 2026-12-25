@@ -12,6 +12,9 @@ const rule=(widget,host,names,signature,extra={})=>({
   origin:'https://'+host,names,signature,channel:0,sort:asc('title'),filter:{},...extra
 });
 const rules={
+ 'shopdirect-bohnacker':rule('bohnacker-ladeneinrichtungen:ausbildung-studium-listing','karriere.bohnacker.com',
+   ['Bohnacker Ladeneinrichtungen GmbH'],'e=0,i="ausbildung_studium",',
+   {sort:asc('custom.prio'),filter:{'custom.zuordnung':{in:['ausbildung_studium']}}}),
  'gustav-gerster':rule('gustav-gerster:gerster-heimtex-listing','karriere.gerster.com',
    ['Gustav Gerster GmbH & Co. KG'],'i=0,o="homepage",r="gerster_heimtex",',
    {filter:{'custom.zuordnung':{in:['gerster_heimtex']}}}),
@@ -125,7 +128,8 @@ export async function fetchLocalBite(s,client,first,robots,previous={},now){
  if(new Set(observed_ids).size!==total)fail('doppelte Einträge');
  const detail_cache={},reused_ids=[],jobs=[];
  for(const r of rows){
-   if(!shouldFetchMarketingDetail(r.title)||/ausbildung|duales studium/i.test(r.title))continue;
+   const study=s.company_id==='shopdirect-bohnacker'&&/^Praxissemester im Bereich E-Commerce$/.test(r.title);
+   if((!study&&!shouldFetchMarketingDetail(r.title))||/ausbildung|duales studium/i.test(r.title))continue;
    if(s.discovery_only||s.company_id==='butzbach-gmbh-industrietore'||!r.locations.length||
       s.company_id==='systeex'&&r.boardEmployer!=='Systeex Brandschutzsysteme GmbH'||
       s.company_id==='cortex-biophysik'&&r.boardEmployer!=='CORTEX Biophysik GmbH'){
@@ -135,6 +139,7 @@ export async function fetchLocalBite(s,client,first,robots,previous={},now){
    await robots(s,r.url);
    const detail=await client.get(r.url,{hosts:s.allowed_hosts});
    const job=localBiteDetail(detail.body,r);
+   if(study)job.employment_type='Praktikum';
    jobs.push(job);
    if(!job.needs_detail_review)detail_cache[r.id]={fingerprint:hash(r),verified_at:now};
  }

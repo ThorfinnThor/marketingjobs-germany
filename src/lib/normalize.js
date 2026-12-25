@@ -21,7 +21,7 @@ export function normalizeJob(raw, source, now = new Date().toISOString()) {
   }
   if (!raw.id || !plain(raw.title) || !httpUrl(raw.url) || !httpUrl(raw.apply_url || raw.url)) throw new Error('Job-Pflichtfelder/URL ungültig');
   const title = plain(raw.title), description = plain(raw.description), classification = classify(title, description);
-  const partner=source.multi_employer||source.ats==='arbeitnow-api',partnerLabel=source.partner_label||'Arbeitnow',partnerHome=source.partner_home||'https://www.arbeitnow.com/';
+  const partner=source.multi_employer||source.ats==='arbeitnow-api'||source.detail_template==='innovationsregion',partnerLabel=source.partner_label||'Arbeitnow',partnerHome=source.partner_home||'https://www.arbeitnow.com/';
   const located=(raw.locations||[]).map(value=>{
     const row=typeof value==='string'?{label:value}:value;
     const evidence=source.location_evidence?.find(e=>keyText(e.label)===keyText(row.label||'')&&e.country==='DE'&&e.verified_at&&httpUrl(e.evidence_url));

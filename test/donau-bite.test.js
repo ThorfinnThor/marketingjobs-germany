@@ -22,6 +22,16 @@ function detail(r){
 }
 const job=raw();
 const page=(j=job,offset=0,total=1)=>({page:{offset,total},jobPostings:[j]});
+test('Bohnacker uses its own study board and requires a verified Blaubeuren posting',()=>{
+ const company_id='shopdirect-bohnacker',tenant={...s,company_id,endpoint:'https://cs-assets.b-ite.com/bohnacker-ladeneinrichtungen/jobs-api/ausbildung-studium-listing.min.js'};
+ const item=raw(),origin='https://karriere.bohnacker.com';
+ Object.assign(item,{title:'Praxissemester im Bereich E-Commerce',employer:{name:'Bohnacker Ladeneinrichtungen GmbH'},address:{city:'Blaubeuren',country:'de'},
+   url:origin+'/jobposting/'+item.id+'0',applyUrl:origin+'/de/jobposting/'+item.id+'0/apply'});
+ const [row]=localBitePage(page(item),0,tenant);
+ assert.equal(localBiteDetail(detail(item),row).locations[0].city,'Blaubeuren');
+ assert.throws(()=>localBitePage(page({...item,employer:{name:'Other'}}),0,tenant));
+ assert.throws(()=>localBitePage(page(item),0,{...tenant,endpoint:tenant.endpoint.replace('ausbildung-studium','main')}));
+});
 test('Gerster in Biberach requires the Heimtex listing and its own hiring entity',()=>{
  const company_id='gustav-gerster',tenant={...s,company_id,endpoint:'https://cs-assets.b-ite.com/gustav-gerster/jobs-api/gerster-heimtex-listing.min.js'};
  const item=raw(),origin='https://karriere.gerster.com';

@@ -2,6 +2,13 @@
 // Query aliases improve discovery; they never add skills to a job.
 export const skillGroups = ['Werbung & Kanäle','Analyse & Optimierung','CRM & Werkzeuge','Strategie & Zusammenarbeit'];
 export const skillCatalog = [
+  ['Newsletter',0,/\bnewsletters?\b|newsletter(?:versand|erstellung|kampagn|marketing|planung)/i,[]],
+  ['Reels',0,/\b(?:instagram[ -])?reels\b/i,['Instagram Reels']],
+  ['Videoschnitt',2,/\bvideoschnitt\b|video[ -]editing|video- und schnittprogrammen|(?:film|video)[ -]und[ -]schnitt/i,['Video Editing']],
+  ['Adobe Creative Cloud',2,/\badobe (?:cc|creative cloud)\b/i,['Adobe CC']],
+  ['Photoshop',2,/\b(?:adobe )?photoshop\b/i,['Adobe Photoshop']],
+  ['InDesign',2,/\b(?:adobe )?indesign\b/i,['Adobe InDesign']],
+  ['Illustrator',2,/\bAdobe Illustrator\b|\b(?:Photoshop|InDesign),? (?:und |& )?Illustrator\b/i,['Adobe Illustrator']],
   ['Google Ads',0,/\bgoogle[ -]ads\b|\b(?:google )?adwords\b/i,['AdWords','Google AdWords']],
   ['Microsoft Ads',0,/microsoft (?:ads|advertising)|bing ads/i,['Bing Ads','Microsoft Advertising']],
   ['Meta Ads',0,/meta ads|facebook ads|meta advertising|facebook[- ]werbeanzeigen/i,['Facebook Ads','Meta Advertising']],
