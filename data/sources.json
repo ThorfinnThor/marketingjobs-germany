@@ -21440,5 +21440,165 @@
     "robots_url": "https://www.dm-jobs.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T22:14:10.766Z",
     "verified_at": "2026-12-25T22:14:10.766Z"
+  },
+  {
+    "id": "schwarz-corporate-solutions-direct",
+    "company_id": "schwarz-corporate-solutions",
+    "ats": "native-approved",
+    "detail_template": "group-sitemap",
+    "board_identifier": "schwarz-corporate-solutions",
+    "board_url": "https://jobs.schwarz/",
+    "endpoint": "https://jobs.schwarz/sitemap/jobs.xml",
+    "allowed_hosts": [
+      "jobs.schwarz"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.schwarz/",
+      "target": "https://jobs.schwarz/",
+      "method": "Corporate jobs sitemap linked in employer sitemap index. German details confirmed by matching job numbers, canonical URL, advertised work address, postcode, application prompt and tasks. Umbrella board label, individual companies can vary."
+    },
+    "endpoint_verified_at": "2026-12-25T22:23:53.207Z",
+    "terms_reviewed_at": "2026-12-25T22:23:53.207Z",
+    "terms_urls": [
+      "https://jobs.schwarz/impressum"
+    ],
+    "terms_review_method": "Group careers imprint checked. Factual indexing under the employer-provided portal name, no job copy or brand assets. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://jobs.schwarz/robots.txt",
+    "robots_reviewed_at": "2026-12-25T22:23:53.207Z",
+    "verified_at": "2026-12-25T22:23:53.207Z"
+  },
+  {
+    "id": "eberspaecher-direct",
+    "company_id": "eberspaecher",
+    "ats": "native-approved",
+    "detail_template": "group-watch",
+    "board_identifier": "eberspaecher",
+    "board_url": "https://www.eberspaecher-career.com/de/jobboerse",
+    "endpoint": "https://www.eberspaecher-career.com/de/jobboerse?type=1694680698&tx_successfactors_ajax[page]=1&tx_successfactors_ajax[titleId]=&tx_successfactors_ajax[location]=&tx_successfactors_ajax[targetDems]=&tx_successfactors_ajax[funcAreas]=functionalArea_Marketing_Communication&tx_successfactors_ajax[detailPid]=64681",
+    "allowed_hosts": [
+      "www.eberspaecher-career.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.eberspaecher-career.com/de/jobboerse",
+      "target": "https://www.eberspaecher-career.com/de/jobboerse",
+      "method": "Employer job search widget verified in public script and rendered search form. Marketing and communications facet, full count, job numbers and employer location in each card. Only flag identifiers in private review."
+    },
+    "endpoint_verified_at": "2026-12-25T22:23:53.207Z",
+    "terms_reviewed_at": "2026-12-25T22:23:53.207Z",
+    "terms_urls": [
+      "https://www.eberspaecher-career.com/de/datenschutz-rechtliche-hinweise"
+    ],
+    "terms_review_method": "Employer career notice limits commercial copying. No publication or retention of listing copy. Internal link checks only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://www.eberspaecher-career.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T22:23:53.207Z",
+    "verified_at": "2026-12-25T22:23:53.207Z",
+    "discovery_only": true
+  },
+  {
+    "id": "festo-direct",
+    "company_id": "festo",
+    "ats": "native-approved",
+    "detail_template": "group-watch",
+    "board_identifier": "festo",
+    "board_url": "https://jobs.festo.com/",
+    "endpoint": "https://jobs.festo.com/search/?q=Marketing&optionsFacetsDD_country=DE&locale=de_DE",
+    "allowed_hosts": [
+      "jobs.festo.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.festo.com/",
+      "target": "https://jobs.festo.com/",
+      "method": "German employer job search via public search form, marketing keyword and country selection DE. Verify visible result count, city/country and job IDs. Link to private review only."
+    },
+    "endpoint_verified_at": "2026-12-25T22:23:53.207Z",
+    "terms_reviewed_at": "2026-12-25T22:23:53.207Z",
+    "terms_urls": [
+      "https://www.festo.com/imprint",
+      "https://www.festo.com/de/de/e/rechtliche-hinweise/nutzungsbedingungen-id_65609"
+    ],
+    "terms_review_method": "Footer notice and Festo terms checked via web search. Product terms do not grant any reuse of employer content. Internal link checks only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://jobs.festo.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T22:23:53.207Z",
+    "verified_at": "2026-12-25T22:23:53.207Z",
+    "discovery_only": true
+  },
+  {
+    "id": "enbw-direct",
+    "company_id": "enbw",
+    "ats": "native-approved",
+    "detail_template": "group-watch",
+    "board_identifier": "enbw",
+    "board_url": "https://careers.enbw.com/de/de",
+    "endpoint": "https://careers.enbw.com/de/de/sitemap.xml",
+    "allowed_hosts": [
+      "careers.enbw.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.enbw.com/karriere/",
+      "target": "https://careers.enbw.com/de/de",
+      "method": "EnBW corporate site links the German career portal. Robots-declared sitemap with employer job paths. Only consider individual vacancy URLs in private review, no use of category landing pages."
+    },
+    "endpoint_verified_at": "2026-12-25T22:23:53.207Z",
+    "terms_reviewed_at": "2026-12-25T22:23:53.207Z",
+    "terms_urls": [
+      "https://www.enbw.com/impressum/"
+    ],
+    "terms_review_method": "Corporate imprint and employment portal checked for indexing restrictions. No automated publication. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://careers.enbw.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T22:23:53.207Z",
+    "verified_at": "2026-12-25T22:23:53.207Z",
+    "discovery_only": true
+  },
+  {
+    "id": "zeiss-group-direct",
+    "company_id": "zeiss-group",
+    "ats": "native-approved",
+    "detail_template": "group-watch",
+    "board_identifier": "zeiss-group",
+    "board_url": "https://zeissgroup.wd3.myworkdayjobs.com/en-US/External",
+    "endpoint": "https://zeissgroup.wd3.myworkdayjobs.com/External/siteMap.xml",
+    "allowed_hosts": [
+      "zeissgroup.wd3.myworkdayjobs.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://zeissgroup.wd3.myworkdayjobs.com/en-US/External",
+      "target": "https://zeissgroup.wd3.myworkdayjobs.com/en-US/External",
+      "method": "Employer-branded Workday External board and robots-declared rolling job sitemap. Limited to recent links with selected German place names. Not a complete search. No POST requests, credentials or automated publication."
+    },
+    "endpoint_verified_at": "2026-12-25T22:23:53.207Z",
+    "terms_reviewed_at": "2026-12-25T22:23:53.207Z",
+    "terms_urls": [
+      "https://www.zeiss.com/corporate/en/legal-information/legal-notice-and-general-terms-and-conditions.html"
+    ],
+    "terms_review_method": "ZEISS legal notice reviewed via web. No reproduction rights. Internal links and identifiers only, never job copy. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://zeissgroup.wd3.myworkdayjobs.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T22:23:53.207Z",
+    "verified_at": "2026-12-25T22:23:53.207Z",
+    "discovery_only": true
   }
 ]

@@ -10574,12 +10574,10 @@
     "company_id": "eberspaecher",
     "name": "Eberspächer Gruppe",
     "careers_url": "https://www.eberspaecher-career.com/de/jobboerse",
-    "status": "no_current_matching_role_verified",
-    "verified_at": "2026-10-27T18:32:16.733Z",
-    "publication_mode": "withheld",
-    "blockers": [
-      "No approved complete current source; evidence and blockers in latest research."
-    ],
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T22:23:53.207Z",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
     "latest_research": {
       "id": "eberspaecher",
       "name": "Eberspächer Gruppe",
@@ -10603,6 +10601,50 @@
         "status": "parent_probe_required_child_DNS_ENOTFOUND"
       },
       "parserRecommendation": "No speculativeMarketingjobs fromdepartmentlabelorEsslingenHQ; rawlistrequest discoveryonlyif parentprioritizes."
+    },
+    "previous_review": {
+      "status": "no_current_matching_role_verified",
+      "blockers": [
+        "No approved complete current source; evidence and blockers in latest research."
+      ],
+      "verified_at": "2026-10-27T18:32:16.733Z"
+    },
+    "employer_type": "manufacturing",
+    "official_website": "https://www.eberspaecher.com/",
+    "ats": "native-approved",
+    "board_identifier": "eberspaecher",
+    "board_url": "https://www.eberspaecher-career.com/de/jobboerse",
+    "endpoint": "https://www.eberspaecher-career.com/de/jobboerse?type=1694680698&tx_successfactors_ajax[page]=1&tx_successfactors_ajax[titleId]=&tx_successfactors_ajax[location]=&tx_successfactors_ajax[targetDems]=&tx_successfactors_ajax[funcAreas]=functionalArea_Marketing_Communication&tx_successfactors_ajax[detailPid]=64681",
+    "source_id": "eberspaecher-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.eberspaecher-career.com/de/jobboerse",
+      "target": "https://www.eberspaecher-career.com/de/jobboerse",
+      "method": "Employer job search widget verified in public script and rendered search form. Marketing and communications facet, full count, job numbers and employer location in each card. Only flag identifiers in private review."
+    },
+    "endpoint_verified": true,
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:23:53.207Z",
+      "urls": [
+        "https://www.eberspaecher-career.com/de/datenschutz-rechtliche-hinweise"
+      ],
+      "review_method": "Employer career notice limits commercial copying. No publication or retention of listing copy. Internal link checks only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.eberspaecher-career.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Esslingen und Renningen",
+      "url": "https://www.eberspaecher-career.com/de/jobboerse"
+    },
+    "example_role": {
+      "title": "Marketing und Kommunikation",
+      "evidence_url": "https://www.eberspaecher-career.com/de/jobboerse",
+      "status": "facet only"
     }
   },
   {
@@ -40567,6 +40609,191 @@
       "title": "SEO und Content für Familien",
       "evidence_url": "https://www.dm-jobs.de/job/praktikant-glueckskind-content-marketing-seo-social-media-marketing-w-m-d/274858/",
       "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "schwarz-corporate-solutions",
+    "name": "Schwarz Corporate Solutions",
+    "employer_type": "retail",
+    "official_website": "https://jobs.schwarz/",
+    "careers_url": "https://jobs.schwarz/",
+    "ats": "native-approved",
+    "board_identifier": "schwarz-corporate-solutions",
+    "board_url": "https://jobs.schwarz/",
+    "endpoint": "https://jobs.schwarz/sitemap/jobs.xml",
+    "source_id": "schwarz-corporate-solutions-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.schwarz/",
+      "target": "https://jobs.schwarz/",
+      "method": "Corporate jobs sitemap linked in employer sitemap index. German details confirmed by matching job numbers, canonical URL, advertised work address, postcode, application prompt and tasks. Umbrella board label, individual companies can vary."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T22:23:53.207Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:23:53.207Z",
+      "urls": [
+        "https://jobs.schwarz/impressum"
+      ],
+      "review_method": "Group careers imprint checked. Factual indexing under the employer-provided portal name, no job copy or brand assets. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://jobs.schwarz/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Heilbronn und Neckarsulm",
+      "url": "https://jobs.schwarz/"
+    },
+    "example_role": {
+      "title": "B2B-Marketing und Lead Nurturing",
+      "evidence_url": "https://jobs.schwarz/jobsearch/hr/senior-product-marketing-manager-m-w-d-ipai-campus-b2b-sales-go-to-market-GT5107",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "festo",
+    "name": "Festo",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.festo.com/",
+    "careers_url": "https://jobs.festo.com/",
+    "ats": "native-approved",
+    "board_identifier": "festo",
+    "board_url": "https://jobs.festo.com/",
+    "endpoint": "https://jobs.festo.com/search/?q=Marketing&optionsFacetsDD_country=DE&locale=de_DE",
+    "source_id": "festo-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.festo.com/",
+      "target": "https://jobs.festo.com/",
+      "method": "German employer job search via public search form, marketing keyword and country selection DE. Verify visible result count, city/country and job IDs. Link to private review only."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T22:23:53.207Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:23:53.207Z",
+      "urls": [
+        "https://www.festo.com/imprint",
+        "https://www.festo.com/de/de/e/rechtliche-hinweise/nutzungsbedingungen-id_65609"
+      ],
+      "review_method": "Footer notice and Festo terms checked via web search. Product terms do not grant any reuse of employer content. Internal link checks only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://jobs.festo.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Esslingen",
+      "url": "https://jobs.festo.com/"
+    },
+    "example_role": {
+      "title": "Deutsche Stichwortsuche",
+      "evidence_url": "https://jobs.festo.com/search/?q=Marketing&optionsFacetsDD_country=DE&locale=de_DE",
+      "status": "facet only"
+    }
+  },
+  {
+    "company_id": "enbw",
+    "name": "EnBW Energie Baden-Württemberg AG",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.enbw.com/",
+    "careers_url": "https://www.enbw.com/karriere/",
+    "ats": "native-approved",
+    "board_identifier": "enbw",
+    "board_url": "https://careers.enbw.com/de/de",
+    "endpoint": "https://careers.enbw.com/de/de/sitemap.xml",
+    "source_id": "enbw-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.enbw.com/karriere/",
+      "target": "https://careers.enbw.com/de/de",
+      "method": "EnBW corporate site links the German career portal. Robots-declared sitemap with employer job paths. Only consider individual vacancy URLs in private review, no use of category landing pages."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T22:23:53.207Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:23:53.207Z",
+      "urls": [
+        "https://www.enbw.com/impressum/"
+      ],
+      "review_method": "Corporate imprint and employment portal checked for indexing restrictions. No automated publication. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://careers.enbw.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Deutsches Karriereportal mit Stellen in Baden-Württemberg",
+      "url": "https://www.enbw.com/karriere/"
+    },
+    "example_role": {
+      "title": "EnBW-Stellenindex",
+      "evidence_url": "https://careers.enbw.com/de/de",
+      "status": "board only"
+    }
+  },
+  {
+    "company_id": "zeiss-group",
+    "name": "ZEISS Gruppe",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.zeiss.com/",
+    "careers_url": "https://zeissgroup.wd3.myworkdayjobs.com/en-US/External",
+    "ats": "native-approved",
+    "board_identifier": "zeiss-group",
+    "board_url": "https://zeissgroup.wd3.myworkdayjobs.com/en-US/External",
+    "endpoint": "https://zeissgroup.wd3.myworkdayjobs.com/External/siteMap.xml",
+    "source_id": "zeiss-group-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://zeissgroup.wd3.myworkdayjobs.com/en-US/External",
+      "target": "https://zeissgroup.wd3.myworkdayjobs.com/en-US/External",
+      "method": "Employer-branded Workday External board and robots-declared rolling job sitemap. Limited to recent links with selected German place names. Not a complete search. No POST requests, credentials or automated publication."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T22:23:53.207Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:23:53.207Z",
+      "urls": [
+        "https://www.zeiss.com/corporate/en/legal-information/legal-notice-and-general-terms-and-conditions.html"
+      ],
+      "review_method": "ZEISS legal notice reviewed via web. No reproduction rights. Internal links and identifiers only, never job copy. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://zeissgroup.wd3.myworkdayjobs.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Oberkochen, DE",
+      "url": "https://zeissgroup.wd3.myworkdayjobs.com/en-US/External"
+    },
+    "example_role": {
+      "title": "ZEISS-Stellenindex",
+      "evidence_url": "https://zeissgroup.wd3.myworkdayjobs.com/en-US/External",
+      "status": "recent URLs only"
     }
   }
 ]

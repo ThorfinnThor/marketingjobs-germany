@@ -10213,6 +10213,17 @@
     "last_modified": null,
     "error": null
   },
+  "eberspaecher-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:23:53.636Z",
+    "last_success": "2026-12-25T22:23:53.636Z",
+    "complete_snapshot": true,
+    "raw_count": 5,
+    "accepted_count": 0,
+    "observed_ids": [],
+    "processing_version": "affeda34f2874c04aa1ece90a21c0b83e45f82015615b325e42402e0b2927e8e",
+    "error": null
+  },
   "echomotion-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:10:38.930Z",
@@ -10849,6 +10860,17 @@
     "processing_version": "ead8124e1f1827121314441bd757bf47a47bd9336dda73c2e5b5af5f8ac62333",
     "etag": null,
     "last_modified": null,
+    "error": null
+  },
+  "enbw-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:23:53.636Z",
+    "last_success": "2026-12-25T22:23:53.636Z",
+    "complete_snapshot": true,
+    "raw_count": 147,
+    "accepted_count": 0,
+    "observed_ids": [],
+    "processing_version": "9121ebb7f8329718765249f832b15fe80934350c8616263d60573a34c0f01b0d",
     "error": null
   },
   "energie-schwaben-direct": {
@@ -11504,6 +11526,17 @@
     "processing_version": "ede86053b30a1889e04e3451adba82b4637d4083c167f808b7ca9053422843c4",
     "etag": "\"1ed398be88d0c5bace1e41256246faf3\"",
     "last_modified": null,
+    "error": null
+  },
+  "festo-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:23:53.636Z",
+    "last_success": "2026-12-25T22:23:53.636Z",
+    "complete_snapshot": true,
+    "raw_count": 3,
+    "accepted_count": 0,
+    "observed_ids": [],
+    "processing_version": "4b05b17e2affed08765642dbe8843e636d6451ac2260ccbbb33a1258d58bd9b5",
     "error": null
   },
   "fides-technology-direct": {
@@ -22174,6 +22207,21 @@
       }
     }
   },
+  "schwarz-corporate-solutions-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:23:53.636Z",
+    "last_success": "2026-12-25T22:23:53.636Z",
+    "complete_snapshot": true,
+    "raw_count": 179,
+    "accepted_count": 3,
+    "observed_ids": [
+      "GT5107",
+      "GT5278",
+      "GT5277"
+    ],
+    "processing_version": "87982bbc3627776fc8573e69cfbeb60b9797b9cb205e74d5f73e6e94b50db8f0",
+    "error": null
+  },
   "schwer-fittings-gmbh-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:09:18.001Z",
@@ -27402,6 +27450,17 @@
     "processing_version": "a6c58af03c6f677e19cd85f1ecdb5a1f59f924b9cc33eacf8641e5beaac31cd5",
     "etag": "\"ff1f5993f44d87af86bc7cdfa9fd098b\"",
     "last_modified": null,
+    "error": null
+  },
+  "zeiss-group-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:23:53.636Z",
+    "last_success": "2026-12-25T22:23:53.636Z",
+    "complete_snapshot": true,
+    "raw_count": 100,
+    "accepted_count": 0,
+    "observed_ids": [],
+    "processing_version": "d968d39e46b3c2db32d05803d5efd382a14cff8ca12c2d4b66c9cdcf9af81a0e",
     "error": null
   },
   "zfbkk-direct": {

@@ -139,7 +139,40 @@ function dm(row,html) {
     language:'de',date_posted:j.datePosted,valid_through:expiry(j.validThrough)};
 }
 
+function schwarzList(xml) {
+  const links=sitemap(xml,'https://jobs.schwarz/jobsearch/hr/');
+  const items=links.filter(url=>marketing.test(url)&&!unrelated.test(url)).map(url=>{
+    const id=url.match(/-(GT\d+)$/)?.[1];
+    requireData(id,'Schwarz Stellen-ID');
+    return {url,id};
+  });
+  return {count:links.length,items};
+}
+
+function schwarz(row,html) {
+  const j=posting(html),a=j.jobLocation?.address;
+  const body=text(html);
+  const facts=body.match(/Jetzt bewerben .{0,120}?Standort [^<>]{1,100}?(\d{5}) (.{1,55}?) Abteilung .{1,165}? Arbeitsmodell (.{1,45}?) Stellen-ID (\d+)\b/);
+  requireData(html.includes('<link rel="canonical" href="'+row.url+'"')&&j.hiringOrganization?.name==='SchwarzCorporateSolutions'&&
+    j.identifier?.value===row.id&&j.datePosted&&facts&&'GT'+facts[4]===row.id,'Schwarz Identität oder Bewerbung');
+  requireData(a?.addressCountry==='DE'&&a.postalCode===facts[1]&&(!a.addressLocality||a.addressLocality===facts[2]),'Schwarz Arbeitsort');
+  const tasks=text(j.description).match(/Deine Aufgaben (.+?) Dein Profil\b/)?.[1];
+  requireData(tasks,'Schwarz Aufgaben');
+  let title=null;
+  if(/product marketing manager/i.test(j.title)&&/lead.nurturing/i.test(tasks)&&/marketing.?(maßnahmen|kampagnen)/i.test(tasks))
+    title=(/\(senior\)/i.test(j.title)?'(Senior) ':'')+'Product Marketing Manager – B2B und Lead Nurturing';
+  else if(/digital marketing/i.test(j.title)&&/web.analytics/i.test(tasks)&&/suchmaschinen/i.test(tasks))
+    title=labelFor(j.title,'Digital Marketing mit Webanalyse und Suchoptimierung');
+  else if(/social media/i.test(j.title)&&/social listening/i.test(tasks)&&/performance report/i.test(tasks))
+    title=labelFor(j.title,'Social Media Marketing mit Monitoring und Performance-Analyse');
+  else title=labelFor(j.title,factualRole(j.title,tasks));
+  return {id:row.id,url:row.url,title:title||'Marketing – Aufgaben prüfen',needs_detail_review:!title,description:'Aufgaben: '+tasks,
+    locations:[{city:facts[2],country:'DE'}],employment_type:['Vollzeit','Teilzeit'].includes(facts[3])?facts[3]:null,
+    language:'de',date_posted:j.datePosted,valid_through:expiry(j.validThrough)};
+}
+
 const profiles={
+ 'schwarz-corporate-solutions':['https://jobs.schwarz/sitemap/jobs.xml',schwarzList,schwarz],
  'bmw-group':['https://jobs.bmwgroup.com/sitemap.xml',bmwList,bmw],
  'puma-se':['https://about.puma.com/sitemap.xml',pumaList,puma],
  'dm-drogerie-markt':['https://www.dm-jobs.de/sitemap/jobs.xml',dmList,dm]

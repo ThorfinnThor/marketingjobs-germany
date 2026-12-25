@@ -4,6 +4,7 @@ import {fetchSouthAgency,langenauJobs,alpJobs,karlsruheJobs} from './south-agenc
 import {fetchHws} from './hws.js';
 import {fetchMercedes} from './mercedes.js';
 import {fetchSouthernGroup} from './southern-groups.js';
+import {groupWatch} from './group-watch.js';
 import {fetchAutomotive} from './automotive.js';
 import {fetchBosch} from './bosch.js';
 import {fetchMediaJobs} from './media-jobs.js';
@@ -67,6 +68,7 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   const response=await client.get(source.endpoint,{hosts:source.allowed_hosts,headers});
   if(source.ats==='native-approved'&&source.detail_template==='mercedes-de')return fetchMercedes(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='group-sitemap')return fetchSouthernGroup(source,client,response,checkRobots);
+  if(source.ats==='native-approved'&&source.detail_template==='group-watch')return groupWatch(source,response.body);
   if(source.ats==='native-approved'&&['porsche-de','daimler-truck-de'].includes(source.detail_template))return fetchAutomotive(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='retail-media-de')return fetchMarketingSearch(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='mahle-de')return fetchMahle(source,client,response,checkRobots);

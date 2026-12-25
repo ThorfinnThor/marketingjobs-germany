@@ -13,7 +13,7 @@ const schedules=new Map([
   ['17 15 * * *','employers'],['17 18 * * *','additional'],['17 21 * * *','regional']
 ]);
 export function dailyGroup({ats,detail_template,board_identifier}){
-  if(ats==='native-approved'&&['mercedes-de','porsche-de','daimler-truck-de','bosch-postings','group-sitemap'].includes(detail_template))return 'corporate';
+  if(ats==='native-approved'&&['mercedes-de','porsche-de','daimler-truck-de','bosch-postings','group-sitemap','group-watch'].includes(detail_template))return 'corporate';
   if(ats==='bite-public'&&board_identifier==='werdich'||
      ats==='native-approved'&&detail_template==='swabia-watch'&&
        ['aurivus','aristaflow','blautalbau','uldo','hirsch-finningen','day4solutions',
