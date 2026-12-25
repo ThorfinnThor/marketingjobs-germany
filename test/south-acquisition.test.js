@@ -79,3 +79,30 @@ test('WIRDUZEN: office and hours agree with structured posting',async()=>{
   assert.equal(normalizeJob((await load(list,detail,source)).jobs[0],source).locations[0].city,'Gößweinstein');
   await assert.rejects(load(list,detail.replace('Vollzeit','Teilzeit'),source),/WIRDUZEN/);
 });
+
+test('Moby Digg: only use hours, contact and tasks inside the matching block',async()=>{
+  const source={...s,id:'moby-digg-direct'};
+  const list='Moby Digg <details>Design Vollzeit (40 Std./Woche) · München</details><details>Senior B2B Performance Marketing Manager Vollzeit (40 Std./Woche) · München Deine Aufgaben Kampagnen für LinkedIn und Meta-Ads steuern. Dein Profil <a href="mailto:job@mobydigg.de">Jetzt bewerben</a></details></html>';
+  assert.equal((await load(list,null,source)).jobs.length,1);
+  assert.equal((await load(list.replace('Senior B2B','Junior'),null,source)).jobs.length,0);
+  await assert.rejects(load(list.replace('Manager Vollzeit','Manager Teilzeit'),null,source),/Arbeitszeit/);
+});
+
+test('Heidelberg: reject conflicts between Growth listing and structured address',async()=>{
+  const source={...s,company_id:'dcyphr'};
+  const list='Offene Stellen bei dcyphr <a href="/stelle-growth-marketing.html">Growth Marketing Manager – Paid Acquisition (m/w/d) Vollzeit Heidelberg, hybrid</a></html>';
+  const data={'@type':'JobPosting',title:'Growth Marketing Manager – Paid Acquisition',url:'https://example.org/stelle-growth-marketing.html',employmentType:'FULL_TIME',jobLocation:{address:{addressLocality:'Heidelberg',addressCountry:'DE'}},hiringOrganization:{name:'dcyphr.® GmbH'}};
+  const detail='<h1>'+data.title+'</h1> Vollzeit Heidelberg, hybrid Deine Mission Du entwickelst bezahlte Werbekampagnen. Das bringst Du mit Jetzt bewerben <script type="application/ld+json">'+JSON.stringify(data)+'</script></html>';
+  assert.equal((await load(list,detail,source)).jobs[0].remote_type,'Hybrid');
+  await assert.rejects(load(list,detail.replace('"DE"','"AT"'),source),/Arbeitszeit/);
+});
+
+test('S&P: a DACH role requires an explicit DE applicant location and closing date',async()=>{
+  const source={...s,company_id:'sp-consulting'};
+  const list='Karriere bei Jonas Strambach <a href="/karriere/fullstack-performance-marketer/">Fullstack Performance Marketer Remote · DACH Vollzeit</a></html>';
+  const data={'@context':'https://schema.org','@type':'JobPosting',title:'Fullstack Performance Marketer (m/w/d)',url:'https://jonas-strambach.de/karriere/fullstack-performance-marketer/',employmentType:'FULL_TIME',jobLocationType:'TELECOMMUTE',applicantLocationRequirements:{name:'DE'},validThrough:'2031-01-15',hiringOrganization:{name:'Jonas Strambach'},skills:'Steuerung von Meta Ads und Google Ads'};
+  const detail='<h1>'+data.title+'</h1> Ort Remote · DACH Arbeitszeit Vollzeit Meta Ads UND Google Ads Jetzt bewerben <script>self.__next_f.push('+JSON.stringify([1,JSON.stringify(data)])+')</script></html>';
+  assert.equal((await load(list,detail,source)).jobs[0].remote_type,'Remote');
+  await assert.rejects(load(list,detail.replace('DE','CH'),source),/Stellenfrist/);
+  await assert.rejects(load(list,detail.replace('2031-01-15',''),source),/Stellenfrist/);
+});

@@ -9433,6 +9433,19 @@
       }
     }
   },
+  "dcyphr-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:42:10.365Z",
+    "last_success": "2026-12-25T23:42:10.365Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 1,
+    "observed_ids": [
+      "paid-acquisition"
+    ],
+    "processing_version": "76d1d2045122c8a3b6eb4ae8129d2687a4b62930ff2af976ece5f977cac69505",
+    "error": null
+  },
   "decathlon-commerce": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:02:33.399Z",
@@ -10061,6 +10074,32 @@
     ],
     "processing_version": "e1b656e8e1c0a5498a4d37e394c50eb73781c83587fc471ac2bd7d87fb23b7fd",
     "etag": "\"c7c68905a6dac382b9bab73baada8ff4\"",
+    "last_modified": null,
+    "error": null
+  },
+  "diva-e-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:42:10.365Z",
+    "last_success": "2026-12-25T23:42:10.365Z",
+    "complete_snapshot": true,
+    "raw_count": 12,
+    "accepted_count": 2,
+    "observed_ids": [
+      "2808078",
+      "2917106",
+      "2786665",
+      "2917105",
+      "2892471",
+      "2900638",
+      "2805743",
+      "2892211",
+      "2917096",
+      "2917425",
+      "2882550",
+      "2268252"
+    ],
+    "processing_version": "71a8c19487cc1d7f26743044e6188fc147c6834e3b63398586981378a906aa78",
+    "etag": "\"a6ed10f079668f81af2487c294a94d94\"",
     "last_modified": null,
     "error": null
   },
@@ -17651,6 +17690,19 @@
     "last_modified": null,
     "error": null
   },
+  "moby-digg-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:42:10.365Z",
+    "last_success": "2026-12-25T23:42:10.365Z",
+    "complete_snapshot": true,
+    "raw_count": 5,
+    "accepted_count": 1,
+    "observed_ids": [
+      "b2b"
+    ],
+    "processing_version": "ca8df62709ee8f087a793abea81722a10e13d408317ac63aaed63a238b63de69",
+    "error": null
+  },
   "molino-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:02:33.399Z",
@@ -23533,6 +23585,19 @@
     "last_modified": null,
     "error": null
   },
+  "sp-consulting-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:42:10.365Z",
+    "last_success": "2026-12-25T23:42:10.365Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 1,
+    "observed_ids": [
+      "fullstack"
+    ],
+    "processing_version": "90e9ba50475e19622a71cdbfec1b6eb3ce4f5d422c89eafb904d4e5dcd52886e",
+    "error": null
+  },
   "sparkasse-ulm-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:06:47.069Z",
@@ -26284,6 +26349,26 @@
         "verified_at": "2026-12-25T21:02:33.399Z"
       }
     }
+  },
+  "vetain-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:42:10.365Z",
+    "last_success": "2026-12-25T23:42:10.365Z",
+    "complete_snapshot": true,
+    "raw_count": 6,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2897229",
+      "2535011",
+      "2939477",
+      "2937556",
+      "2943039",
+      "2870566"
+    ],
+    "processing_version": "2674a7f410c91242ab6ce66a39236f363d7bd3712fa316780521796c639aeec1",
+    "etag": "\"2112b65c6061e0c871b7e03d9d5a452e\"",
+    "last_modified": null,
+    "error": null
   },
   "vfb-stuttgart-direct": {
     "status": "complete",

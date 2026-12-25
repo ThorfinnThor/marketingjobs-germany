@@ -17596,10 +17596,10 @@
   },
   {
     "company_id": "diva-e",
-    "name": "diva-e Conclusion",
-    "verified_at": "2026-10-28T16:42:57.003Z",
-    "status": "hold-explicit-private-noncommercial",
-    "publication_mode": "withheld",
+    "name": "diva-e",
+    "verified_at": "2026-12-25T23:42:10.262Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
     "latest_southern_round6_research": {
       "company_id": "diva-e",
       "name": "diva-e Conclusion",
@@ -17657,6 +17657,49 @@
       },
       "notes": "Corporate imprint explicitly limits copies/downloads to private/noncommercial use. Do not switch to observed diva-e Personio board to bypass. Current marketing role includes München among locations; not Stuttgart from actual job list.",
       "id": "diva-e"
+    },
+    "previous_review": {
+      "status": "hold-explicit-private-noncommercial",
+      "verified_at": "2026-10-28T16:42:57.003Z"
+    },
+    "employer_type": "agency",
+    "official_website": "https://www.diva-e.com/",
+    "careers_url": "https://karriere.diva-e.com/category/marketing-product/51f02315-c5da-43b0-9589-00af6905bde8",
+    "ats": "personio",
+    "board_identifier": "diva-e",
+    "board_url": "https://diva-e.jobs.personio.de/",
+    "endpoint": "https://diva-e.jobs.personio.de/xml",
+    "source_id": "diva-e-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://karriere.diva-e.com/category/marketing-product/51f02315-c5da-43b0-9589-00af6905bde8",
+      "target": "https://diva-e.jobs.personio.de/",
+      "method": "diva-e careers links Marketing/Product. Both public employer offers contain offerApiId values for Personio IDs 2917105 and 2268252. Matched both employer details incl titles, full-time and 6 locations against live Personio vacancies with same company imprint."
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:42:10.262Z",
+      "urls": [
+        "https://www.diva-e.com/de/impressum/"
+      ],
+      "review_method": "Corporate imprint reviewed. Private page-copying limitation observed. Only separately published public ATS vacancy facts used. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://diva-e.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München, Karlsruhe and four additional German locations",
+      "url": "https://karriere.diva-e.com/category/marketing-product/51f02315-c5da-43b0-9589-00af6905bde8"
+    },
+    "example_role": {
+      "title": "SEA / Performance Marketing Consulting",
+      "evidence_url": "https://diva-e.jobs.personio.de/job/2917105",
+      "status": "checked listing"
     }
   },
   {
@@ -41921,6 +41964,193 @@
     "example_role": {
       "title": "Performance Marketing – SEA",
       "evidence_url": "https://eology.softgarden.io/job/66912395?l=de",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "feed-9007c4f47cfffdb4",
+    "name": "Moby Digg GmbH",
+    "employer_type": "agency",
+    "official_website": "https://mobydigg.de/",
+    "careers_url": "https://mobydigg.de/jobs/",
+    "ats": "native-approved",
+    "board_identifier": "feed-9007c4f47cfffdb4",
+    "board_url": "https://mobydigg.de/jobs/",
+    "endpoint": "https://mobydigg.de/jobs/",
+    "source_id": "moby-digg-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://mobydigg.de/jobs/",
+      "target": "https://mobydigg.de/jobs/",
+      "method": "Employer jobs list hosts the full vacancy with 40 hours, Munich and an application address inside one job section."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:42:10.262Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:42:10.262Z",
+      "urls": [
+        "https://mobydigg.de/impressum/"
+      ],
+      "review_method": "Imprint and copyright notice reviewed. No reproduction of creative work or website text. Only factual fields for the one confirmed role. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://mobydigg.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München, Bayern",
+      "url": "https://mobydigg.de/jobs/"
+    },
+    "example_role": {
+      "title": "Senior Performance Marketing – B2B",
+      "evidence_url": "https://mobydigg.de/jobs/",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "dcyphr",
+    "name": "dcyphr.® GmbH",
+    "employer_type": "technology",
+    "official_website": "https://dcyphr.ai/",
+    "careers_url": "https://dcyphr.ai/stellen.html",
+    "ats": "native-approved",
+    "board_identifier": "dcyphr",
+    "board_url": "https://dcyphr.ai/stellen.html",
+    "endpoint": "https://dcyphr.ai/stellen.html",
+    "source_id": "dcyphr-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://dcyphr.ai/stellen.html",
+      "target": "https://dcyphr.ai/stellen.html",
+      "method": "Employer careers page links directly to the role. Confirmed hybrid Heidelberg full-time details against live JobPosting."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:42:10.262Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:42:10.262Z",
+      "urls": [
+        "https://dcyphr.ai/impressum.html",
+        "https://dcyphr.ai/agb.html"
+      ],
+      "review_method": "Imprint and client service terms reviewed. Private copy limitation respected. Only factual fields from public JobPosting used for listing. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://dcyphr.ai/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Heidelberg, Baden-Württemberg",
+      "url": "https://dcyphr.ai/stellen.html"
+    },
+    "example_role": {
+      "title": "Growth Marketing – Paid Acquisition",
+      "evidence_url": "https://dcyphr.ai/stelle-growth-marketing.html",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "sp-consulting",
+    "name": "S&P Consulting GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.jonas-strambach.de/",
+    "careers_url": "https://www.jonas-strambach.de/karriere/",
+    "ats": "native-approved",
+    "board_identifier": "sp-consulting",
+    "board_url": "https://www.jonas-strambach.de/karriere/",
+    "endpoint": "https://www.jonas-strambach.de/karriere/",
+    "source_id": "sp-consulting-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.jonas-strambach.de/karriere/",
+      "target": "https://www.jonas-strambach.de/karriere/",
+      "method": "Official Jonas Strambach imprint identifies S&P Consulting. Current careers list and job confirm full-time, with explicit DE applicant location and closing date in JobPosting."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:42:10.262Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:42:10.262Z",
+      "urls": [
+        "https://www.jonas-strambach.de/impressum/",
+        "https://www.jonas-strambach.de/agb/"
+      ],
+      "review_method": "Imprint, copyright and client terms reviewed. Only factual vacancy fields from public JobPosting used. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.jonas-strambach.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Mannheim employer, remote with explicit DE eligibility",
+      "url": "https://www.jonas-strambach.de/karriere/"
+    },
+    "example_role": {
+      "title": "Fullstack Performance Marketing",
+      "evidence_url": "https://www.jonas-strambach.de/karriere/fullstack-performance-marketer/",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "vetain",
+    "name": "VETAIN GmbH",
+    "employer_type": "consumer_brand",
+    "official_website": "https://vetain.de/",
+    "careers_url": "https://vetain.de/pages/jobs",
+    "ats": "personio",
+    "board_identifier": "vetain",
+    "board_url": "https://vetain.jobs.personio.com/",
+    "endpoint": "https://vetain.jobs.personio.com/xml",
+    "source_id": "vetain-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://vetain.de/pages/jobs",
+      "target": "https://vetain.jobs.personio.com/",
+      "method": "Employer links the exact Personio tenant from its careers page. Confirmed public XML and live application for the same position."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:42:10.262Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:42:10.262Z",
+      "urls": [
+        "https://vetain.de/pages/impressum",
+        "https://vetain.de/pages/allgemeine-geschaeftsbedingungen"
+      ],
+      "review_method": "Imprint and shop terms reviewed. Digital purchase copying restrictions observed. Only factual fields from the separate public ATS. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://vetain.jobs.personio.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München, Bayern",
+      "url": "https://vetain.de/pages/jobs"
+    },
+    "example_role": {
+      "title": "Media Buying – Google und YouTube",
+      "evidence_url": "https://vetain.jobs.personio.com/job/2937556",
       "status": "checked listing"
     }
   }

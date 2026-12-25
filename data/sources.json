@@ -22337,5 +22337,168 @@
     "robots_reviewed_at": "2026-12-25T23:33:44.102Z",
     "verified_at": "2026-12-25T23:33:44.102Z",
     "focus_fulltime": true
+  },
+  {
+    "id": "moby-digg-direct",
+    "company_id": "feed-9007c4f47cfffdb4",
+    "ats": "native-approved",
+    "detail_template": "south-acquisition",
+    "board_identifier": "feed-9007c4f47cfffdb4",
+    "board_url": "https://mobydigg.de/jobs/",
+    "endpoint": "https://mobydigg.de/jobs/",
+    "allowed_hosts": [
+      "mobydigg.de"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://mobydigg.de/jobs/",
+      "target": "https://mobydigg.de/jobs/",
+      "method": "Employer jobs list hosts the full vacancy with 40 hours, Munich and an application address inside one job section."
+    },
+    "endpoint_verified_at": "2026-12-25T23:42:10.262Z",
+    "terms_reviewed_at": "2026-12-25T23:42:10.262Z",
+    "terms_urls": [
+      "https://mobydigg.de/impressum/"
+    ],
+    "terms_review_method": "Imprint and copyright notice reviewed. No reproduction of creative work or website text. Only factual fields for the one confirmed role. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://mobydigg.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:42:10.262Z",
+    "verified_at": "2026-12-25T23:42:10.262Z",
+    "focus_fulltime": true
+  },
+  {
+    "id": "dcyphr-direct",
+    "company_id": "dcyphr",
+    "ats": "native-approved",
+    "detail_template": "south-acquisition",
+    "board_identifier": "dcyphr",
+    "board_url": "https://dcyphr.ai/stellen.html",
+    "endpoint": "https://dcyphr.ai/stellen.html",
+    "allowed_hosts": [
+      "dcyphr.ai"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://dcyphr.ai/stellen.html",
+      "target": "https://dcyphr.ai/stellen.html",
+      "method": "Employer careers page links directly to the role. Confirmed hybrid Heidelberg full-time details against live JobPosting."
+    },
+    "endpoint_verified_at": "2026-12-25T23:42:10.262Z",
+    "terms_reviewed_at": "2026-12-25T23:42:10.262Z",
+    "terms_urls": [
+      "https://dcyphr.ai/impressum.html",
+      "https://dcyphr.ai/agb.html"
+    ],
+    "terms_review_method": "Imprint and client service terms reviewed. Private copy limitation respected. Only factual fields from public JobPosting used for listing. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://dcyphr.ai/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:42:10.262Z",
+    "verified_at": "2026-12-25T23:42:10.262Z",
+    "focus_fulltime": true
+  },
+  {
+    "id": "sp-consulting-direct",
+    "company_id": "sp-consulting",
+    "ats": "native-approved",
+    "detail_template": "south-acquisition",
+    "board_identifier": "sp-consulting",
+    "board_url": "https://www.jonas-strambach.de/karriere/",
+    "endpoint": "https://www.jonas-strambach.de/karriere/",
+    "allowed_hosts": [
+      "www.jonas-strambach.de"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.jonas-strambach.de/karriere/",
+      "target": "https://www.jonas-strambach.de/karriere/",
+      "method": "Official Jonas Strambach imprint identifies S&P Consulting. Current careers list and job confirm full-time, with explicit DE applicant location and closing date in JobPosting."
+    },
+    "endpoint_verified_at": "2026-12-25T23:42:10.262Z",
+    "terms_reviewed_at": "2026-12-25T23:42:10.262Z",
+    "terms_urls": [
+      "https://www.jonas-strambach.de/impressum/",
+      "https://www.jonas-strambach.de/agb/"
+    ],
+    "terms_review_method": "Imprint, copyright and client terms reviewed. Only factual vacancy fields from public JobPosting used. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://www.jonas-strambach.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:42:10.262Z",
+    "verified_at": "2026-12-25T23:42:10.262Z",
+    "focus_fulltime": true
+  },
+  {
+    "id": "vetain-direct",
+    "company_id": "vetain",
+    "ats": "personio",
+    "board_identifier": "vetain",
+    "board_url": "https://vetain.jobs.personio.com/",
+    "endpoint": "https://vetain.jobs.personio.com/xml",
+    "allowed_hosts": [
+      "vetain.jobs.personio.com",
+      "vetain.jobs.personio.de"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://vetain.de/pages/jobs",
+      "target": "https://vetain.jobs.personio.com/",
+      "method": "Employer links the exact Personio tenant from its careers page. Confirmed public XML and live application for the same position."
+    },
+    "endpoint_verified_at": "2026-12-25T23:42:10.262Z",
+    "terms_reviewed_at": "2026-12-25T23:42:10.262Z",
+    "terms_urls": [
+      "https://vetain.de/pages/impressum",
+      "https://vetain.de/pages/allgemeine-geschaeftsbedingungen"
+    ],
+    "terms_review_method": "Imprint and shop terms reviewed. Digital purchase copying restrictions observed. Only factual fields from the separate public ATS. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://vetain.jobs.personio.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:42:10.262Z",
+    "verified_at": "2026-12-25T23:42:10.262Z",
+    "focus_fulltime": true
+  },
+  {
+    "id": "diva-e-direct",
+    "company_id": "diva-e",
+    "ats": "personio",
+    "board_identifier": "diva-e",
+    "board_url": "https://diva-e.jobs.personio.de/",
+    "endpoint": "https://diva-e.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "diva-e.jobs.personio.de",
+      "diva-e.jobs.personio.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://karriere.diva-e.com/category/marketing-product/51f02315-c5da-43b0-9589-00af6905bde8",
+      "target": "https://diva-e.jobs.personio.de/",
+      "method": "diva-e careers links Marketing/Product. Both public employer offers contain offerApiId values for Personio IDs 2917105 and 2268252. Matched both employer details incl titles, full-time and 6 locations against live Personio vacancies with same company imprint."
+    },
+    "endpoint_verified_at": "2026-12-25T23:42:10.262Z",
+    "terms_reviewed_at": "2026-12-25T23:42:10.262Z",
+    "terms_urls": [
+      "https://www.diva-e.com/de/impressum/"
+    ],
+    "terms_review_method": "Corporate imprint reviewed. Private page-copying limitation observed. Only separately published public ATS vacancy facts used. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://diva-e.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:42:10.262Z",
+    "verified_at": "2026-12-25T23:42:10.262Z",
+    "focus_fulltime": true
   }
 ]

@@ -3,6 +3,10 @@ import {collect,expiry,posting,requireData,text} from './corporate.js';
 // Small first-party lists with stable, individually reviewed job paths. Only
 // follow a path if the CURRENT careers page still advertises that exact link.
 const boards={
+  dcyphr:{marker:/Offene Stellen.*dcyphr/i,
+    roles:[['paid-acquisition','/stelle-growth-marketing.html',/Growth Marketing Manager .*Paid Acquisition/i]]},
+  'sp-consulting':{marker:/Karriere.*Jonas Strambach/i,
+    roles:[['fullstack','/karriere/fullstack-performance-marketer/',/Fullstack Performance Marketer/i]]},
   leviapay:{marker:/Karriere bei LEVIAPAY.*Stelle ansehen/i,
     roles:[['growth','/karriere/growth-marketing-manager',/Growth Marketing Manager/i]]},
   'beyond-products':{
@@ -28,12 +32,34 @@ function tasks(section){
   return 'Aufgaben: '+section;
 }
 
+// Only parse a serialized schema.org job object. No script execution and no
+// inference of eligibility from the office or from the word "remote" alone.
+function fullstack(html,board,t,job){
+  const entries=[];
+  for(const [,chunk] of html.matchAll(/<script>self\.__next_f\.push\((\[[\s\S]*?\])\)<\/script>/g)){
+    if(!chunk.includes('JobPosting'))continue;
+    const data=JSON.parse(chunk)[1];
+    if(typeof data==='string'&&data.startsWith('{"@context":"https://schema.org","@type":"JobPosting"'))entries.push(JSON.parse(data));
+  }
+  const [j]=entries;
+  requireData(entries.length===1&&j.url==='https://jonas-strambach.de/karriere/fullstack-performance-marketer/'&&
+    j.hiringOrganization?.name==='Jonas Strambach'&&j.title==='Fullstack Performance Marketer (m/w/d)'&&
+    j.jobLocationType==='TELECOMMUTE'&&j.applicantLocationRequirements?.name==='DE'&&
+    j.employmentType==='FULL_TIME'&&j.validThrough&&board.match(/Fullstack Performance Marketer.{0,220}Remote · DACH Vollzeit/)&&
+    t.includes('Ort Remote · DACH Arbeitszeit Vollzeit')&&t.includes('Meta Ads UND Google Ads'),
+    'S&P: Vollzeit, Land oder Stellenfrist überprüfen');
+  return {...job,title:'Fullstack Performance Marketing – Meta Ads und Google Ads',
+    date_posted:j.datePosted,valid_through:expiry(j.validThrough),locations:[{country:'DE'}],remote_type:'Remote',
+    description:tasks(text(j.skills))};
+}
+
 function parse(row,html){
   const t=visible(html),heading=text(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]);
   requireData(html.includes('</html>')&&row.titlePattern.test(heading),'Rolle auf Arbeitgeberseite geändert');
   if(/Stelle (?:ist |wurde )?(?:bereits )?(?:vergeben|besetzt)|nicht mehr ausgeschrieben|keine Bewerbungen mehr/i.test(t))return {closed:true};
   requireData(/Jetzt bewerben/i.test(t),'Bewerbungsoption fehlt');
   const job={id:row.id,url:row.url,employment_type:'Vollzeit'};
+  if(row.company==='sp-consulting')return fullstack(html,row.board,t,job);
   if(row.company==='beyond-products'){
     requireData(/Anstellung Vollzeit, unbefristet Standort Ravensburg\b/.test(t)&&/<form\b/i.test(html)&&
       /Performance Marketing Manager \(m\/w\/d\) Vertrieb Vollzeit/.test(row.board),'beyond products: Ort oder Arbeitszeit prüfen');
@@ -53,6 +79,14 @@ function parse(row,html){
   requireData(j.url===row.url&&row.titlePattern.test(j.title),'Stellenidentität widersprüchlich');
   if(![].concat(j.employmentType).includes('FULL_TIME'))return {closed:true};
   Object.assign(job,{date_posted:j.datePosted,valid_through:expiry(j.validThrough)});
+  if(row.company==='dcyphr'){
+    const place=j.jobLocation?.address;
+    requireData(j.hiringOrganization?.name==='dcyphr.® GmbH'&&place?.addressLocality==='Heidelberg'&&place.addressCountry==='DE'&&
+      /Growth Marketing Manager . Paid Acquisition \(m\/w\/d\) Vollzeit Heidelberg, hybrid/.test(row.board)&&
+      t.includes('Vollzeit Heidelberg, hybrid'),'dcyphr: Orts- und Arbeitszeitangaben prüfen');
+    return {...job,title:'Growth Marketing – Paid Acquisition',locations:[{label:'Heidelberg'}],remote_type:'Hybrid',
+      description:tasks(t.match(/Deine Mission (.+?) Das bringst Du mit/)?.[1])};
+  }
   if(row.company==='leviapay'){
     const address=j.jobLocation?.address;
     requireData(j.hiringOrganization?.name==='LEVIAPAY'&&address?.addressCountry==='DE'&&address.addressLocality==='Stuttgart'&&
@@ -101,7 +135,24 @@ async function everlast(s,client,body,robots){
   },active?1:0,1);
 }
 
+// The role and application live inside the employer's current jobs list.
+function mobyDigg(s,body){
+  const blocks=[...body.matchAll(/<details\b[^>]*>([\s\S]*?)<\/details>/gi)].map(m=>m[1]);
+  const title='Senior B2B Performance Marketing Manager',t=visible(body);
+  requireData(body.includes('</html>')&&blocks.length&&t.includes('Moby Digg'),'Moby Digg: Stellenliste unvollständig');
+  const matches=blocks.filter(b=>visible(b).includes(title));
+  if(!matches.length&&!t.includes(title))return {jobs:[],raw_count:blocks.length,status:'complete'};
+  const role=visible(matches[0]||'');
+  requireData(matches.length===1&&role.includes('Vollzeit (40 Std./Woche) · München')&&
+    matches[0].includes('href="mailto:job@mobydigg.de"')&&role.includes('LinkedIn')&&role.includes('Meta-Ads'),
+    'Moby Digg: konkrete Stelle oder Arbeitszeit nicht bestätigt');
+  const job={id:'b2b',url:s.board_url,employment_type:'Vollzeit',locations:[{label:'München'}],
+    title:'Senior Performance Marketing – B2B-Kampagnen',description:tasks(role.match(/Deine Aufgaben (.+?) Dein Profil/)?.[1])};
+  return {jobs:[job],raw_count:blocks.length,status:'complete'};
+}
+
 export async function fetchSouthAcquisition(s,client,{body},robots){
+  if(s.id==='moby-digg-direct')return mobyDigg(s,body);
   if(s.company_id==='everlast-consulting')return everlast(s,client,body,robots);
   const conf=Object.hasOwn(boards,s.company_id)&&boards[s.company_id];
   const board=visible(body);
