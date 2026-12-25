@@ -1,0 +1,386 @@
+{
+  "baseline": "eaff433",
+  "release": "be30010",
+  "live_at": "2026-12-25T23:54:47.215Z",
+  "hash": "fefa646f7b65d0c3eefceeca9b56f883867763f5f6e8fab15d6ab19aa1571e32",
+  "before": {
+    "jobs": 1083,
+    "employers": 533,
+    "south": 517,
+    "ulm_stuttgart": 128,
+    "munich": 255,
+    "specialist": 525,
+    "performance": 137,
+    "growth": 26,
+    "crm": 58,
+    "paid_media": 24,
+    "Ulm": 27,
+    "Neu-Ulm": 8,
+    "Biberach an der Riß": 3,
+    "Ehingen (Donau)": 1,
+    "Stuttgart": 61,
+    "München": 227,
+    "Holzgünz": 0,
+    "Ziemetshausen": 0,
+    "Augsburg": 13,
+    "Heidelberg": 2,
+    "Ravensburg": 3,
+    "Laupheim": 0,
+    "Blaustein": 0
+  },
+  "current": {
+    "jobs": 1112,
+    "employers": 558,
+    "south": 544,
+    "ulm_stuttgart": 134,
+    "munich": 264,
+    "specialist": 555,
+    "performance": 153,
+    "growth": 28,
+    "crm": 62,
+    "paid_media": 25,
+    "Ulm": 29,
+    "Neu-Ulm": 8,
+    "Biberach an der Riß": 3,
+    "Ehingen (Donau)": 1,
+    "Stuttgart": 63,
+    "München": 236,
+    "Holzgünz": 1,
+    "Ziemetshausen": 1,
+    "Augsburg": 14,
+    "Heidelberg": 3,
+    "Ravensburg": 4,
+    "Laupheim": 0,
+    "Blaustein": 0
+  },
+  "added": {
+    "jobs": 30,
+    "employers": 26,
+    "south": 27,
+    "ulm_stuttgart": 6,
+    "munich": 9,
+    "specialist": 30,
+    "performance": 16,
+    "growth": 2,
+    "crm": 4,
+    "paid_media": 1,
+    "Ulm": 2,
+    "Neu-Ulm": 0,
+    "Biberach an der Riß": 0,
+    "Ehingen (Donau)": 0,
+    "Stuttgart": 2,
+    "München": 9,
+    "Holzgünz": 1,
+    "Ziemetshausen": 1,
+    "Augsburg": 1,
+    "Heidelberg": 1,
+    "Ravensburg": 1,
+    "Laupheim": 0,
+    "Blaustein": 0
+  },
+  "removed": 1,
+  "new_employers": {
+    "HÜBNER-LEE GmbH & Co. KG": 1,
+    "Laserhub GmbH": 1,
+    "RSU GmbH": 1,
+    "Welzhofer GmbH": 1,
+    "Rossi Group": 1,
+    "LEVIAPAY": 1,
+    "diva-e": 2,
+    "Moby Digg GmbH": 1,
+    "VETAIN GmbH": 1,
+    "Everlast Consulting GmbH": 1,
+    "Lang Consulting GmbH": 2,
+    "beyond products GmbH": 1,
+    "allnatura Vertriebs GmbH & Co. KG": 1,
+    "baramundi software GmbH": 1,
+    "LaVita GmbH": 1,
+    "Wellster Healthtech Group": 2,
+    "eology GmbH": 1,
+    "Anfragenfluss GmbH": 1,
+    "WIRDUZEN.DIGITAL GmbH": 1,
+    "ECOZA GmbH": 2,
+    "S&P Consulting GmbH": 1,
+    "ARTDECO cosmetic GmbH": 1,
+    "dcyphr.® GmbH": 1,
+    "everdrop GmbH": 1,
+    "Growsta": 1,
+    "Lebenskraftpur GmbH": 1
+  },
+  "working_time": {
+    "Vollzeit": 29,
+    "Vollzeit / Teilzeit": 1
+  },
+  "full_time_roles": {
+    "performance-marketing": 15,
+    "email-automation": 3,
+    "crm-lifecycle": 4,
+    "growth-marketing": 2,
+    "paid-media": 1,
+    "paid-search": 2,
+    "paid-social": 2
+  },
+  "removed_details": [
+    [
+      "Rolls-Royce Deutschland",
+      "Working Student - Marketing Strategy, f m d"
+    ]
+  ],
+  "seniority": {
+    "unknown": 24,
+    "Leitung": 1,
+    "Senior": 5
+  },
+  "role": {
+    "performance-marketing": 16,
+    "email-automation": 3,
+    "crm-lifecycle": 4,
+    "growth-marketing": 2,
+    "paid-media": 1,
+    "paid-search": 2,
+    "paid-social": 2
+  },
+  "added_profiles": 21,
+  "reused_profiles": 5,
+  "documented_holds": 11,
+  "sources": {
+    "before": 653,
+    "current": 679,
+    "new": 26,
+    "discovery_only": 0,
+    "curated_only": 0
+  },
+  "daily_measurements": [
+    {
+      "group": "employers",
+      "configured": 79,
+      "attempted": 69,
+      "successful": 69,
+      "failed": 0,
+      "skipped_empty": 10,
+      "skipped_fresh": 0,
+      "requests": 281,
+      "duration_ms": 191215,
+      "start": "2026-12-25T23:33:55.791Z"
+    },
+    {
+      "group": "networks",
+      "configured": 134,
+      "attempted": 109,
+      "successful": 109,
+      "failed": 0,
+      "skipped_empty": 25,
+      "skipped_fresh": 0,
+      "requests": 258,
+      "duration_ms": 71830,
+      "start": "2026-12-25T23:37:07.011Z"
+    },
+    {
+      "group": "regional",
+      "configured": 64,
+      "attempted": 63,
+      "successful": 63,
+      "failed": 0,
+      "skipped_empty": 1,
+      "skipped_fresh": 0,
+      "requests": 270,
+      "duration_ms": 76093,
+      "start": "2026-12-25T23:38:18.846Z"
+    },
+    {
+      "group": "platforms",
+      "configured": 109,
+      "attempted": 98,
+      "successful": 98,
+      "failed": 0,
+      "skipped_empty": 11,
+      "skipped_fresh": 0,
+      "requests": 196,
+      "duration_ms": 36997,
+      "start": "2026-12-25T23:39:34.943Z"
+    },
+    {
+      "group": "platforms-mz",
+      "configured": 90,
+      "attempted": 82,
+      "successful": 82,
+      "failed": 0,
+      "skipped_empty": 8,
+      "skipped_fresh": 0,
+      "requests": 164,
+      "duration_ms": 31903,
+      "start": "2026-12-25T23:40:11.945Z"
+    },
+    {
+      "group": "additional",
+      "configured": 123,
+      "attempted": 114,
+      "successful": 114,
+      "failed": 0,
+      "skipped_empty": 9,
+      "skipped_fresh": 0,
+      "requests": 261,
+      "duration_ms": 63298,
+      "start": "2026-12-25T23:40:43.853Z"
+    },
+    {
+      "group": "discovery",
+      "configured": 35,
+      "attempted": 34,
+      "successful": 34,
+      "failed": 0,
+      "skipped_empty": 0,
+      "skipped_fresh": 1,
+      "requests": 228,
+      "duration_ms": 130956,
+      "start": "2026-12-25T23:48:49.540Z"
+    },
+    {
+      "group": "corporate",
+      "configured": 45,
+      "attempted": 45,
+      "successful": 45,
+      "failed": 0,
+      "skipped_empty": 0,
+      "skipped_fresh": 0,
+      "requests": 222,
+      "duration_ms": 67405,
+      "start": "2026-12-25T23:53:07.478Z"
+    }
+  ],
+  "total": {
+    "requests": 1880,
+    "duration_ms": 669697,
+    "attempted": 614,
+    "successful": 614,
+    "failed": 0,
+    "skipped_empty": 64,
+    "skipped_fresh": 1
+  },
+  "push_jobs_seconds": [
+    {
+      "id": 51862644317,
+      "snapshot": 27,
+      "deploy": 28
+    },
+    {
+      "id": 51863858090,
+      "snapshot": 35,
+      "deploy": 31
+    },
+    {
+      "id": 51864992106,
+      "snapshot": 28,
+      "deploy": 32
+    },
+    {
+      "id": 51865899519,
+      "snapshot": 36,
+      "deploy": 28
+    },
+    {
+      "id": 51866602612,
+      "snapshot": 29,
+      "deploy": 31
+    },
+    {
+      "id": 51867035048,
+      "snapshot": 36,
+      "deploy": 29
+    }
+  ],
+  "projection": {
+    "days": 30,
+    "median_snapshot_seconds": 32,
+    "median_deploy_seconds": 30,
+    "rounded_runner_minutes": 810,
+    "code_push_minutes_separate": 12
+  },
+  "tests": 416,
+  "build": {
+    "public_hash": "fefa646f7b65d0c3eefceeca9b56f883867763f5f6e8fab15d6ab19aa1571e32",
+    "snapshot": "4c6b237f8069d89b",
+    "pages": 4382,
+    "active_jobs": 1112,
+    "companies": 558,
+    "build_ms": 1989
+  },
+  "assets": {
+    "initial_js_gzip_bytes": 5325,
+    "search_index_gzip_bytes": 86498,
+    "css_gzip_bytes": 5424,
+    "js_limit_bytes": 80000,
+    "index_limit_bytes": 500000,
+    "files": 4393,
+    "bytes": 22110373,
+    "largest": 943756
+  },
+  "live_check": {
+    "start": "2026-12-25T23:54:39.690Z",
+    "finish": "2026-12-25T23:56:35.069Z",
+    "hash": "fefa646f7b65d0c3eefceeca9b56f883867763f5f6e8fab15d6ab19aa1571e32",
+    "total": 1112,
+    "confirmed": 1112,
+    "failed": [],
+    "dupes": []
+  },
+  "originals": {
+    "start": "2026-12-25T23:54:47.722Z",
+    "finish": "2026-12-25T23:55:03.326Z",
+    "requests": 56,
+    "duration_ms": 15604,
+    "max_requests": 300,
+    "max_duration_ms": 480000,
+    "confirmed": 30,
+    "issues": []
+  },
+  "filter_checks": {
+    "city=Ulm": {
+      "new": 2,
+      "total": 29
+    },
+    "city=Ulm&employment=Vollzeit": {
+      "new": 1,
+      "total": 12
+    },
+    "role=performance-marketing&employment=Vollzeit": {
+      "new": 15,
+      "total": 108
+    },
+    "role=growth-marketing&employment=Vollzeit": {
+      "new": 2,
+      "total": 18
+    },
+    "role=crm-lifecycle&employment=Vollzeit": {
+      "new": 4,
+      "total": 37
+    },
+    "region=Süddeutschland": {
+      "new": 27,
+      "total": 544
+    },
+    "region=Ulm, Stuttgart %26 Umgebung": {
+      "new": 6,
+      "total": 134
+    },
+    "city=Ziemetshausen&skill=Newsletter": {
+      "new": 1,
+      "total": 1
+    },
+    "city=Holzgünz&skill=Google Ads": {
+      "new": 1,
+      "total": 1
+    },
+    "city=Waghäusel&employment=Vollzeit": {
+      "new": 1,
+      "total": 1
+    }
+  },
+  "research": {
+    "documented": 37,
+    "activated": 26,
+    "held": 11,
+    "successful_page_checks": 446,
+    "distinct_hosts": 187
+  }
+}
