@@ -38971,5 +38971,326 @@
       "board_size": 1,
       "eligible_before_dedup": 1
     }
+  },
+  {
+    "company_id": "aurivus",
+    "name": "Aurivus GmbH",
+    "employer_type": "software",
+    "official_website": "https://aurivus.com/",
+    "careers_url": "https://aurivus.com/",
+    "ats": "native-approved",
+    "board_identifier": "aurivus",
+    "board_url": "https://aurivus.com/careers/",
+    "endpoint": "https://aurivus.com/careers/",
+    "source_id": "aurivus-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://aurivus.com/",
+      "target": "https://aurivus.com/careers/",
+      "method": "Company links directly to the jobs overview. Check actual job links internally, review all potential marketing roles before publication."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:57:06.660Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:57:06.660Z",
+      "urls": [
+        "https://aurivus.com/legal-disclaimer/",
+        "https://aurivus.com/terms/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://aurivus.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm",
+      "url": "https://aurivus.com/"
+    },
+    "example_role": {
+      "title": "Senior Software-Architekt (m/w/d) Web & Cloud – Python, React, Kubernetes | Ulm",
+      "evidence_url": "https://aurivus.com/job/senior_software-architekt/",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "aurivus-direct",
+      "registry_company_id": "aurivus",
+      "checked_at": "2026-12-25T20:57:06.660Z",
+      "board_size": 5,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "aristaflow",
+    "name": "AristaFlow GmbH",
+    "employer_type": "software",
+    "official_website": "https://www.aristaflow.com/",
+    "careers_url": "https://www.aristaflow.com/",
+    "ats": "native-approved",
+    "board_identifier": "aristaflow",
+    "board_url": "https://www.aristaflow.com/karriere.html",
+    "endpoint": "https://www.aristaflow.com/karriere.html",
+    "source_id": "aristaflow-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.aristaflow.com/",
+      "target": "https://www.aristaflow.com/karriere.html",
+      "method": "Company links directly to the jobs overview. Check actual job links internally, review all potential marketing roles before publication."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:57:06.660Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:57:06.660Z",
+      "urls": [
+        "https://www.aristaflow.com/impressum.html"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.aristaflow.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm",
+      "url": "https://www.aristaflow.com/"
+    },
+    "example_role": {
+      "title": "Java-Entwickler / Web-Entwickler (m/w/d) als Werkstudententätigkeit",
+      "evidence_url": "https://www.aristaflow.com/karriere/werkstudent-in-in-der-java-entwicklung-web-entwicklung-gesucht.html",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "aristaflow-direct",
+      "registry_company_id": "aristaflow",
+      "checked_at": "2026-12-25T20:57:06.660Z",
+      "board_size": 4,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "blautalbau",
+    "name": "Blautal Bauunternehmen GmbH",
+    "employer_type": "construction",
+    "official_website": "https://blautalbau.de/",
+    "careers_url": "https://blautalbau.de/",
+    "ats": "native-approved",
+    "board_identifier": "blautalbau",
+    "board_url": "https://blautalbau.de/jobs",
+    "endpoint": "https://blautalbau.de/jobs",
+    "source_id": "blautalbau-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://blautalbau.de/",
+      "target": "https://blautalbau.de/jobs",
+      "method": "Company links directly to the jobs overview. Check actual job links internally, review all potential marketing roles before publication."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:57:06.660Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:57:06.660Z",
+      "urls": [
+        "https://blautalbau.de/impressum",
+        "https://blautalbau.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://blautalbau.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Blaubeuren",
+      "url": "https://blautalbau.de/"
+    },
+    "example_role": {
+      "title": "Bauleiter Hochbau / Rohbau (m/w/d)",
+      "evidence_url": "https://blautalbau.de/job/bauleitung-hochbau-rohbau",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "blautalbau-direct",
+      "registry_company_id": "blautalbau",
+      "checked_at": "2026-12-25T20:57:06.660Z",
+      "board_size": 3,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "uldo",
+    "name": "Uldo-Backmittel GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://uldo.de/",
+    "careers_url": "https://uldo.de/",
+    "ats": "native-approved",
+    "board_identifier": "uldo",
+    "board_url": "https://uldo.de/karriere/",
+    "endpoint": "https://uldo.de/karriere/",
+    "source_id": "uldo-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://uldo.de/",
+      "target": "https://uldo.de/karriere/",
+      "method": "Company links directly to the jobs overview. Check actual job links internally, review all potential marketing roles before publication."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:57:06.660Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:57:06.660Z",
+      "urls": [
+        "https://uldo.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://uldo.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Neu-Ulm",
+      "url": "https://uldo.de/"
+    },
+    "example_role": {
+      "title": "Mitarbeiter im Vertrieb (m/w/d) für das Gebiet Nordrhein-Westfalen",
+      "evidence_url": "https://uldo.de/karriere/",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "uldo-direct",
+      "registry_company_id": "uldo",
+      "checked_at": "2026-12-25T20:57:06.660Z",
+      "board_size": 2,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "hirsch-finningen",
+    "name": "Hirsch GmbH & Co. KG",
+    "employer_type": "hospitality",
+    "official_website": "https://www.hirsch-nu.de/",
+    "careers_url": "https://www.hirsch-nu.de/",
+    "ats": "native-approved",
+    "board_identifier": "hirsch-finningen",
+    "board_url": "https://www.hirsch-nu.de/jobs/index.php",
+    "endpoint": "https://www.hirsch-nu.de/jobs/index.php",
+    "source_id": "hirsch-finningen-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.hirsch-nu.de/",
+      "target": "https://www.hirsch-nu.de/jobs/index.php",
+      "method": "Company links directly to the jobs overview. Check actual job links internally, review all potential marketing roles before publication."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:57:06.660Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:57:06.660Z",
+      "urls": [
+        "https://www.hirsch-nu.de/kontakt/impressum.php"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.hirsch-nu.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Neu-Ulm / Finningen",
+      "url": "https://www.hirsch-nu.de/"
+    },
+    "example_role": {
+      "title": "Koch (m/w/d)",
+      "evidence_url": "https://www.hirsch-nu.de/jobs/index.php",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "hirsch-finningen-direct",
+      "registry_company_id": "hirsch-finningen",
+      "checked_at": "2026-12-25T20:57:06.660Z",
+      "board_size": 12,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "werdich",
+    "name": "Schuhhaus Werdich GmbH & Co. KG",
+    "employer_type": "retail",
+    "official_website": "https://www.werdich.com/",
+    "careers_url": "https://wir.werdich.com/ihre-karriere/verwaltung",
+    "ats": "bite-public",
+    "board_identifier": "werdich",
+    "board_url": "https://wir.werdich.com/ihre-karriere/verwaltung",
+    "endpoint": "https://cs-assets.b-ite.com/schuhhaus-werdich/jobs-api/zentrale-verwaltung-listing.min.js",
+    "source_id": "werdich-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://wir.werdich.com/ihre-karriere/verwaltung",
+      "target": "https://cs-assets.b-ite.com/schuhhaus-werdich/jobs-api/zentrale-verwaltung-listing.min.js",
+      "method": "Employer links to its central administration board in Dornstadt with the BITE widget schuhhaus-werdich:zentrale-verwaltung-listing. Confirmed channel, filter and canonical role on the jobs subdomain. No store openings, only verified marketing roles from the central unit after review."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:57:06.660Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:57:06.660Z",
+      "urls": [
+        "https://www.werdich.com/policies/legal-notice",
+        "https://www.werdich.com/policies/terms-of-service"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Dornstadt",
+      "url": "https://wir.werdich.com/ihre-karriere/verwaltung"
+    },
+    "example_role": {
+      "title": "Buchhalter / Finanzbuchhalter m / w / d",
+      "evidence_url": "https://jobs.werdich.com/jobposting/8604f2c9fe1dd1dc9aca2313c1c94d1b9515e3980",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "werdich-direct",
+      "registry_company_id": "werdich",
+      "checked_at": "2026-12-25T20:57:06.660Z",
+      "board_size": 1,
+      "eligible_before_dedup": 0
+    }
   }
 ]

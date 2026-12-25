@@ -5753,6 +5753,24 @@
     "last_modified": null,
     "error": null
   },
+  "aristaflow-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:57:06.938Z",
+    "last_success": "2026-12-25T20:57:06.938Z",
+    "complete_snapshot": true,
+    "raw_count": 4,
+    "accepted_count": 0,
+    "observed_ids": [
+      "b04fc53a18b4cd476c40",
+      "b62484c6048c3954bdc4",
+      "9f9d708017fbc7f138b4",
+      "f6e292654e98e8fb6aa4"
+    ],
+    "processing_version": "ab12a9577db9bafba2999e0972c4c36a3158aa89a4d7c1b89099a63a22d1451f",
+    "etag": null,
+    "last_modified": null,
+    "error": null
+  },
   "arvatis-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T17:37:24.997Z",
@@ -5837,6 +5855,25 @@
     "last_modified": null,
     "error": null,
     "detail_cache": {}
+  },
+  "aurivus-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:57:06.938Z",
+    "last_success": "2026-12-25T20:57:06.938Z",
+    "complete_snapshot": true,
+    "raw_count": 5,
+    "accepted_count": 0,
+    "observed_ids": [
+      "6d5782dbf204921f63b1",
+      "b17c83493c7066aae2b6",
+      "ff77d7b46af1b7e991f7",
+      "29f82fad477cc427d9f4",
+      "ac87610f95cb6c34f770"
+    ],
+    "processing_version": "b18275a30cef75df941612b2df54c43c1c4bcc2f0ad0d7a4c7232d00eceabc52",
+    "etag": null,
+    "last_modified": null,
+    "error": null
   },
   "autohaus-reisacher-direct": {
     "status": "complete",
@@ -6743,6 +6780,23 @@
     ],
     "processing_version": "d5a185e1d88309fc281f59652a00a69fd08f1cd06ff4d342c74d0141dee3921d",
     "etag": "\"e7b60ee99f768483a944cb7ca8e17f74\"",
+    "last_modified": null,
+    "error": null
+  },
+  "blautalbau-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:57:06.938Z",
+    "last_success": "2026-12-25T20:57:06.938Z",
+    "complete_snapshot": true,
+    "raw_count": 3,
+    "accepted_count": 0,
+    "observed_ids": [
+      "f4d54e5cb19b329f1898",
+      "12b815c70c4224556307",
+      "a9caa8be69d137ccd89b"
+    ],
+    "processing_version": "185e217229280c1e0ed9c8e04749d9dfd344e65ebb1d740892b8c42f56b24c85",
+    "etag": null,
     "last_modified": null,
     "error": null
   },
@@ -13227,6 +13281,32 @@
       "3bf132ca52221217964420be42b8ac60016e9ed7"
     ],
     "processing_version": "3efe58e9674967a99aeddb36e30d7dce25408c94facd8c6d179257725bf3d289",
+    "error": null
+  },
+  "hirsch-finningen-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:57:06.938Z",
+    "last_success": "2026-12-25T20:57:06.938Z",
+    "complete_snapshot": true,
+    "raw_count": 12,
+    "accepted_count": 0,
+    "observed_ids": [
+      "1452b84d389d3ce5f82f",
+      "8fae4fe78cc8349c22cf",
+      "48c0f9dcc1fdeea925b6",
+      "e1e691389d9039360579",
+      "ef1e13f7872e5efe6a63",
+      "5f0ac915891dd0325d61",
+      "179415495b8a36ce997d",
+      "819771249ab473a87dc8",
+      "9573b23f2b6be900d320",
+      "533fb6576d3a8440f567",
+      "0874c0c46ba1c4dd7be0",
+      "bd79c6ca9a25f60d6006"
+    ],
+    "processing_version": "af03ba8ca07eaba1afd518ee78a54d9d01f58fbf7b2a2f36b86bafabe2f0f353",
+    "etag": null,
+    "last_modified": null,
     "error": null
   },
   "hirschen-public": {
@@ -24854,6 +24934,22 @@
     "last_modified": null,
     "error": null
   },
+  "uldo-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:57:06.938Z",
+    "last_success": "2026-12-25T20:57:06.938Z",
+    "complete_snapshot": true,
+    "raw_count": 2,
+    "accepted_count": 0,
+    "observed_ids": [
+      "5ad39a7a8ad1ac9d8904",
+      "88ffb8aa8a471ee09baf"
+    ],
+    "processing_version": "e0d75d1ca3e11106975c28e6c2765c81ba412105f9bfc4058bade2ccd00f8f9f",
+    "etag": null,
+    "last_modified": null,
+    "error": null
+  },
   "ulrich-medical-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T20:43:49.601Z",
@@ -26127,6 +26223,22 @@
         "verified_at": "2026-12-25T17:37:24.997Z"
       }
     }
+  },
+  "werdich-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:57:06.938Z",
+    "last_success": "2026-12-25T20:57:06.938Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 0,
+    "observed_ids": [
+      "8604f2c9fe1dd1dc9aca2313c1c94d1b9515e398"
+    ],
+    "processing_version": "36964177741a9975ad693508758ad4e4b622067ea2f98fc69acaba3846a05aea",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {}
   },
   "westwing-personio": {
     "status": "complete",

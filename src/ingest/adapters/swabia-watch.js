@@ -5,6 +5,16 @@ import {PartialError} from '../http.js';
 // job location, deadline, tasks or publication status. Each profile is tied
 // to one reviewed employer URL. A changed card must not look like a closure.
 const boards={
+ 'aurivus':['https://aurivus.com/careers/',/^Careers . aurivus$/i,
+  /<li class="post-\d+ job_listing type-job_listing [^>]+>/g,/<div class="position">\s*<h3>([\s\S]*?)<\/h3>/,/^\s*<a href="([^"]+)"/,/^\/job\/[\w-]+\/$/],
+ 'aristaflow':['https://www.aristaflow.com/karriere.html',/^Jobs Softwareentwicklung in Ulm und Berlin$/,
+  /<h3 class="">\s*<a href="(?=\/karriere\/)/g,/^[^"]+">([^<]+)<\/a>/,/^([^"]+)"/,/^\/karriere\/[\w-]+\.html$/],
+ 'blautalbau':['https://blautalbau.de/jobs',/^Jobs - Blautal Bauunternehmen GmbH$/,
+  /<h4>\s*<a href="(?=https:\/\/blautalbau\.de\/job\/)/g,/^[^"]+">([^<]+)<\/a>/,/^([^"]+)"/,/^\/job\/[\w-]+$/],
+ 'uldo':['https://uldo.de/karriere/',/^KARRIERE . Uldo Backmittel GmbH$/i,
+  /<h5 style="color: #000;">/g,/^([\s\S]*?)<\/h5>/,null,/^\/karriere\/$/],
+ 'hirsch-finningen':['https://www.hirsch-nu.de/jobs/index.php',/^Jobs \/ Stellenangebote - Ulm \/ Neu-Ulm - Hotel-Restaurant Hirsch$/,
+  /<h4 class="job-title mb-2 text-left">/g,/^([^<]+)<\/h4>/,null,/^\/jobs\/index\.php$/],
  'hauff-technik':['https://www.hauff-technik.de/karriere',/^Hauff-Technik GmbH & Co\. KG$/,
   /<td class="real_table_col1">/g,/^\s*<a target="_self" href="[^"]+">([^<]+)<\/a>/,/^\s*<a target="_self" href="([^"]+)"/,/^\/karriere\/[\w-]+-de-j\d+\.html$/],
  'scheppach':['https://www.scheppach.com/karriere/',/^Karriere \| Scheppach$/,
@@ -60,6 +70,7 @@ export function swabiaList(html,s){
  if(key==='adlatus-robotics'&&!h.includes('fusion-blog-rollover" data-pages="1"'))fail('weitere Seiten');
  if(key==='cellofoam'&&label(h.match(/<ul class="pagination[^"]*">([\s\S]*?)<\/ul>/)?.[1])!=='1')fail('Seitenzahl');
  const cards=h.split(profile[2]).slice(1),ids=new Set();
+ if(key==='aurivus'&&(!h.includes('data-per_page="10"')||cards.length>=10||/load_more_jobs/.test(h)))fail('weitere Stellen möglich');
  if(key==='hauff-technik'&&(!h.includes('<table id="joboffers" class="real_table">')||
     /loadMoreVacancy|class="pagination/.test(h)||cards.length!==(h.match(/<div id="job_teaser">/g)||[]).length))fail('Hauff: Stellenliste unvollständig');
  if(key==='molino'&&cards.length!==(h.match(/<a\b[^>]*\bjob-link\b/gi)||[]).length)fail('Stellenkarte geändert');

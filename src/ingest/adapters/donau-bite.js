@@ -12,6 +12,9 @@ const rule=(widget,host,names,signature,extra={})=>({
   origin:'https://'+host,names,signature,channel:0,sort:asc('title'),filter:{},...extra
 });
 const rules={
+ 'werdich':rule('schuhhaus-werdich:zentrale-verwaltung-listing','jobs.werdich.com',
+   ['Schuhhaus Werdich GmbH & Co. KG'],'o=0,n="homepage",l="zentrale_und_verwaltung",',
+   {filter:{'custom.zuordnung':{in:['zentrale_und_verwaltung']}}}),
  'shopdirect-bohnacker':rule('bohnacker-ladeneinrichtungen:ausbildung-studium-listing','karriere.bohnacker.com',
    ['Bohnacker Ladeneinrichtungen GmbH'],'e=0,i="ausbildung_studium",',
    {sort:asc('custom.prio'),filter:{'custom.zuordnung':{in:['ausbildung_studium']}}}),

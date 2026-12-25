@@ -22,6 +22,20 @@ function detail(r){
 }
 const job=raw();
 const page=(j=job,offset=0,total=1)=>({page:{offset,total},jobPostings:[j]});
+test('Werdich tracks the Dornstadt central office separately from the store listings',async()=>{
+ const company_id='werdich',tenant={...s,company_id,discovery_only:true,endpoint:'https://cs-assets.b-ite.com/schuhhaus-werdich/jobs-api/zentrale-verwaltung-listing.min.js'};
+ const item=raw(),origin='https://jobs.werdich.com';
+ Object.assign(item,{employer:{name:'Schuhhaus Werdich GmbH & Co. KG'},address:{city:'Dornstadt',country:'de'},
+   url:origin+'/jobposting/'+item.id+'0',applyUrl:origin+'/de/jobposting/'+item.id+'0/apply'});
+ const cfg='o=0,n="homepage",l="zentrale_und_verwaltung",createClient({key:"local-test-only"})createSearchConfig({channel:o,filter:{"custom.zuordnung":{in:l}}})';
+ const client={get:async()=>({body:cfg}),post:async(u,body)=>{
+   assert.deepEqual(body.filter,{'custom.zuordnung':{in:['zentrale_und_verwaltung']}});
+   return {body:JSON.stringify(page(item))};
+ }};
+ const result=await fetchBoard(tenant,client);
+ assert.equal(result.jobs[0].needs_detail_review,true);
+ assert.throws(()=>localBitePage(page(item),0,{...tenant,endpoint:tenant.endpoint.replace('zentrale-verwaltung','main')}));
+});
 test('Bohnacker uses its own study board and requires a verified Blaubeuren posting',()=>{
  const company_id='shopdirect-bohnacker',tenant={...s,company_id,endpoint:'https://cs-assets.b-ite.com/bohnacker-ladeneinrichtungen/jobs-api/ausbildung-studium-listing.min.js'};
  const item=raw(),origin='https://karriere.bohnacker.com';

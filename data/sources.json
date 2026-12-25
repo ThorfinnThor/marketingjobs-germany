@@ -20350,5 +20350,202 @@
     "robots_url": "https://cs-assets.b-ite.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T20:50:52.655Z",
     "verified_at": "2026-12-25T20:50:52.655Z"
+  },
+  {
+    "id": "aurivus-direct",
+    "company_id": "aurivus",
+    "ats": "native-approved",
+    "board_identifier": "aurivus",
+    "board_url": "https://aurivus.com/careers/",
+    "endpoint": "https://aurivus.com/careers/",
+    "detail_template": "swabia-watch",
+    "allowed_hosts": [
+      "aurivus.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://aurivus.com/",
+      "target": "https://aurivus.com/careers/",
+      "method": "Company links directly to the jobs overview. Check actual job links internally, review all potential marketing roles before publication."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:57:06.660Z",
+    "terms_reviewed_at": "2026-12-25T20:57:06.660Z",
+    "terms_urls": [
+      "https://aurivus.com/legal-disclaimer/",
+      "https://aurivus.com/terms/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://aurivus.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:57:06.660Z",
+    "verified_at": "2026-12-25T20:57:06.660Z",
+    "discovery_only": true
+  },
+  {
+    "id": "aristaflow-direct",
+    "company_id": "aristaflow",
+    "ats": "native-approved",
+    "board_identifier": "aristaflow",
+    "board_url": "https://www.aristaflow.com/karriere.html",
+    "endpoint": "https://www.aristaflow.com/karriere.html",
+    "detail_template": "swabia-watch",
+    "allowed_hosts": [
+      "www.aristaflow.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.aristaflow.com/",
+      "target": "https://www.aristaflow.com/karriere.html",
+      "method": "Company links directly to the jobs overview. Check actual job links internally, review all potential marketing roles before publication."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:57:06.660Z",
+    "terms_reviewed_at": "2026-12-25T20:57:06.660Z",
+    "terms_urls": [
+      "https://www.aristaflow.com/impressum.html"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.aristaflow.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:57:06.660Z",
+    "verified_at": "2026-12-25T20:57:06.660Z",
+    "discovery_only": true
+  },
+  {
+    "id": "blautalbau-direct",
+    "company_id": "blautalbau",
+    "ats": "native-approved",
+    "board_identifier": "blautalbau",
+    "board_url": "https://blautalbau.de/jobs",
+    "endpoint": "https://blautalbau.de/jobs",
+    "detail_template": "swabia-watch",
+    "allowed_hosts": [
+      "blautalbau.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://blautalbau.de/",
+      "target": "https://blautalbau.de/jobs",
+      "method": "Company links directly to the jobs overview. Check actual job links internally, review all potential marketing roles before publication."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:57:06.660Z",
+    "terms_reviewed_at": "2026-12-25T20:57:06.660Z",
+    "terms_urls": [
+      "https://blautalbau.de/impressum",
+      "https://blautalbau.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://blautalbau.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:57:06.660Z",
+    "verified_at": "2026-12-25T20:57:06.660Z",
+    "discovery_only": true
+  },
+  {
+    "id": "uldo-direct",
+    "company_id": "uldo",
+    "ats": "native-approved",
+    "board_identifier": "uldo",
+    "board_url": "https://uldo.de/karriere/",
+    "endpoint": "https://uldo.de/karriere/",
+    "detail_template": "swabia-watch",
+    "allowed_hosts": [
+      "uldo.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://uldo.de/",
+      "target": "https://uldo.de/karriere/",
+      "method": "Company links directly to the jobs overview. Check actual job links internally, review all potential marketing roles before publication."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:57:06.660Z",
+    "terms_reviewed_at": "2026-12-25T20:57:06.660Z",
+    "terms_urls": [
+      "https://uldo.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://uldo.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:57:06.660Z",
+    "verified_at": "2026-12-25T20:57:06.660Z",
+    "discovery_only": true
+  },
+  {
+    "id": "hirsch-finningen-direct",
+    "company_id": "hirsch-finningen",
+    "ats": "native-approved",
+    "board_identifier": "hirsch-finningen",
+    "board_url": "https://www.hirsch-nu.de/jobs/index.php",
+    "endpoint": "https://www.hirsch-nu.de/jobs/index.php",
+    "detail_template": "swabia-watch",
+    "allowed_hosts": [
+      "www.hirsch-nu.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.hirsch-nu.de/",
+      "target": "https://www.hirsch-nu.de/jobs/index.php",
+      "method": "Company links directly to the jobs overview. Check actual job links internally, review all potential marketing roles before publication."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:57:06.660Z",
+    "terms_reviewed_at": "2026-12-25T20:57:06.660Z",
+    "terms_urls": [
+      "https://www.hirsch-nu.de/kontakt/impressum.php"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.hirsch-nu.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:57:06.660Z",
+    "verified_at": "2026-12-25T20:57:06.660Z",
+    "discovery_only": true
+  },
+  {
+    "id": "werdich-direct",
+    "company_id": "werdich",
+    "ats": "bite-public",
+    "detail_template": "donau-widget",
+    "board_identifier": "werdich",
+    "board_url": "https://wir.werdich.com/ihre-karriere/verwaltung",
+    "endpoint": "https://cs-assets.b-ite.com/schuhhaus-werdich/jobs-api/zentrale-verwaltung-listing.min.js",
+    "allowed_hosts": [
+      "cs-assets.b-ite.com",
+      "jobs.b-ite.com",
+      "jobs.werdich.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://wir.werdich.com/ihre-karriere/verwaltung",
+      "target": "https://cs-assets.b-ite.com/schuhhaus-werdich/jobs-api/zentrale-verwaltung-listing.min.js",
+      "method": "Employer links to its central administration board in Dornstadt with the BITE widget schuhhaus-werdich:zentrale-verwaltung-listing. Confirmed channel, filter and canonical role on the jobs subdomain. No store openings, only verified marketing roles from the central unit after review."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:57:06.660Z",
+    "terms_reviewed_at": "2026-12-25T20:57:06.660Z",
+    "terms_urls": [
+      "https://www.werdich.com/policies/legal-notice",
+      "https://www.werdich.com/policies/terms-of-service"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://cs-assets.b-ite.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:57:06.660Z",
+    "verified_at": "2026-12-25T20:57:06.660Z",
+    "discovery_only": true
   }
 ]

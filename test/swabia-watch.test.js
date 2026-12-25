@@ -19,6 +19,15 @@ test('e.wa riss requires its own live empty message, full template and both offi
 const title='Performance Marketing Manager (m/w/d)';
 const make=(company_id,url)=>({id:company_id+'-direct',company_id,ats:'native-approved',detail_template:'swabia-watch',discovery_only:true,board_url:url,endpoint:url});
 const cases=[
+ ['aurivus','https://aurivus.com/careers/','Careers – aurivus',
+  '<div data-per_page="10"><li class="post-12 job_listing type-job_listing status-publish"><a href="https://aurivus.com/job/beispiel/"><div class="position"><h3>ROLE</h3></div></a></li></div>'],
+ ['aristaflow','https://www.aristaflow.com/karriere.html','Jobs Softwareentwicklung in Ulm und Berlin',
+  '<h3 class=""><a href="/karriere/beispiel.html">ROLE</a></h3>'],
+ ['blautalbau','https://blautalbau.de/jobs','Jobs - Blautal Bauunternehmen GmbH',
+  '<h4><a href="https://blautalbau.de/job/beispiel">ROLE</a></h4>'],
+ ['uldo','https://uldo.de/karriere/','KARRIERE – Uldo Backmittel GmbH','<h5 style="color: #000;">ROLE</h5>'],
+ ['hirsch-finningen','https://www.hirsch-nu.de/jobs/index.php','Jobs / Stellenangebote - Ulm / Neu-Ulm - Hotel-Restaurant Hirsch',
+  '<h4 class="job-title mb-2 text-left">ROLE</h4>'],
  ['molino','https://www.molino.de/karriere/','Karriere bei Molino | Offene Stellen | Molino GmbH',
   '<a class="job-link rv d1" href="/karriere/beispiel/"><h2>ROLE</h2></a>'],
  ['buehler-ulm','https://buehlerulm.de/karriere/','Bühler in Ulm',
