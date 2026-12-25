@@ -10016,6 +10016,78 @@
     "content_hash": "82e40e032f9c86e3fe740cf577ac71a83a474a54b3977fc9a38d093d79afb469"
   },
   {
+    "id": "every-direct:2837895",
+    "source_job_id": "2837895",
+    "company_id": "every",
+    "source_id": "every-direct",
+    "title": "VP Growth (f/m/d)",
+    "slug": "vp-growth-f-m-d-a264f6797e",
+    "category": null,
+    "focus": "specialist",
+    "tags": [
+      "Attribution",
+      "CAC",
+      "CRM",
+      "LTV"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Attribution",
+        "evidence": "attribution"
+      },
+      {
+        "tag": "CAC",
+        "evidence": "CAC"
+      },
+      {
+        "tag": "LTV",
+        "evidence": "LTV"
+      },
+      {
+        "tag": "CRM",
+        "evidence": "CRM"
+      }
+    ],
+    "seniority": "Leitung",
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "VP Growth (f/m/d). Angegebener Standort: Berlin. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://every.jobs.personio.com/job/2837895",
+    "apply_url": "https://every.jobs.personio.com/job/2837895",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-12-25T15:15:52.984Z",
+    "last_seen": "2026-12-25T15:15:52.984Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "0b39214320eebe282509a071f39ff5c719809446294a81447f5e148b2ca6466a"
+  },
+  {
     "id": "faaren-direct:2936864",
     "source_job_id": "2936864",
     "company_id": "faaren",
@@ -10324,6 +10396,113 @@
       "version": "marketing-de-en-v5"
     },
     "content_hash": "88acf0a387703d17feb9c2528faf75ea7b4bc64dd73b22ea738df301c57ec7a9"
+  },
+  {
+    "id": "futrue-direct:b4a6bad2-e5b3-4eb0-a6a2-771143e97b8a",
+    "source_job_id": "b4a6bad2-e5b3-4eb0-a6a2-771143e97b8a",
+    "company_id": "feed-5d0eff1989d69151",
+    "source_id": "futrue-direct",
+    "title": "Customer Service Manager Pharma / Healthcare (B2B)",
+    "slug": "customer-service-manager-pharma-healthcare-b2b-54c4acb0c7",
+    "category": null,
+    "focus": "specialist",
+    "tags": [
+      "CRM"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "CRM",
+        "evidence": "CRM"
+      }
+    ],
+    "seniority": null,
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Gräfelfing",
+        "region": "Bayern",
+        "country": "DE",
+        "lon": null,
+        "lat": null
+      }
+    ],
+    "remote_type": "Hybrid",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "Customer Service Manager Pharma / Healthcare (B2B). Angegebener Standort: Gräfelfing. Arbeitsmodell laut Quelle: Hybrid. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/futrue/b4a6bad2-e5b3-4eb0-a6a2-771143e97b8a",
+    "apply_url": "https://jobs.ashbyhq.com/futrue/b4a6bad2-e5b3-4eb0-a6a2-771143e97b8a/application",
+    "date_posted": "2026-09-08T09:49:59.869Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T15:15:52.984Z",
+    "last_seen": "2026-12-25T15:15:52.984Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "9aaa45fb6378ac9b3a25dafc57d503878b8c8332ec169bc46e059e653114a601"
+  },
+  {
+    "id": "futrue-direct:ccb6095c-ef4d-4cb5-abf3-7690d1700ab3",
+    "source_job_id": "ccb6095c-ef4d-4cb5-abf3-7690d1700ab3",
+    "company_id": "feed-5d0eff1989d69151",
+    "source_id": "futrue-direct",
+    "title": "Werkstudent Product Management - OMFORTA / FUTRUE",
+    "slug": "werkstudent-product-management-omforta-futrue-0570c0d725",
+    "category": null,
+    "focus": "specialist",
+    "tags": [],
+    "skill_evidence": [],
+    "seniority": "Werkstudent",
+    "employment_type": "Werkstudent",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Gräfelfing",
+        "region": "Bayern",
+        "country": "DE",
+        "lon": null,
+        "lat": null
+      }
+    ],
+    "remote_type": "Vor Ort",
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "Werkstudent Product Management - OMFORTA / FUTRUE. Angegebener Standort: Gräfelfing. Arbeitsmodell laut Quelle: Vor Ort. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://jobs.ashbyhq.com/futrue/ccb6095c-ef4d-4cb5-abf3-7690d1700ab3",
+    "apply_url": "https://jobs.ashbyhq.com/futrue/ccb6095c-ef4d-4cb5-abf3-7690d1700ab3/application",
+    "date_posted": "2026-12-16T13:57:05.893Z",
+    "valid_through": null,
+    "first_seen": "2026-12-25T15:15:52.984Z",
+    "last_seen": "2026-12-25T15:15:52.984Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "62639e81e5eb8658be3a9843a7ebd57e62ec269ba379d2b1e7e4cefa2efb1201"
   },
   {
     "id": "futrue-neurosciences-direct:d504e89e-0973-4b27-9d51-4e8d15b7dea8",
@@ -21850,6 +22029,63 @@
     "content_hash": "306d677db90a76e98b7bd94de3745d787864392bd46858f686df6799fb529d7e"
   },
   {
+    "id": "the-platform-group-direct:2763028",
+    "source_job_id": "2763028",
+    "company_id": "the-platform-group",
+    "source_id": "the-platform-group-direct",
+    "title": "Senior Supplier & Account Manager (m/w/d) für COCOLI & MöbelFirst",
+    "slug": "senior-supplier-account-manager-m-w-d-fur-cocoli-mobelfirst-11a3468da3",
+    "category": null,
+    "focus": "specialist",
+    "tags": [
+      "Teamführung"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Teamführung",
+        "evidence": "Team Leadership"
+      }
+    ],
+    "seniority": "Senior",
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "de",
+    "description_or_summary": "Senior Supplier & Account Manager (m/w/d) für COCOLI & MöbelFirst. Angegebener Standort: Berlin. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://tpg.jobs.personio.de/job/2763028",
+    "apply_url": "https://tpg.jobs.personio.de/job/2763028",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-12-25T15:15:52.984Z",
+    "last_seen": "2026-12-25T15:15:52.984Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "df1a431bbda0c8d0e6a3ccc8325b87ffc48d5bdabf84bfb9442110cfeb55c7eb"
+  },
+  {
     "id": "tonies-direct:9556e67d-9bf9-46c9-bd0c-09c710fa198c",
     "source_job_id": "9556e67d-9bf9-46c9-bd0c-09c710fa198c",
     "company_id": "feed-0a73ae491847c531",
@@ -22324,6 +22560,162 @@
       "version": "marketing-de-en-v5"
     },
     "content_hash": "9fbd18479337476dc43ebd76bbdb2d1a3f0fc2c8c9413f7aa6a84bb9f8005fa3"
+  },
+  {
+    "id": "vivid-direct:2659864",
+    "source_job_id": "2659864",
+    "company_id": "vivid",
+    "source_id": "vivid-direct",
+    "title": "Senior Partnerships Manager – Germany (m/f/d)",
+    "slug": "senior-partnerships-manager-germany-m-f-d-189029a01e",
+    "category": null,
+    "focus": "specialist",
+    "tags": [
+      "CRM",
+      "Stakeholder Management"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "CRM",
+        "evidence": "CRM"
+      },
+      {
+        "tag": "Stakeholder Management",
+        "evidence": "stakeholder management"
+      }
+    ],
+    "seniority": "Senior",
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": null,
+        "region": null,
+        "country": "DE",
+        "lon": null,
+        "lat": null
+      },
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Senior Partnerships Manager – Germany (m/f/d). Angegebener Standort: Deutschland, Berlin. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://vivid.jobs.personio.de/job/2659864",
+    "apply_url": "https://vivid.jobs.personio.de/job/2659864",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-12-25T15:15:52.984Z",
+    "last_seen": "2026-12-25T15:15:52.984Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "12c6aadf2c47404ea0ee81ad281d8ff6fcf66cbe1b7f7babd8c25423a9890ff7"
+  },
+  {
+    "id": "vivid-direct:2757412",
+    "source_job_id": "2757412",
+    "company_id": "vivid",
+    "source_id": "vivid-direct",
+    "title": "Growth Community Lead",
+    "slug": "growth-community-lead-437c7a7950",
+    "category": null,
+    "focus": "specialist",
+    "tags": [
+      "Attribution",
+      "CRM",
+      "HubSpot",
+      "Marketing Automation",
+      "Reporting",
+      "Salesforce",
+      "Stakeholder Management"
+    ],
+    "skill_evidence": [
+      {
+        "tag": "Attribution",
+        "evidence": "attribution"
+      },
+      {
+        "tag": "Reporting",
+        "evidence": "reporting"
+      },
+      {
+        "tag": "HubSpot",
+        "evidence": "HubSpot"
+      },
+      {
+        "tag": "Salesforce",
+        "evidence": "Salesforce"
+      },
+      {
+        "tag": "CRM",
+        "evidence": "CRM"
+      },
+      {
+        "tag": "Marketing Automation",
+        "evidence": "marketing automation"
+      },
+      {
+        "tag": "Stakeholder Management",
+        "evidence": "stakeholder management"
+      }
+    ],
+    "seniority": "Lead",
+    "employment_type": "Vollzeit",
+    "experience": null,
+    "salary": null,
+    "locations": [
+      {
+        "city": "Berlin",
+        "region": "Berlin",
+        "country": "DE",
+        "lon": 13.405,
+        "lat": 52.52
+      }
+    ],
+    "remote_type": null,
+    "eligible_countries": [],
+    "geography_evidence": null,
+    "language": "en",
+    "description_or_summary": "Growth Community Lead. Angegebener Standort: Berlin. Aufgaben, Anforderungen und Bewerbungsbedingungen stehen in der Originalanzeige des Arbeitgebers.",
+    "description_kind": "own_summary",
+    "description_reuse_allowed": false,
+    "source_url": "https://vivid.jobs.personio.de/job/2757412",
+    "apply_url": "https://vivid.jobs.personio.de/job/2757412",
+    "date_posted": null,
+    "valid_through": null,
+    "first_seen": "2026-12-25T15:15:52.984Z",
+    "last_seen": "2026-12-25T15:15:52.984Z",
+    "status": "active",
+    "missing_count": 0,
+    "classification": {
+      "decision": "review",
+      "category": null,
+      "confidence": 0.45,
+      "reasons": [
+        "Kein belastbarer Marketing-Rollenbezug im Titel"
+      ],
+      "version": "marketing-de-en-v5"
+    },
+    "content_hash": "023a33847142b2a145762cf576adc0cff71a8fa169bff91bdbffd58567b70339"
   },
   {
     "id": "vodafone-public:563018675577453",

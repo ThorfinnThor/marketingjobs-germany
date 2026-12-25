@@ -755,6 +755,30 @@
     "last_modified": null,
     "error": null
   },
+  "agriportance-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 4,
+    "accepted_count": 0,
+    "observed_ids": [
+      "2849484",
+      "2949076",
+      "2758786",
+      "2000271"
+    ],
+    "processing_version": "87338d7d58a0c9c2453504961e42d19cb8817e4059dac0a691950411186d70e9",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {
+      "2758786": {
+        "fingerprint": "3dba21efe9f07176d0958d4b1fa4083a90e92e3370f7ea1e190b0c9cea77cc66",
+        "verified_at": "2026-12-25T15:15:52.984Z"
+      }
+    }
+  },
   "aim-akademie-ggmbh-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T14:06:44.452Z",
@@ -5661,6 +5685,26 @@
     "last_modified": null,
     "error": null
   },
+  "bohnet-ulm-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 6,
+    "accepted_count": 0,
+    "observed_ids": [
+      "2f37433d09ced6fd5d9e",
+      "24198b7e81e1aa33ce55",
+      "841b89c12a3e6017ebf3",
+      "bb4401ea9003a121bcc9",
+      "eef56bd47403b4ca2418",
+      "117fd5043161ca61b016"
+    ],
+    "processing_version": "b65a8e9834c45683db503662c91279557ebd41e5de5a54364eb5929be7bfaefa",
+    "etag": null,
+    "last_modified": null,
+    "error": null
+  },
   "bonnier-media-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T12:49:57.379Z",
@@ -5849,6 +5893,25 @@
         "verified_at": "2026-12-25T13:09:52.503Z"
       }
     }
+  },
+  "burka-metallbau-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 5,
+    "accepted_count": 0,
+    "observed_ids": [
+      "3f22db756b04ed5b33db",
+      "b30577022015f3c00e58",
+      "fb8e125252c8ae4eddc8",
+      "6099356e92ba8cbaa1a9",
+      "fa3dbd19ee18b7b9b104"
+    ],
+    "processing_version": "03702774be6fc15ac126a6b6e131ea997fb93923e334d8e0b6b2516472a4e873",
+    "etag": null,
+    "last_modified": null,
+    "error": null
   },
   "butzbach-gmbh-industrietore-direct": {
     "status": "complete",
@@ -7277,6 +7340,41 @@
       }
     }
   },
+  "dcon-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 15,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2842643",
+      "2842660",
+      "1534639",
+      "1536272",
+      "1534685",
+      "2903639",
+      "2762018",
+      "2513947",
+      "2877556",
+      "2903628",
+      "2814821",
+      "2876589",
+      "2717059",
+      "2883117",
+      "1558561"
+    ],
+    "processing_version": "2aab7c6e98bc52bdf86fa751e8cc9f1b23163bc143a6aa5695423089f00556a4",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {
+      "2876589": {
+        "fingerprint": "5d659fc2565c4c12ac6d949f29b451b0f6f75b26584ffd290a1f68fc097f32bf",
+        "verified_at": "2026-12-25T15:15:52.984Z"
+      }
+    }
+  },
   "decathlon-commerce": {
     "status": "complete",
     "last_attempt": "2026-12-25T12:51:08.910Z",
@@ -7431,6 +7529,50 @@
         "verified_at": "2026-12-25T12:51:08.910Z"
       }
     }
+  },
+  "denkinger-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 30,
+    "accepted_count": 0,
+    "observed_ids": [
+      "d0cff684e8da188bba2a",
+      "010efc88063a6edf66a1",
+      "0cf352dddbb7b9e90ca8",
+      "44d0b13dc6070c2edbfe",
+      "13e29100cfc61a2915c0",
+      "32b76bb2636f2b9cfa40",
+      "1fc66e16db51982824f2",
+      "c6209561a1079ccb1cfc",
+      "61bb8c300b1250bd8751",
+      "27426a65d3132df870e2",
+      "3bda07f10951d472e90b",
+      "f7f91e46aa330a5c2da6",
+      "7479b69a93c1a3e24af6",
+      "66e5188784f37a9aba77",
+      "cbfea1a0d3c38e53ab8b",
+      "bb056b27b7da36510efd",
+      "a965964f5e496a8fe971",
+      "ae73bf57fec772213d10",
+      "6e78efc140c6b5f4871b",
+      "6aa348f862528faacedf",
+      "2d85af2c2d09d323d313",
+      "caf81b243e9cfcc7c091",
+      "f5c89bede8f44d82a1d4",
+      "31c01237ccc2afdde48a",
+      "08349626229713c33ce6",
+      "fef4b0f4dcf9167c410a",
+      "45cf36fd02c973d4a0bb",
+      "1e873d4c89d1a1f24ffd",
+      "7ceaf51e5925cb6680c9",
+      "066422ad3dc142d5547b"
+    ],
+    "processing_version": "f00dc822f8ceb25dcbc8236fa501c1199969f7b0083e6af404d4f64f6d40b289",
+    "etag": null,
+    "last_modified": null,
+    "error": null
   },
   "denkwerk-direct": {
     "status": "complete",
@@ -7697,6 +7839,25 @@
     "last_modified": null,
     "error": null
   },
+  "developer-akademie-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 4,
+    "accepted_count": 0,
+    "observed_ids": [
+      "2921106",
+      "2927384",
+      "2908873",
+      "2916747"
+    ],
+    "processing_version": "d1c126f18fe98af00521432a910b8bee84938d5608018ee4354db017a990fd0f",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {}
+  },
   "diehl-native": {
     "status": "complete",
     "last_attempt": "2026-12-25T12:51:08.910Z",
@@ -7904,6 +8065,28 @@
         "verified_at": "2026-12-25T14:06:44.452Z"
       }
     }
+  },
+  "elektromatic-speidel-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 8,
+    "accepted_count": 0,
+    "observed_ids": [
+      "c4afcaa1ac97360cbf9b",
+      "ee02722ae2890afc381b",
+      "5010355c70840654808b",
+      "dde47f01c742e06d112b",
+      "6c6f40c625e75c58a72c",
+      "2c79e80522a1385affd4",
+      "23812a110e676046360b",
+      "b71f7f0e90712ae494f8"
+    ],
+    "processing_version": "de24a3dbbdf674db52950f2c52c09b429b8351ae14c73730e7859c5890adab2d",
+    "etag": null,
+    "last_modified": null,
+    "error": null
   },
   "elephant-digital-recruitee": {
     "status": "complete",
@@ -8392,6 +8575,25 @@
       }
     }
   },
+  "esta-apparatebau-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 5,
+    "accepted_count": 0,
+    "observed_ids": [
+      "89accb288188ae135580acb6bed8df6427f86329",
+      "74d7868d4efdc426e8388d7e6d3a95366ad3df2b",
+      "b713ee0f4df791beee3462a6ed074a7238bb3f25",
+      "33cb479dc6f87970e855a318eed3b2c9e52d6496",
+      "60827bd0d5a5dd3fc20f830a1fb6a9a37eac066e"
+    ],
+    "processing_version": "e6d8ee7eacd5f0fc8364460659ada52714eb59c00542d6c9e1cd2c1ff28d19ae",
+    "etag": null,
+    "last_modified": null,
+    "error": null
+  },
   "eucalyptus-greenhouse": {
     "status": "complete",
     "last_attempt": "2026-12-25T12:49:57.379Z",
@@ -8517,6 +8719,26 @@
         "verified_at": "2026-12-25T12:51:08.910Z"
       }
     }
+  },
+  "every-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 6,
+    "accepted_count": 3,
+    "observed_ids": [
+      "2750041",
+      "2920497",
+      "2869660",
+      "2627860",
+      "2690638",
+      "2837895"
+    ],
+    "processing_version": "801f672b62655200e9d43c7b0067f2abba66a8bd7921489c9979bf8b1152ea4b",
+    "etag": "\"d112b98ec438d4cee5f2b214e04cc6b2\"",
+    "last_modified": null,
+    "error": null
   },
   "evofitness-dec02": {
     "status": "complete",
@@ -9059,6 +9281,47 @@
     "error": null,
     "detail_cache": {}
   },
+  "futrue-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 27,
+    "accepted_count": 3,
+    "observed_ids": [
+      "4fd0c135-c678-42ce-821b-0d819e443e0e",
+      "35526efa-42e5-4651-b57b-f5f7c3136151",
+      "26ecf4fd-ce7c-4496-925f-690931ff6c32",
+      "21b7b55d-5e95-425c-9392-64e08e2c014d",
+      "6a677a60-1898-490e-9f04-a19e9c098d04",
+      "3a3cee4a-40ed-4a3e-8799-d1c5159aa8e8",
+      "6d05d079-6837-4d80-a767-1639af991e71",
+      "eca28f15-3bcd-464a-97d1-9b88d6571826",
+      "752857ee-9e4c-4c3e-8da0-207bffc4030c",
+      "2ad6b39f-4bad-4e6b-a324-88790408aa11",
+      "4c9fce2c-41dd-49dd-82a8-6e9b3c0d89c6",
+      "2a4b32be-0725-4a37-aff5-b32d7e2e0dc6",
+      "87633ec6-5bc3-44ac-9b31-75c1b312bd1c",
+      "531d4155-14ec-4f92-90af-cdabd4ffba21",
+      "d9e53c37-dc41-473c-9610-b15876a76504",
+      "9055da5c-5e6f-4c0d-bd5c-3aa1dbbcbebf",
+      "c7730edd-65d8-41ab-98d6-4157a3845847",
+      "5efcd92a-8493-43d2-a382-4fa7f8317e85",
+      "6fe23a12-a9de-4e17-8020-dde12f4f6908",
+      "aaa9cd2a-ff55-406b-99ff-9ce108ddfe97",
+      "270a3d7d-fabc-4377-87fc-f0970f5decfd",
+      "d22812a7-c597-445d-b000-c1477193bb2d",
+      "b4a6bad2-e5b3-4eb0-a6a2-771143e97b8a",
+      "efd5a384-79ac-4383-90d2-291c3f928f05",
+      "47887602-fea8-43fe-9d52-29f8bad3bf60",
+      "ff376dec-fe8c-4b9d-a86d-4e6e8971c68d",
+      "ccb6095c-ef4d-4cb5-abf3-7690d1700ab3"
+    ],
+    "processing_version": "9ef7b4e9b76d64c4d72a281d37285e6774933f94308cf5c8a74d12bc9cde2502",
+    "etag": "W/\"job-board:6c6b82e7e01bda977eeff9ef94dbdd15a8f223f359f99632aaf92bd45b072073\"",
+    "last_modified": null,
+    "error": null
+  },
   "futrue-neurosciences-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T12:29:05.441Z",
@@ -9087,6 +9350,25 @@
     "etag": "W/\"job-board:2d64082701905db420aca6c1c1040121c2ad81cd23685f35181c43cc4a2c07c9\"",
     "last_modified": null,
     "error": null
+  },
+  "garantiemax-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 4,
+    "accepted_count": 0,
+    "observed_ids": [
+      "1303852",
+      "1032084",
+      "1382680",
+      "2142926"
+    ],
+    "processing_version": "1c08ebbe26027b25d6b4de3e56ca31a83fb6c38cd1cb3ccc1dc841560c4a7d01",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {}
   },
   "gastromenue-direct": {
     "status": "complete",
@@ -11025,6 +11307,29 @@
     "last_modified": null,
     "error": null
   },
+  "knoll-mb-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 9,
+    "accepted_count": 0,
+    "observed_ids": [
+      "2e4cc0c9d7b67edda76f",
+      "e544d6868dd983660b56",
+      "c851478fff6ae14f8d6b",
+      "188ac03fa8b396684200",
+      "695bfda3913d543c0023",
+      "04596f72df1d25ffe95b",
+      "b63cdb34082bb2d75bfb",
+      "32e8c8197c88e2bd2373",
+      "9a6e67c7324a1b37b78d"
+    ],
+    "processing_version": "8514b8daf9d36844d85489d1d174b811e1df84be04ff4ad50d0b91ad3397a320",
+    "etag": null,
+    "last_modified": null,
+    "error": null
+  },
   "kosch-klink-performance-personio": {
     "status": "complete",
     "last_attempt": "2026-12-25T12:49:57.379Z",
@@ -11114,6 +11419,26 @@
         "verified_at": "2026-12-25T12:51:08.910Z"
       }
     }
+  },
+  "le-roux-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 6,
+    "accepted_count": 0,
+    "observed_ids": [
+      "b622e04f3b8b84aa4cbf",
+      "66a242f6c3840089ea44",
+      "e7a1ad255f6080d0bf54",
+      "87ecc5dd536642a0d87e",
+      "84a9343de889da99090e",
+      "9dd7a1888627b5258908"
+    ],
+    "processing_version": "22bf78508a7b8cbdb3d2fce658e58ec93cfedcd76510d1e402dd7db597cd9e58",
+    "etag": null,
+    "last_modified": null,
+    "error": null
   },
   "leitwerk-direct": {
     "status": "complete",
@@ -11265,6 +11590,51 @@
     "last_modified": null,
     "error": null,
     "detail_cache": {}
+  },
+  "light-inc-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 31,
+    "accepted_count": 2,
+    "observed_ids": [
+      "bae97ba6-426a-4bd8-94c0-4e9a5743973f",
+      "26e5c5c4-22d1-4758-8508-492eea65c82d",
+      "9e38455e-ff9f-48a3-9a8a-802db1b004af",
+      "03dce57f-160c-457c-a305-147cc53356d2",
+      "c8970651-2f80-442d-9c5a-348c845cb116",
+      "e77a6704-0a0f-43ce-9270-6e61c0f8d793",
+      "3f5aa3a1-5b01-44e1-9fdb-aa046773eccd",
+      "6d75cc76-46e5-4767-ba2b-946baae2dd5f",
+      "79fd132c-9525-4d04-88ca-d6d773030693",
+      "03d308e6-21b3-438e-9c04-1eb0ac6bce1c",
+      "c87ac2c6-b3ac-4268-9fee-587bd1ef6b71",
+      "0d3a22a9-a15c-4f73-a64d-36a645c76d0b",
+      "68fa4119-4c1e-4b80-909f-9e15a2bbfe4b",
+      "1e7a2af9-f1e7-40d5-a86e-3552a6df2854",
+      "a7fec5ad-3669-4ec7-a101-9319543a7ce5",
+      "431ff247-759c-4f13-b63c-0a211ad5dc23",
+      "9079d1ba-a35a-4e4b-9b07-820e85d921b9",
+      "190d691a-1bf6-4755-8932-35c8b8fd43af",
+      "ed8f68ac-ba57-414d-8086-5a5cbcb62582",
+      "4fa8a8e2-f6b9-405f-8761-e1ac9cb6a003",
+      "eaf45829-a3ca-43c4-92d6-b0b2b8b895f4",
+      "1c5c3f3d-3692-40b5-a734-93b5442d4796",
+      "e3709c0c-5e4a-47cb-bcd2-cd0b8a26b634",
+      "2f85211f-3756-4024-8389-88c820fb6f0f",
+      "2dcf9ade-f49d-46b9-b7a4-a865f206f645",
+      "f9aaba09-0ebe-4a40-ab76-88aa4bf4e4f9",
+      "f42dfe85-0258-464c-892c-b373c43fa8c6",
+      "e98b0361-5d58-4842-8109-993b74fd92c9",
+      "71c53769-4d9b-420c-9bc5-7514e4f9fd39",
+      "528f19fa-3bb8-42b4-94cd-800b2fa415a0",
+      "3ca85490-6f86-4acc-9fe8-496d767ef0ee"
+    ],
+    "processing_version": "7b61e8b07d54e4e95c94b7f9a3c4bd3e7eee2b9eda5188466212087ae3b6ec6a",
+    "etag": "W/\"job-board:300a44ec0f851eab20ddb10de70124de74617532900bac2ae16ed1c90dd9ab54\"",
+    "last_modified": null,
+    "error": null
   },
   "liqid-direct": {
     "status": "complete",
@@ -13420,6 +13790,22 @@
       }
     }
   },
+  "natuur-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 0,
+    "observed_ids": [
+      "1642140"
+    ],
+    "processing_version": "579b929a44e06b849e6c35fa5c35f0176f2cdd5d9a225e7e0ba936a4903d7255",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {}
+  },
   "natuvion-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T15:08:54.883Z",
@@ -15062,6 +15448,31 @@
     "error": null,
     "detail_cache": {}
   },
+  "public-cloud-group-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 11,
+    "accepted_count": 0,
+    "observed_ids": [
+      "2928446",
+      "2910393",
+      "2934981",
+      "2811375",
+      "2757419",
+      "2936796",
+      "2805921",
+      "2869733",
+      "2745973",
+      "2821165",
+      "2805920"
+    ],
+    "processing_version": "f353c98e0b6cce0478d952582e9523f167a5326378cce168f95e7210b764da14",
+    "etag": "\"f65f5c12aab18a3be0be6644db48931b\"",
+    "last_modified": null,
+    "error": null
+  },
   "qonto-ashby": {
     "status": "complete",
     "last_attempt": "2026-12-25T12:49:57.379Z",
@@ -15883,6 +16294,22 @@
       "0cf4a7dd37b8672f55b18ad35d2e9e56007e7ebf"
     ],
     "processing_version": "4c6dc9aeedb5d8be0a9a936a5fcecb1aece6410dfc0cbb17d6af7c53ffa9be17",
+    "error": null
+  },
+  "schick-industrie-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 2,
+    "accepted_count": 0,
+    "observed_ids": [
+      "207e0c3e1a3c3e77bb2e",
+      "8d19e93686a02190a099"
+    ],
+    "processing_version": "e799c51f8e54c0b206f5ef06939783f63fe8b7e91437abf6c18c9bfdd496dd69",
+    "etag": null,
+    "last_modified": null,
     "error": null
   },
   "schoene-neue-kinder-personio": {
@@ -17850,6 +18277,25 @@
       }
     }
   },
+  "teco-neu-ulm-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 5,
+    "accepted_count": 0,
+    "observed_ids": [
+      "ca901b99915b96c9f10d",
+      "f7f0bf739b632fd4ccbc",
+      "5d925c9433fd675f4195",
+      "3ecd3d1c92252107ae47",
+      "ff9c07688be9f0f868c1"
+    ],
+    "processing_version": "445c12d943b71bbf0682fec313a2561e078e44010282f73bac6f27451c1edd3d",
+    "etag": null,
+    "last_modified": null,
+    "error": null
+  },
   "teveo-gmbh-personio": {
     "status": "complete",
     "last_attempt": "2026-12-25T12:49:57.379Z",
@@ -17883,6 +18329,50 @@
     ],
     "processing_version": "7540a6413b6f7b7e467c361af537353238a5c00fa5914c527fd4c7e614abf20e",
     "etag": "\"a953829700551eef9d3b2a728a8d4caa\"",
+    "last_modified": null,
+    "error": null
+  },
+  "the-platform-group-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 30,
+    "accepted_count": 0,
+    "observed_ids": [
+      "2789979",
+      "1992647",
+      "2920075",
+      "2553365",
+      "2400861",
+      "1953107",
+      "2151354",
+      "2830552",
+      "2853046",
+      "2853061",
+      "2853105",
+      "1945641",
+      "2625897",
+      "2948057",
+      "2793757",
+      "2853067",
+      "2606827",
+      "2635079",
+      "2151415",
+      "2131186",
+      "2776948",
+      "2633477",
+      "2863302",
+      "2762967",
+      "2928384",
+      "2763028",
+      "1945651",
+      "2798414",
+      "2466431",
+      "2624479"
+    ],
+    "processing_version": "71103399bc72ca68e2478fec05bd09b7b30ea013911a11fcbf50b0af9d2f17e6",
+    "etag": "\"c9e58dad3da570d5164cca52bb3e0924\"",
     "last_modified": null,
     "error": null
   },
@@ -18594,6 +19084,36 @@
     "last_modified": null,
     "error": null
   },
+  "vivid-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 16,
+    "accepted_count": 0,
+    "observed_ids": [
+      "2781380",
+      "2781825",
+      "2781846",
+      "2781397",
+      "2695886",
+      "2450205",
+      "2915856",
+      "2529293",
+      "2757412",
+      "2905674",
+      "2949799",
+      "2818897",
+      "2926556",
+      "2936009",
+      "2659864",
+      "2893296"
+    ],
+    "processing_version": "633eec0caae6ff634829b6751cbb0ac42210b32fb588be23427c532dffd56796",
+    "etag": "\"d19681998f066802401717187f6c114e\"",
+    "last_modified": null,
+    "error": null
+  },
   "vodafone-public": {
     "status": "complete",
     "last_attempt": "2026-12-25T12:58:53.738Z",
@@ -18872,6 +19392,23 @@
     "last_modified": null,
     "error": null,
     "detail_cache": {}
+  },
+  "wanner-ulm-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T15:15:52.984Z",
+    "last_success": "2026-12-25T15:15:52.984Z",
+    "complete_snapshot": true,
+    "raw_count": 3,
+    "accepted_count": 0,
+    "observed_ids": [
+      "b3816c92e5c28d66ecbb",
+      "c746c68ee657c2df5670",
+      "75ce0d236e483b402b14"
+    ],
+    "processing_version": "dfbadd2ce4226f876f0e44f4c5ff7e836df9fd25f770a2b1d02f1068a23d156c",
+    "etag": null,
+    "last_modified": null,
+    "error": null
   },
   "wanzl-direct": {
     "status": "complete",

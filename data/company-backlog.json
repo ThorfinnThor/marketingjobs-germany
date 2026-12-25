@@ -24662,5 +24662,1126 @@
       "board_size": 7,
       "eligible_before_dedup": 1
     }
+  },
+  {
+    "company_id": "le-roux",
+    "name": "Druckerei R. le Roux GmbH",
+    "employer_type": "publishing",
+    "official_website": "https://www.mediagroup-leroux.de/",
+    "careers_url": "https://www.mediagroup-leroux.de/",
+    "ats": "native-approved",
+    "board_identifier": "le-roux",
+    "board_url": "https://www.mediagroup-leroux.de/",
+    "endpoint": "https://www.mediagroup-leroux.de/",
+    "source_id": "le-roux-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.mediagroup-leroux.de/",
+      "target": "https://www.mediagroup-leroux.de/",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Discovery only. No inferred workplace, expiry, tasks or publication based on a title or a PDF file."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://www.mediagroup-leroux.de/impressum/",
+        "https://www.mediagroup-leroux.de/agb/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Private monitoring of public job links only. Every new matching position requires manual verification before release. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.mediagroup-leroux.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Erbach (Donau)",
+      "url": "https://www.mediagroup-leroux.de/"
+    },
+    "example_role": {
+      "title": "Industriebuchbinder / Medientechnologe Druckverarbeitung (m/w/d)",
+      "evidence_url": "https://www.mediagroup-leroux.de/jobs/industriebuchbinder-medientechnologe-druckverarbeitung/",
+      "status": "List example only. Not counted as an active marketing job."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "le-roux-direct",
+      "registry_company_id": "le-roux",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 6,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "knoll-mb",
+    "name": "KNOLL Maschinenbau GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.knoll-mb.de/",
+    "careers_url": "https://www.knoll-mb.de/karriere/",
+    "ats": "native-approved",
+    "board_identifier": "knoll-mb",
+    "board_url": "https://www.knoll-mb.de/karriere/stellenangebote",
+    "endpoint": "https://www.knoll-mb.de/karriere/stellenangebote",
+    "source_id": "knoll-mb-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.knoll-mb.de/karriere/",
+      "target": "https://www.knoll-mb.de/karriere/stellenangebote",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Discovery only. No inferred workplace, expiry, tasks or publication based on a title or a PDF file."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://www.knoll-mb.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Private monitoring of public job links only. Every new matching position requires manual verification before release. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.knoll-mb.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Bad Saulgau",
+      "url": "https://www.knoll-mb.de/karriere/"
+    },
+    "example_role": {
+      "title": "Elektrokonstrukteur (m/w/d)",
+      "evidence_url": "https://www.knoll-mb.de/karriere/stellenangebote/elektrokonstrukteur-m/w/d",
+      "status": "List example only. Not counted as an active marketing job."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "knoll-mb-direct",
+      "registry_company_id": "knoll-mb",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 9,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "schick-industrie",
+    "name": "Schick GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.schick-industrie.de/",
+    "careers_url": "https://www.schick-industrie.de/karriere",
+    "ats": "native-approved",
+    "board_identifier": "schick-industrie",
+    "board_url": "https://www.schick-industrie.de/karriere",
+    "endpoint": "https://www.schick-industrie.de/karriere",
+    "source_id": "schick-industrie-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.schick-industrie.de/karriere",
+      "target": "https://www.schick-industrie.de/karriere",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Discovery only. No inferred workplace, expiry, tasks or publication based on a title or a PDF file."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://www.schick-industrie.de/impressum",
+        "https://www.schick-industrie.de/en/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Private monitoring of public job links only. Every new matching position requires manual verification before release. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.schick-industrie.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Schemmerhofen",
+      "url": "https://www.schick-industrie.de/karriere"
+    },
+    "example_role": {
+      "title": "Studienplatz \"Bachelor of Engineering\"",
+      "evidence_url": "https://www.schick-industrie.de/karriere/stellenangebote/fertigung-und-feingeraetebau/studienplatz-bachelor-of-engineering",
+      "status": "List example only. Not counted as an active marketing job."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "schick-industrie-direct",
+      "registry_company_id": "schick-industrie",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 2,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "burka-metallbau",
+    "name": "BURKA Metallbau GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.burka-metallbau.de/",
+    "careers_url": "https://www.burka-metallbau.de/",
+    "ats": "native-approved",
+    "board_identifier": "burka-metallbau",
+    "board_url": "https://www.burka-metallbau.de/karriere/",
+    "endpoint": "https://www.burka-metallbau.de/karriere/",
+    "source_id": "burka-metallbau-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.burka-metallbau.de/",
+      "target": "https://www.burka-metallbau.de/karriere/",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Confirmed example detail, hiring organization, application link and German location on linked JobPosting."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://www.burka-metallbau.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Employer-specific JobPosting and direct application control verified. Only independently extracted vacancy facts. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.burka-metallbau.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ummendorf bei Biberach",
+      "url": "https://www.burka-metallbau.de/"
+    },
+    "example_role": {
+      "title": "Konstruktionsmechaniker (m/w/d) Fachr. Feinblechbautechnik",
+      "evidence_url": "https://www.burka-metallbau.de/karriere/konstruktionsmechaniker-fachrichtung-feinblechbautechnik/",
+      "status": "List example only. Not counted as an active marketing job."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "burka-metallbau-direct",
+      "registry_company_id": "burka-metallbau",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 5,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "elektromatic-speidel",
+    "name": "Elektromatic Speidel GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://elektromatic-speidel.de/",
+    "careers_url": "https://elektromatic-speidel.de/karriere/stellenangebote/",
+    "ats": "native-approved",
+    "board_identifier": "elektromatic-speidel",
+    "board_url": "https://elektromatic-speidel.de/karriere/stellenangebote/",
+    "endpoint": "https://elektromatic-speidel.de/karriere/stellenangebote/",
+    "source_id": "elektromatic-speidel-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://elektromatic-speidel.de/karriere/stellenangebote/",
+      "target": "https://elektromatic-speidel.de/karriere/stellenangebote/",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Discovery only. No inferred workplace, expiry, tasks or publication based on a title or a PDF file."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://elektromatic-speidel.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Private monitoring of public job links only. Every new matching position requires manual verification before release. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://elektromatic-speidel.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Schwendi",
+      "url": "https://elektromatic-speidel.de/karriere/stellenangebote/"
+    },
+    "example_role": {
+      "title": "SPS-Programmierer / Automatisierungstechniker",
+      "evidence_url": "https://elektromatic-speidel.de/job/projektingenieur/",
+      "status": "List example only. Not counted as an active marketing job."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "elektromatic-speidel-direct",
+      "registry_company_id": "elektromatic-speidel",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 8,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "denkinger",
+    "name": "DENKINGER Internationale Spedition GmbH",
+    "employer_type": "logistics",
+    "official_website": "https://denkinger-logistik.de/",
+    "careers_url": "https://denkinger-logistik.de/karriere/stellenangebote/",
+    "ats": "native-approved",
+    "board_identifier": "denkinger",
+    "board_url": "https://denkinger-logistik.de/karriere/stellenangebote/",
+    "endpoint": "https://denkinger-logistik.de/karriere/stellenangebote/",
+    "source_id": "denkinger-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://denkinger-logistik.de/karriere/stellenangebote/",
+      "target": "https://denkinger-logistik.de/karriere/stellenangebote/",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Confirmed example detail, hiring organization, application link and German location on linked JobPosting."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://denkinger-logistik.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Employer-specific JobPosting and direct application control verified. Only independently extracted vacancy facts. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://denkinger-logistik.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ehingen (Donau) und weitere Standorte",
+      "url": "https://denkinger-logistik.de/karriere/stellenangebote/"
+    },
+    "example_role": {
+      "title": "Berufskraftfahrer Kühltransport (m/w/d) – Bondorf",
+      "evidence_url": "https://denkinger-logistik.de/job/berufskraftfahrer-kuehltransport-m-w-d-bondorf/",
+      "status": "List example only. Not counted as an active marketing job."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "denkinger-direct",
+      "registry_company_id": "denkinger",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 30,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "bohnet-ulm",
+    "name": "Wäscherei Bohnet GmbH",
+    "employer_type": "services",
+    "official_website": "https://bohnet.de/",
+    "careers_url": "https://bohnet.de/unternehmen/stellenangebote/",
+    "ats": "native-approved",
+    "board_identifier": "bohnet-ulm",
+    "board_url": "https://bohnet.de/unternehmen/stellenangebote/",
+    "endpoint": "https://bohnet.de/unternehmen/stellenangebote/",
+    "source_id": "bohnet-ulm-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://bohnet.de/unternehmen/stellenangebote/",
+      "target": "https://bohnet.de/unternehmen/stellenangebote/",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Discovery only. No inferred workplace, expiry, tasks or publication based on a title or a PDF file."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://bohnet.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Private monitoring of public job links only. Every new matching position requires manual verification before release. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://bohnet.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm",
+      "url": "https://bohnet.de/unternehmen/stellenangebote/"
+    },
+    "example_role": {
+      "title": "Mitarbeiter Wäscheverteilung in Teilzeit (m/w/d)",
+      "evidence_url": "https://bohnet.de/unternehmen/stellenangebote/stellenangebot-mitarbeiter-waescheverteilung-ulm-teilzeit/",
+      "status": "List example only. Not counted as an active marketing job."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "bohnet-ulm-direct",
+      "registry_company_id": "bohnet-ulm",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 6,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "teco-neu-ulm",
+    "name": "TECO GmbH",
+    "employer_type": "engineering",
+    "official_website": "https://www.tecogmbh.de/",
+    "careers_url": "https://www.tecogmbh.de/de/karriere/",
+    "ats": "native-approved",
+    "board_identifier": "teco-neu-ulm",
+    "board_url": "https://www.tecogmbh.de/de/karriere/",
+    "endpoint": "https://www.tecogmbh.de/de/karriere/",
+    "source_id": "teco-neu-ulm-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.tecogmbh.de/de/karriere/",
+      "target": "https://www.tecogmbh.de/de/karriere/",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Discovery only. No inferred workplace, expiry, tasks or publication based on a title or a PDF file."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://www.tecogmbh.de/de/impressum/",
+        "https://www.tecogmbh.de/en/legal/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Private monitoring of public job links only. Every new matching position requires manual verification before release. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.tecogmbh.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Neu-Ulm",
+      "url": "https://www.tecogmbh.de/de/karriere/"
+    },
+    "example_role": {
+      "title": "Entwicklungsingenieur / Softwareentwickler (m/w/d)",
+      "evidence_url": "https://www.tecogmbh.de/default-wAssets/docs/Karriere/202508-stellenausschreibung-entwicklungsingenieur-software.pdf",
+      "status": "List example only. Not counted as an active marketing job."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "teco-neu-ulm-direct",
+      "registry_company_id": "teco-neu-ulm",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 5,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "wanner-ulm",
+    "name": "Gebrüder Wanner GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.wanner-ulm.de/",
+    "careers_url": "https://www.wanner-ulm.de/karriere/",
+    "ats": "native-approved",
+    "board_identifier": "wanner-ulm",
+    "board_url": "https://www.wanner-ulm.de/karriere/",
+    "endpoint": "https://www.wanner-ulm.de/karriere/",
+    "source_id": "wanner-ulm-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.wanner-ulm.de/karriere/",
+      "target": "https://www.wanner-ulm.de/karriere/",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Discovery only. No inferred workplace, expiry, tasks or publication based on a title or a PDF file."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://www.wanner-ulm.de/impressum/",
+        "https://www.wanner-ulm.de/en/imprint/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Private monitoring of public job links only. Every new matching position requires manual verification before release. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.wanner-ulm.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm und Neu-Ulm",
+      "url": "https://www.wanner-ulm.de/karriere/"
+    },
+    "example_role": {
+      "title": "Konstrukteur Hebetechnik / Lastaufnahmemittel (m/w/d) – Neu-Ulm",
+      "evidence_url": "https://www.wanner-ulm.de/wp-content/uploads/2026/12/Stellenausschreibung_Konstrukteur_Hebetechnik_Neu-Ulm.pdf",
+      "status": "List example only. Not counted as an active marketing job."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "wanner-ulm-direct",
+      "registry_company_id": "wanner-ulm",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 3,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "esta-apparatebau",
+    "name": "ESTA Apparatebau GmbH & Co. KG",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.esta.com/",
+    "careers_url": "https://www.esta.com/de/stellenangebote/",
+    "ats": "bite-public",
+    "board_identifier": "esta:main-listing",
+    "board_url": "https://www.esta.com/de/stellenangebote/",
+    "endpoint": "https://cs-assets.b-ite.com/esta/jobs-api/main-listing.min.js",
+    "source_id": "esta-apparatebau-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.esta.com/de/stellenangebote/",
+      "target": "https://cs-assets.b-ite.com/esta/jobs-api/main-listing.min.js",
+      "method": "The official ESTA vacancies page directly embeds this v4 job list. Only the Stellen business channel. Verified the German filter, empty pagination and the named employer on a matching structured detail page. Private discovery without automatic publication."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://www.esta.com/de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Corporate notice excludes commercial use of personal data and copying its text or media. No contact data, job descriptions or media collected for republication. Track structured job references in the separate employer widget only, holding any marketing candidate for review. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Senden bei Neu-Ulm",
+      "url": "https://www.esta.com/de/stellenangebote/"
+    },
+    "example_role": {
+      "title": "Elektrofachkraft (m/w/d) als Haustechniker",
+      "evidence_url": "https://karriere.esta.com/jobposting/89accb288188ae135580acb6bed8df6427f86329",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "esta-apparatebau-direct",
+      "registry_company_id": "esta-apparatebau",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 5,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "public-cloud-group",
+    "name": "Public Cloud Group Holding GmbH",
+    "employer_type": "technology",
+    "official_website": "https://pcg.io/",
+    "careers_url": "https://pcg.io/careers/",
+    "ats": "personio",
+    "board_identifier": "publiccloudgroup",
+    "board_url": "https://publiccloudgroup.jobs.personio.com/",
+    "endpoint": "https://publiccloudgroup.jobs.personio.com/xml",
+    "source_id": "public-cloud-group-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://pcg.io/careers/",
+      "target": "https://publiccloudgroup.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://pcg.io/legal-notice/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://publiccloudgroup.jobs.personio.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm, deutsche Remote-Positionen",
+      "url": "https://pcg.io/careers/"
+    },
+    "example_role": {
+      "title": "Application Manager Odoo (w/m/d)",
+      "evidence_url": "https://publiccloudgroup.jobs.personio.com/job/2928446",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "public-cloud-group-direct",
+      "registry_company_id": "public-cloud-group",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 11,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "feed-6b7a8cfd3931a582",
+    "name": "Light Inc",
+    "employer_type": "saas",
+    "official_website": "https://light.inc/",
+    "careers_url": "https://light.inc/careers",
+    "ats": "ashby",
+    "board_identifier": "light-inc",
+    "board_url": "https://jobs.ashbyhq.com/light-inc",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/light-inc",
+    "source_id": "light-inc-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://light.inc/careers",
+      "target": "https://jobs.ashbyhq.com/light-inc/9e38455e-ff9f-48a3-9a8a-802db1b004af",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://light.inc/terms",
+        "https://light.inc/app-store-terms",
+        "https://light.inc/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://light.inc/careers"
+    },
+    "example_role": {
+      "title": "Marketing Manager - Benelux",
+      "evidence_url": "https://jobs.ashbyhq.com/light-inc/2dcf9ade-f49d-46b9-b7a4-a865f206f645",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "light-inc-direct",
+      "registry_company_id": "feed-6b7a8cfd3931a582",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 31,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "feed-5d0eff1989d69151",
+    "name": "FUTRUE GmbH",
+    "employer_type": "healthcare",
+    "official_website": "https://futrue.com/",
+    "careers_url": "https://futrue.com/",
+    "ats": "ashby",
+    "board_identifier": "futrue",
+    "board_url": "https://jobs.ashbyhq.com/futrue",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/futrue",
+    "source_id": "futrue-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://futrue.com/",
+      "target": "https://jobs.ashbyhq.com/futrue?utm_source=0GOKmgdOpd",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://futrue.com/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Gräfelfing bei München",
+      "url": "https://futrue.com/"
+    },
+    "example_role": {
+      "title": "Manager Marketing Analytics & Media Strategy",
+      "evidence_url": "https://jobs.ashbyhq.com/futrue/d9e53c37-dc41-473c-9610-b15876a76504",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "futrue-direct",
+      "registry_company_id": "feed-5d0eff1989d69151",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 27,
+      "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "every",
+    "name": "Every. GmbH",
+    "employer_type": "ecommerce",
+    "official_website": "https://every-foods.com/",
+    "careers_url": "https://every-foods.com/de/careers",
+    "ats": "personio",
+    "board_identifier": "every",
+    "board_url": "https://every.jobs.personio.com/",
+    "endpoint": "https://every.jobs.personio.com/xml",
+    "source_id": "every-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://every-foods.com/de/careers",
+      "target": "https://every.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://every-foods.com/de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://every.jobs.personio.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://every-foods.com/de/careers"
+    },
+    "example_role": {
+      "title": "Content Creator for Ads (m/f/d)",
+      "evidence_url": "https://every.jobs.personio.com/job/2750041",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "every-direct",
+      "registry_company_id": "every",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 6,
+      "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "the-platform-group",
+    "name": "The Platform Group SE & Co. KGaA",
+    "employer_type": "ecommerce",
+    "official_website": "https://the-platform-group.com/",
+    "careers_url": "https://the-platform-group.com/stellenangebote/",
+    "ats": "personio",
+    "board_identifier": "tpg",
+    "board_url": "https://tpg.jobs.personio.de/",
+    "endpoint": "https://tpg.jobs.personio.de/xml",
+    "source_id": "the-platform-group-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://the-platform-group.com/stellenangebote/",
+      "target": "https://tpg.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://the-platform-group.com/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://tpg.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Düsseldorf und weitere Standorte",
+      "url": "https://the-platform-group.com/stellenangebote/"
+    },
+    "example_role": {
+      "title": "(Senior) UX/UI Manager:in (m, w, d) für den Verbund Avocado Store GmbH & Hood Media GmbH",
+      "evidence_url": "https://tpg.jobs.personio.de/job/2789979",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "the-platform-group-direct",
+      "registry_company_id": "the-platform-group",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 30,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "vivid",
+    "name": "Vivid Money",
+    "employer_type": "fintech",
+    "official_website": "https://careers.vivid.money/",
+    "careers_url": "https://careers.vivid.money/",
+    "ats": "personio",
+    "board_identifier": "vivid",
+    "board_url": "https://vivid.jobs.personio.de/",
+    "endpoint": "https://vivid.jobs.personio.de/xml",
+    "source_id": "vivid-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://careers.vivid.money/",
+      "target": "https://vivid.jobs.personio.de/?language=en",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://vivid.money/en-de/legal-documents/",
+        "https://vivid.money/en-de/imprint/",
+        "https://support.vivid.money/en/articles/9736471-what-are-the-different-legal-entities-providing-your-services-within-vivid"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://vivid.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://careers.vivid.money/"
+    },
+    "example_role": {
+      "title": "Growth Community Lead",
+      "evidence_url": "https://vivid.jobs.personio.de/job/2757412",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "vivid-direct",
+      "registry_company_id": "vivid",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 16,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "natuur",
+    "name": "Azadivine GmbH",
+    "employer_type": "ecommerce",
+    "official_website": "https://natuur.de/",
+    "careers_url": "https://natuur.de/",
+    "ats": "personio-html",
+    "board_identifier": "natuur",
+    "board_url": "https://natuur.jobs.personio.de/",
+    "endpoint": "https://natuur.jobs.personio.de/",
+    "source_id": "natuur-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://natuur.de/",
+      "target": "https://natuur.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://natuur.de/policies/legal-notice"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://natuur.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://natuur.de/"
+    },
+    "example_role": {
+      "title": "Initativbewerbung",
+      "evidence_url": "https://natuur.jobs.personio.de/job/1642140",
+      "status": "Official board example. Only a successfully parsed and validated detail can enter the public index."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "natuur-direct",
+      "registry_company_id": "natuur",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 1,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "dcon",
+    "name": "DCON GmbH",
+    "employer_type": "technology",
+    "official_website": "https://www.dcon.de/",
+    "careers_url": "https://www.dcon.de/karriere/stellenangebote/",
+    "ats": "personio-html",
+    "board_identifier": "dcon",
+    "board_url": "https://dcon.jobs.personio.de/",
+    "endpoint": "https://dcon.jobs.personio.de/",
+    "source_id": "dcon-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.dcon.de/karriere/stellenangebote/",
+      "target": "https://dcon.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://www.dcon.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://dcon.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Kaiserslautern, Bremen und weitere Standorte",
+      "url": "https://www.dcon.de/karriere/stellenangebote/"
+    },
+    "example_role": {
+      "title": "Junior IT-Consultant (m/w/d)",
+      "evidence_url": "https://dcon.jobs.personio.de/job/2842643",
+      "status": "Official board example. Only a successfully parsed and validated detail can enter the public index."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "dcon-direct",
+      "registry_company_id": "dcon",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 15,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "developer-akademie",
+    "name": "Developer Akademie GmbH",
+    "employer_type": "education",
+    "official_website": "https://developerakademie.com/",
+    "careers_url": "https://developerakademie.com/career/",
+    "ats": "personio-html",
+    "board_identifier": "developer-akademie",
+    "board_url": "https://developer-akademie.jobs.personio.de/",
+    "endpoint": "https://developer-akademie.jobs.personio.de/",
+    "source_id": "developer-akademie-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://developerakademie.com/career/",
+      "target": "https://developer-akademie.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://developerakademie.com/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://developer-akademie.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://developerakademie.com/career/"
+    },
+    "example_role": {
+      "title": "Program Manager (m/w/d) IT-Weiterbildungen",
+      "evidence_url": "https://developer-akademie.jobs.personio.de/job/2921106",
+      "status": "Official board example. Only a successfully parsed and validated detail can enter the public index."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "developer-akademie-direct",
+      "registry_company_id": "developer-akademie",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 4,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "agriportance",
+    "name": "agriportance GmbH",
+    "employer_type": "technology",
+    "official_website": "https://agriportance.com/",
+    "careers_url": "https://agriportance.com/de/unternehmen/karriere/?hsLang=de",
+    "ats": "personio-html",
+    "board_identifier": "agriportance",
+    "board_url": "https://agriportance.jobs.personio.de/",
+    "endpoint": "https://agriportance.jobs.personio.de/",
+    "source_id": "agriportance-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://agriportance.com/de/unternehmen/karriere/?hsLang=de",
+      "target": "https://agriportance.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://agriportance.com/de/impressum/?hsLang=de"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://agriportance.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Münster",
+      "url": "https://agriportance.com/de/unternehmen/karriere/?hsLang=de"
+    },
+    "example_role": {
+      "title": "Marketing Manager (alle Geschlechter willkommen)",
+      "evidence_url": "https://agriportance.jobs.personio.de/job/2758786",
+      "status": "Official board example. Only a successfully parsed and validated detail can enter the public index."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "agriportance-direct",
+      "registry_company_id": "agriportance",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 4,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "garantiemax",
+    "name": "Garantiemax GmbH",
+    "employer_type": "services",
+    "official_website": "https://www.garantiemax.de/",
+    "careers_url": "https://www.garantiemax.de/",
+    "ats": "personio-html",
+    "board_identifier": "garantiemax",
+    "board_url": "https://garantiemax.jobs.personio.de/",
+    "endpoint": "https://garantiemax.jobs.personio.de/",
+    "source_id": "garantiemax-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.garantiemax.de/",
+      "target": "https://garantiemax.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:15:52.286Z",
+      "urls": [
+        "https://www.garantiemax.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://garantiemax.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Herford",
+      "url": "https://www.garantiemax.de/"
+    },
+    "example_role": {
+      "title": "CRM & digital Sales Manager (m/w/d)",
+      "evidence_url": "https://garantiemax.jobs.personio.de/job/1303852",
+      "status": "Official board example. Only a successfully parsed and validated detail can enter the public index."
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "garantiemax-direct",
+      "registry_company_id": "garantiemax",
+      "checked_at": "2026-12-25T15:15:52.286Z",
+      "board_size": 4,
+      "eligible_before_dedup": 0
+    }
   }
 ]

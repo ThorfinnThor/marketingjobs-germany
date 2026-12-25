@@ -11514,5 +11514,659 @@
     "robots_url": "https://solarisandmoregmbh.recruitee.com/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:08:44.929Z",
     "verified_at": "2026-12-25T15:08:44.929Z"
+  },
+  {
+    "id": "le-roux-direct",
+    "company_id": "le-roux",
+    "ats": "native-approved",
+    "board_url": "https://www.mediagroup-leroux.de/",
+    "endpoint": "https://www.mediagroup-leroux.de/",
+    "detail_template": "iller-positions",
+    "board_identifier": "le-roux",
+    "allowed_hosts": [
+      "www.mediagroup-leroux.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.mediagroup-leroux.de/",
+      "target": "https://www.mediagroup-leroux.de/",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Discovery only. No inferred workplace, expiry, tasks or publication based on a title or a PDF file."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://www.mediagroup-leroux.de/impressum/",
+      "https://www.mediagroup-leroux.de/agb/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Private monitoring of public job links only. Every new matching position requires manual verification before release. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.mediagroup-leroux.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "discovery_only": true
+  },
+  {
+    "id": "knoll-mb-direct",
+    "company_id": "knoll-mb",
+    "ats": "native-approved",
+    "board_url": "https://www.knoll-mb.de/karriere/stellenangebote",
+    "endpoint": "https://www.knoll-mb.de/karriere/stellenangebote",
+    "detail_template": "iller-positions",
+    "board_identifier": "knoll-mb",
+    "allowed_hosts": [
+      "www.knoll-mb.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.knoll-mb.de/karriere/",
+      "target": "https://www.knoll-mb.de/karriere/stellenangebote",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Discovery only. No inferred workplace, expiry, tasks or publication based on a title or a PDF file."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://www.knoll-mb.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Private monitoring of public job links only. Every new matching position requires manual verification before release. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.knoll-mb.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "discovery_only": true
+  },
+  {
+    "id": "schick-industrie-direct",
+    "company_id": "schick-industrie",
+    "ats": "native-approved",
+    "board_url": "https://www.schick-industrie.de/karriere",
+    "endpoint": "https://www.schick-industrie.de/karriere",
+    "detail_template": "iller-positions",
+    "board_identifier": "schick-industrie",
+    "allowed_hosts": [
+      "www.schick-industrie.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.schick-industrie.de/karriere",
+      "target": "https://www.schick-industrie.de/karriere",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Discovery only. No inferred workplace, expiry, tasks or publication based on a title or a PDF file."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://www.schick-industrie.de/impressum",
+      "https://www.schick-industrie.de/en/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Private monitoring of public job links only. Every new matching position requires manual verification before release. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.schick-industrie.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "discovery_only": true
+  },
+  {
+    "id": "burka-metallbau-direct",
+    "company_id": "burka-metallbau",
+    "ats": "native-approved",
+    "board_url": "https://www.burka-metallbau.de/karriere/",
+    "endpoint": "https://www.burka-metallbau.de/karriere/",
+    "detail_template": "iller-positions",
+    "board_identifier": "burka-metallbau",
+    "allowed_hosts": [
+      "www.burka-metallbau.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.burka-metallbau.de/",
+      "target": "https://www.burka-metallbau.de/karriere/",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Confirmed example detail, hiring organization, application link and German location on linked JobPosting."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://www.burka-metallbau.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Employer-specific JobPosting and direct application control verified. Only independently extracted vacancy facts. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.burka-metallbau.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z"
+  },
+  {
+    "id": "elektromatic-speidel-direct",
+    "company_id": "elektromatic-speidel",
+    "ats": "native-approved",
+    "board_url": "https://elektromatic-speidel.de/karriere/stellenangebote/",
+    "endpoint": "https://elektromatic-speidel.de/karriere/stellenangebote/",
+    "detail_template": "iller-positions",
+    "board_identifier": "elektromatic-speidel",
+    "allowed_hosts": [
+      "elektromatic-speidel.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://elektromatic-speidel.de/karriere/stellenangebote/",
+      "target": "https://elektromatic-speidel.de/karriere/stellenangebote/",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Discovery only. No inferred workplace, expiry, tasks or publication based on a title or a PDF file."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://elektromatic-speidel.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Private monitoring of public job links only. Every new matching position requires manual verification before release. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://elektromatic-speidel.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "discovery_only": true
+  },
+  {
+    "id": "denkinger-direct",
+    "company_id": "denkinger",
+    "ats": "native-approved",
+    "board_url": "https://denkinger-logistik.de/karriere/stellenangebote/",
+    "endpoint": "https://denkinger-logistik.de/karriere/stellenangebote/",
+    "detail_template": "iller-positions",
+    "board_identifier": "denkinger",
+    "allowed_hosts": [
+      "denkinger-logistik.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://denkinger-logistik.de/karriere/stellenangebote/",
+      "target": "https://denkinger-logistik.de/karriere/stellenangebote/",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Confirmed example detail, hiring organization, application link and German location on linked JobPosting."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://denkinger-logistik.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Employer-specific JobPosting and direct application control verified. Only independently extracted vacancy facts. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://denkinger-logistik.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z"
+  },
+  {
+    "id": "bohnet-ulm-direct",
+    "company_id": "bohnet-ulm",
+    "ats": "native-approved",
+    "board_url": "https://bohnet.de/unternehmen/stellenangebote/",
+    "endpoint": "https://bohnet.de/unternehmen/stellenangebote/",
+    "detail_template": "iller-positions",
+    "board_identifier": "bohnet-ulm",
+    "allowed_hosts": [
+      "bohnet.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://bohnet.de/unternehmen/stellenangebote/",
+      "target": "https://bohnet.de/unternehmen/stellenangebote/",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Discovery only. No inferred workplace, expiry, tasks or publication based on a title or a PDF file."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://bohnet.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Private monitoring of public job links only. Every new matching position requires manual verification before release. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://bohnet.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "discovery_only": true
+  },
+  {
+    "id": "teco-neu-ulm-direct",
+    "company_id": "teco-neu-ulm",
+    "ats": "native-approved",
+    "board_url": "https://www.tecogmbh.de/de/karriere/",
+    "endpoint": "https://www.tecogmbh.de/de/karriere/",
+    "detail_template": "iller-positions",
+    "board_identifier": "teco-neu-ulm",
+    "allowed_hosts": [
+      "www.tecogmbh.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.tecogmbh.de/de/karriere/",
+      "target": "https://www.tecogmbh.de/de/karriere/",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Discovery only. No inferred workplace, expiry, tasks or publication based on a title or a PDF file."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://www.tecogmbh.de/de/impressum/",
+      "https://www.tecogmbh.de/en/legal/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Private monitoring of public job links only. Every new matching position requires manual verification before release. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.tecogmbh.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "discovery_only": true
+  },
+  {
+    "id": "wanner-ulm-direct",
+    "company_id": "wanner-ulm",
+    "ats": "native-approved",
+    "board_url": "https://www.wanner-ulm.de/karriere/",
+    "endpoint": "https://www.wanner-ulm.de/karriere/",
+    "detail_template": "iller-positions",
+    "board_identifier": "wanner-ulm",
+    "allowed_hosts": [
+      "www.wanner-ulm.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.wanner-ulm.de/karriere/",
+      "target": "https://www.wanner-ulm.de/karriere/",
+      "method": "Employer-operated website, named recruiting section and original vacancy links. Exact host and card shape checked. Discovery only. No inferred workplace, expiry, tasks or publication based on a title or a PDF file."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://www.wanner-ulm.de/impressum/",
+      "https://www.wanner-ulm.de/en/imprint/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked employer and job listing. No republication of company text, personal data or images. Private monitoring of public job links only. Every new matching position requires manual verification before release. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.wanner-ulm.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z",
+    "discovery_only": true
+  },
+  {
+    "id": "esta-apparatebau-direct",
+    "company_id": "esta-apparatebau",
+    "ats": "bite-public",
+    "board_identifier": "esta:main-listing",
+    "detail_template": "esta-positions",
+    "board_url": "https://www.esta.com/de/stellenangebote/",
+    "endpoint": "https://cs-assets.b-ite.com/esta/jobs-api/main-listing.min.js",
+    "allowed_hosts": [
+      "cs-assets.b-ite.com",
+      "jobs.b-ite.com",
+      "karriere.esta.com"
+    ],
+    "discovery_only": true,
+    "official_link_evidence": {
+      "url": "https://www.esta.com/de/stellenangebote/",
+      "target": "https://cs-assets.b-ite.com/esta/jobs-api/main-listing.min.js",
+      "method": "The official ESTA vacancies page directly embeds this v4 job list. Only the Stellen business channel. Verified the German filter, empty pagination and the named employer on a matching structured detail page. Private discovery without automatic publication."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://www.esta.com/de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Corporate notice excludes commercial use of personal data and copying its text or media. No contact data, job descriptions or media collected for republication. Track structured job references in the separate employer widget only, holding any marketing candidate for review. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://cs-assets.b-ite.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z"
+  },
+  {
+    "id": "public-cloud-group-direct",
+    "company_id": "public-cloud-group",
+    "ats": "personio",
+    "board_identifier": "publiccloudgroup",
+    "board_url": "https://publiccloudgroup.jobs.personio.com/",
+    "endpoint": "https://publiccloudgroup.jobs.personio.com/xml",
+    "allowed_hosts": [
+      "publiccloudgroup.jobs.personio.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://pcg.io/careers/",
+      "target": "https://publiccloudgroup.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://pcg.io/legal-notice/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://publiccloudgroup.jobs.personio.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z"
+  },
+  {
+    "id": "light-inc-direct",
+    "company_id": "feed-6b7a8cfd3931a582",
+    "ats": "ashby",
+    "board_identifier": "light-inc",
+    "board_url": "https://jobs.ashbyhq.com/light-inc",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/light-inc",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://light.inc/careers",
+      "target": "https://jobs.ashbyhq.com/light-inc/9e38455e-ff9f-48a3-9a8a-802db1b004af",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://light.inc/terms",
+      "https://light.inc/app-store-terms",
+      "https://light.inc/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z"
+  },
+  {
+    "id": "futrue-direct",
+    "company_id": "feed-5d0eff1989d69151",
+    "ats": "ashby",
+    "board_identifier": "futrue",
+    "board_url": "https://jobs.ashbyhq.com/futrue",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/futrue",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://futrue.com/",
+      "target": "https://jobs.ashbyhq.com/futrue?utm_source=0GOKmgdOpd",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://futrue.com/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z"
+  },
+  {
+    "id": "every-direct",
+    "company_id": "every",
+    "ats": "personio",
+    "board_identifier": "every",
+    "board_url": "https://every.jobs.personio.com/",
+    "endpoint": "https://every.jobs.personio.com/xml",
+    "allowed_hosts": [
+      "every.jobs.personio.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://every-foods.com/de/careers",
+      "target": "https://every.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://every-foods.com/de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://every.jobs.personio.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z"
+  },
+  {
+    "id": "the-platform-group-direct",
+    "company_id": "the-platform-group",
+    "ats": "personio",
+    "board_identifier": "tpg",
+    "board_url": "https://tpg.jobs.personio.de/",
+    "endpoint": "https://tpg.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "tpg.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://the-platform-group.com/stellenangebote/",
+      "target": "https://tpg.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://the-platform-group.com/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://tpg.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z"
+  },
+  {
+    "id": "vivid-direct",
+    "company_id": "vivid",
+    "ats": "personio",
+    "board_identifier": "vivid",
+    "board_url": "https://vivid.jobs.personio.de/",
+    "endpoint": "https://vivid.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "vivid.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://careers.vivid.money/",
+      "target": "https://vivid.jobs.personio.de/?language=en",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://vivid.money/en-de/legal-documents/",
+      "https://vivid.money/en-de/imprint/",
+      "https://support.vivid.money/en/articles/9736471-what-are-the-different-legal-entities-providing-your-services-within-vivid"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://vivid.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z"
+  },
+  {
+    "id": "natuur-direct",
+    "company_id": "natuur",
+    "ats": "personio-html",
+    "board_identifier": "natuur",
+    "board_url": "https://natuur.jobs.personio.de/",
+    "endpoint": "https://natuur.jobs.personio.de/",
+    "allowed_hosts": [
+      "natuur.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://natuur.de/",
+      "target": "https://natuur.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://natuur.de/policies/legal-notice"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://natuur.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z"
+  },
+  {
+    "id": "dcon-direct",
+    "company_id": "dcon",
+    "ats": "personio-html",
+    "board_identifier": "dcon",
+    "board_url": "https://dcon.jobs.personio.de/",
+    "endpoint": "https://dcon.jobs.personio.de/",
+    "allowed_hosts": [
+      "dcon.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.dcon.de/karriere/stellenangebote/",
+      "target": "https://dcon.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://www.dcon.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://dcon.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z"
+  },
+  {
+    "id": "developer-akademie-direct",
+    "company_id": "developer-akademie",
+    "ats": "personio-html",
+    "board_identifier": "developer-akademie",
+    "board_url": "https://developer-akademie.jobs.personio.de/",
+    "endpoint": "https://developer-akademie.jobs.personio.de/",
+    "allowed_hosts": [
+      "developer-akademie.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://developerakademie.com/career/",
+      "target": "https://developer-akademie.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://developerakademie.com/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://developer-akademie.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z"
+  },
+  {
+    "id": "agriportance-direct",
+    "company_id": "agriportance",
+    "ats": "personio-html",
+    "board_identifier": "agriportance",
+    "board_url": "https://agriportance.jobs.personio.de/",
+    "endpoint": "https://agriportance.jobs.personio.de/",
+    "allowed_hosts": [
+      "agriportance.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://agriportance.com/de/unternehmen/karriere/?hsLang=de",
+      "target": "https://agriportance.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://agriportance.com/de/impressum/?hsLang=de"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://agriportance.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z"
+  },
+  {
+    "id": "garantiemax-direct",
+    "company_id": "garantiemax",
+    "ats": "personio-html",
+    "board_identifier": "garantiemax",
+    "board_url": "https://garantiemax.jobs.personio.de/",
+    "endpoint": "https://garantiemax.jobs.personio.de/",
+    "allowed_hosts": [
+      "garantiemax.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.garantiemax.de/",
+      "target": "https://garantiemax.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:15:52.286Z",
+    "terms_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "terms_urls": [
+      "https://www.garantiemax.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://garantiemax.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:15:52.286Z",
+    "verified_at": "2026-12-25T15:15:52.286Z"
   }
 ]

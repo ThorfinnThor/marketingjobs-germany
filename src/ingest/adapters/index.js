@@ -1,5 +1,6 @@
 import {fetchSixt} from './sixt.js';
 import {fetchMill,fetchVentis} from './donau-careers.js';
+import {fetchEsta,fetchIller} from './iller-careers.js';
 import { parsePersonio } from './personio.js';
 import {fetchWatch} from './employer-watch.js';
 import { parseAshby } from './ashby.js';
@@ -47,6 +48,8 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   if(!detailBoard&&previous.complete_snapshot && previous.etag) headers['if-none-match']=previous.etag;
   else if(!detailBoard&&previous.complete_snapshot && previous.last_modified) headers['if-modified-since']=previous.last_modified;
   const response=await client.get(source.endpoint,{hosts:source.allowed_hosts,headers});
+  if(source.ats==='bite-public'&&source.detail_template==='esta-positions')return fetchEsta(source,client,response,checkRobots);
+  if(source.ats==='native-approved'&&source.detail_template==='iller-positions')return fetchIller(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='sixt-marketing')return fetchSixt(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='ventis-list')return fetchVentis(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&Object.hasOwn(southernBoards,source.detail_template))
