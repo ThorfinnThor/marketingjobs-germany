@@ -4,7 +4,7 @@ Die Laufzeitmessungen stammen vom 25.12.2026. Die historischen Preisbeispiele
 vom 27.10.2026 sind keine Prüfung der Cloudflare- oder GitHub-Rechnung.
 
 Die App speichert ihre geprüften Jobs, Firmen und Quellen als JSON-Snapshots im
-privaten GitHub-Repository. GitHub Actions importiert täglich um 03:17, 09:17, 15:17 und 21:17 UTC jeweils eine eigene Quellengruppe,
+privaten GitHub-Repository. GitHub Actions importiert täglich um 03:17, 06:17, 09:17, 12:17, 15:17 und 21:17 UTC jeweils eine eigene Quellengruppe,
 prüft und versioniert Änderungen und baut vollständige HTML-Seiten sowie einen
 kleinen JSON-Suchindex. Cloudflare veröffentlicht ausschließlich `dist/` als
 Workers Static Assets, ohne Worker-Script, SSR, Datenbank oder Storage-Bindings.
@@ -25,21 +25,26 @@ erzwungen. JSON-Dateien zählen als statische Assets ebenso wie HTML und CSS.
 
 ## GitHub Actions
 
-Der [zweite Messlauf am 25.12.2026](employer-onboarding-2026-12-25-r2.md)
-umfasste vier getrennte Importe mit 377 aktivierten Quellen. Die 311 fälligen
-Abrufe von Quellen benötigten zusammen 892 HTTP-Requests in 360,919 Sekunden.
-Das entspricht bei unveränderter Laufzeit 180,46 reinen Importminuten in 30 Tagen.
-Die letzten drei Quellen und die anschließende Umverteilung kleiner Portale
-sind in dieser Messung noch nicht enthalten.
+Im [dritten Messlauf am 25.12.2026](employer-onboarding-2026-12-25-r3.md)
+waren 458 von 523 Quellen fällig. Sechs lokale Importe benötigten zusammen
+1.362 HTTP-Abrufe in 517,117 Sekunden. Eine vollständige Traversierung von
+Arbeitnow war bereits erfolgt und wurde am selben UTC-Tag nicht wiederholt.
+Sieben später ergänzte Quellen benötigten beim Erstimport zusammen weitere
+14 Abrufe in 3,945 Sekunden. Arbeitnow ist jetzt der Gruppe um 12:17 UTC
+zugeordnet, damit sein nächster Lauf neben den übrigen Abrufen Platz hat.
 
-Die zwölf Veröffentlichungen während dieser Runde lieferten einen Median von
-29,5 Sekunden für den Snapshot ohne Import und 27,5 Sekunden für das Deployment.
-Das Rechenmodell addiert pro Gruppe die Importzeit zum Snapshot, rundet beide
-Jobs getrennt auf volle Minuten und rechnet mit vier Deployments pro Tag.
-Damit ergeben sich 420 Runner-Minuten in 30 Tagen. Die zwölf Code-Veröffentlichungen
-ergeben separat 24 Minuten nach derselben Rundung. Das sind Modellwerte.
-Die Nutzung anderer Projekte, seltene Fehler, neue Anzeigen und die tatsächliche
-Abrechnung können die monatliche Summe verändern.
+517,117 Sekunden pro Tagesmessung ergeben auf 30 Tage hochgerechnet
+258,56 Minuten reine Importzeit. Die elf Veröffentlichungen aus dieser
+Runde brauchten im Median 30 Sekunden für die Snapshot-Prüfung ohne Import
+und 28 Sekunden im Deploy-Job. Addiert man die 30 Sekunden einmal je
+Import, zählt je einen Deploy-Job dazu und rundet jeden Job einzeln auf
+volle Minuten auf, ergibt das 630 Runner-Minuten pro 30 Tage. Separat
+entfallen nach derselben Rundung 22 Minuten auf die elf Code-Veröffentlichungen.
+
+Die Projektion beschreibt den gemessenen Ablauf. Zusätzlich anfallende Seiten,
+die Rotation leerer Portale, ein vollständiger Arbeitnow-Lauf, spätere
+Ergänzungen, Pull Requests und Wiederholungen können den Verbrauch verändern.
+Die tatsächliche Abrechnung und verbleibende Freikontingente wurden nicht geprüft.
 
 ## Historisches Rechenbeispiel vom 27.10.2026
 

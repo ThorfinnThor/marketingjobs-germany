@@ -1,0 +1,456 @@
+{
+  "stats": {
+    "hash": "fe390a49353c0f0273666cc173b155c48bac0a8f8bdbbd4d9ac41de374c1c199",
+    "verified_at": "2026-12-25T17:48:57.273Z",
+    "before": 707,
+    "total": 909,
+    "net": 202,
+    "companies_before": 344,
+    "companies": 450,
+    "added_sources": 150,
+    "distinct_direct_employers": 149,
+    "first_time_company_records": 142,
+    "added_sources_hiring": 110,
+    "jobs_new_sources": 198,
+    "source_upgrades": 1,
+    "other_removed": 2,
+    "new_jobs": 204,
+    "new_specialist": 73,
+    "new_south": 83,
+    "new_local_region": 10,
+    "new_munich_region": 50,
+    "checks": 219,
+    "local_sources": 27,
+    "review_only": 18,
+    "local_filter_before": 78,
+    "local_filter_now": 88,
+    "new_categories": {
+      "affiliate-partnerships": 1,
+      "brand-marketing": 11,
+      "content-marketing": 19,
+      "crm-lifecycle": 8,
+      "cro-experimentation": 1,
+      "demand-generation": 2,
+      "digital-marketing": 15,
+      "email-automation": 2,
+      "growth-marketing": 6,
+      "influencer-marketing": 1,
+      "marketing-management": 66,
+      "media-campaign-strategy": 7,
+      "paid-media": 2,
+      "paid-search": 10,
+      "paid-social": 4,
+      "performance-marketing": 13,
+      "seo-organic": 9,
+      "social-media-marketing": 27
+    },
+    "enabled": 530,
+    "empty_daily": 299,
+    "source_errors": 0,
+    "groups": {
+      "discovery": 14,
+      "employers": 76,
+      "networks": 137,
+      "platforms": 125,
+      "platforms-mz": 114,
+      "regional": 64
+    },
+    "regions_and_focus": {
+      "specialist": {
+        "before": 380,
+        "after": 452,
+        "new": 73
+      },
+      "south": {
+        "before": 321,
+        "after": 404,
+        "new": 83
+      },
+      "munich": {
+        "before": 169,
+        "after": 219,
+        "new": 50
+      },
+      "neu_ulm": {
+        "before": 6,
+        "after": 7,
+        "new": 1
+      },
+      "ulm": {
+        "before": 19,
+        "after": 21,
+        "new": 2
+      },
+      "ulm_stuttgart": {
+        "before": 78,
+        "after": 88,
+        "new": 10
+      }
+    },
+    "expired": 0,
+    "existing_duplicates": 2,
+    "direct_sources_hiring": 82,
+    "direct_sources_new_in_registry": 141,
+    "first_time_hiring_vs_baseline": 107,
+    "no_longer_hiring_vs_baseline": 1,
+    "additional_http_429": 10,
+    "core_marketing_new": 35,
+    "new_jobs_via_added_employer_boards": 154,
+    "hiring_through_added_sources": 110,
+    "partner_jobs": 43,
+    "new_jobs_via_added_sources": 197,
+    "new_jobs_via_existing_sources": 7
+  },
+  "totals": {
+    "survey_lists": 48,
+    "submitted_links": 1113,
+    "distinct_start_hosts": 1068,
+    "onboard_requests": 526,
+    "onboard_ms": 248818,
+    "initial_failed": 10,
+    "daily_requests": 1362,
+    "daily_ms": 517117,
+    "daily_success": 458,
+    "daily_failed": 0,
+    "start_hosts_with_recorded_pages": 843,
+    "start_hosts_without_recorded_pages": 225,
+    "saved_page_checks": 4204,
+    "saved_page_hosts": 1597
+  },
+  "model": {
+    "snapshot_median_s": 30,
+    "deploy_median_s": 28,
+    "import_minutes_30d": 258.5585,
+    "runner_min_30d": 630,
+    "code_publish_min": 22
+  },
+  "daily": [
+    {
+      "group": "employers",
+      "requests": 273,
+      "duration_ms": 179356,
+      "attempted": 65,
+      "successful": 65,
+      "failed": 0,
+      "skipped_empty": 10,
+      "skipped_fresh": 1
+    },
+    {
+      "group": "networks",
+      "requests": 252,
+      "duration_ms": 68111,
+      "attempted": 110,
+      "successful": 110,
+      "failed": 0,
+      "skipped_empty": 26,
+      "skipped_fresh": 0
+    },
+    {
+      "group": "regional",
+      "requests": 270,
+      "duration_ms": 83499,
+      "attempted": 63,
+      "successful": 63,
+      "failed": 0,
+      "skipped_empty": 1,
+      "skipped_fresh": 0
+    },
+    {
+      "group": "platforms",
+      "requests": 212,
+      "duration_ms": 40029,
+      "attempted": 106,
+      "successful": 106,
+      "failed": 0,
+      "skipped_empty": 14,
+      "skipped_fresh": 0
+    },
+    {
+      "group": "platforms-mz",
+      "requests": 202,
+      "duration_ms": 38136,
+      "attempted": 101,
+      "successful": 101,
+      "failed": 0,
+      "skipped_empty": 13,
+      "skipped_fresh": 0
+    },
+    {
+      "group": "discovery",
+      "requests": 153,
+      "duration_ms": 107986,
+      "attempted": 13,
+      "successful": 13,
+      "failed": 0,
+      "skipped_empty": 0,
+      "skipped_fresh": 0
+    }
+  ],
+  "onboard": [
+    {
+      "batch": "resume",
+      "requests": 2,
+      "duration_ms": 1256,
+      "attempted": 1,
+      "successful": 1,
+      "failed": 0
+    },
+    {
+      "batch": "resume-1",
+      "requests": 14,
+      "duration_ms": 3339,
+      "attempted": 7,
+      "successful": 7,
+      "failed": 0
+    },
+    {
+      "batch": "retry11",
+      "requests": 8,
+      "duration_ms": 4553,
+      "attempted": 2,
+      "successful": 2,
+      "failed": 0
+    },
+    {
+      "batch": "set1",
+      "requests": 24,
+      "duration_ms": 10243,
+      "attempted": 8,
+      "successful": 0,
+      "failed": 8
+    },
+    {
+      "batch": "set10",
+      "requests": 9,
+      "duration_ms": 4454,
+      "attempted": 2,
+      "successful": 2,
+      "failed": 0
+    },
+    {
+      "batch": "set11",
+      "requests": 20,
+      "duration_ms": 4580,
+      "attempted": 9,
+      "successful": 7,
+      "failed": 2
+    },
+    {
+      "batch": "set12",
+      "requests": 50,
+      "duration_ms": 9825,
+      "attempted": 25,
+      "successful": 25,
+      "failed": 0
+    },
+    {
+      "batch": "set13",
+      "requests": 25,
+      "duration_ms": 7609,
+      "attempted": 6,
+      "successful": 6,
+      "failed": 0
+    },
+    {
+      "batch": "set14",
+      "requests": 20,
+      "duration_ms": 7211,
+      "attempted": 4,
+      "successful": 4,
+      "failed": 0
+    },
+    {
+      "batch": "set15",
+      "requests": 26,
+      "duration_ms": 5907,
+      "attempted": 13,
+      "successful": 13,
+      "failed": 0
+    },
+    {
+      "batch": "set16",
+      "requests": 96,
+      "duration_ms": 95558,
+      "attempted": 1,
+      "successful": 1,
+      "failed": 0
+    },
+    {
+      "batch": "set17",
+      "requests": 21,
+      "duration_ms": 7505,
+      "attempted": 5,
+      "successful": 5,
+      "failed": 0
+    },
+    {
+      "batch": "set18",
+      "requests": 16,
+      "duration_ms": 3467,
+      "attempted": 8,
+      "successful": 8,
+      "failed": 0
+    },
+    {
+      "batch": "set19",
+      "requests": 12,
+      "duration_ms": 2598,
+      "attempted": 6,
+      "successful": 6,
+      "failed": 0
+    },
+    {
+      "batch": "set2",
+      "requests": 20,
+      "duration_ms": 11126,
+      "attempted": 10,
+      "successful": 10,
+      "failed": 0
+    },
+    {
+      "batch": "set20",
+      "requests": 2,
+      "duration_ms": 1347,
+      "attempted": 1,
+      "successful": 1,
+      "failed": 0
+    },
+    {
+      "batch": "set3",
+      "requests": 12,
+      "duration_ms": 3990,
+      "attempted": 5,
+      "successful": 5,
+      "failed": 0
+    },
+    {
+      "batch": "set4",
+      "requests": 34,
+      "duration_ms": 10441,
+      "attempted": 15,
+      "successful": 15,
+      "failed": 0
+    },
+    {
+      "batch": "set5",
+      "requests": 13,
+      "duration_ms": 3767,
+      "attempted": 5,
+      "successful": 5,
+      "failed": 0
+    },
+    {
+      "batch": "set6",
+      "requests": 17,
+      "duration_ms": 16584,
+      "attempted": 1,
+      "successful": 1,
+      "failed": 0
+    },
+    {
+      "batch": "set7",
+      "requests": 14,
+      "duration_ms": 5670,
+      "attempted": 7,
+      "successful": 7,
+      "failed": 0
+    },
+    {
+      "batch": "set8",
+      "requests": 53,
+      "duration_ms": 10325,
+      "attempted": 26,
+      "successful": 26,
+      "failed": 0
+    },
+    {
+      "batch": "set9",
+      "requests": 18,
+      "duration_ms": 17463,
+      "attempted": 1,
+      "successful": 1,
+      "failed": 0
+    }
+  ],
+  "runs": [
+    {
+      "run": "51814090013",
+      "snapshot_s": 30,
+      "deploy_s": 31
+    },
+    {
+      "run": "51815287551",
+      "snapshot_s": 27,
+      "deploy_s": 31
+    },
+    {
+      "run": "51816171792",
+      "snapshot_s": 30,
+      "deploy_s": 30
+    },
+    {
+      "run": "51817214798",
+      "snapshot_s": 32,
+      "deploy_s": 28
+    },
+    {
+      "run": "51818171063",
+      "snapshot_s": 26,
+      "deploy_s": 28
+    },
+    {
+      "run": "51818855829",
+      "snapshot_s": 31,
+      "deploy_s": 27
+    },
+    {
+      "run": "51819926359",
+      "snapshot_s": 32,
+      "deploy_s": 30
+    },
+    {
+      "run": "51821399376",
+      "snapshot_s": 25,
+      "deploy_s": 27
+    },
+    {
+      "run": "51822302723",
+      "snapshot_s": 33,
+      "deploy_s": 31
+    },
+    {
+      "run": "51822784794",
+      "snapshot_s": 23,
+      "deploy_s": 27
+    },
+    {
+      "run": "51824169632",
+      "snapshot_s": 23,
+      "deploy_s": 28
+    }
+  ],
+  "registry_at_measurement": 523,
+  "unmeasured_after_daily": 7,
+  "live": {
+    "start": "2026-12-25T17:48:59.487Z",
+    "finish": "2026-12-25T17:51:03.748Z",
+    "hash": "fe390a49353c0f0273666cc173b155c48bac0a8f8bdbbd4d9ac41de374c1c199",
+    "total": 909,
+    "confirmed": 909,
+    "failed": [],
+    "dupes": [],
+    "oldest_confirmation": "2026-12-25T10:27:04.535Z",
+    "newest_confirmation": "2026-12-25T17:44:33.288Z",
+    "minimum_time_to_expiry_ms": 46556252
+  },
+  "build": {
+    "commit": "c571eaf",
+    "tests_passed": 337,
+    "build_ms": 1961,
+    "html_pages": 4031,
+    "static_files": 4042,
+    "js_gzip_bytes": 5054,
+    "index_gzip_bytes": 69903,
+    "css_gzip_bytes": 5424
+  }
+}
