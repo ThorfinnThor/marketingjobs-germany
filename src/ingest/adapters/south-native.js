@@ -77,6 +77,21 @@ export function parseOmrList(html){
 }
 
 export function parseBurdaList(html,source){
+  if(html.includes('class="job-search-count"')){
+    const total=Number(html.match(/class="job-search-count"><strong>(\d+)<\/strong>\s*Suchergebnisse/)?.[1]);
+    const page=Number(html.match(/aria-current="page">(\d+)<\/span>/)?.[1]);
+    const pages=Math.ceil(total/10);
+    if(!total||!page||page>pages||page<pages&&!html.includes('href="/de/karriere/jobs-bewerbung/jobsuche/page-'+(page+1)+'"'))throw new PartialError('Burda: Seitenfolge fehlt');
+    const jobs=[...html.matchAll(/<a class="job-result" href="([^"]+)">([\s\S]*?)<\/a>/g)].map(([,href,card])=>{
+      const url=new URL(href,source.board_url),id=url.pathname.match(/^\/de\/karriere\/jobs-bewerbung\/jobsuche\/detail\/[a-z0-9-]+-(\d+)$/)?.[1];
+      const title=plain(card.match(/class="job-result-title"[^>]*>([\s\S]*?)<\/span>/)?.[1]||'');
+      const label=plain(card.match(/class="job-result-location">([\s\S]*?)<\/span>/)?.[1]||'');
+      if(!id||!title||!label||url.origin!==new URL(source.board_url).origin)throw new PartialError('Burda: Stellenkarte unvollständig');
+      return {id,title,url:url.href,description:'',locations:[{label}],date_posted:null};
+    });
+    if(jobs.length!==Math.min(10,total-(page-1)*10))throw new PartialError('Burda: Seitenlänge abweichend');
+    return {jobs,page,pages,total,modern:true};
+  }
   const count=html.match(/<strong>(\d+)<\/strong>\s*Suchergebnisse/),page=html.match(/Seite\s*<strong>(\d+)\/(\d+)<\/strong>/);
   if(!count||!page)throw new PartialError('Burda: vollständige Listenzählung fehlt');
   const starts=[...html.matchAll(/<div class="section-job-list__job">/g)];
@@ -110,12 +125,14 @@ export async function fetchNative(source,client,first,checkRobots,previous,now){
   let parsed=deitron||pilot?{jobs:deitron?parseDeitron(first.body,source):parsePilotList(first.body,source),pages:1}:omr?parseOmrList(first.body):parseBurdaList(first.body,source);
   if(deitron||pilot)parsed.total=parsed.jobs.length;
   const total=parsed.total,jobs=[...parsed.jobs],pages=omr?Math.ceil(total/20):parsed.pages;
+  const modernBurda=parsed.modern;
+  if(modernBurda&&parsed.page!==1)throw new PartialError('Burda: erste Seite fehlt');
   if(pages>15)throw new PartialError('Native Quelle: Seitenbudget überschritten');
   for(let page=2;page<=pages;page++){
-    const url=omr?`${source.endpoint}/p/${page}`:`${source.endpoint}?page=${page}`;
+    const url=omr?`${source.endpoint}/p/${page}`:modernBurda?`${source.endpoint}/page-${page}`:`${source.endpoint}?page=${page}`;
     await checkRobots(source,url);const r=await client.get(url,{hosts:source.allowed_hosts});
     parsed=omr?parseOmrList(r.body):parseBurdaList(r.body,source);
-    if(parsed.total!==total||!omr&&(parsed.page!==page||parsed.pages!==pages))throw new PartialError('Native Quelle: Pagination während Abruf verändert');
+    if(parsed.total!==total||parsed.modern!==modernBurda||!omr&&(parsed.page!==page||parsed.pages!==pages))throw new PartialError('Native Quelle: Pagination während Abruf verändert');
     jobs.push(...parsed.jobs);
   }
   if(jobs.length!==total||new Set(jobs.map(j=>j.id)).size!==total)throw new PartialError('Native Quelle: Liste unvollständig oder doppelt');
@@ -149,6 +166,17 @@ export async function fetchNative(source,client,first,checkRobots,previous,now){
         if(!tasks||!profile||plain(schema?.title)!==plain(raw.title))throw new PartialError('pilot: Aufgaben/Anforderungen fehlen');
         jobs[i]={...raw,description:`Deine Aufgaben: ${tasks}\nDein Profil: ${profile}`,valid_through:schema.validThrough||null,date_posted:schema.datePosted||null};
       }
+    }else if(modernBurda){
+      const h1=plain(r.body.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]||'');
+      const postings=[...r.body.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
+        .flatMap(m=>JSON.parse(m[1])['@graph']||[]).map(d=>d.mainEntity).filter(j=>j?.['@type']==='JobPosting');
+      const j=postings[0];
+      if(postings.length!==1||h1!==raw.title||plain(j.title)!==raw.title||String(j.identifier?.value)!==raw.id||
+        !r.body.includes('career_job_req_id='+raw.id+'&amp;career_ns=job_application'))throw new PartialError('Burda: Identität oder Bewerbung unklar');
+      const text=plain(j.description);
+      const parts=text.match(/Was Du bei uns bewegst([\s\S]+?)Was Du mitbringst([\s\S]+?)Was wir Dir bieten/i);
+      if(!parts?.[1].trim()||!parts[2].trim())throw new PartialError('Burda: Abschnitte fehlen');
+      jobs[i]={...raw,description:'Deine Aufgaben:\n'+parts[1]+'\nDein Profil:\n'+parts[2],date_posted:j.datePosted||null,valid_through:j.validThrough||null};
     }else{
       const h1=plain(r.body.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]||'');
       if(h1!==plain(raw.title)||!r.body.includes('section-job-detail'))throw new PartialError('Burda: Detailidentität/Template abweichend');

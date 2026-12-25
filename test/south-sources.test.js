@@ -10,6 +10,24 @@ import {classify} from '../src/lib/taxonomy.js';
 import {ingest} from '../src/ingest/run.js';
 import {mkdtemp,mkdir,writeFile,readFile,rm} from 'node:fs/promises';
 import {tmpdir} from 'node:os';
+
+test('Burda matches the current result page, schema and application number before publication',async()=>{
+  const endpoint='https://www.burda.com/de/karriere/jobs-bewerbung/jobsuche';
+  const source={id:'burda-native',board_url:endpoint,endpoint,detail_template:'burda-html'};
+  const title='Performance Marketing Manager';
+  const body='<p class="job-search-count"><strong>1</strong> Suchergebnisse</p><span aria-current="page">1</span>'+
+    '<a class="job-result" href="'+endpoint+'/detail/marketing-123"><span class="job-result-title">'+title+'</span><span class="job-result-location">München</span></a>';
+  assert.throws(()=>parseBurdaList(body.replace('>1</strong>','>11</strong>'),source),/Seitenfolge/);
+  assert.throws(()=>parseBurdaList(body.replace('www.burda.com','example.org'),source),/Stellenkarte/);
+  const posting={'@type':'JobPosting',title,identifier:{value:'123'},description:'Was Du bei uns bewegst Kampagnen Was Du mitbringst SEA Was wir Dir bieten Extras'};
+  const detail='<h1>'+title+'</h1><script type="application/ld+json">'+JSON.stringify({'@graph':[{mainEntity:posting}]})+'</script>';
+  const run=id=>fetchNative(source,{get:async()=>({body:detail+'<a href="?career_job_req_id='+id+'&amp;career_ns=job_application">Jetzt bewerben</a>'})},{body},async()=>{}, {},new Date().toISOString());
+  await assert.rejects(run(900),/Bewerbung/);
+  const result=await run(123);
+  assert.equal(result.jobs[0].id,'123');
+  assert.match(result.jobs[0].description,/Kampagnen/);
+  assert.doesNotMatch(result.jobs[0].description,/Extras/);
+});
 import {join} from 'node:path';
 const now='2026-10-27T12:00:00Z',source={id:'fixture',company_id:'fixture',endpoint:'https://example.com/karriere',board_url:'https://example.com/',allowed_hosts:['example.com']};
 const ld=value=>`<script type="application/ld+json">${JSON.stringify(value)}</script>`;

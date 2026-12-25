@@ -5648,71 +5648,68 @@
     "error": null
   },
   "burda-native": {
-    "status": "partial",
-    "last_attempt": "2026-12-25T12:51:08.910Z",
-    "last_success": "2026-12-11T19:29:30.037Z",
+    "status": "complete",
+    "last_attempt": "2026-12-25T13:09:52.503Z",
+    "last_success": "2026-12-25T13:09:52.503Z",
     "complete_snapshot": true,
-    "raw_count": 33,
-    "accepted_count": 0,
+    "raw_count": 30,
+    "accepted_count": 4,
     "observed_ids": [
-      "301772",
-      "301749",
-      "301748",
-      "301747",
-      "301746",
-      "301745",
-      "301770",
-      "301739",
-      "301740",
-      "301767",
-      "301765",
-      "301762",
-      "301750",
-      "301761",
-      "301758",
-      "301751",
-      "301760",
-      "301759",
-      "301752",
-      "301754",
-      "301753",
-      "301733",
-      "301737",
-      "301768",
-      "301766",
-      "301736",
-      "301771",
-      "301763",
-      "301764",
-      "301755",
-      "301756",
-      "301757",
-      "301769"
+      "13522",
+      "13504",
+      "13499",
+      "13498",
+      "13495",
+      "13489",
+      "13488",
+      "13485",
+      "13484",
+      "13482",
+      "13476",
+      "13475",
+      "13465",
+      "13460",
+      "13459",
+      "13457",
+      "13454",
+      "13453",
+      "13452",
+      "13394",
+      "13345",
+      "13340",
+      "13331",
+      "13321",
+      "13278",
+      "12969",
+      "12894",
+      "12784",
+      "12286",
+      "11461"
     ],
-    "processing_version": "391d1c9038eee40d09692c4c515c4f1798efc7407d177561d75d1c276e459590",
+    "processing_version": "376d2c1c7ad4a42a7a702626a4381ff75bbe096d3c644713f3d4321ee27a2539",
     "etag": null,
     "last_modified": null,
-    "error": "Burda: vollständige Listenzählung fehlt",
+    "error": null,
     "detail_cache": {
-      "301748": {
-        "fingerprint": "362da54802f2e4359a801d2d8052e9da0019faf4e1132aecc49fb2102cb8ef18",
-        "verified_at": "2026-12-11T19:29:30.037Z"
+      "13452": {
+        "fingerprint": "18e7e8d2a265c469422c50ade09a0491059d093392d704b755b10d0380a06f0e",
+        "verified_at": "2026-12-25T13:09:52.503Z"
       },
-      "301750": {
-        "fingerprint": "8520eeb663aa9da852ceffd75fc9d9fb6fed08db7e329980286b407c02cdfca2",
-        "verified_at": "2026-12-10T18:05:16.400Z"
+      "13460": {
+        "fingerprint": "cb118759522c5baa9b18558c94f0f41068e2b5bd2332655fbf76e8bcf31995b0",
+        "verified_at": "2026-12-25T13:09:52.503Z"
       },
-      "301758": {
-        "fingerprint": "e30c139e4fba57c54b87fd2eaafc0502b84e52f15d0570a0ae21c1eeac2a5b9b",
-        "verified_at": "2026-12-10T18:05:16.400Z"
+      "13489": {
+        "fingerprint": "d3608772b6edf1c8707750af4c9abaaaeb230009847e90886c3b840fc76b5d75",
+        "verified_at": "2026-12-25T13:09:52.503Z"
       },
-      "301759": {
-        "fingerprint": "0502ddf33508eb6a431dc146db8e2ebd6e63c48df2c4ed2c469e7f90af42abe9",
-        "verified_at": "2026-12-10T18:05:16.400Z"
+      "13498": {
+        "fingerprint": "7e9dd0dd6adea0279ae66f7015f1095d0f5cc13276ff9d6e968f5ea84a954e9f",
+        "verified_at": "2026-12-25T13:09:52.503Z"
       },
-      "301760": {
-        "fingerprint": "eddef5b9127da7c66dfc95437401ef5cae540c559272848a0a7b7e4743343564",
-        "verified_at": "2026-12-10T18:05:16.400Z"
+      "13499": {
+        "fingerprint": "75f426b8fe242ca246513aad0c1dcc8ff3b71e88f4ba3ca5d1ab9ece3897a530",
+        "verified_at": "2026-12-25T13:09:52.503Z"
       }
     }
   },
