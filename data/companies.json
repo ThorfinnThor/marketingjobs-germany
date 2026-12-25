@@ -7903,15 +7903,6 @@
     "discovered_via": "arbeitnow-api"
   },
   {
-    "id": "feed-88037ded048c2891",
-    "name": "Onlinebirdsgmbh",
-    "slug": "onlinebirdsgmbh-dece63",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
-    "discovered_via": "arbeitnow-api"
-  },
-  {
     "id": "feed-880d39460f074820",
     "name": "NETSHAKE",
     "slug": "netshake-310140",
@@ -14893,6 +14884,9 @@
     "id": "online-birds",
     "slug": "online-birds",
     "name": "Online Birds GmbH",
+    "feed_aliases": [
+      "Onlinebirdsgmbh"
+    ],
     "website": "https://www.online-birds.com/",
     "careers_url": "https://www.online-birds.com/karriere/stellenausschreibungen",
     "employer_type": "agency"

@@ -96,6 +96,14 @@ test('full DataFeed revalidates with an ETag only after a complete import',async
   await assert.rejects(fetchBoard({...source,company_id:'other'},client,prior));
 });
 
+test('English and German gender variants ending in x count once at the same employer and office',()=>{
+  const first={id:'a',company_id:'same',source_type:'partner-feed',source_url:'https://example.org/a',title:'B2B Marketing Manager (m/f/x) 80-100%',locations:[{city:'Berlin',country:'DE'}]};
+  const second={...first,id:'b',source_url:'https://example.org/b',title:'B2B Marketing Manager (m/w/x) 80-100%'};
+  assert.equal(dedupeJobs([first,second]).length,1);
+  assert.equal(dedupeJobs([first,{...second,title:'B2B Marketing Manager (m/w/x) 50%'}]).length,2);
+  assert.equal(dedupeJobs([first,{...second,locations:[{city:'Hamburg',country:'DE'}]}]).length,2);
+});
+
 test('single-city partner copy yields to a direct opening with verified additional offices',()=>{
   const berlin={city:'Berlin',country:'DE',region:'Berlin'},munich={city:'München',country:'DE',region:'Bayern'};
   const direct={id:'d',company_id:'one',source_url:'https://example.org/d',title:'SEA Manager',locations:[berlin,munich]};
