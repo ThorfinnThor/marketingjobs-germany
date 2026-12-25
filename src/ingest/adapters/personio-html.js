@@ -10,7 +10,7 @@ export function parsePersonioBoard(html,source) {
   if(!counts.length||counts.reduce((a,b)=>a+b,0)!==jobs.length||new Set(jobs.map(j=>j.id)).size!==jobs.length)throw new Error('Personio-HTML unvollständig/Template oder Pagination geändert');
   return jobs;
 }
-function observedNativeDetail(html,raw){
+function observedNativeDetail(html,raw,source){
   const canonical=html.match(/<link rel="canonical" href="([^"]+)"/)?.[1],expected=new URL(raw.url),actual=canonical&&new URL(canonical);
   const title=plain(html.match(/<h1\b[^>]*class="[^"]*job-position-title[^"]*"[^>]*>([\s\S]*?)<\/h1>/)?.[1]);
   const section=pattern=>{
@@ -21,6 +21,18 @@ function observedNativeDetail(html,raw){
   };
   if(!actual||actual.origin!==expected.origin||actual.pathname!==expected.pathname||title!==raw.title||!html.includes(`href="/job/${raw.id}/apply"`))throw new Error('Personio-HTML Detailidentität nicht bestätigt');
   const description=section(/<div\b[^>]*class="page_jobDescription__[^"]*"[^>]*>/g),place=plain(section(/<div\b[^>]*class="[^"]*JobAttributes_jobMetaItemLocation__[^"]*"[^>]*>/g));
+  if(source.detail_template==='apo-native-personio'){
+    const body=plain(description).replace(/\s+/g,' ');
+    const parts=body.match(/Deine Aufgaben bei uns (.{40,}?) Das bringst du mit (.{30,}?) Das bieten wir dir/i);
+    if(source.company_id!=='apo'||expected.origin!=='https://apo.jobs.personio.de'||expected.pathname!=='/job/'+raw.id||
+       !parts||!/^Markkleeberg, Hybrid(?:, Remote)?$/.test(place.replace(/\s+/g,' '))||
+       !plain(html).replace(/\s+/g,' ').includes('Vollzeit Festanstellung Auf diese Stelle bewerben'))
+      throw new Error('apo.com: Arbeitsort, Umfang oder Aufgaben unklar');
+    const remote=place.includes('Remote')&&body.includes('Markkleeberg bei Leipzig, 0-100% Remote Work');
+    return {...raw,locations:[{city:'Markkleeberg',country:'DE',region:'Sachsen'}],
+      description:'Deine Aufgaben:\n'+parts[1]+'\nDein Profil:\n'+parts[2],
+      remote_type:remote?'Remote':'Hybrid',employment_type:'Vollzeit',date_posted:null,valid_through:null};
+  }
   if(!description.includes('Ihre Aufgaben')||!place)throw new Error('Personio-HTML Aufgaben/Standort fehlen');
   return {...raw,description,locations:[place],date_posted:null,valid_through:null,remote_type:null};
 }
@@ -29,7 +41,7 @@ export function parsePersonioDetail(html,raw,source={}) {
   const records=blocks.flatMap(([,text])=>{const v=JSON.parse(text);return Array.isArray(v)?v:v['@graph']||[v];});
   const job=records.find(j=>j['@type']==='JobPosting');
   if(!job?.title||!job.description){
-    if(source.detail_template==='verified-native-personio')return observedNativeDetail(html,raw);
+    if(['verified-native-personio','apo-native-personio'].includes(source.detail_template))return observedNativeDetail(html,raw,source);
     throw new Error('Personio-Detail ohne JobPosting-Inhalt');
   }
   if(plain(job.title)!==raw.title)throw new Error('Titelkonflikt Personio-Board/Detail');

@@ -102,6 +102,19 @@ test('observed native Personio detail fallback requires explicit approval and ma
   const parsed=parsePersonioDetail(html,row,{detail_template:'verified-native-personio'});assert.deepEqual(parsed.locations,['Hamburg']);assert.doesNotMatch(parsed.description,/Unrelated SQL/);
   assert.throws(()=>parsePersonioDetail(html.replace('/job/42?','/job/43?'),row,{detail_template:'verified-native-personio'}),/identität/i);
 });
+test('apo.com checks the workplace, application and actual work arrangement before importing',()=>{
+  const source={detail_template:'apo-native-personio',company_id:'apo'};
+  const job={id:'82',url:'https://apo.jobs.personio.de/job/82',title:'Marketing Manager'};
+  const html='<link rel="canonical" href="'+job.url+'"><h1 class="job-position-title">'+job.title+'</h1>'+
+    '<div class="JobAttributes_jobMetaItemLocation__test">Markkleeberg, Hybrid, Remote</div> Vollzeit Festanstellung Auf diese Stelle bewerben <a href="/job/82/apply">Bewerben</a>'+
+    '<div class="page_jobDescription__test">Deine Aufgaben bei uns Du planst alle CRM-Kampagnen und misst die Conversion. Das bringst du mit Praxiserfahrung mit Google Analytics. Das bieten wir dir SQL Markkleeberg bei Leipzig, 0-100% Remote Work</div>';
+  const parse=h=>parsePersonioDetail(h,job,source);
+  assert.equal(parse(html).remote_type,'Remote');
+  assert.equal(parse(html.replace('100%','60%')).remote_type,'Hybrid');
+  assert.doesNotMatch(parse(html).description,/SQL/);
+  assert.throws(()=>parse(html.replace('Markkleeberg','Wien')),/Arbeitsort/);
+  assert.throws(()=>parse(html.replace('/82/apply','/83/apply')),/identität/);
+});
 test('provider-specific pacing adds a stricter interval without weakening the global limiter',async()=>{
   const waits=[],client=new HttpClient({spacing:1000,hostSpacing:{'example.com':3000},sleep:async ms=>waits.push(ms),resolve:async()=>[{address:'1.1.1.1',family:4}],transport:async()=>({status:200,headers:{},body:''})});
   await client.get('https://example.com/a',{hosts:['example.com']});await client.get('https://example.com/b',{hosts:['example.com']});
