@@ -26,11 +26,11 @@ export const categories = [
 
 export function roleTasks(description) {
   const text = plain(description);
-  const start = /(?:your (?:responsibilities|tasks|mission|role)|what you(?:'|’)ll do|what you will do|the role|deine? (?:aufgaben?|rolle|mission|job\b)|in dieser rolle wirst du|in this role,? you will|ihre aufgaben|das erwartet dich|aufgaben\s*:|was dich (?:bei uns )?erwartet|was zu tun ist|was erwartet dich bei uns|was du bei uns machst|wo du mit anpacken)/i.exec(text);
+  const start = /(?:your (?:responsibilities|tasks?\b|mission|role)|what you(?:'|’)ll do|what you will do|the role|deine? (?:aufgaben?|rolle|mission|job\b)|in dieser rolle wirst du|in this role,? you will|ihre aufgaben|in folgenden Aufgabenbereichen:|das erwartet dich|aufgaben\s*:|was dich (?:bei uns )?erwartet|was zu tun ist|was erwartet dich bei uns|was du bei uns machst|wo du mit anpacken)/i.exec(text);
   const heading = start||/(?:^|\n)\s*(?:Aufgaben|(?:Key )?Responsibilities|(?:Dein )?Aufgabenbereich|Deine Tätigkeiten|Das sind deine Aufgaben|So sieht dein Aufgabenbereich aus|Was du machst|Was du bewegst|Was du tust)\s*:?\s*(?=\n|$)/i.exec(text);
   if(!heading)return '';
   const rest = text.slice(heading.index + heading[0].length);
-  const end = /(?:about us|über uns|was wir bieten|what we offer|dein profil|darum (?:du|wir)|was benötigst du|what you need|was wir von dir erwarten|was solltest du mitbringen|was du mitbringst|das bringst du mit|what you bring|what you(?:'|’)ll bring|about you|your profile|your qualifications|\n\s*qualifications\s*:?(?=\s*\n)|benefits|about the company)/i.exec(rest);
+  const end = /(?:about us|über uns|was wir bieten|what we offer|dein profil|darum (?:du|wir)|was benötigst du|what you need|was wir von dir erwarten|das erwarten wir von dir|was du mitbringen solltest|was solltest du mitbringen|was du mitbringst|das bringst du mit|what you bring|what you(?:'|’)ll bring|about you|your profile|your qualifications|\n\s*qualifications\s*:?(?=\s*\n)|benefits|about the company)/i.exec(rest);
   return rest.slice(0, end?.index ?? 6500).split(/\n\s*Voraussetzungen\s*:?\s*(?=\n|$)/i)[0];
 }
 
@@ -52,6 +52,14 @@ export function classify(title, description = '') {
   if (excluded.test(t)&&!marketingSupportLead&&!mixedGrowth || /\b(?:engineer|developer|entwickler|product manager|decision scientist|data scientist|business development|new business|account executive|customer success|finance|financial|accounting|procurement|sourcing|FP&A|commercial media|IT inhouse|ERP|system administrator)\b/i.test(t)) return { decision:'reject', category:null, confidence:0.99, reasons:['Ausgeschlossene Rollenfamilie im Titel'], version:'marketing-de-en-v5' };
   const titleHits = categories.filter(c => c.pattern.test(t) && (c.id!=='crm-lifecycle'||/\bCRM\b|(?:customer|user|marketing|email) lifecycle|lifecycle marketing|retention marketing/i.test(t)));
   if(/\bcontent\s*&\s*pr\b/i.test(t)&&/social media/i.test(tasks)&&/newsletter/i.test(tasks)&&/website/i.test(tasks))
+    titleHits.push(categories.find(c=>c.id==='content-marketing'));
+  if(/\bVP Growth\b/i.test(t)&&/performance marketing/i.test(tasks)&&/affiliate/i.test(tasks)&&/\bCRM\b/i.test(tasks)&&/lifecycle/i.test(tasks))
+    titleHits.push(categories.find(c=>c.id==='growth-marketing'));
+  if(/\bgrowth community lead\b/i.test(t)&&/design nurture programs/i.test(tasks)&&/qualified leads/i.test(tasks)&&/attribution/i.test(tasks))
+    titleHits.push(categories.find(c=>c.id==='demand-generation'));
+  if(/e-commerce content expert/i.test(t)&&/amazon brand store/i.test(tasks)&&/a\/b-tests/i.test(tasks)&&/KPIs/i.test(tasks))
+    titleHits.push(categories.find(c=>c.id==='cro-experimentation'));
+  if(/content (?:creative|lead)\b/i.test(t)&&/social media/i.test(tasks)&&/kampagnen|campaigns/i.test(tasks)&&/Instagram|YouTube/i.test(tasks))
     titleHits.push(categories.find(c=>c.id==='content-marketing'));
   const editorialPerformance=/Redaktionspl[aä]n/i.test(tasks)&&/Auswertung der Performance/i.test(tasks)&&/social media/i.test(tasks);
   if(/\bdigital growth\b/i.test(t)&&/\bSEA\b/i.test(tasks)&&/paid social/i.test(tasks)&&/acquisition channels/i.test(tasks)&&/budget/i.test(tasks))
@@ -85,7 +93,8 @@ export function classify(title, description = '') {
   const socialPublishing=/social[ -]media/i.test(t)&&/instagram|tiktok|youtube/i.test(tasks)&&/poste(?:n|st)|veröffentli|publish/i.test(tasks)&&/community|kennzahlen|\bKPIs?\b/i.test(tasks);
   const launchContent=/content specialist/i.test(t)&&/product launches/i.test(tasks)&&/own channels/i.test(tasks)&&/linkedin|youtube/i.test(tasks);
   if(launchContent)titleHits.push(categories.find(c=>c.id==='content-marketing'));
-  const marketingTask=adProduction||digitalAssets||socialPublishing||launchContent||/marketing|kampagn|campaign|\bSEO\b|social.media|brand|marken|Gesicht unserer Marke|zielgruppen|lead.gener|newsletter|landing.?page|mediaplan|mediastrateg|werbewirk/i.test(tasks);
+  const testedAds=/content creator/i.test(t)&&/ad creatives/i.test(tasks)&&/meta ads/i.test(tasks)&&/varianten/i.test(tasks)&&/testen/i.test(tasks);
+  const marketingTask=testedAds||adProduction||digitalAssets||socialPublishing||launchContent||/marketing|kampagn|campaign|\bSEO\b|social.media|brand|marken|Gesicht unserer Marke|zielgruppen|lead.gener|newsletter|landing.?page|mediaplan|mediastrateg|werbewirk/i.test(tasks);
   if(/\bsocial strategist\b/i.test(t)&&/facebook|instagram|tiktok/i.test(tasks)&&/brand voice|social media/i.test(tasks))
     titleHits.push(categories.find(c=>c.id==='social-media-marketing'));
   if(creative&&(!coreTask||!/creatives?|werbemittel|werbeanzeigen|\bads\b|kampagn|campaign|a\s*\/\s*b/i.test(tasks))&&!(broaderTitle&&marketingTask))return {decision:'reject',category:null,confidence:0.95,reasons:['Kreativrolle ohne belegte Marketing-Aufgabe'],version:'marketing-de-en-v5'};
@@ -115,7 +124,7 @@ export function classify(title, description = '') {
 }
 
 export function extractSkills(title, description) {
-  const text=plain(description),start=/(?:dein profil|deine qualifikationen|was wir von dir erwarten|was solltest du mitbringen|was du mitbringst|das bringst du mit|your (?:profile|qualifications|skills)|what you bring|what you(?:'|’)ll bring|about you)/i.exec(text);
+  const text=plain(description),start=/(?:dein profil|deine qualifikationen|was wir von dir erwarten|das erwarten wir von dir|was du mitbringen solltest|was solltest du mitbringen|was du mitbringst|das bringst du mit|your (?:profile|qualifications|skills)|what you bring|what you(?:'|’)ll bring|about you)/i.exec(text);
   const rest=start?text.slice(start.index+start[0].length):'';
   const end=/(?:about us|über uns|was wir bieten|what we offer|benefits|about the company)/i.exec(rest);
   const evidenceText = `${plain(title)}\n${roleTasks(description)}\n${rest.slice(0,end?.index??4500)}`;
