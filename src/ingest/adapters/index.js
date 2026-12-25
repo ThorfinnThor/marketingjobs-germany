@@ -23,6 +23,7 @@ import {hash} from '../../lib/safe.js';
 import {reusableDetail} from '../detail-cache.js';
 import {fetchNative} from './south-native.js';
 import {fetchJobicy} from './jobicy.js';
+import {fetchMarketingSearch} from './retail-media-de.js';
 import {fetchYubhub} from './yubhub.js';
 import {fetchBite} from './bite.js';
 import {fetchLocalBite} from './donau-bite.js';
@@ -54,6 +55,7 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   if(!detailBoard&&previous.complete_snapshot && previous.etag) headers['if-none-match']=previous.etag;
   else if(!detailBoard&&previous.complete_snapshot && previous.last_modified) headers['if-modified-since']=previous.last_modified;
   const response=await client.get(source.endpoint,{hosts:source.allowed_hosts,headers});
+  if(source.ats==='native-approved'&&source.detail_template==='retail-media-de')return fetchMarketingSearch(source,client,response,checkRobots);
   if(source.ats==='yubhub-api')return fetchYubhub(source,client,response,checkRobots,now);
   if(source.ats==='bite-public'&&source.detail_template==='esta-positions')return fetchEsta(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&['iller-positions','swabia-watch'].includes(source.detail_template))return fetchIller(source,client,response,checkRobots);

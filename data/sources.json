@@ -17269,5 +17269,194 @@
     "robots_url": "https://api.yubhub.co/robots.txt",
     "robots_reviewed_at": "2026-12-25T17:21:33.746Z",
     "verified_at": "2026-12-25T17:21:33.746Z"
+  },
+  {
+    "id": "kaufland-direct",
+    "company_id": "kaufland",
+    "ats": "native-approved",
+    "board_url": "https://jobs.kaufland.com/Deutschland/search/?q=Marketing",
+    "endpoint": "https://jobs.kaufland.com/Deutschland/search/?q=Marketing",
+    "detail_template": "retail-media-de",
+    "board_identifier": "kaufland",
+    "allowed_hosts": [
+      "jobs.kaufland.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://jobs.kaufland.com/Deutschland/",
+      "target": "https://jobs.kaufland.com/Deutschland/search/?q=Marketing",
+      "method": "Official German careers portal with public GET keyword form. Complete paginated search for Marketing, duplicate mobile cards matched, employer, title, exact DE postcode, posting date, detail and matching application ID verified. Employer displayed at group level."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T17:29:19.867Z",
+    "terms_reviewed_at": "2026-12-25T17:29:19.867Z",
+    "terms_urls": [
+      "https://karriere.kaufland.de/impressum.html"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Reviewed career portal imprint and usage notices. Index only factual job metadata and link to employer. No prose or images. No login, applications or contact collection. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://jobs.kaufland.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T17:29:19.867Z",
+    "verified_at": "2026-12-25T17:29:19.867Z"
+  },
+  {
+    "id": "prosiebensat1-direct",
+    "company_id": "prosiebensat1",
+    "ats": "native-approved",
+    "board_url": "https://jobs.prosiebensat1.com/search/?q=Marketing",
+    "endpoint": "https://jobs.prosiebensat1.com/search/?q=Marketing",
+    "detail_template": "retail-media-de",
+    "board_identifier": "prosiebensat1",
+    "allowed_hosts": [
+      "jobs.prosiebensat1.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://jobs.prosiebensat1.com/",
+      "target": "https://jobs.prosiebensat1.com/search/?q=Marketing",
+      "method": "Official German careers portal with public GET keyword form. Complete paginated search for Marketing, duplicate mobile cards matched, employer, title, exact DE postcode, posting date, detail and matching application ID verified. Employer displayed at group level."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T17:29:19.867Z",
+    "terms_reviewed_at": "2026-12-25T17:29:19.867Z",
+    "terms_urls": [
+      "https://jobs.prosiebensat1.com/content/imprint/?locale=de_DE",
+      "https://www.prosiebensat1.com/impressum-datenschutz/disclaimer"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Reviewed career portal imprint and usage notices. Index only factual job metadata and link to employer. No prose or images. No login, applications or contact collection. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://jobs.prosiebensat1.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T17:29:19.867Z",
+    "verified_at": "2026-12-25T17:29:19.867Z"
+  },
+  {
+    "id": "3d-model-direct",
+    "company_id": "3d-model",
+    "ats": "native-approved",
+    "board_url": "https://www.3d-model.com/de-de/unternehmen/karriere",
+    "endpoint": "https://www.3d-model.com/de-de/unternehmen/karriere",
+    "detail_template": "waldsee-pdf",
+    "board_identifier": "3d-model",
+    "allowed_hosts": [
+      "www.3d-model.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.3d-model.com/",
+      "target": "https://www.3d-model.com/de-de/unternehmen/karriere",
+      "method": "Official website points to the current careers overview. Each reviewed PDF states an explicit Bad Waldsee vacancy, earliest possible start and application route. Date of upload is not a posting date. Require exact list label, download URL and approved SHA-256."
+    },
+    "reviewed_pdfs": [
+      {
+        "url": "https://www.3d-model.com/wp-content/uploads/2025/10/Stellenausschreibung_Praktikum_Online_Marketing_E-Commerce_mit_KI_Prozessen.pdf",
+        "list_title": "Praktikum im Bereich Online Marketing / E-Commerce mit KI Prozessen (m/w/d) für Studenten / mind. 6 Monate mit Option auf anschl. Bachelorarbeit",
+        "title": "Praktikum im Bereich Online Marketing / E-Commerce mit KI Prozessen (m/w/d)",
+        "sha256": "c4661c4d1e6215550e2398d228ab49a069b41bc17dae8b156ee43071da70e2d3",
+        "reviewed_at": "2026-12-25T17:29:19.881Z",
+        "tasks": "Für den Onlineshop SEO und Keyword-Analysen durchführen, Landingpages bearbeiten, Newsletter mit HubSpot versenden sowie CRM und Social Media für Marketingkampagnen nutzen.",
+        "location_evidence_url": "https://www.3d-model.com/wp-content/uploads/2025/10/Stellenausschreibung_Praktikum_Online_Marketing_E-Commerce_mit_KI_Prozessen.pdf",
+        "employment_type": "Praktikum"
+      },
+      {
+        "url": "https://www.3d-model.com/wp-content/uploads/2025/10/Stellenausschreibung_Werkstudent_Online_Marketing_E-Commerce.pdf",
+        "list_title": "Werkstudnet im Bereich Online Marketing / E-Commerce mit KI Prozessen (m/w/d) mit Option auf Bachelorarbeit",
+        "title": "Werkstudent im Bereich Online Marketing / E-Commerce mit KI Prozessen (m/w/d)",
+        "sha256": "861df9dab657b520ae6af1bd2eba66c427aa40a6152beca05953074dd97891fd",
+        "reviewed_at": "2026-12-25T17:29:19.881Z",
+        "tasks": "Für den Onlineshop SEO und Keyword-Analysen durchführen, Landingpages bearbeiten, Newsletter mit HubSpot versenden sowie CRM und Social Media für Marketingkampagnen nutzen.",
+        "location_evidence_url": "https://www.3d-model.com/wp-content/uploads/2025/10/Stellenausschreibung_Werkstudent_Online_Marketing_E-Commerce.pdf",
+        "employment_type": "Werkstudent"
+      },
+      {
+        "url": "https://www.3d-model.com/wp-content/uploads/2024/08/Stellenausschreibung_Pflichtpraktikum_Online-Marketing.pdf",
+        "list_title": "Praktikum im Bereich Online-Marketing für Studenten (m/w/d) / mind. 6 Monate mit Option auf anschl. Bachelorarbeit",
+        "title": "Praktikum im Bereich Online-Marketing für Studenten (m/w/d)",
+        "sha256": "22c4e8c8c4a745b1f1e4f770cbc658cce3aedd08b871f5fc45b46c7a09bd0e45",
+        "reviewed_at": "2026-12-25T17:29:19.881Z",
+        "tasks": "Im Online-Marketing das Shopware-Angebot optimieren, Google Shopping und Google Ads betreuen, SEO und SEA mit Google Analytics prüfen und CRM-Daten pflegen.",
+        "location_evidence_url": "https://www.3d-model.com/wp-content/uploads/2024/08/Stellenausschreibung_Pflichtpraktikum_Online-Marketing.pdf",
+        "employment_type": "Praktikum"
+      }
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T17:29:19.867Z",
+    "terms_reviewed_at": "2026-12-25T17:29:19.867Z",
+    "terms_urls": [
+      "https://www.3d-model.com/impressum/",
+      "https://www.3d-model.com/de-de/agb/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Employer imprint, terms and current vacancy list checked. The AGB software-use limits apply to purchased products. Metadata only, personal contacts and original text excluded. Changed or new PDF vacancies must be reviewed before publication. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.3d-model.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T17:29:19.867Z",
+    "verified_at": "2026-12-25T17:29:19.867Z"
+  },
+  {
+    "id": "onlinedialog-direct",
+    "company_id": "onlinedialog",
+    "ats": "recruitee",
+    "board_url": "https://onlinedialog.recruitee.com/",
+    "endpoint": "https://onlinedialog.recruitee.com/api/offers.xml",
+    "board_identifier": "onlinedialog",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "allowed_hosts": [
+      "onlinedialog.recruitee.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.onlinedialog.de/karriere/",
+      "target": "https://onlinedialog.recruitee.com/",
+      "method": "Employer links directly to the Recruitee board. Checked employer identity, public XML board, locations and posting URLs."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T17:29:19.867Z",
+    "terms_reviewed_at": "2026-12-25T17:29:19.867Z",
+    "terms_urls": [
+      "https://www.onlinedialog.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Corporate imprint protects website content. No copies from the corporate website, text or images. The employer links directly to the distinct public Recruitee portal. Index individual vacancy facts from its structured public XML only. Verified published status, current board presence and detail links. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://onlinedialog.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T17:29:19.867Z",
+    "verified_at": "2026-12-25T17:29:19.867Z"
+  },
+  {
+    "id": "60-seconds-direct",
+    "company_id": "feed-3908ad1a7ae4c930",
+    "ats": "recruitee",
+    "board_url": "https://60secondstonapoli.recruitee.com/",
+    "endpoint": "https://60secondstonapoli.recruitee.com/api/offers.xml",
+    "board_identifier": "60secondstonapoli",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "allowed_hosts": [
+      "60secondstonapoli.recruitee.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://60secondstonapoli.de/",
+      "target": "https://60secondstonapoli.recruitee.com/",
+      "method": "Employer links directly to the Recruitee board. Checked employer identity, public XML board, locations and posting URLs."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T17:29:19.867Z",
+    "terms_reviewed_at": "2026-12-25T17:29:19.867Z",
+    "terms_urls": [
+      "https://60secondstonapoli.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Corporate imprint protects website content. No copies from the corporate website, text or images. The employer links directly to the distinct public Recruitee portal. Index individual vacancy facts from its structured public XML only. Verified published status, current board presence and detail links. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://60secondstonapoli.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T17:29:19.867Z",
+    "verified_at": "2026-12-25T17:29:19.867Z"
   }
 ]

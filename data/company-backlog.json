@@ -33990,5 +33990,272 @@
       "board_size": 94,
       "eligible_before_dedup": 53
     }
+  },
+  {
+    "company_id": "kaufland",
+    "name": "Kaufland",
+    "employer_type": "retail",
+    "official_website": "https://jobs.kaufland.com/",
+    "careers_url": "https://jobs.kaufland.com/Deutschland/",
+    "ats": "native-approved",
+    "board_identifier": "kaufland",
+    "board_url": "https://jobs.kaufland.com/Deutschland/search/?q=Marketing",
+    "endpoint": "https://jobs.kaufland.com/Deutschland/search/?q=Marketing",
+    "source_id": "kaufland-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.kaufland.com/Deutschland/",
+      "target": "https://jobs.kaufland.com/Deutschland/search/?q=Marketing",
+      "method": "Official German careers portal with public GET keyword form. Complete paginated search for Marketing, duplicate mobile cards matched, employer, title, exact DE postcode, posting date, detail and matching application ID verified. Employer displayed at group level."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T17:29:19.867Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T17:29:19.867Z",
+      "urls": [
+        "https://karriere.kaufland.de/impressum.html"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Reviewed career portal imprint and usage notices. Index only factual job metadata and link to employer. No prose or images. No login, applications or contact collection. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://jobs.kaufland.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Heilbronn",
+      "url": "https://jobs.kaufland.com/Deutschland/"
+    },
+    "example_role": {
+      "title": "Spezialist Digitales Marketing - Reporting, Data Analytics & AI (m/w/d)",
+      "evidence_url": "https://jobs.kaufland.com/Deutschland/job/Heilbronn-Spezialist-Digitales-Marketing-Reporting%2C-Data-Analytics-&-AI-%28mwd%29-74072/1447643533/",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "kaufland-direct",
+      "registry_company_id": "kaufland",
+      "checked_at": "2026-12-25T17:29:19.867Z",
+      "board_size": 4,
+      "eligible_before_dedup": 4
+    }
+  },
+  {
+    "company_id": "prosiebensat1",
+    "name": "ProSiebenSat.1 Group",
+    "employer_type": "media",
+    "official_website": "https://jobs.prosiebensat1.com/",
+    "careers_url": "https://jobs.prosiebensat1.com/",
+    "ats": "native-approved",
+    "board_identifier": "prosiebensat1",
+    "board_url": "https://jobs.prosiebensat1.com/search/?q=Marketing",
+    "endpoint": "https://jobs.prosiebensat1.com/search/?q=Marketing",
+    "source_id": "prosiebensat1-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.prosiebensat1.com/",
+      "target": "https://jobs.prosiebensat1.com/search/?q=Marketing",
+      "method": "Official German careers portal with public GET keyword form. Complete paginated search for Marketing, duplicate mobile cards matched, employer, title, exact DE postcode, posting date, detail and matching application ID verified. Employer displayed at group level."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T17:29:19.867Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T17:29:19.867Z",
+      "urls": [
+        "https://jobs.prosiebensat1.com/content/imprint/?locale=de_DE",
+        "https://www.prosiebensat1.com/impressum-datenschutz/disclaimer"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Reviewed career portal imprint and usage notices. Index only factual job metadata and link to employer. No prose or images. No login, applications or contact collection. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://jobs.prosiebensat1.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München und Köln",
+      "url": "https://jobs.prosiebensat1.com/"
+    },
+    "example_role": {
+      "title": "Praktikum Marketing & Content Management (m/w/d)",
+      "evidence_url": "https://jobs.prosiebensat1.com/job/M%C3%BCnchen-Praktikum-Marketing-&-Content-Management-%28mwd%29-80802/1378803957/",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "prosiebensat1-direct",
+      "registry_company_id": "prosiebensat1",
+      "checked_at": "2026-12-25T17:29:19.867Z",
+      "board_size": 3,
+      "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "3d-model",
+    "name": "3D-MODEL GmbH",
+    "employer_type": "retail",
+    "official_website": "https://www.3d-model.com/",
+    "careers_url": "https://www.3d-model.com/",
+    "ats": "native-approved",
+    "board_identifier": "3d-model",
+    "board_url": "https://www.3d-model.com/de-de/unternehmen/karriere",
+    "endpoint": "https://www.3d-model.com/de-de/unternehmen/karriere",
+    "source_id": "3d-model-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.3d-model.com/",
+      "target": "https://www.3d-model.com/de-de/unternehmen/karriere",
+      "method": "Official website points to the current careers overview. Each reviewed PDF states an explicit Bad Waldsee vacancy, earliest possible start and application route. Date of upload is not a posting date. Require exact list label, download URL and approved SHA-256."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T17:29:19.867Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T17:29:19.867Z",
+      "urls": [
+        "https://www.3d-model.com/impressum/",
+        "https://www.3d-model.com/de-de/agb/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Employer imprint, terms and current vacancy list checked. The AGB software-use limits apply to purchased products. Metadata only, personal contacts and original text excluded. Changed or new PDF vacancies must be reviewed before publication. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.3d-model.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Bad Waldsee",
+      "url": "https://www.3d-model.com/"
+    },
+    "example_role": {
+      "title": "Praktikum im Bereich Online Marketing / E-Commerce mit KI Prozessen (m/w/d)",
+      "evidence_url": "https://www.3d-model.com/wp-content/uploads/2025/10/Stellenausschreibung_Praktikum_Online_Marketing_E-Commerce_mit_KI_Prozessen.pdf",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "3d-model-direct",
+      "registry_company_id": "3d-model",
+      "checked_at": "2026-12-25T17:29:19.867Z",
+      "board_size": 3,
+      "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "onlinedialog",
+    "name": "OnlineDialog GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.onlinedialog.de/",
+    "careers_url": "https://www.onlinedialog.de/karriere/",
+    "ats": "recruitee",
+    "board_identifier": "onlinedialog",
+    "board_url": "https://onlinedialog.recruitee.com/",
+    "endpoint": "https://onlinedialog.recruitee.com/api/offers.xml",
+    "source_id": "onlinedialog-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.onlinedialog.de/karriere/",
+      "target": "https://onlinedialog.recruitee.com/",
+      "method": "Employer links directly to the Recruitee board. Checked employer identity, public XML board, locations and posting URLs."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T17:29:19.867Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T17:29:19.867Z",
+      "urls": [
+        "https://www.onlinedialog.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Corporate imprint protects website content. No copies from the corporate website, text or images. The employer links directly to the distinct public Recruitee portal. Index individual vacancy facts from its structured public XML only. Verified published status, current board presence and detail links. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://onlinedialog.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Düsseldorf, Leipzig und Berlin",
+      "url": "https://www.onlinedialog.de/karriere/"
+    },
+    "example_role": {
+      "title": "Teamhead (m/w/d) Social Media und Digital-Marketing",
+      "evidence_url": "https://onlinedialog.recruitee.com/o/senior-social-media-managerin-mwd-2-3",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "onlinedialog-direct",
+      "registry_company_id": "onlinedialog",
+      "checked_at": "2026-12-25T17:29:19.867Z",
+      "board_size": 14,
+      "eligible_before_dedup": 6
+    }
+  },
+  {
+    "company_id": "feed-3908ad1a7ae4c930",
+    "name": "60 seconds to napoli Holding GmbH",
+    "employer_type": "hospitality",
+    "official_website": "https://60secondstonapoli.de/",
+    "careers_url": "https://60secondstonapoli.de/",
+    "ats": "recruitee",
+    "board_identifier": "60secondstonapoli",
+    "board_url": "https://60secondstonapoli.recruitee.com/",
+    "endpoint": "https://60secondstonapoli.recruitee.com/api/offers.xml",
+    "source_id": "60-seconds-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://60secondstonapoli.de/",
+      "target": "https://60secondstonapoli.recruitee.com/",
+      "method": "Employer links directly to the Recruitee board. Checked employer identity, public XML board, locations and posting URLs."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T17:29:19.867Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T17:29:19.867Z",
+      "urls": [
+        "https://60secondstonapoli.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Corporate imprint protects website content. No copies from the corporate website, text or images. The employer links directly to the distinct public Recruitee portal. Index individual vacancy facts from its structured public XML only. Verified published status, current board presence and detail links. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://60secondstonapoli.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München und Dortmund",
+      "url": "https://60secondstonapoli.de/"
+    },
+    "example_role": {
+      "title": "Head of Social Media / Creative Director  (m/w/d)",
+      "evidence_url": "https://60secondstonapoli.recruitee.com/o/head-of-social-media-creative-director-mwd",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "60-seconds-direct",
+      "registry_company_id": "feed-3908ad1a7ae4c930",
+      "checked_at": "2026-12-25T17:29:19.867Z",
+      "board_size": 84,
+      "eligible_before_dedup": 1
+    }
   }
 ]

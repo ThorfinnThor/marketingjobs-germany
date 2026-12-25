@@ -13,10 +13,12 @@ export function validateData({jobs,sources,companies,state={},review=[]}) {
   assert(new Set(sources.filter(s=>s.enabled).map(s=>s.endpoint)).size===sources.filter(s=>s.enabled).length,'Doppelter aktivierter Quellenendpoint');
   for(const s of sources) {
     assert(companyIds.has(s.company_id),'Quelle ohne Firma');
-    if(s.reviewed_pdfs)assert(s.ats==='native-approved'&&s.detail_template==='vfb-pdf'&&s.company_id==='vfb-stuttgart'&&
-      s.reviewed_pdfs.every(p=>/^https:\/\/www\.vfb\.de\/\?proxy=redaktion\/downloads\/verein\/jobs\/\d{4}\/[A-Za-z0-9_-]+\.pdf$/.test(p.url)&&
+    if(s.reviewed_pdfs)assert(s.ats==='native-approved'&&s.reviewed_pdfs.length&&
+      s.reviewed_pdfs.every(p=>(s.detail_template==='vfb-pdf'&&s.company_id==='vfb-stuttgart'&&/^https:\/\/www\.vfb\.de\/\?proxy=redaktion\/downloads\/verein\/jobs\/\d{4}\/[A-Za-z0-9_-]+\.pdf$/.test(p.url)||
+      s.detail_template==='waldsee-pdf'&&s.company_id==='3d-model'&&p.location_evidence_url===p.url&&['Werkstudent','Praktikum'].includes(p.employment_type)&&
+      /^https:\/\/www\.3d-model\.com\/wp-content\/uploads\/\d{4}\/\d\d\/Stellenausschreibung_[a-zA-Z0-9_-]+\.pdf$/.test(p.url))&&
       /^[a-f0-9]{64}$/.test(p.sha256)&&p.list_title&&p.title&&p.tasks&&p.reviewed_at&&httpUrl(p.location_evidence_url)),
-      'Ungeprüfte VfB-Stellenbeschreibung');
+      'Ungeprüfte PDF-Stellenbeschreibung');
     if(s.agency_companies)assert(s.ats==='native-approved'&&(s.detail_template==='fischerappelt-group'||
       s.detail_template==='agency-south'&&s.company_id==='ajaska')&&
       Object.entries(s.agency_companies).every(([name,id])=>companies.some(c=>c.id===id&&c.name===name)),

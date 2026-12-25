@@ -6,6 +6,7 @@ import {reusableDetail} from '../detail-cache.js';
 import {PartialError} from '../http.js';
 
 export const southernBoards={
+ 'waldsee-pdf':['3d-model','https://www.3d-model.com/de-de/unternehmen/karriere'],
  'klassik-hrworks':['feed-48a80b4f2e0aa3f2','https://jobs.klassikradio.de/de'],
  'vfb-pdf':['vfb-stuttgart','https://www.vfb.de/de/1893/aktuell/jobs/jobs/'],
  'columbus-roles':['feed-06975581894d266e','https://www.columbus-interactive.de/ueber-uns/stellenangebote']
@@ -20,7 +21,14 @@ export function parseSouthernList(html,s,xml){
  if(!company||company!==s.company_id||site!==s.endpoint||!h.includes('</html>')||h.includes('rel="next"'))
    fail('Stellenübersicht unvollständig');
  let count,jobs;
- if(s.detail_template==='vfb-pdf'){
+ if(s.detail_template==='waldsee-pdf'){
+   const section=h.split('Schau dir unsere aktuellen Stellenangebote an')[1]?.split('Theorie trifft Praxis');
+   if(section?.length!==2)fail('Bad Waldsee: Abschnitt nicht bestätigt');
+   const part=section[0];
+   count=(part.match(/href="[^"]+\.pdf"/g)||[]).length;
+   jobs=[...part.matchAll(/<p>([^<>]+)<\/p>((?:(?!<p>|\.pdf")[\s\S]){1,2400}?)href="(https:\/\/www\.3d-model\.com\/wp-content\/uploads\/\d{4}\/\d\d\/Stellenausschreibung_[a-zA-Z0-9_-]+\.pdf)"/g)]
+     .map(([,title,,url])=>item(hash(url).slice(0,20),title,url));
+ }else if(s.detail_template==='vfb-pdf'){
    // Only the employer section. Exclude the rehabilitation clinic and external vendors.
    const part=h.match(/<h2>Stellenangebote<\/h2>([\s\S]*?)<h2>Stellenangebote VfB Reha-Welt<\/h2>/)?.[1];
    if(!part)fail('VfB: Bereich fehlt');
@@ -94,16 +102,18 @@ export function parseSouthernDetail(html,r,s){
 // A content change removes the approval immediately. No PDF text, addresses,
 // application forms or contact information are copied into public records.
 export function reviewedVfbPosting(bytes,r,s){
- if(!Buffer.isBuffer(bytes)||bytes.subarray(0,5).toString()!=='%PDF-')fail('VfB: kein PDF');
+ if(!Buffer.isBuffer(bytes)||bytes.subarray(0,5).toString()!=='%PDF-')fail('Ungültiges PDF');
  const digest=createHash('sha256').update(bytes).digest('hex');
  const approval=s.reviewed_pdfs?.find(v=>v.url===r.url&&v.sha256===digest&&v.list_title===r.title);
  if(!approval)return {...r,needs_detail_review:true};
+ if(s.detail_template==='waldsee-pdf')return {...r,title:approval.title,locations:[{city:'Bad Waldsee',country:'DE'}],
+   employment_type:approval.employment_type,description:'Deine Aufgaben:\n'+approval.tasks};
  return {...r,title:approval.title,locations:[{city:'Stuttgart',country:'DE'}],employment_type:'Vollzeit',
    description:'Deine Aufgaben:\n'+approval.tasks};
 }
 
 export async function fetchSouthern(s,client,first,robots,previous={},now){
- const isRadio=s.detail_template==='klassik-hrworks',isPdf=s.detail_template==='vfb-pdf';
+ const isRadio=s.detail_template==='klassik-hrworks',isPdf=['vfb-pdf','waldsee-pdf'].includes(s.detail_template);
  let xml;
  if(isRadio){
    const u='https://jobs.klassikradio.de/post-offer-sitemap.xml';
