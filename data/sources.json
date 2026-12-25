@@ -12688,5 +12688,101 @@
     "robots_url": "https://thomann.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T15:30:45.287Z",
     "verified_at": "2026-12-25T15:30:45.287Z"
+  },
+  {
+    "id": "vibe-digital-direct",
+    "company_id": "vibe-digital",
+    "ats": "native-approved",
+    "board_url": "https://www.vibe-digital.de/jobs-karriere",
+    "endpoint": "https://www.vibe-digital.de/jobs-karriere",
+    "board_identifier": "vibe-digital",
+    "allowed_hosts": [
+      "www.vibe-digital.de"
+    ],
+    "detail_template": "iller-positions",
+    "discovery_only": true,
+    "official_link_evidence": {
+      "url": "https://www.vibe-digital.de/jobs-karriere",
+      "target": "https://www.vibe-digital.de/jobs-karriere",
+      "method": "Current employer listings, reviewed as a discovery feed only. New titles trigger review. Do not infer job location, deadline, tasks or publication rights from a list entry."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:37:01.130Z",
+    "terms_reviewed_at": "2026-12-25T15:37:01.130Z",
+    "terms_urls": [
+      "https://www.vibe-digital.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Job headers for internal review only. Never publish list or application links as individual vacancies. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.vibe-digital.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:37:01.130Z",
+    "verified_at": "2026-12-25T15:37:01.130Z"
+  },
+  {
+    "id": "staib-ulm-direct",
+    "company_id": "staib-ulm",
+    "ats": "native-approved",
+    "board_url": "https://www.baeckerei-staib.de/",
+    "endpoint": "https://www.baeckerei-staib.de/",
+    "board_identifier": "staib-ulm",
+    "allowed_hosts": [
+      "www.baeckerei-staib.de"
+    ],
+    "detail_template": "iller-positions",
+    "discovery_only": true,
+    "official_link_evidence": {
+      "url": "https://www.baeckerei-staib.de/",
+      "target": "https://www.baeckerei-staib.de/",
+      "method": "Current employer listings, reviewed as a discovery feed only. New titles trigger review. Do not infer job location, deadline, tasks or publication rights from a list entry."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:37:01.130Z",
+    "terms_reviewed_at": "2026-12-25T15:37:01.130Z",
+    "terms_urls": [
+      "https://www.baeckerei-staib.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Job headers for internal review only. Never publish list or application links as individual vacancies. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.baeckerei-staib.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:37:01.130Z",
+    "verified_at": "2026-12-25T15:37:01.130Z"
+  },
+  {
+    "id": "aplantis-direct",
+    "company_id": "aplantis",
+    "ats": "native-approved",
+    "board_url": "https://aplantis-ingredients.de/pages/karriere",
+    "endpoint": "https://aplantis-ingredients.de/pages/karriere",
+    "board_identifier": "aplantis",
+    "allowed_hosts": [
+      "aplantis-ingredients.de"
+    ],
+    "detail_template": "aplantis-positions",
+    "official_link_evidence": {
+      "url": "https://www.aplantis-ingredients.de/pages/karriere",
+      "target": "https://aplantis-ingredients.de/pages/karriere",
+      "method": "Employer career section lists five jobs on its German HTML page. The marketing detail names the location, duties, experience requirements, employer mailbox and a matching canonical path. Imprint confirms Weilheim in Oberbayern. No location inferred for other positions."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T15:37:01.130Z",
+    "terms_reviewed_at": "2026-12-25T15:37:01.130Z",
+    "terms_urls": [
+      "https://www.aplantis-ingredients.de/pages/impressum",
+      "https://www.aplantis-ingredients.de/pages/agb"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the imprint and shop transaction terms. No republication of company, customer or product material. Job metadata only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://aplantis-ingredients.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T15:37:01.130Z",
+    "verified_at": "2026-12-25T15:37:01.130Z"
   }
 ]

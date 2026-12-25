@@ -21,6 +21,8 @@ test('daily workflow crons partition enabled sources exactly once and use one bo
  assert.equal(dailyGroup({ats:'personio-html'}),'networks');
  assert.equal(dailyGroup({ats:'bite-public'}),'regional');
  assert.equal(dailyGroup({ats:'native-approved'}),'regional');
+ assert.equal(dailyGroup({ats:'native-approved',detail_template:'iller-positions'}),'employers');
+ assert.equal(dailyGroup({ats:'native-approved',detail_template:'aplantis-positions'}),'employers');
  assert.equal(dailyGroup({ats:'arbeitnow-api'}),'employers');
  assert.match(workflow,/ATLAS_SCHEDULE: \$\{\{ github\.event\.schedule \}\}/);
  assert.equal((workflow.match(/run: npm run ingest/g)||[]).length,1);

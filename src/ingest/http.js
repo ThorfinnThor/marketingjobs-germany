@@ -53,7 +53,9 @@ export class HttpClient {
       if(!records.length||records.some(r=>!publicAddress(r.address))) throw new Error('Private/reservierte DNS-Adresse blockiert');
       const timeout=Math.min(this.timeout-(performance.now()-requestStarted),this.remaining());
       if(timeout<=0)throw new Error('Request timeout');
-      response=await this.transport(u,records,{...headers,'user-agent':'MarketingJobAtlas/1.0 (+source-linked metadata index)','accept':binary?'application/pdf':'application/json,application/xml,text/plain;q=0.8'},timeout,{method,body,binary});
+      const accept=binary?'application/pdf':headers.accept==='text/html'
+        ?'text/html,application/xhtml+xml;q=0.9':'application/json,application/xml,text/plain;q=0.8';
+      response=await this.transport(u,records,{...headers,'user-agent':'MarketingJobAtlas/1.0 (+source-linked metadata index)',accept},timeout,{method,body,binary});
     } catch(error) {
       if(error instanceof PartialError) throw error;
       if(retry<2&&/timeout|ECONNRESET|EAI_AGAIN|ENOTFOUND|socket hang up/i.test(error.message)) {

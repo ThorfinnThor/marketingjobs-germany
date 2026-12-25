@@ -8846,8 +8846,8 @@
     "name": "Breuninger",
     "careers_url": "https://www.e-breuninger.de/de/karriere/",
     "status": "held-policy",
-    "verified_at": "2026-10-27T15:20:42.725Z",
-    "reason": "Explicit copying for commerce or other websites requires approval.",
+    "verified_at": "2026-12-25T15:38:06.212Z",
+    "reason": "The Stuttgart list and job details work, but copying for redistribution or use on other websites requires consent. No automated source registered.",
     "blockers": [
       "explicit_use_restriction"
     ],
@@ -8855,9 +8855,10 @@
       "urls": [
         "https://www.e-breuninger.de/de/legal/impressum/"
       ],
-      "reviewed_at": "2026-10-27T15:20:42.725Z",
-      "note": "Explicit copying for commerce or other websites requires approval."
-    }
+      "reviewed_at": "2026-12-25T15:38:06.212Z",
+      "note": "The Stuttgart list and job details work, but copying for redistribution or use on other websites requires consent. No automated source registered."
+    },
+    "publication_mode": "withheld"
   },
   {
     "company_id": "outletcity",
@@ -10886,9 +10887,9 @@
   {
     "company_id": "handtmann",
     "name": "Handtmann",
-    "status": "blocked_technical_source_unverified",
+    "status": "held-policy",
     "publication_mode": "withheld",
-    "verified_at": "2026-12-06T13:14:43.043Z",
+    "verified_at": "2026-12-25T15:38:06.212Z",
     "latest_local_research": {
       "name": "Handtmann",
       "official_website": "https://www.handtmann.com/",
@@ -10906,7 +10907,7 @@
     },
     "requires_current_marketing_job": false,
     "blockers": [
-      "Safe direct HTTP406; web reader only shell/navigation, no complete collection. No blocked access bypass or old PDF import."
+      "explicit_use_restriction"
     ],
     "latest_dec06_onboarding": {
       "company_id": "handtmann",
@@ -10920,6 +10921,14 @@
         "Safe direct HTTP406; web reader only shell/navigation, no complete collection. No blocked access bypass or old PDF import."
       ],
       "next_action": "Resolve exact original current source and completeness within existing access/host/TLS/robots budgets."
+    },
+    "reason": "The employer now links jobs.handtmann.com. The corporate notice prohibits commercial copying and redistribution. Hold without explicit permission.",
+    "terms": {
+      "urls": [
+        "https://www.handtmann.com/impressum"
+      ],
+      "reviewed_at": "2026-12-25T15:38:06.212Z",
+      "note": "The employer now links jobs.handtmann.com. The corporate notice prohibits commercial copying and redistribution. Hold without explicit permission."
     }
   },
   {
@@ -12479,9 +12488,9 @@
   {
     "company_id": "uhlmann-koch",
     "name": "KOCH Pac-Systeme / Uhlmann Group",
-    "status": "one_genuine_national_core_role_not_local_pending_raw_official_forward_link_and_terms",
+    "status": "held-policy",
     "publication_mode": "withheld",
-    "verified_at": "2026-10-27T21:50:46.139Z",
+    "verified_at": "2026-12-25T15:38:06.212Z",
     "latest_regional_research": {
       "name": "KOCH Pac-Systeme / Uhlmann Group",
       "official_website": "https://www.koch-pac-systeme.com/",
@@ -12513,6 +12522,17 @@
         "status": "web_reader_unavailable_parent_live_http_required"
       },
       "regional_count": 0
+    },
+    "reason": "The group recruiting site links a personal, non-commercial use policy. No automated source registered.",
+    "blockers": [
+      "explicit_use_restriction"
+    ],
+    "terms": {
+      "urls": [
+        "https://www.uhlmann-group.com/de/rechtliches/impressum/"
+      ],
+      "reviewed_at": "2026-12-25T15:38:06.212Z",
+      "note": "The group recruiting site links a personal, non-commercial use policy. No automated source registered."
     }
   },
   {
@@ -26509,6 +26529,166 @@
       "checked_at": "2026-12-25T15:30:45.287Z",
       "board_size": 7,
       "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "vibe-digital",
+    "name": "Vibe Digital GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.vibe-digital.de/",
+    "careers_url": "https://www.vibe-digital.de/jobs-karriere",
+    "ats": "native-approved",
+    "board_identifier": "vibe-digital",
+    "board_url": "https://www.vibe-digital.de/jobs-karriere",
+    "endpoint": "https://www.vibe-digital.de/jobs-karriere",
+    "source_id": "vibe-digital-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.vibe-digital.de/jobs-karriere",
+      "target": "https://www.vibe-digital.de/jobs-karriere",
+      "method": "Current employer listings, reviewed as a discovery feed only. New titles trigger review. Do not infer job location, deadline, tasks or publication rights from a list entry."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:37:01.130Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:37:01.130Z",
+      "urls": [
+        "https://www.vibe-digital.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Job headers for internal review only. Never publish list or application links as individual vacancies. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.vibe-digital.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Aislingen, ausgeschriebene Stellen im Raum Ulm",
+      "url": "https://www.vibe-digital.de/jobs-karriere"
+    },
+    "example_role": {
+      "title": "TYPO3-Entwickler (m/w/d)",
+      "evidence_url": "https://www.vibe-digital.de/jobs-karriere/typo3-entwickler",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "vibe-digital-direct",
+      "registry_company_id": "vibe-digital",
+      "checked_at": "2026-12-25T15:37:01.130Z",
+      "board_size": 3,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "staib-ulm",
+    "name": "Bäckerei Konditorei Staib GmbH & Co. KG",
+    "employer_type": "retail",
+    "official_website": "https://www.baeckerei-staib.de/",
+    "careers_url": "https://www.baeckerei-staib.de/",
+    "ats": "native-approved",
+    "board_identifier": "staib-ulm",
+    "board_url": "https://www.baeckerei-staib.de/",
+    "endpoint": "https://www.baeckerei-staib.de/",
+    "source_id": "staib-ulm-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.baeckerei-staib.de/",
+      "target": "https://www.baeckerei-staib.de/",
+      "method": "Current employer listings, reviewed as a discovery feed only. New titles trigger review. Do not infer job location, deadline, tasks or publication rights from a list entry."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:37:01.130Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:37:01.130Z",
+      "urls": [
+        "https://www.baeckerei-staib.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Job headers for internal review only. Never publish list or application links as individual vacancies. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.baeckerei-staib.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm",
+      "url": "https://www.baeckerei-staib.de/"
+    },
+    "example_role": {
+      "title": "BÄCKER/-IN (m/w/d) GESUCHT!",
+      "evidence_url": "https://www.baeckerei-staib.de/",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "staib-ulm-direct",
+      "registry_company_id": "staib-ulm",
+      "checked_at": "2026-12-25T15:37:01.130Z",
+      "board_size": 3,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "aplantis",
+    "name": "Aplantis GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.aplantis-ingredients.de/",
+    "careers_url": "https://www.aplantis-ingredients.de/pages/karriere",
+    "ats": "native-approved",
+    "board_identifier": "aplantis",
+    "board_url": "https://aplantis-ingredients.de/pages/karriere",
+    "endpoint": "https://aplantis-ingredients.de/pages/karriere",
+    "source_id": "aplantis-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.aplantis-ingredients.de/pages/karriere",
+      "target": "https://aplantis-ingredients.de/pages/karriere",
+      "method": "Employer career section lists five jobs on its German HTML page. The marketing detail names the location, duties, experience requirements, employer mailbox and a matching canonical path. Imprint confirms Weilheim in Oberbayern. No location inferred for other positions."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T15:37:01.130Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T15:37:01.130Z",
+      "urls": [
+        "https://www.aplantis-ingredients.de/pages/impressum",
+        "https://www.aplantis-ingredients.de/pages/agb"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the imprint and shop transaction terms. No republication of company, customer or product material. Job metadata only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://aplantis-ingredients.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Weilheim in Oberbayern",
+      "url": "https://www.aplantis-ingredients.de/pages/karriere"
+    },
+    "example_role": {
+      "title": "Marketing Manager (m/w/d)",
+      "evidence_url": "https://aplantis-ingredients.de/pages/marketing-manager-m-w-d",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "aplantis-direct",
+      "registry_company_id": "aplantis",
+      "checked_at": "2026-12-25T15:37:01.130Z",
+      "board_size": 5,
+      "eligible_before_dedup": 1
     }
   }
 ]

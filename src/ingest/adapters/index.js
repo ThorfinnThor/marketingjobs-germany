@@ -1,6 +1,6 @@
 import {fetchSixt} from './sixt.js';
 import {fetchMill,fetchVentis} from './donau-careers.js';
-import {fetchEsta,fetchIller} from './iller-careers.js';
+import {fetchEsta,fetchIller,fetchAplantis} from './iller-careers.js';
 import { parsePersonio } from './personio.js';
 import {fetchWatch} from './employer-watch.js';
 import { parseAshby } from './ashby.js';
@@ -42,6 +42,7 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   // provenance is checked on onboarding; don't fetch the home page every day.
   if(source.ats==='regional-commerce'&&source.detail_template==='decathlon-public')return fetchCommerce(source,client,null,checkRobots,previous,now);
   const headers={};
+  if(source.ats==='native-approved'&&source.detail_template==='aplantis-positions')return fetchAplantis(source,client,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='schapfenmuehle-posting')return fetchMill(source,client);
   const completeFeed=source.ats==='native-approved'&&['bergzeit-feed','rapunzel-feed','axians-feed','gruma-feed','pfeiffer-feed'].includes(source.detail_template);
   const detailBoard=!completeFeed&&['personio-html','smarketer-html','softgarden','united-internet-html','native-approved','regional-native','bite-public','employer-native','trade-industry','regional-commerce'].includes(source.ats);

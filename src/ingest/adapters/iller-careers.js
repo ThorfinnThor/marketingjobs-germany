@@ -8,6 +8,8 @@ const matches=(h,re)=>[...h.matchAll(re)];
 // Employer-specific lists. Cards and PDF links alone are never evidence of
 // an open vacancy or a workplace. Keep them out of the public job index.
 const profiles={
+ 'vibe-digital':['https://www.vibe-digital.de/jobs-karriere',/vibe digital/i,/^\/jobs-karriere\/[\w-]+$/],
+ 'staib-ulm':['https://www.baeckerei-staib.de/',/Bäckerei Staib/i,/^\/$/],
  'le-roux':['https://www.mediagroup-leroux.de/',/Druckerei Agentur Digital.*Erbach\/Ulm/i,/^\/jobs\/[\w-]+\/$/],
  'knoll-mb':['https://www.knoll-mb.de/karriere/stellenangebote',/KNOLL Maschinenbau/i,/^\/karriere\/stellenangebote\/[\w%/-]+$/],
  'schick-industrie':['https://www.schick-industrie.de/karriere',/Schick Industrie/i,/^\/karriere\/stellenangebote\/[\w%/-]+$/],
@@ -31,7 +33,22 @@ export function illerList(html,s){
    if(result.has(id)&&result.get(id).title!==label)fail('widersprüchliche Karten');
    result.set(id,{id,url,title:label,locations:[],description:'',needs_detail_review:true});
  }
- if(key==='le-roux'){
+ if(key==='staib-ulm'){
+   const section=h.match(/AKTUELLE STELLENANGEBOTE<\/span><\/h2>([\s\S]+?)Staib Vielfalt/i)?.[1]||'';
+   const headings=matches(section,/<h3\b[^>]*>([\s\S]*?)<\/h3>/g);
+   if(!headings.length||matches(section,/href="https:\/\/baeckerei-staib\.de\/arbeitsplatz\/"/g).length!==headings.length)
+     fail('Staib Stellenbereich geändert');
+   for(const m of headings){
+     const title=text(m[1]),id=hash(title).slice(0,20);
+     if(!title||result.has(id))fail('Staib unklare Überschrift');
+     // No dedicated URLs. The list link is strictly for internal review.
+     result.set(id,{id,url:s.board_url,title,locations:[],description:'',needs_detail_review:true});
+   }
+ }else if(key==='vibe-digital'){
+   const items=matches(h,/<a href="([^"]+)" class="jl-job">([\s\S]*?)<\/a>/g);
+   for(const m of items)add(m[1],m[2].match(/<span class="jl-job-title">([^<]+)<\/span>/)?.[1]);
+   if(matches(h,/class="jl-job"/g).length!==result.size)fail('Vibe Digital Karten unvollständig');
+ }else if(key==='le-roux'){
    const part=h.match(/<ul class="jobs-start">([\s\S]*?)<\/ul>/)?.[1]||'';
    for(const m of matches(part,/<a href='([^']+)'[^>]*>([\s\S]*?)<\/a>/g))add(m[1],m[2]);
    if(matches(part,/<li>/g).length!==result.size)fail('le ROUX Stellenliste geändert');
@@ -88,6 +105,43 @@ export function illerDetail(html,r,s){
 export function reviewList(rows){
  return {status:'complete',jobs:rows.filter(r=>shouldFetchMarketingDetail(r.title)&&!/ausbildung|duales studium/i.test(r.title)),
    observed_ids:rows.map(r=>r.id),raw_count:rows.length,etag:null,last_modified:null};
+}
+
+const shop='https://aplantis-ingredients.de';
+const canonical=(h,path)=>h.includes('</html>')&&h.match(/<link\s+rel="canonical"\s+href="([^"]+)"/)?.[1]==='https://aplantis-ingredients.de'+path;
+export function aplantisList(h){
+ const lists=matches(h,/Wir suchen engagierte Talente[^<]+<\/strong><\/p>\s*<ul>([\s\S]*?)<\/ul>/g);
+ if(!canonical(h,'/pages/karriere')||lists.length!==1)fail('Aplantis Stellenliste fehlt');
+ const list=lists[0][1],links=matches(list,/<li><a href="(\/pages\/[a-z0-9-]+)" title="[^"]+">([\s\S]*?)<\/a>/g);
+ const items=links.map(m=>({id:m[1].slice(7),title:text(m[2]),url:shop+m[1],locations:[],description:'',needs_detail_review:true}));
+ if(!items.length||items.some(r=>!r.title)||new Set(items.map(j=>j.id)).size!==matches(list,/<li\b/g).length)
+   fail('Aplantis Stellenlinks unvollständig');
+ return items;
+}
+export function aplantisDetail(h,r){
+ const body=text(h),sections=body.match(/Das erwartet Dich: (.{40,}?) Das bringst Du mit: (.{30,}?) Darauf kannst Du Dich freuen:/);
+ if(r.id!=='marketing-manager-m-w-d'||r.title!=='Marketing Manager (m/w/d)'||
+    r.url!==shop+'/pages/'+r.id||!canonical(h,'/pages/'+r.id)||!h.includes('<p>'+r.title+'</p>')||
+    !body.includes('Zur Verstärkung unseres Teams in Weilheim suchen wir Sie als '+r.title)||
+    !body.includes('Neugierig geworden?')||!h.includes('href="mailto:jobs@aplantis-ingredients.de"')||
+    /nicht mehr verfügbar|bereits besetzt|bewerbungsfrist/i.test(body)||!sections)
+   fail('Aplantis Arbeitgeberdetail oder Bewerbungsstatus verändert');
+ return {...r,needs_detail_review:false,locations:[{city:'Weilheim in Oberbayern',region:'Bayern',country:'DE'}],
+   description:'Deine Aufgaben:\n'+sections[1]+'\nDein Profil:\n'+sections[2]};
+}
+export async function fetchAplantis(s,client,robots){
+ if(s.company_id!=='aplantis'||s.endpoint!==shop+'/pages/karriere'||s.board_url!==s.endpoint)
+   fail('Aplantis Stellenliste nicht bestätigt');
+ // JSON represents a Shopify page shell here. Request the HTML variant by
+ // content negotiation, leaving robots, rate limiting and host checks intact.
+ const opts={hosts:s.allowed_hosts,headers:{accept:'text/html'}};
+ const first=await client.get(s.endpoint,opts),result=reviewList(aplantisList(first.body));
+ for(const [i,r] of result.jobs.entries()){
+   if(r.id!=='marketing-manager-m-w-d')continue;
+   await robots(s,r.url);
+   result.jobs[i]=aplantisDetail((await client.get(r.url,opts)).body,r);
+ }
+ return result;
 }
 export async function fetchIller(s,client,first,robots){
  const result=reviewList(illerList(first.body,s));

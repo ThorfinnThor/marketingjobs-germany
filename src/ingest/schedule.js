@@ -8,9 +8,11 @@ const schedules=new Map([
   ['17 3 * * *','platforms'],['17 9 * * *','networks'],
   ['17 15 * * *','employers'],['17 21 * * *','regional']
 ]);
-export function dailyGroup({ats}){
+export function dailyGroup({ats,detail_template}){
   if(ats==='personio')return 'platforms';
   if(networks.has(ats))return 'networks';
+  // Keep the small independent HTML lists away from detail-heavy widgets.
+  if(ats==='native-approved'&&['iller-positions','aplantis-positions'].includes(detail_template))return 'employers';
   if(regional.has(ats))return 'regional';
   return 'employers';
 }
