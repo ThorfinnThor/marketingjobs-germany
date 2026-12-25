@@ -54,7 +54,10 @@ export function classify(title, description = '') {
   const creative=/graphic designer|grafikdesign|creative designer|art director|video editor|videograf|performance designer|creative strategist|performance creative|content creator/i.test(t);
   const coreTask=taskHits.some(c=>c.core);
   const broaderTitle=titleHits.some(c=>c.broader&&c.id!=='marketing-management');
-  const marketingTask=/marketing|kampagn|campaign|\bSEO\b|social.media|brand|marken|zielgruppen|lead.gener|newsletter|landing.?page|mediaplan|mediastrateg|werbewirk/i.test(tasks);
+  const adProduction=/operatives marketing/i.test(t)&&/Gestaltung.{0,65}Anzeigen/i.test(tasks)&&/Werbemittel/i.test(tasks);
+  const marketingTask=adProduction||/marketing|kampagn|campaign|\bSEO\b|social.media|brand|marken|Gesicht unserer Marke|zielgruppen|lead.gener|newsletter|landing.?page|mediaplan|mediastrateg|werbewirk/i.test(tasks);
+  if(/\bsocial strategist\b/i.test(t)&&/facebook|instagram|tiktok/i.test(tasks)&&/brand voice|social media/i.test(tasks))
+    titleHits.push(categories.find(c=>c.id==='social-media-marketing'));
   if(creative&&(!coreTask||!/creatives?|werbemittel|werbeanzeigen|\bads\b|kampagn|campaign|a\s*\/\s*b/i.test(tasks))&&!(broaderTitle&&marketingTask))return {decision:'reject',category:null,confidence:0.95,reasons:['Kreativrolle ohne belegte Marketing-Aufgabe'],version:'marketing-de-en-v5'};
   const taskProvenConsulting=/client service|consultant.*(?:strategy|transformation|insights)/i.test(t)&&/marketing.?transformation|marketing.?strateg|mediastrateg|mediaplan|werbekampagn|marketing.{0,30}studien/i.test(tasks);
   const taskProvenPaidProject=/\bpaid\s*&\s*(?:projektmanager|project manager)\b/i.test(t)&&/performance.kampagn|paid[ -](?:social|media)|werbekampagn/i.test(tasks);
@@ -76,7 +79,7 @@ export function classify(title, description = '') {
     const clear=/brand[ -]?marketing|content[ -]?marketing|social[ -]?media[ -]?(?:marketing|manager|management|director|strateg)|(?:director|head|lead) (?:of )?social media|influencer[ -]?(?:marketing|manager|expert)|community[ -]?marketing|chief marketing officer|\bCMO\b|marketing[ -]?(?:manager|lead|director|specialist|spezialist)|(?:head|director) of marketing/i.test(t);
     if(!clear&&!marketingTask)return {decision:'review',category:match.id,confidence:0.6,reasons:[...reasons,'Weitere Marketingrolle: konkrete Marketing-Aufgabe noch prüfen'],version:'marketing-de-en-v5'};
   }
-  if (general && !/kampagn|campaign|ads\b|werbeanzeigen|funnel|conversion|lead gener|marketing[ -]strateg|go.to.market|positionierung|positioning|customer acquisition|suchmaschinenmarketing|suchmaschinenoptimierung|\bSEO\b|\bSEM\b|keywordanalyse|webanalyse/i.test(tasks)) return {decision:'review', category:match.id, confidence:0.6, reasons:[...reasons,'Allgemeines Marketing: konkrete Aufgabe noch prüfen'],version:'marketing-de-en-v5'};
+  if (general && !/kampagn|campaign|ads\b|werbeanzeigen|funnel|conversion|lead gener|marketing[ -]strateg|go.to.market|positionierung|positioning|(?:customer|user) acquisition|suchmaschinenmarketing|suchmaschinenoptimierung|\bSEO\b|\bSEM\b|keywordanalyse|webanalyse/i.test(tasks)) return {decision:'review', category:match.id, confidence:0.6, reasons:[...reasons,'Allgemeines Marketing: konkrete Aufgabe noch prüfen'],version:'marketing-de-en-v5'};
   if (/communications|kommunikation/i.test(t) && !match.broader && !strong.length && !taskHits.some(c=>c.core)) return {decision:'reject',category:null,confidence:0.95,reasons:['Kommunikationsrolle ohne belegte Marketing-Aufgabe'],version:'marketing-de-en-v5'};
   return {decision:'publish', category:match.id, confidence:strong.length ? 0.97 : titleHits.length ? 0.9 : 0.83, reasons, version:'marketing-de-en-v5'};
 }

@@ -32,7 +32,7 @@ export function parseWatchList(html,s){
   const attrs=html.match(/<section[^>]*id="joboffer_table_container"([^>]*)>/)?.[1],count=attrs?.match(/data-count="(\d+)"/)?.[1],all=attrs?.match(/data-all-count="(\d+)"/)?.[1];
   const articles=[...html.matchAll(/<article class="joboffer_container"[^>]*>([\s\S]*?)<\/article>/g)];
   if(!count||count!==all||articles.length!==Number(all)||!html.includes('class="hidden load_more css_button"'))fail('Rexx-Liste unvollständig/weitere Seite');
-  return unique(articles.map(m=>{const a=m[1].match(/<a[^>]*href="([^"]+-[a-z]{2}-j(\d+)\.html)"[^>]*>([\s\S]*?)<\/a>/),place=text(m[1].match(/<span class="job_standort">([\s\S]*?)<\/span>/)?.[1]);if(!a||!place)fail('Rexx-Kartenidentität fehlt');return{id:a[2],title:text(a[3]),url:exactLink(a[1],s),description:'',date_posted:null,locations:[{label:place.replace(/\s*\(D\)$/,'').trim(),...(/\(D\)$/.test(place)?{country:'DE'}:{})}]};}));
+  return unique(articles.map(m=>{const a=m[1].match(/<a[^>]*href="([^"]+-[a-z]{2}-j(\d+)\.html)"[^>]*>([\s\S]*?)<\/a>/),place=text(m[1].match(/<span class="job_standort">([\s\S]*?)<\/span>/)?.[1]??m[1].match(/<div class="joblist-component__value joblist-component__location">([\s\S]*?)<\/div>/)?.[1]);if(!a||!place)fail('Rexx-Kartenidentität fehlt');return{id:a[2],title:text(a[3]),url:exactLink(a[1],s),description:'',date_posted:null,locations:[{label:place.replace(/\s*\(D\)$/,'').trim(),...(/\(D\)$/.test(place)?{country:'DE'}:{})}]};}));
  }
  fail('ungeprüftes Template');
 }

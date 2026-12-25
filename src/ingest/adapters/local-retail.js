@@ -44,13 +44,13 @@ export function parseUnimessDetail(input,r,s){
  const html=visible(input),title=plain(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]||''),canonical=html.match(/<meta property="og:url" content="([^"]+)"/)?.[1];
  if(!html.includes('</html>')||title!==r.title||link(canonical,s)!==r.url||!new URL(r.url).pathname.endsWith('-'+r.id+'.html')||!html.includes('id="StelleDetail"')||!html.includes('href="index.php"'))fail('unimess: aktuelle sichtbare Detailidentität fehlt');
  const body=plain(html),teaser=html.match(/<h4[^>]*>(Wir suchen[\s\S]*?)<\/h4>/)?.[1];if(!/Voll-\/Teilzeit, in Ulm\./.test(plain(teaser||'')))fail('unimess: sichtbarer Rollenarbeitsort fehlt');
- const part=plain(html.slice(html.indexOf('id="StelleDetail"'))),tasks=between(part,/Ihre Aufgaben/i,/Ihr Profil/i),profile=between(part,/Ihr Profil/i,/Das bieten wir/i);
+ const part=plain(html.slice(html.indexOf('id="StelleDetail"'))),tasks=between(part,/Ihre Aufgaben|Was dich bei uns erwartet/i,/Ihr Profil|Was du mitbringst/i),profile=between(part,/Ihr Profil|Was du mitbringst/i,/Das bieten wir/i);
  const j=[...html.matchAll(/<script[^>]*type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)].map(m=>JSON.parse(m[1])).find(j=>j['@type']==='JobPosting');
  if(!j||plain(j.title)!==r.title)fail('unimess: widersprüchlicher strukturierter Titel');
  let date_posted=j.datePosted||null,valid_through=j.validThrough||null;
  if(date_posted&&valid_through&&Date.parse(valid_through)<Date.parse(date_posted)){
   const review=s.metadata_conflicts?.[r.id];if(!review?.reviewed_at||review.date_posted!==date_posted||review.valid_through!==valid_through||!review.reason)fail('unimess: ungeprüftes widersprüchliches Datumsintervall');
-  // Exact inverted2022 schema interval reviewed against the current visible
+  // Exact inverted schema interval reviewed against the current visible
   // collection, role teaser and application instructions. Neither date is
   // asserted as an original publication/deadline; real coherent deadlines apply.
   date_posted=null;valid_through=null;

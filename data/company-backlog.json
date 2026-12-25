@@ -17754,5 +17754,324 @@
       "board_size": 2,
       "eligible_before_dedup": 1
     }
+  },
+  {
+    "company_id": "braun-feinwerktechnik",
+    "name": "BRAUN Feinwerktechnik GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.braun-gmbh.com/",
+    "careers_url": "https://www.braun-gmbh.com/karriere",
+    "ats": "personio",
+    "board_identifier": "braun-feinwerktechnik-gmbh",
+    "board_url": "https://braun-feinwerktechnik-gmbh.jobs.personio.de/",
+    "endpoint": "https://braun-feinwerktechnik-gmbh.jobs.personio.de/xml",
+    "source_id": "braun-feinwerktechnik-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.braun-gmbh.com/karriere",
+      "target": "https://braun-feinwerktechnik-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:43:29.368Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:43:29.368Z",
+      "urls": [
+        "https://www.braun-gmbh.com/agb",
+        "https://www.braun-gmbh.com/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://braun-feinwerktechnik-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Laupheim",
+      "url": "https://www.braun-gmbh.com/karriere"
+    },
+    "example_role": {
+      "title": "Maschinen und Anlagenführer (m/w/d) CNC- Drehtechnik",
+      "evidence_url": "https://braun-feinwerktechnik-gmbh.jobs.personio.de/job/2625695",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "braun-feinwerktechnik-direct",
+      "registry_company_id": "braun-feinwerktechnik",
+      "checked_at": "2026-12-25T11:43:29.368Z",
+      "board_size": 3,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "getquin",
+    "name": "QUIN Technologies GmbH (getquin)",
+    "employer_type": "fintech",
+    "official_website": "https://getquin.com/",
+    "careers_url": "https://jobs.getquin.com/",
+    "ats": "personio",
+    "board_identifier": "getquin",
+    "board_url": "https://getquin.jobs.personio.de/",
+    "endpoint": "https://getquin.jobs.personio.de/xml",
+    "source_id": "getquin-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.getquin.com/",
+      "target": "https://getquin.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:53:06.514Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:53:06.514Z",
+      "urls": [
+        "https://www.getquin.com/imprint/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://getquin.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://jobs.getquin.com/"
+    },
+    "example_role": {
+      "title": "Head of Growth (AI-first) (f/m/d)",
+      "evidence_url": "https://getquin.jobs.personio.de/job/1237455",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "getquin-direct",
+      "registry_company_id": "getquin",
+      "checked_at": "2026-12-25T11:53:06.514Z",
+      "board_size": 6,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "holidaypirates",
+    "name": "HolidayPirates GmbH",
+    "employer_type": "digital_services",
+    "official_website": "https://holidaypirates.group/",
+    "careers_url": "https://holidaypirates.group/careers",
+    "ats": "personio",
+    "board_identifier": "holidaypirates",
+    "board_url": "https://holidaypirates.jobs.personio.de/",
+    "endpoint": "https://holidaypirates.jobs.personio.de/xml?language=en",
+    "source_id": "holidaypirates-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://holidaypirates.group/careers",
+      "target": "https://holidaypirates.jobs.personio.de/?language=en",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:53:06.514Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:53:06.514Z",
+      "urls": [
+        "https://holidaypirates.group/imprint"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://holidaypirates.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Deutschland als Arbeitsort explizit in den Stellen. Kein pauschaler Stadtbezug.",
+      "url": "https://holidaypirates.group/careers"
+    },
+    "example_role": {
+      "title": "Content & Social Marketing Manager (m/f/d) – US Market",
+      "evidence_url": "https://holidaypirates.jobs.personio.de/job/2942965",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "holidaypirates-direct",
+      "registry_company_id": "holidaypirates",
+      "checked_at": "2026-12-25T11:53:06.514Z",
+      "board_size": 10,
+      "eligible_before_dedup": 5
+    }
+  },
+  {
+    "company_id": "mercanis",
+    "name": "Mercanis",
+    "employer_type": "saas",
+    "official_website": "https://www.mercanis.com/",
+    "careers_url": "https://www.mercanis.com/de/careers",
+    "ats": "personio",
+    "board_identifier": "mercanis",
+    "board_url": "https://mercanis.jobs.personio.de/",
+    "endpoint": "https://mercanis.jobs.personio.de/xml?language=en",
+    "source_id": "mercanis-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.mercanis.com/de/careers",
+      "target": "https://mercanis.jobs.personio.de/job/2417288?language=en",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:53:06.514Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:53:06.514Z",
+      "urls": [
+        "https://www.mercanis.com/de/imprint"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://mercanis.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://www.mercanis.com/de/careers"
+    },
+    "example_role": {
+      "title": "Field Marketing Manager (m/f/d)",
+      "evidence_url": "https://mercanis.jobs.personio.de/job/2932034",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "mercanis-direct",
+      "registry_company_id": "mercanis",
+      "checked_at": "2026-12-25T11:53:06.514Z",
+      "board_size": 18,
+      "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "feed-38ef46c53c2840f6",
+    "name": "7Learnings GmbH",
+    "employer_type": "saas",
+    "official_website": "https://7learnings.com/",
+    "careers_url": "https://7learnings.com/career/",
+    "ats": "personio",
+    "board_identifier": "7learnings",
+    "board_url": "https://7learnings.jobs.personio.de/",
+    "endpoint": "https://7learnings.jobs.personio.de/xml",
+    "source_id": "7learnings-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://7learnings.com/career/",
+      "target": "https://7learnings.jobs.personio.de/job/2819017?language=en",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:53:06.514Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:53:06.514Z",
+      "urls": [
+        "https://7learnings.com/legal-notice/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://7learnings.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://7learnings.com/career/"
+    },
+    "example_role": {
+      "title": "Growth Marketing Manager (m/f/d) - Berlin",
+      "evidence_url": "https://7learnings.jobs.personio.de/job/2921999",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "7learnings-direct",
+      "registry_company_id": "feed-38ef46c53c2840f6",
+      "checked_at": "2026-12-25T11:53:06.514Z",
+      "board_size": 3,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "n26",
+    "name": "N26",
+    "employer_type": "fintech",
+    "official_website": "https://n26.com/",
+    "careers_url": "https://n26.com/en-eu/careers",
+    "ats": "greenhouse",
+    "board_identifier": "n26",
+    "board_url": "https://job-boards.greenhouse.io/n26",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/n26/jobs?content=true",
+    "source_id": "n26-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://n26.com/en-eu/careers",
+      "target": "https://boards.greenhouse.io/embed/job_board/js?for=n26",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T11:53:06.514Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T11:53:06.514Z",
+      "urls": [
+        "https://n26.com/en-eu/imprint"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://boards-api.greenhouse.io/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://n26.com/en-eu/careers"
+    },
+    "example_role": {
+      "title": "Senior Product Marketing Manager",
+      "evidence_url": "https://n26.com/en-eu/careers/positions/8364836?gh_jid=8364836",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "n26-direct",
+      "registry_company_id": "n26",
+      "checked_at": "2026-12-25T11:53:06.514Z",
+      "board_size": 17,
+      "eligible_before_dedup": 1
+    }
   }
 ]

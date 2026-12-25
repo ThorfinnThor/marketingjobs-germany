@@ -4548,6 +4548,20 @@
   },
   {
     "id": "united-internet-html",
+    "withheld_job_ids": [
+      "I-1681",
+      "I-1731",
+      "SF-5865",
+      "SF-5867",
+      "SF-5875"
+    ],
+    "withheld_job_reasons": {
+      "I-1681": "Zwei Event-Positionen mit gemeinsamer Referenz, abweichenden Titeln und unterschiedlichen Aufgaben. Keine eindeutige Marketingstelle bestätigt.",
+      "I-1731": "Interne Mitarbeiterkommunikation im Intranet, kein Kundenmarketing.",
+      "SF-5865": "Ausbildungsplatz für Dialogmarketing.",
+      "SF-5867": "Ausbildungsplatz für Marketingkommunikation.",
+      "SF-5875": "Duales Studium."
+    },
     "company_id": "united-internet-group",
     "ats": "united-internet-html",
     "board_url": "https://www.united-internet.de/jobs-karriere/stellenangebote/",
@@ -4639,6 +4653,12 @@
   },
   {
     "id": "uzin-utz-native",
+    "withheld_job_ids": [
+      "561"
+    ],
+    "withheld_job_reasons": {
+      "561": "Aurea-CRM-Administration, Anwendersupport und Schnittstellen. Eigene Kampagnenverantwortung ist nicht belegt."
+    },
     "company_id": "uzin-utz",
     "ats": "employer-native",
     "detail_template": "uzin-native",
@@ -5181,9 +5201,9 @@
     "verified_at": "2026-10-28T10:38:39.480Z",
     "metadata_conflicts": {
       "1140": {
-        "date_posted": "2022-11-15",
-        "valid_through": "2022-11-14",
-        "reviewed_at": "2026-10-28T10:38:39.480Z",
+        "date_posted": "2026-11-15",
+        "valid_through": "2026-11-14",
+        "reviewed_at": "2026-12-25T11:41:33.000Z",
         "reason": "Exact inverted schema interval: expiry predates posting. Current own complete visible list explicitly advertises this role, with actual Ulm employment teaser and current application instructions. Ignore only this reviewed contradictory pair; dates remain null, coherent real deadlines remain effective."
       }
     }
@@ -6873,5 +6893,279 @@
     "robots_url": "https://jobs.rapunzel.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T11:34:39.609Z",
     "verified_at": "2026-12-25T11:34:39.609Z"
+  },
+  {
+    "id": "braun-feinwerktechnik-direct",
+    "company_id": "braun-feinwerktechnik",
+    "ats": "personio",
+    "board_identifier": "braun-feinwerktechnik-gmbh",
+    "board_url": "https://braun-feinwerktechnik-gmbh.jobs.personio.de/",
+    "endpoint": "https://braun-feinwerktechnik-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "braun-feinwerktechnik-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.braun-gmbh.com/karriere",
+      "target": "https://braun-feinwerktechnik-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T11:43:29.368Z",
+    "terms_reviewed_at": "2026-12-25T11:43:29.368Z",
+    "terms_urls": [
+      "https://www.braun-gmbh.com/agb",
+      "https://www.braun-gmbh.com/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://braun-feinwerktechnik-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T11:43:29.368Z",
+    "verified_at": "2026-12-25T11:43:29.368Z"
+  },
+  {
+    "id": "getquin-direct",
+    "company_id": "getquin",
+    "ats": "personio",
+    "board_identifier": "getquin",
+    "board_url": "https://getquin.jobs.personio.de/",
+    "endpoint": "https://getquin.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "getquin.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://jobs.getquin.com/",
+      "target": "https://getquin.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T11:53:06.514Z",
+    "terms_reviewed_at": "2026-12-25T11:53:06.514Z",
+    "terms_urls": [
+      "https://www.getquin.com/imprint/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://getquin.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T11:53:06.514Z",
+    "verified_at": "2026-12-25T11:53:06.514Z",
+    "language": "en",
+    "role_sections": {
+      "1237455": {
+        "tasks": "Was du tun wirst",
+        "profile": "Was wir suchen"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-25T11:53:06.514Z",
+      "urls": [
+        "https://getquin.jobs.personio.de/job/1237455"
+      ],
+      "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
+    }
+  },
+  {
+    "id": "holidaypirates-direct",
+    "company_id": "holidaypirates",
+    "ats": "personio",
+    "board_identifier": "holidaypirates",
+    "board_url": "https://holidaypirates.jobs.personio.de/",
+    "endpoint": "https://holidaypirates.jobs.personio.de/xml?language=en",
+    "allowed_hosts": [
+      "holidaypirates.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://holidaypirates.group/careers",
+      "target": "https://holidaypirates.jobs.personio.de/?language=en",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T11:53:06.514Z",
+    "terms_reviewed_at": "2026-12-25T11:53:06.514Z",
+    "terms_urls": [
+      "https://holidaypirates.group/imprint"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://holidaypirates.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T11:53:06.514Z",
+    "verified_at": "2026-12-25T11:53:06.514Z",
+    "language": "en",
+    "role_sections": {
+      "2820865": {
+        "tasks": "DUTIES ON DECK",
+        "profile": "YOUR TREASURE OF EXPERIENCE",
+        "remote_type": "Remote",
+        "remote_evidence": "Flexible working hours and a remote first company"
+      },
+      "2848917": {
+        "tasks": "DUTIES ON DECK",
+        "profile": "YOUR TREASURE OF EXPERIENCE",
+        "remote_type": "Remote",
+        "remote_evidence": "Flexible working hours and a remote first company"
+      },
+      "2870940": {
+        "tasks": "DUTIES ON DECK",
+        "profile": "YOUR TREASURE OF EXPERIENCE",
+        "remote_type": "Remote",
+        "remote_evidence": "Flexible working hours and a remote first company"
+      },
+      "2888409": {
+        "tasks": "DUTIES ON DECK",
+        "profile": "YOUR TREASURE OF EXPERIENCE",
+        "remote_type": "Remote",
+        "remote_evidence": "Flexible working hours and a remote first company"
+      },
+      "2942965": {
+        "tasks": "DUTIES ON DECK",
+        "profile": "YOUR TREASURE OF EXPERIENCE",
+        "remote_type": "Remote",
+        "remote_evidence": "Flexible working hours and a remote first company"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-25T11:53:06.514Z",
+      "urls": [
+        "https://holidaypirates.jobs.personio.de/job/2942965",
+        "https://holidaypirates.jobs.personio.de/job/2848917",
+        "https://holidaypirates.jobs.personio.de/job/2870940",
+        "https://holidaypirates.jobs.personio.de/job/2888409",
+        "https://holidaypirates.jobs.personio.de/job/2820865"
+      ],
+      "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
+    }
+  },
+  {
+    "id": "mercanis-direct",
+    "company_id": "mercanis",
+    "ats": "personio",
+    "board_identifier": "mercanis",
+    "board_url": "https://mercanis.jobs.personio.de/",
+    "endpoint": "https://mercanis.jobs.personio.de/xml?language=en",
+    "allowed_hosts": [
+      "mercanis.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.mercanis.com/de/careers",
+      "target": "https://mercanis.jobs.personio.de/job/2417288?language=en",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T11:53:06.514Z",
+    "terms_reviewed_at": "2026-12-25T11:53:06.514Z",
+    "terms_urls": [
+      "https://www.mercanis.com/de/imprint"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://mercanis.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T11:53:06.514Z",
+    "verified_at": "2026-12-25T11:53:06.514Z",
+    "language": "en",
+    "role_sections": {
+      "2750492": {
+        "tasks": "Your Responsibilities on this role",
+        "profile": "Role requirements"
+      },
+      "2932034": {
+        "tasks": "Your Responsibilities on this role",
+        "profile": "Role requirements"
+      },
+      "2946153": {
+        "tasks": "Your Responsibilities on this role",
+        "profile": "Role requirements"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-25T11:53:06.514Z",
+      "urls": [
+        "https://mercanis.jobs.personio.de/job/2932034",
+        "https://mercanis.jobs.personio.de/job/2750492",
+        "https://mercanis.jobs.personio.de/job/2946153"
+      ],
+      "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
+    }
+  },
+  {
+    "id": "7learnings-direct",
+    "company_id": "feed-38ef46c53c2840f6",
+    "ats": "personio",
+    "board_identifier": "7learnings",
+    "board_url": "https://7learnings.jobs.personio.de/",
+    "endpoint": "https://7learnings.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "7learnings.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://7learnings.com/career/",
+      "target": "https://7learnings.jobs.personio.de/job/2819017?language=en",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T11:53:06.514Z",
+    "terms_reviewed_at": "2026-12-25T11:53:06.514Z",
+    "terms_urls": [
+      "https://7learnings.com/legal-notice/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://7learnings.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T11:53:06.514Z",
+    "verified_at": "2026-12-25T11:53:06.514Z",
+    "language": "de",
+    "role_sections": {
+      "2921999": {
+        "tasks": "Deine Aufgaben bei uns",
+        "profile": "Das bringst du mit"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-25T11:53:06.514Z",
+      "urls": [
+        "https://7learnings.jobs.personio.de/job/2921999"
+      ],
+      "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
+    }
+  },
+  {
+    "id": "n26-direct",
+    "company_id": "n26",
+    "ats": "greenhouse",
+    "board_identifier": "n26",
+    "board_url": "https://job-boards.greenhouse.io/n26",
+    "endpoint": "https://boards-api.greenhouse.io/v1/boards/n26/jobs?content=true",
+    "allowed_hosts": [
+      "boards-api.greenhouse.io",
+      "job-boards.greenhouse.io",
+      "n26.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://n26.com/en-eu/careers",
+      "target": "https://boards.greenhouse.io/embed/job_board/js?for=n26",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T11:53:06.514Z",
+    "terms_reviewed_at": "2026-12-25T11:53:06.514Z",
+    "terms_urls": [
+      "https://n26.com/en-eu/imprint"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://boards-api.greenhouse.io/robots.txt",
+    "robots_reviewed_at": "2026-12-25T11:53:06.514Z",
+    "verified_at": "2026-12-25T11:53:06.514Z"
   }
 ]

@@ -16,7 +16,10 @@ export function parseEmployerList(html,source){
   if(!html.includes('card card-job ')||!text(html).includes('Jobportal')||!html.includes('</html>'))fail('UZIN: vollständige Stellenliste fehlt');
   jobs=[...html.matchAll(/<a\b[^>]*href="(\/karriere\/jobportal\/detail\/(\d+)\/[^"?#]+)"[^>]*>\s*<h3[^>]*>([\s\S]*?)<\/h3>/g)].map(m=>raw(m[2],m[3],m[1],source));
   const pages=[...html.matchAll(/class="page-link" href="(\/karriere\/jobportal\/(\d+))"/g)];
-  if(!jobs.length||!pages.length||pages.some(m=>Number(m[2])>5))fail('UZIN: neue/leere Pagination prüfen');
+  const singlePage=jobs.length<10&&jobs.length===(html.match(/class="card card-job /g)||[]).length&&
+    html.includes('data-job-not-found hidden')&&html.includes('Zum internationalen Jobportal')&&
+    !/page-link|pagination|rel="next"|mehr laden|\/karriere\/jobportal\/\d+/i.test(html);
+  if(!jobs.length||(!pages.length&&!singlePage)||pages.some(m=>Number(m[2])>5))fail('UZIN: neue/leere Pagination prüfen');
   return {jobs,pages:[...new Set(pages.filter(m=>m[2]!=='1').map(m=>url(m[1],source)))]};
  }else if(type==='seeberger-native'){
   if(!html.includes('jobs__list__job__link')||!html.includes('</html>'))fail('Seeberger: vollständige Stellenliste fehlt');
@@ -34,7 +37,9 @@ export function parseEmployerList(html,source){
  }else if(type==='diehl-marketing'){
   const count=text(html).match(/Es wurden (\d+) Jobs gefunden/),anchors=[...html.matchAll(/<a\b[^>]*href="([^"?#]*\/vacancies\/[^"?#]+)"[^>]*>([\s\S]*?)<\/a>/g)];
   if(!count||anchors.length!==Number(count[1])||Number(count[1])>30||/href="\?p=/.test(html))fail('Diehl: unvollständige gefilterte Marketingliste');
-  jobs=anchors.map(m=>{const title=m[2].match(/<h3[^>]*>([\s\S]*?)<\/h3>/)?.[1],posted=text(m[2].match(/<p class="date">([\s\S]*?)<\/p>/)?.[1]||'');return raw(m[1].split('/').at(-1),title,m[1],source,{date_posted:date(posted)});});
+  jobs=anchors.map(m=>{const title=m[2].match(/<h3[^>]*>([\s\S]*?)<\/h3>/)?.[1],posted=text(m[2].match(/<p class="date">([\s\S]*?)<\/p>/)?.[1]||'');
+   const city=text(m[2].match(/<div class="city">([\s\S]*?)<\/div>/)?.[1]||'');
+   return raw(m[1].split('/').at(-1),title,m[1],source,{date_posted:date(posted),listing_city:city});});
  }else if(type==='ehg-native'){
   const count=html.match(/id="results-count-value">(\d+)<\/span>/),anchors=[...html.matchAll(/<a\s+class="job-offer"\s+href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
   if(!count||Number(count[1])!==anchors.length)fail('EHG: unvollständige Stellenliste');
@@ -62,13 +67,18 @@ export function parseEmployerDetail(body,j,source){
  if(type==='uzin-native'){
   const place=body.match(/<th[^>]*>Standort<\/th>\s*<td>([\s\S]*?)<\/td>/)?.[1];if(!place||!text(place).includes('Deutschland'))fail('UZIN: konkreter Arbeitsplatz fehlt');
   const city=text(place).match(/\b\d{5}\s+([^\n]+)/)?.[1],deadline=t.match(/Bewerbungsschluss:\s*(\d{2}\.\d{2}\.\d{4})/)?.[1];if(!city)fail('UZIN: Stadt fehlt');
+  if(j.id==='561'&&/CRM PROJEKTMANAGER/i.test(title)){
+   if(city!=='Ulm'||!t.includes('Administration, Betreuung und Weiterentwicklung des Aurea CRM-Systems')||!source.withheld_job_ids?.includes(j.id))fail('UZIN: administrative CRM-Stelle erneut prüfen');
+   return {...j,description:sections(t,/Ihre Aufgaben & Verantwortlichkeiten/i,/Ihre Kernkompetenzen/i,/Darauf können Sie sich freuen/i),locations:[{city,country:'DE'}],employment_type:'Teilzeit'};
+  }
   return {...j,description:sections(t,/Deine Aufgaben & Verantwortlichkeiten\s*:/i,/Deine Kernkompetenzen\s*:/i,/Darauf kannst Du dich freuen\s*:/i),locations:[{label:city,city,country:'DE'}],employment_type:/Werkstudent/i.test(title)?'Werkstudent':null,valid_through:date(deadline)};
  }
  if(type==='diehl-marketing'){
-  const city=text(body.match(/Land\/Standort[\s\S]{0,2000}?<[^>]*>(Laupheim)<\//)?.[1]||'');
-  // The current filtered list and this explicit job's sidebar agree on Laupheim.
-  if(j.id!=='werkstudent-m-w-d-marketing-mediengestaltung'||!city)fail('Diehl: neue Marketing-Vorlage/Arbeitsort prüfen');
-  return {...j,description:sections(t,/Das sind deine Aufgaben\s*:/i,/Das bringst du mit\s*:/i,/Wir möchten dich ermutigen|Land\/Standort/i),locations:[{label:city,city,country:'DE'}],employment_type:'Werkstudent',remote_type:/Arbeitsmodus\s*Hybrides Arbeiten/.test(t)?'Hybrid':null};
+  const city=text(body.match(/Land\/Standort<\/strong>\s*<span>([^<]+)<\/span>/)?.[1]||'');
+  const canonical=body.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
+  if(!city||city!==j.listing_city||canonical!==j.url||!t.includes('Jetzt bewerben')||
+    !/Funktionsbereich\s*Marketing\/Public Relations/i.test(t)||!/Werkstudent/i.test(title))fail('Diehl: neue Marketing-Vorlage/Arbeitsort prüfen');
+  return {...j,description:sections(t,/Das sind deine Aufgaben\s*:/i,/Das bringst du mit\s*:/i,/Wir möchten dich ermutigen|Land\/Standort/i),locations:[{label:city,city,country:'DE',...(city==='Röthenbach a.d. Pegnitz'?{region:'Bayern'}:{})}],employment_type:'Werkstudent',remote_type:/Arbeitsmodus\s*Hybrides Arbeiten/.test(t)?'Hybrid':null};
  }
  if(type==='ehg-native'){
   if(j.id!=='3677294'||!t.includes('Leutkirch im Allgäu'))fail('EHG: neue Marketing-Vorlage/Arbeitsort prüfen');

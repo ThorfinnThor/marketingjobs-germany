@@ -26,12 +26,15 @@ export function parsePersonio(xml,source) {
       /full/i.test(schedule)&&/\bteilzeit\b/i.test(title)||/part/i.test(schedule)&&/\bvollzeit\b/i.test(title);
     const employment_type=student&&intern?null:student?'Werkstudent':/intern/i.test(employment)?'Praktikum':/working.?student|werkstudent/i.test(employment)?'Werkstudent':mixedSchedule?null:/part.?time/i.test(schedule)?'Teilzeit':/full.?time/i.test(schedule)?'Vollzeit':/freelanc/i.test(employment)?'Freelance':null;
     const roleOffices=[office,...others].filter(Boolean);
+    // Employer-reviewed remote benefit must still occur in this posting.
+    const remoteDE=sections?.remote_type==='Remote'&&roleOffices.includes('Germany')&&
+      sections.remote_evidence&&parts.some(p=>p.value.includes(sections.remote_evidence));
     if(sections?.remote_type==='Hybrid'&&!roleOffices.some(p=>!/^(?:remote|home ?office)$/i.test(p)))throw new Error('Personio: Hybrid ohne konkreten Arbeitsort');
     const hybrid=sections?.remote_type==='Hybrid'&&sections.hybrid_evidence&&parts.some(p=>p.value.includes(sections.hybrid_evidence));
     return {id,title,locations:roleOffices.filter(p=>!(sections?.remote_type==='Hybrid'&&/^(?:remote|home ?office)$/i.test(p))).map(label=>({label})),description:descriptions,
       ...(source.position_aliases?.[id]?{position_id:source.position_aliases[id]}:{}),
-      employment_type,remote_type:sections?.remote_type==='Hybrid'?(hybrid?'Hybrid':null):(/\bremote\b/i.test(office)||/remote in (?:DE\b|germany|deutschland)/i.test(title)?'Remote':/hybrid/i.test(office)?'Hybrid':null),
-      eligible_countries:/remote[^\n]{0,25}(?:germany|deutschland|\bDE\b)|(?:germany|deutschland)[\s,(-]*remote/i.test(office+'\n'+title)?['DE']:[],
+      employment_type,remote_type:remoteDE?'Remote':sections?.remote_type==='Hybrid'?(hybrid?'Hybrid':null):(/\bremote\b/i.test(office)||/remote in (?:DE\b|germany|deutschland)/i.test(title)?'Remote':/hybrid/i.test(office)?'Hybrid':null),
+      eligible_countries:remoteDE||/remote[^\n]{0,25}(?:germany|deutschland|\bDE\b)|(?:germany|deutschland)[\s,(-]*remote/i.test(office+'\n'+title)?['DE']:[],
       // createdAt is an ATS creation date, not necessarily the publication date.
       date_posted:field(block,'publishedAt')||null,
       valid_through:field(block,'validThrough')||null,

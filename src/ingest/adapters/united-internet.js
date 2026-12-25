@@ -9,6 +9,15 @@ export function parseUnitedBoard(html,source){
     const field=icon=>plain(block.match(new RegExp(`<i class="[^"\\n]*fa-${icon}"></i>([\\s\\S]*?)</div>`))?.[1]);
     const id=field('hashtag'),city=field('map-marker-alt'),url=new URL(href,source.board_url);
     if(!id||!title||!city||url.origin!==new URL(source.board_url).origin)throw new Error('United Internet: Position ohne Pflichtangaben');
+    // Two IONOS event postings share a reference but differ in title, scope
+    // and location. Quarantine this reviewed pair without combining locations.
+    const native=url.pathname.match(/stellenangebot\/(?:[a-z]+-)?(\d+)-/i)?.[1];
+    if(id==='I-1681'&&source.withheld_job_ids?.includes(id)){
+      const expected={'5027358101':'Event Manager (w/m/d)','5027317101':'Event Marketing Manager (w/m/d)'};
+      if(expected[native]!==title)throw new Error('United Internet: geänderte Event-Referenz');
+      if(!jobs.has(id)||native==='5027317101')jobs.set(id,{id,title,description:'',locations:[city],url:url.href,detail_native_id:native});
+      continue;
+    }
     const previous=jobs.get(id);
     if(previous){if(keyText(previous.title).replace(/[^a-z0-9]/g,'')!==keyText(title).replace(/[^a-z0-9]/g,''))throw new Error('United Internet: widersprüchliche Referenz');previous.locations.push(city);continue;}
     jobs.set(id,{id,title,description:'',locations:[city],url:url.href,detail_native_id:url.pathname.match(/stellenangebot\/(?:[a-z]+-)?(\d+)-/i)?.[1],employment_type:field('clock')||null});

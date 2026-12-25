@@ -57,26 +57,44 @@ export function parseShopDirect(html,s){
 export function parseLandig(html,s){
  if(!html.includes('</html>')||!plain(html).includes('Aktuelle Stellenangebote')||/class="[^"]*(?:page-numbers|pagination-next)/.test(html))fail('Landig: vollständige native Liste fehlt');
  const cards=[...html.matchAll(/<a class="jobs-item"([^>]*)>([\s\S]*?)<\/a>/g)];
- if(!cards.length||cards.length!==(html.match(/<a class="jobs-item"/g)||[]).length||cards.length!==(html.match(/"@type":"JobPosting"/g)||[]).length)fail('Landig: Karten/JobPosting-Anzahl widersprüchlich');
+ const embedded=(html.match(/"@type"\s*:\s*"JobPosting"/g)||[]).length;
+ const separate=!embedded&&html.includes('<div class="jobs-container">')&&!html.includes('JobPosting');
+ if(!cards.length||cards.length!==(html.match(/<a class="jobs-item"/g)||[]).length||(!separate&&cards.length!==embedded))fail('Landig: Karten/JobPosting-Anzahl widersprüchlich');
  return unique(cards.map(m=>{const href=m[1].match(/href="([^"]+)"/)?.[1],id=href?.match(/\/job-detail\/(\d+)\/[^/]+\/$/)?.[1],title=m[1].match(/data-title="([^"]+)"/)?.[1],r=base(id,title,href,s),j=schema(m[2]);
+  if(separate){
+   if(!m[1].includes('data-occupation-category=')||!plain(m[2]).replace(/\s+/g,' ').includes(r.title))fail('Landig: sichtbare Stellenkarte unvollständig');
+   return r;
+  }
+  return landigFields(j,r);
+ }));
+}
+export function parseLandigDetail(html,r,s){
+ const canonical=html.match(/<link[^>]*rel="canonical"[^>]*href="([^"]+)"/)?.[1],j=schema(html);
+ if(!html.includes('</html>')||!canonical||url(canonical,s)!==r.url||j?.['@id']!==r.url+'#jobposting'||
+   String(j?.identifier?.value)!==r.id||plain(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1])!==r.title||
+   !plain(html).includes('Jetzt online bewerben'))fail('Landig: aktuelle Detailidentität fehlt');
+ return landigFields(j,r);
+}
+function landigFields(j,r){
   if(!j||plain(j.title)!==r.title||plain(j.hiringOrganization?.name)!=='Landig + Lava GmbH & Co. KG')fail('Landig: strukturierte Kartenidentität fehlt');
   if(!candidate(r.title))return r;
   const body=plain(j.description),tasks=section(body,/Deine Aufgaben/i,/Dein Profil/i),profile=section(body,/Dein Profil/i,/Wer wir sind/i),a=j.jobLocation?.address;
   if(!a?.addressLocality||a.addressCountry!=='DE')fail('Landig: tatsächlicher Arbeitsplatz fehlt');
   return{...r,description:'Deine Aufgaben:\n'+tasks+'\nDein Profil:\n'+profile,locations:[{label:a.addressLocality,city:a.addressLocality,region:a.addressRegion,country:'DE'}],employment_type:arr(j.employmentType).includes('FULL_TIME')?'Vollzeit':null,remote_type:/Home-Office teilweise möglich/.test(body)?'Hybrid':null,date_posted:j.datePosted||null,valid_through:j.validThrough||null};
- }));
 }
 export function parseCompassioList(html,s){
- if(!html.includes('</html>')||!html.includes('<div class="results">')||!html.includes('row footer')||/<a[^>]*class="[^"]*(?:page-numbers|next page-numbers)|<div class="compassio-pagination"/.test(html))fail('compassio: vollständige native Liste fehlt');
+ const count=html.match(/<h2>\s*<span>(\d+) Stellen<\/span>\s*gefunden<\/h2>/)?.[1];
+ if(!html.includes('</html>')||!html.includes('<div class="results">')||!(html.includes('row footer')||count&&html.includes('<footer class="site-footer">'))||/<a[^>]*class="[^"]*(?:page-numbers|next page-numbers)|<div class="compassio-pagination"/.test(html))fail('compassio: vollständige native Liste fehlt');
  const cards=[...html.matchAll(/<a class="srow"[^>]*data="([^"]+)"[^>]*href="([^"]+)"[^>]*>([\s\S]*?)<\/a>/g)];
- if(!cards.length||cards.length!==(html.match(/<a class="srow"/g)||[]).length)fail('compassio: abgeschnittene Stellenliste');
+ if(!cards.length||count&&cards.length!==Number(count)||cards.length!==(html.match(/<a class="srow"/g)||[]).length)fail('compassio: abgeschnittene Stellenliste');
  return unique(cards.map(m=>{const id=m[1].match(/_(\d+-\d+-\d+)$/)?.[1],href=url(m[2],s);if(new URL(href).pathname.replace(/\/$/,'')!=='/stellen/'+m[1])fail('compassio: URL/Stellen-ID widersprüchlich');return base(id,m[3].match(/<h3[^>]*>([\s\S]*?)<\/h3>/)?.[1],href,s);}));
 }
 export function parseCompassioDetail(html,r,s){
  const j=schema(html),title=plain(html.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1]||''),canonical=html.match(/rel="canonical"[^>]*href="([^"]+)"/)?.[1];
  if(!j||plain(j.title)!==r.title||title!==r.title||!canonical||url(canonical,s).replace(/\/$/,'')!==r.url.replace(/\/$/,'')||!plain(html).includes('JETZT ONLINE BEWERBEN'))fail('compassio: aktuelle Detailidentität fehlt');
  const a=j.jobLocation?.address;if(!a?.addressLocality||a.addressCountry!=='DE')fail('compassio: konkreter deutscher Arbeitsplatz fehlt');
- const body=plain(html),tasks=section(body,/Das erwartet dich bei uns\. Deine Aufgaben\./i,/Das bist du\. Deine Qualifikation\./i),profile=section(body,/Das bist du\. Deine Qualifikation\./i,/Klingt nach deinem nächsten Karriereschritt/i);
+ const body=plain(html).replace(/\s+/g,' '),qualifications=/Das bist du\. Deine Qualifikation\.|Das bringst du mit/i;
+ const tasks=section(body,/Das erwartet dich bei uns\. Deine Aufgaben\./i,qualifications),profile=section(body,qualifications,/Klingt nach deinem nächsten Karriereschritt/i);
  // The schema has a repeated placeholder ID (1234567) and a render date.
  // Neither establishes an opening identity or its original publication date.
  return{...r,url:url(canonical,s),description:'Deine Aufgaben:\n'+tasks+'\nDein Profil:\n'+profile,locations:[{label:a.addressLocality,city:a.addressLocality,country:'DE'}],employment_type:arr(j.employmentType).includes('FULL_TIME')?'Vollzeit':null,remote_type:/Hybrides Arbeiten/.test(body)?'Hybrid':null,date_posted:null,valid_through:j.validThrough||null};
@@ -144,7 +162,7 @@ export async function fetchCommerce(s,client,first,robots,previous,now){
   if(reusableDetail(previous,r,s.id,now)){reused_ids.push(r.id);detail_cache[r.id]=previous.detail_cache[r.id];continue;}
   let endpoint=r.url;if(type==='decathlon-public'){const u=new URL(decathlonApi+'/'+r.position_id);u.search=new URLSearchParams({domainName:'joinus.decathlon-karriere.de',locale:'de_DE',external:'0',withJsonld:'1',preview:'0',...(r.detail_address?{addressId:r.detail_address}:{})});endpoint=u.href;}
   await robots(s,endpoint);let response;try{response=await client.get(endpoint,{hosts:s.allowed_hosts});}catch(e){if(e.message==='HTTP 410'){r.closed=true;continue;}throw e;}
-  jobs[i]=type==='decathlon-public'?parseDecathlonDetail(JSON.parse(response.body),r,s):type==='motor-native'?parseMotorDetail(response.body,r,s):type==='carnegiea-native'?parseCarnegieaDetail(response.body,r,s):type==='zwick-native'?parseZwickDetail(response.body,r,s):type==='compassio-native'?parseCompassioDetail(response.body,r,s):parseMetzlerDetail(response.body,r,s);detail_cache[r.id]={fingerprint:hash(r),verified_at:now};
+  jobs[i]=type==='decathlon-public'?parseDecathlonDetail(JSON.parse(response.body),r,s):type==='motor-native'?parseMotorDetail(response.body,r,s):type==='carnegiea-native'?parseCarnegieaDetail(response.body,r,s):type==='zwick-native'?parseZwickDetail(response.body,r,s):type==='landig-native'?parseLandigDetail(response.body,r,s):type==='compassio-native'?parseCompassioDetail(response.body,r,s):parseMetzlerDetail(response.body,r,s);detail_cache[r.id]={fingerprint:hash(r),verified_at:now};
  }
  return{status:'complete',jobs:jobs.filter(j=>!training(j.title)&&!reused_ids.includes(j.id)),observed_ids,reused_ids,detail_cache,raw_count,etag:null,last_modified:null};
 }

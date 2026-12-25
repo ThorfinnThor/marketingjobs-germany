@@ -71,6 +71,25 @@ export function parseRegionalList(html,source){
       return [row(title,href,source,{id:slugify(href)})];
     });
     if(!jobs.length||!plain(html).includes('Offene Stellenangebote'))throw new PartialError('Provitex: Stellenliste fehlt');
+  }else if(template==='mihalca-native'&&html.includes('<details class="job"')){
+    const cards=elements(html,'details',tag=>tag.startsWith('<details class="job"'));
+    const total=plain(html).match(/(\d+) von (\d+) Stellen/);
+    if(!total||total[1]!==total[2]||cards.length!==Number(total[1]))throw new PartialError('Mihalca: unvollständige Stellenliste');
+    jobs=cards.map(card=>{
+      const title=plain(card.match(/<h3>([\s\S]*?)<\/h3>/)?.[1]);
+      const application=card.match(/href="(\/bewerbung\/\?stelle=([a-z0-9-]+))"/);
+      if(!application||!title)throw new PartialError('Mihalca: Stellenidentität fehlt');
+      // Retain historical identities across the employer's CMS migration.
+      const key=application[2],id=({'content-marketing':'heading-3113362','ki-manager':'heading-2ba903d'})[key]||key;
+      const raw=row(title,source.board_url,source,{id,apply_url:new URL(application[1],source.board_url).href});
+      if(!shouldFetchMarketingDetail(title))return raw;
+      const body=plain(card);
+      if(!card.includes('data-ort="ulm"')||!card.includes('data-zeit="vollzeit"')||!body.includes('Ulm Vollzeit')||
+         !(key==='content-marketing'&&title==='Content Creator & Marketing Manager (m/w/d)'||
+           key==='ki-manager'&&source.withheld_job_ids?.includes(id)))throw new PartialError('Mihalca: neue Marketingrolle prüfen');
+      const description=bounded(body,/Wir suchen zum nächstmöglichen Zeitpunkt|Deine Aufgaben/i,/Was wir bieten/i);
+      return {...raw,description:'Deine Aufgaben:\n'+description.replace(/Was wir suchen/i,'Dein Profil'),locations:[{city:'Ulm',country:'DE'}],employment_type:'Vollzeit'};
+    });
   }else if(template==='mihalca-native'){
     const headings=[...html.matchAll(/<h2[^>]*>([\s\S]*?)<\/h2>/g)].filter(m=>/\(m\/w\/d\)/.test(plain(m[1])));
     if(!headings.length||!plain(html).includes('Unsere Stellenanzeigen'))throw new PartialError('Mihalca: Stellenliste fehlt');
@@ -86,11 +105,32 @@ export function parseRegionalList(html,source){
   }else if(template==='lucent-schema'){
     const data=schema(html),list=data.find(j=>j['@type']==='ItemList');
     const count=plain(html).match(/Aktuell (\d+) offene Positionen/i)?.[1];
-    if(!list||!Array.isArray(list.itemListElement)||Number(count)!==list.itemListElement.length||list.itemListElement.some((j,i)=>j.position!==i+1))throw new PartialError('Lucent: vollständige Stellenliste fehlt');
+    if(!list||!Array.isArray(list.itemListElement)||!count||list.itemListElement.some((j,i)=>j.position!==i+1))throw new PartialError('Lucent: vollständige Stellenliste fehlt');
+    const filled=new Set(),hybrid=new Set();
+    if(Number(count)!==list.itemListElement.length||html.includes('Plätze aktuell vergeben')){
+      // The list also links to filled jobs accepting speculative applications.
+      const cards=[...html.matchAll(/<a [^>]+href="(\/karriere\/[^"]+)"[^>]*>([\s\S]*?)<\/a>/g)].filter(m=>plain(m[2]).includes('Zur Stelle'));
+      if(cards.length!==list.itemListElement.length||new Set(cards.map(m=>m[1])).size!==cards.length)throw new PartialError('Lucent: Stellenkarten unvollständig');
+      for(const [,path,card]of cards){
+        const href=new URL(path,source.board_url).href,item=list.itemListElement.find(e=>e.url===href);
+        const body=plain(card);
+        if(!item||!body.startsWith(item.name))throw new PartialError('Lucent: abweichende Kartenidentität');
+        if(body.includes('Plätze aktuell vergeben'))filled.add(href);
+        if(/· Hybrid\s/.test(body))hybrid.add(href);
+      }
+      if(cards.length-filled.size!==Number(count)||data.filter(j=>j['@type']==='JobPosting').length!==Number(count))throw new PartialError('Lucent: widersprüchlicher Besetzungsstatus');
+    }
     jobs=list.itemListElement.map(item=>{
       const entry=item.item||item,raw=row(entry.name||entry.title,entry.url,source),j=data.find(j=>j['@type']==='JobPosting'&&(j.url===raw.url||plain(j.title)===raw.title));
-      if(j)return structured(j,raw);
-      if(shouldFetchMarketingDetail(raw.title))throw new PartialError('Lucent: Marketing-Anzeige ohne strukturierte Detailangaben');
+      if(filled.has(raw.url)){
+        if(j)throw new PartialError('Lucent: besetzte Position enthält JobPosting');
+        return {...raw,closed:true};
+      }
+      if(j){
+        if(j.url&&j.url!==raw.url)throw new PartialError('Lucent: abweichende Detail-URL');
+        return {...structured(j,raw),...(hybrid.has(raw.url)?{remote_type:'Hybrid'}:{}),...(/Werkstudent/i.test(raw.title)?{employment_type:'Werkstudent'}:{})};
+      }
+      if(filled.size||shouldFetchMarketingDetail(raw.title))throw new PartialError('Lucent: Marketing-Anzeige ohne strukturierte Detailangaben');
       return raw;
     });
   }else if(template==='unitex-accordion'){
@@ -200,7 +240,7 @@ export function parseRegionalDetail(html,raw,source){
 export async function fetchRegional(source,client,first,checkRobots,previous,now){
   const jobs=parseRegionalList(first.body,source),observed_ids=jobs.map(j=>String(j.id)),reused_ids=[],detail_cache={};
   for(let i=0;i<jobs.length;i++){
-    const raw=jobs[i];if(raw.description||!shouldFetchMarketingDetail(raw.title))continue;
+    const raw=jobs[i];if(raw.closed||raw.description||!shouldFetchMarketingDetail(raw.title))continue;
     const fingerprint=hash(raw);
     if(reusableDetail(previous,raw,source.id,now)){reused_ids.push(String(raw.id));detail_cache[raw.id]=previous.detail_cache[raw.id];continue;}
     await checkRobots(source,raw.url);
