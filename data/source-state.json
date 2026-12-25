@@ -7473,6 +7473,34 @@
     "last_modified": null,
     "error": null
   },
+  "carbmee-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T21:01:56.973Z",
+    "last_success": "2026-12-25T21:01:56.973Z",
+    "complete_snapshot": true,
+    "raw_count": 14,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2761890",
+      "2717004",
+      "2804085",
+      "2804084",
+      "2917346",
+      "2893377",
+      "2869049",
+      "2869861",
+      "2871855",
+      "2556443",
+      "2893317",
+      "2893375",
+      "2637699",
+      "2869874"
+    ],
+    "processing_version": "1e4eff4345a4a31a36f324817fcaf541595abb09774bf7640fba3f06f33c818a",
+    "etag": "\"e722b72699c55b00094be0725bf27591\"",
+    "last_modified": null,
+    "error": null
+  },
   "carbyte-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T17:39:56.619Z",
@@ -7672,6 +7700,33 @@
     ],
     "processing_version": "9685a6094073262d9a1c7ae255ff44adf0b644700b9256c926c28f4ce388b1d3",
     "etag": "W/\"f643c162f2e9ef63311b6c25f85dcf11\"",
+    "last_modified": null,
+    "error": null
+  },
+  "carvia-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T21:01:56.973Z",
+    "last_success": "2026-12-25T21:01:56.973Z",
+    "complete_snapshot": true,
+    "raw_count": 13,
+    "accepted_count": 2,
+    "observed_ids": [
+      "2565744",
+      "2935403",
+      "2931559",
+      "2518254",
+      "1185896",
+      "2946209",
+      "2711739",
+      "2662704",
+      "2649446",
+      "2934921",
+      "2940304",
+      "2940311",
+      "2649466"
+    ],
+    "processing_version": "ba0fe4ac6e102b5bf3e1ad1b37a097af8e4d73a0667dd77f7ff3f9d5516e379b",
+    "etag": "\"9a9839adc57082752e877b53cbb98b55\"",
     "last_modified": null,
     "error": null
   },
@@ -15257,6 +15312,26 @@
     "last_modified": null,
     "error": null
   },
+  "kranus-health-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T21:01:56.973Z",
+    "last_success": "2026-12-25T21:01:56.973Z",
+    "complete_snapshot": true,
+    "raw_count": 6,
+    "accepted_count": 0,
+    "observed_ids": [
+      "2611106",
+      "2331530",
+      "2615778",
+      "2550830",
+      "2793809",
+      "2898429"
+    ],
+    "processing_version": "f60fa318de103a8dfd547c22cafa593d32ef9a5c4837d1eeeaf7c6c8fe8a76c0",
+    "etag": "\"dc6b5c3dd643c073ba55009bafab2041\"",
+    "last_modified": null,
+    "error": null
+  },
   "kreativkarussell-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T17:39:56.619Z",
@@ -16201,6 +16276,27 @@
     ],
     "processing_version": "9f5beed6f6858170605aa4f490491fc1eac5f5bfe195bb6593a9ceee73af4aa4",
     "etag": "\"f31aa28534678ee3ca2e3acd80e92871\"",
+    "last_modified": null,
+    "error": null
+  },
+  "marketplace-amplifier-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T21:01:56.973Z",
+    "last_success": "2026-12-25T21:01:56.973Z",
+    "complete_snapshot": true,
+    "raw_count": 7,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2750936",
+      "2711249",
+      "2711308",
+      "2817294",
+      "2921453",
+      "2866904",
+      "2919295"
+    ],
+    "processing_version": "1929b43240a7e6955ed4ff5eecbfd9702649089cb52b9f8591f0c74103c0047d",
+    "etag": "\"80d9008dd550cb5e4f1152ea3b44f497\"",
     "last_modified": null,
     "error": null
   },
@@ -23970,6 +24066,27 @@
     ],
     "processing_version": "9755718957b7250177bd4798745e2e0971bd197e078717ac4947fb1a3d70f1a1",
     "etag": "W/\"job-board:b624d94a0c6513e1dc22d2e775f49634c63db939aeb6a13aa912c42ea8b6c8c0\"",
+    "last_modified": null,
+    "error": null
+  },
+  "talentrocket-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T21:01:56.973Z",
+    "last_success": "2026-12-25T21:01:56.973Z",
+    "complete_snapshot": true,
+    "raw_count": 7,
+    "accepted_count": 2,
+    "observed_ids": [
+      "2713616",
+      "2617760",
+      "2786433",
+      "2920289",
+      "2867394",
+      "2913820",
+      "2875051"
+    ],
+    "processing_version": "14fed9bbb2b0fcf222dbcd04d0a925cab147f006b4300a60c80b3caddbef6545",
+    "etag": "\"27acaef8eb7447da63f36ecec1c3b0dd\"",
     "last_modified": null,
     "error": null
   },

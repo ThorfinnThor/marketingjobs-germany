@@ -39292,5 +39292,271 @@
       "board_size": 1,
       "eligible_before_dedup": 0
     }
+  },
+  {
+    "company_id": "carvia",
+    "name": "CarVia GmbH",
+    "employer_type": "mobility",
+    "official_website": "https://www.carvia.de/",
+    "careers_url": "https://www.carvia.de/jobangebote",
+    "ats": "personio",
+    "board_identifier": "carvia-gmbh",
+    "board_url": "https://carvia-gmbh.jobs.personio.de/",
+    "endpoint": "https://carvia-gmbh.jobs.personio.de/xml",
+    "source_id": "carvia-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.carvia.de/jobangebote",
+      "target": "https://carvia-gmbh.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T21:01:56.690Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T21:01:56.690Z",
+      "urls": [
+        "https://www.carvia.de/impressum",
+        "https://www.carvia.de/agb"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Official CarVia /jobangebote embeds the matching Personio tenant. Terms on prohibited activities relate to car rental. Import only vacancy facts from the public XML. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://carvia-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://www.carvia.de/jobangebote"
+    },
+    "example_role": {
+      "title": "Director of Marketing (m/w/d)",
+      "evidence_url": "https://carvia-gmbh.jobs.personio.de/job/2935403",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "carvia-direct",
+      "registry_company_id": "carvia",
+      "checked_at": "2026-12-25T21:01:56.690Z",
+      "board_size": 13,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "kranus-health",
+    "name": "Kranus Health GmbH",
+    "employer_type": "digital_health",
+    "official_website": "https://www.kranushealth.com/",
+    "careers_url": "https://www.kranushealth.com/de/ueber-kranus/karriere/",
+    "ats": "personio",
+    "board_identifier": "kranus-health-gmbh",
+    "board_url": "https://kranus-health-gmbh.jobs.personio.de/",
+    "endpoint": "https://kranus-health-gmbh.jobs.personio.de/xml",
+    "source_id": "kranus-health-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.kranushealth.com/de/ueber-kranus/karriere/",
+      "target": "https://kranus-health-gmbh.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T21:01:56.690Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T21:01:56.690Z",
+      "urls": [
+        "https://www.kranushealth.com/de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Employer web content and images remain excluded. Factual vacancy metadata only, via employer-enabled structured Personio XML on a separate domain. No HTML fallback. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://kranus-health-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München und Berlin",
+      "url": "https://www.kranushealth.com/de/ueber-kranus/karriere/"
+    },
+    "example_role": {
+      "title": "Patient Success & Care Manager (all gender)",
+      "evidence_url": "https://kranus-health-gmbh.jobs.personio.de/job/2331530",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "kranus-health-direct",
+      "registry_company_id": "kranus-health",
+      "checked_at": "2026-12-25T21:01:56.690Z",
+      "board_size": 6,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "feed-1d6283572ee2e67a",
+    "name": "Carbmee GmbH",
+    "employer_type": "saas",
+    "official_website": "https://www.carbmee.com/",
+    "careers_url": "https://www.carbmee.com/career",
+    "ats": "personio",
+    "board_identifier": "carbmee",
+    "board_url": "https://carbmee.jobs.personio.com/",
+    "endpoint": "https://carbmee.jobs.personio.com/xml?language=en",
+    "source_id": "carbmee-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.carbmee.com/career",
+      "target": "https://carbmee.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T21:01:56.690Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T21:01:56.690Z",
+      "urls": [
+        "https://www.carbmee.com/imprint"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Employer web content and images remain excluded. Factual vacancy metadata only, via employer-enabled structured Personio XML on a separate domain. No HTML fallback. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://carbmee.jobs.personio.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München und Berlin",
+      "url": "https://www.carbmee.com/career"
+    },
+    "example_role": {
+      "title": "AI Growth Marketer (m/w/d) | German & English | carbmee",
+      "evidence_url": "https://carbmee.jobs.personio.com/job/2917346",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "carbmee-direct",
+      "registry_company_id": "feed-1d6283572ee2e67a",
+      "checked_at": "2026-12-25T21:01:56.690Z",
+      "board_size": 14,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "talentrocket",
+    "name": "TalentRocket GmbH",
+    "employer_type": "legaltech",
+    "official_website": "https://www.talentrocket.de/",
+    "careers_url": "https://www.talentrocket.de/karriere--informationen",
+    "ats": "personio",
+    "board_identifier": "talentrocket",
+    "board_url": "https://talentrocket.jobs.personio.de/",
+    "endpoint": "https://talentrocket.jobs.personio.de/xml",
+    "source_id": "talentrocket-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.talentrocket.de/karriere--informationen",
+      "target": "https://talentrocket.jobs.personio.de/?language=",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T21:01:56.690Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T21:01:56.690Z",
+      "urls": [
+        "https://www.talentrocket.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Own employer career link and tenant only, expressly excluding all third party vacancies on the recruiting platform. Factual metadata from the public Personio XML. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://talentrocket.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://www.talentrocket.de/karriere--informationen"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager (m/w/d)",
+      "evidence_url": "https://talentrocket.jobs.personio.de/job/2920289",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "talentrocket-direct",
+      "registry_company_id": "talentrocket",
+      "checked_at": "2026-12-25T21:01:56.690Z",
+      "board_size": 7,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "marketplace-amplifier",
+    "name": "Marketplace Amplifier GmbH",
+    "employer_type": "ecommerce",
+    "official_website": "https://www.marketplace-amplifier.de/",
+    "careers_url": "https://www.marketplace-amplifier.de/karriere",
+    "ats": "personio",
+    "board_identifier": "marketplaceamplifier-gmbh",
+    "board_url": "https://marketplaceamplifier-gmbh.jobs.personio.de/",
+    "endpoint": "https://marketplaceamplifier-gmbh.jobs.personio.de/xml",
+    "source_id": "marketplace-amplifier-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.marketplace-amplifier.de/karriere",
+      "target": "https://marketplaceamplifier-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T21:01:56.690Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T21:01:56.690Z",
+      "urls": [
+        "https://www.marketplace-amplifier.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Employer web content and images remain excluded. Factual vacancy metadata only, via employer-enabled structured Personio XML on a separate domain. No HTML fallback. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://marketplaceamplifier-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ober-Ramstadt",
+      "url": "https://www.marketplace-amplifier.de/karriere"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager (m/w/d) Marketplaces / Retail Media Manager (m/w/d)",
+      "evidence_url": "https://marketplaceamplifier-gmbh.jobs.personio.de/job/2921453",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "marketplace-amplifier-direct",
+      "registry_company_id": "marketplace-amplifier",
+      "checked_at": "2026-12-25T21:01:56.690Z",
+      "board_size": 7,
+      "eligible_before_dedup": 1
+    }
   }
 ]

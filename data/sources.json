@@ -20547,5 +20547,262 @@
     "robots_reviewed_at": "2026-12-25T20:57:06.660Z",
     "verified_at": "2026-12-25T20:57:06.660Z",
     "discovery_only": true
+  },
+  {
+    "id": "carvia-direct",
+    "company_id": "carvia",
+    "ats": "personio",
+    "board_identifier": "carvia-gmbh",
+    "board_url": "https://carvia-gmbh.jobs.personio.de/",
+    "endpoint": "https://carvia-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "carvia-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.carvia.de/jobangebote",
+      "target": "https://carvia-gmbh.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T21:01:56.690Z",
+    "terms_reviewed_at": "2026-12-25T21:01:56.690Z",
+    "terms_urls": [
+      "https://www.carvia.de/impressum",
+      "https://www.carvia.de/agb"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Official CarVia /jobangebote embeds the matching Personio tenant. Terms on prohibited activities relate to car rental. Import only vacancy facts from the public XML. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://carvia-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T21:01:56.690Z",
+    "verified_at": "2026-12-25T21:01:56.690Z",
+    "role_sections": {
+      "2935403": {
+        "tasks": "DEINE AUFGABEN BEI UNS",
+        "profile": "SO ÜBERZEUGST DU"
+      },
+      "2946209": {
+        "tasks": "DEINE AUFGABEN BEI UNS",
+        "profile": "SO ÜBERZEUGST DU"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-25T21:01:56.690Z",
+      "urls": [
+        "https://carvia-gmbh.jobs.personio.de/job/2565744",
+        "https://carvia-gmbh.jobs.personio.de/job/2935403",
+        "https://carvia-gmbh.jobs.personio.de/job/2931559",
+        "https://carvia-gmbh.jobs.personio.de/job/2518254",
+        "https://carvia-gmbh.jobs.personio.de/job/1185896",
+        "https://carvia-gmbh.jobs.personio.de/job/2946209",
+        "https://carvia-gmbh.jobs.personio.de/job/2711739",
+        "https://carvia-gmbh.jobs.personio.de/job/2662704",
+        "https://carvia-gmbh.jobs.personio.de/job/2649446",
+        "https://carvia-gmbh.jobs.personio.de/job/2934921",
+        "https://carvia-gmbh.jobs.personio.de/job/2940304",
+        "https://carvia-gmbh.jobs.personio.de/job/2940311",
+        "https://carvia-gmbh.jobs.personio.de/job/2649466"
+      ],
+      "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
+    }
+  },
+  {
+    "id": "kranus-health-direct",
+    "company_id": "kranus-health",
+    "ats": "personio",
+    "board_identifier": "kranus-health-gmbh",
+    "board_url": "https://kranus-health-gmbh.jobs.personio.de/",
+    "endpoint": "https://kranus-health-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "kranus-health-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.kranushealth.com/de/ueber-kranus/karriere/",
+      "target": "https://kranus-health-gmbh.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T21:01:56.690Z",
+    "terms_reviewed_at": "2026-12-25T21:01:56.690Z",
+    "terms_urls": [
+      "https://www.kranushealth.com/de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Employer web content and images remain excluded. Factual vacancy metadata only, via employer-enabled structured Personio XML on a separate domain. No HTML fallback. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://kranus-health-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T21:01:56.690Z",
+    "verified_at": "2026-12-25T21:01:56.690Z"
+  },
+  {
+    "id": "carbmee-direct",
+    "company_id": "feed-1d6283572ee2e67a",
+    "ats": "personio",
+    "board_identifier": "carbmee",
+    "board_url": "https://carbmee.jobs.personio.com/",
+    "endpoint": "https://carbmee.jobs.personio.com/xml?language=en",
+    "allowed_hosts": [
+      "carbmee.jobs.personio.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.carbmee.com/career",
+      "target": "https://carbmee.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T21:01:56.690Z",
+    "terms_reviewed_at": "2026-12-25T21:01:56.690Z",
+    "terms_urls": [
+      "https://www.carbmee.com/imprint"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Employer web content and images remain excluded. Factual vacancy metadata only, via employer-enabled structured Personio XML on a separate domain. No HTML fallback. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://carbmee.jobs.personio.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T21:01:56.690Z",
+    "verified_at": "2026-12-25T21:01:56.690Z",
+    "role_sections": {
+      "2917346": {
+        "tasks": "Your tasks",
+        "profile": "Your profile",
+        "remote_type": "Hybrid",
+        "hybrid_evidence": "3 days/week in our Munich office"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-25T21:01:56.690Z",
+      "urls": [
+        "https://carbmee.jobs.personio.com/job/2761890",
+        "https://carbmee.jobs.personio.com/job/2717004",
+        "https://carbmee.jobs.personio.com/job/2804085",
+        "https://carbmee.jobs.personio.com/job/2804084",
+        "https://carbmee.jobs.personio.com/job/2917346",
+        "https://carbmee.jobs.personio.com/job/2893377",
+        "https://carbmee.jobs.personio.com/job/2869049",
+        "https://carbmee.jobs.personio.com/job/2869861",
+        "https://carbmee.jobs.personio.com/job/2871855",
+        "https://carbmee.jobs.personio.com/job/2556443",
+        "https://carbmee.jobs.personio.com/job/2893317",
+        "https://carbmee.jobs.personio.com/job/2893375",
+        "https://carbmee.jobs.personio.com/job/2637699",
+        "https://carbmee.jobs.personio.com/job/2869874"
+      ],
+      "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
+    }
+  },
+  {
+    "id": "talentrocket-direct",
+    "company_id": "talentrocket",
+    "ats": "personio",
+    "board_identifier": "talentrocket",
+    "board_url": "https://talentrocket.jobs.personio.de/",
+    "endpoint": "https://talentrocket.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "talentrocket.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.talentrocket.de/karriere--informationen",
+      "target": "https://talentrocket.jobs.personio.de/?language=",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T21:01:56.690Z",
+    "terms_reviewed_at": "2026-12-25T21:01:56.690Z",
+    "terms_urls": [
+      "https://www.talentrocket.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Own employer career link and tenant only, expressly excluding all third party vacancies on the recruiting platform. Factual metadata from the public Personio XML. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://talentrocket.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T21:01:56.690Z",
+    "verified_at": "2026-12-25T21:01:56.690Z",
+    "role_sections": {
+      "2875051": {
+        "tasks": "Deine Aufgabe bei uns",
+        "profile": "Das beschreibt dich"
+      },
+      "2920289": {
+        "tasks": "Deine Aufgabe bei uns",
+        "profile": "Das beschreibt dich"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-25T21:01:56.690Z",
+      "urls": [
+        "https://talentrocket.jobs.personio.de/job/2713616",
+        "https://talentrocket.jobs.personio.de/job/2617760",
+        "https://talentrocket.jobs.personio.de/job/2786433",
+        "https://talentrocket.jobs.personio.de/job/2920289",
+        "https://talentrocket.jobs.personio.de/job/2867394",
+        "https://talentrocket.jobs.personio.de/job/2913820",
+        "https://talentrocket.jobs.personio.de/job/2875051"
+      ],
+      "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
+    }
+  },
+  {
+    "id": "marketplace-amplifier-direct",
+    "company_id": "marketplace-amplifier",
+    "ats": "personio",
+    "board_identifier": "marketplaceamplifier-gmbh",
+    "board_url": "https://marketplaceamplifier-gmbh.jobs.personio.de/",
+    "endpoint": "https://marketplaceamplifier-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "marketplaceamplifier-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.marketplace-amplifier.de/karriere",
+      "target": "https://marketplaceamplifier-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T21:01:56.690Z",
+    "terms_reviewed_at": "2026-12-25T21:01:56.690Z",
+    "terms_urls": [
+      "https://www.marketplace-amplifier.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Employer web content and images remain excluded. Factual vacancy metadata only, via employer-enabled structured Personio XML on a separate domain. No HTML fallback. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://marketplaceamplifier-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T21:01:56.690Z",
+    "verified_at": "2026-12-25T21:01:56.690Z",
+    "role_sections": {
+      "2921453": {
+        "tasks": "Deine Aufgaben",
+        "profile": "Dein Profil",
+        "remote_type": "Hybrid",
+        "hybrid_evidence": "bis zu 85% remote"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-25T21:01:56.690Z",
+      "urls": [
+        "https://marketplaceamplifier-gmbh.jobs.personio.de/job/2750936",
+        "https://marketplaceamplifier-gmbh.jobs.personio.de/job/2711249",
+        "https://marketplaceamplifier-gmbh.jobs.personio.de/job/2711308",
+        "https://marketplaceamplifier-gmbh.jobs.personio.de/job/2817294",
+        "https://marketplaceamplifier-gmbh.jobs.personio.de/job/2921453",
+        "https://marketplaceamplifier-gmbh.jobs.personio.de/job/2866904",
+        "https://marketplaceamplifier-gmbh.jobs.personio.de/job/2919295"
+      ],
+      "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
+    }
   }
 ]
