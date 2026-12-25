@@ -4,48 +4,37 @@ Die Laufzeitmessungen stammen vom 25.12.2026. Die historischen Preisbeispiele
 vom 27.10.2026 sind keine Prüfung der Cloudflare- oder GitHub-Rechnung.
 
 Die App speichert ihre geprüften Jobs, Firmen und Quellen als JSON-Snapshots im
-privaten GitHub-Repository. GitHub Actions importiert täglich um 03:17, 06:17, 09:17, 12:17, 15:17, 18:17 und 21:17 UTC jeweils eine eigene Quellengruppe,
+privaten GitHub-Repository. GitHub Actions importiert täglich um 00:17, 03:17, 06:17, 09:17, 12:17, 15:17, 18:17 und 21:17 UTC jeweils eine eigene Quellengruppe,
 prüft und versioniert Änderungen und baut vollständige HTML-Seiten sowie einen
 kleinen JSON-Suchindex. Cloudflare veröffentlicht ausschließlich `dist/` als
 Workers Static Assets, ohne Worker-Script, SSR, Datenbank oder Storage-Bindings.
 
 ## Cloudflare
 
-Für statische Asset-Abrufe gelten laut aktueller Dokumentation kostenlose,
-unbegrenzte Requests und keine zusätzlichen Gebühren für Asset-Speicher.
-Es sind weder R2, D1 noch KV notwendig oder aktiviert. Die Cloudflare-Kosten für
-diese zusätzliche statische App sind daher im beschriebenen Aufbau 0 USD.
+Laut [Cloudflare](https://developers.cloudflare.com/workers/static-assets/billing-and-limitations/) sind Abrufe statischer Assets kostenlos und unbegrenzt.
+Der Atlas benötigt weiterhin weder R2, D1 noch KV. Es gibt keine zusätzliche Datenbank und keine separate Buchung für JSON-Speicher.
 Das sagt nichts über andere kostenpflichtige Dienste im selben Konto aus.
 
-Die Free-Grenzen liegen bei 20.000 Dateien pro Worker-Version und 25 MiB pro
-Datei. Der aktuelle Build liegt weit darunter; gemessene Dateianzahl und Bytes
-stehen in `employer-onboarding-2026-12-25-r4-measurements.json`. Bei stark wachsender Stellenzahl wird die
-Dateianzahl geprüft; das Suchindex-Budget von 500 KB gzip wird bereits im Build
-erzwungen. JSON-Dateien zählen als statische Assets ebenso wie HTML und CSS.
+Die [Grenzen im Free-Tarif](https://developers.cloudflare.com/workers/platform/limits/) liegen bei 20.000 Dateien pro Worker-Version und 25 MiB pro Datei.
+Der [gemessene Build](employer-onboarding-2026-12-25-r5-measurements.json) umfasst 4.330 Dateien. Die größte ist 919.629 Byte groß. Das Budget für den Suchindex liegt bei 500.000 Byte gzip. Das aktuelle Ergebnis beträgt 84.045 Byte.
 
 ## GitHub Actions
 
-Im [vierten Messlauf am 25.12.2026](employer-onboarding-2026-12-25-r4.md)
-verarbeiteten sieben lokale Importe 558 fällige Quellen von 624. Alle antworteten
-erfolgreich. 64 leere Listen waren noch nicht fällig. Jobicy und Arbeitnow wurden
-innerhalb ihres Aktualisierungsintervalls kein zweites Mal abgerufen.
-Die Messung umfasste 1.617 Abrufe in 596,319 Sekunden. Die 10 anschließend
-ergänzten Quellen benötigten beim erfolgreichen Erstimport separat 36 Abrufe in
-20,974 Sekunden.
+Im [fünften Messlauf am 25.12.2026](employer-onboarding-2026-12-25-r5.md)
+verarbeiteten die acht lokalen Einzelmessungen alle 588 fälligen Quellen von 653.
+64 leere Listen und eine frische Quelle waren noch nicht fällig. Insgesamt gab es
+1.811 Anfragen in 641,452 Sekunden. Das entspricht hochgerechnet 320,73 Minuten
+reiner Importzeit bei 30 täglichen Durchläufen. Die 19 Konzernquellen beanspruchten
+davon 56,8 Sekunden pro Durchlauf oder hochgerechnet 28,4 Minuten im Monat.
 
-Die reine Importzeit ergibt hochgerechnet 298,16 Minuten in 30 Tagen.
-Mit einem täglichen Zuschlag in Höhe der gemessenen späteren Erstimporte
-wären es 308,65 Minuten. Das ist eine Projektion. Ein vollständiger
-Arbeitnow-Durchlauf, rotierende leere Portale und Cacheänderungen können die
-Dauer verändern.
-
-Die 11 Code-Veröffentlichungen dieser Runde benötigten im Median
-28 Sekunden für die Prüfung ohne Import und 32 Sekunden für die Veröffentlichung.
-Für die Projektion wird je Gruppe die Importzeit um die mediane Prüfzeit erhöht.
-Hinzu kommt jeweils ein Deploy-Job. Mit minutengenauer Aufrundung pro Job
-ergeben sich 690 Runner-Minuten pro 30 Tage. Separat entfallen bei gleicher
-Rundung 22 Minuten auf diese 11 Code-Veröffentlichungen, fünf auf einen
-veralteten geplanten Lauf und fünf auf dessen manuelle Wiederholung.
+Fünf erfolgreiche GitHub-Läufe mit Code-Änderungen ergaben im Median
+33 Sekunden für die Prüfung ohne Import und 29 Sekunden für das Deployment.
+Für die Projektion wird je Gruppe die gemessene Importzeit um diese 33 Sekunden erhöht.
+Dazu kommt je ein eigener Deployment-Job. Mit [Aufrundung pro Job](https://docs.github.com/en/billing/reference/actions-runner-pricing)
+ergeben sich 27 Runner-Minuten pro Tag und **810 Minuten für 240 geplante Läufe in 30 Tagen**.
+Die fünf Code-Veröffentlichungen dieser Runde ergeben separat zusammen zehn gerundete Minuten.
+Das ist eine Modellrechnung aus lokalen Importen und beobachteten Workflow-Laufzeiten. Umfang,
+Fehler, Cachezustand, weitere Code-Deployments und Laufzeiten auf GitHub können abweichen.
 
 Die tatsächliche Abrechnung, verbleibende Freikontingente und weitere
 PR-Läufe sind hierin nicht geprüft. Die Werte sind keine Kostengarantie.

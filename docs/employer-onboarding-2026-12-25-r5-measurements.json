@@ -1,0 +1,285 @@
+{
+  "baseline": "bb18d27",
+  "release": "2cd203e",
+  "live_at": "2026-12-25T22:43:26.562Z",
+  "hash": "3385755c588daab59f4c0d95c1a7539d7209eb7343b42e5f5eb5f62d1c5b3236",
+  "before": {
+    "jobs": 1022,
+    "employers": 515,
+    "south": 458,
+    "ulm_stuttgart": 101,
+    "munich": 242,
+    "specialist": 506,
+    "performance": 135,
+    "growth": 26,
+    "crm": 54,
+    "paid_media": 22,
+    "Ulm": 25,
+    "Neu-Ulm": 8,
+    "Biberach an der Riß": 2,
+    "Ehingen (Donau)": 0,
+    "Stuttgart": 40,
+    "München": 214,
+    "Wernau": 0
+  },
+  "current": {
+    "jobs": 1083,
+    "employers": 533,
+    "south": 517,
+    "ulm_stuttgart": 128,
+    "munich": 255,
+    "specialist": 525,
+    "performance": 137,
+    "growth": 26,
+    "crm": 58,
+    "paid_media": 24,
+    "Ulm": 27,
+    "Neu-Ulm": 8,
+    "Biberach an der Riß": 3,
+    "Ehingen (Donau)": 1,
+    "Stuttgart": 61,
+    "München": 227,
+    "Wernau": 1
+  },
+  "added": {
+    "jobs": 61,
+    "employers": 18,
+    "south": 59,
+    "ulm_stuttgart": 27,
+    "munich": 13,
+    "specialist": 19,
+    "performance": 2,
+    "growth": 0,
+    "crm": 4,
+    "paid_media": 2,
+    "Ulm": 2,
+    "Neu-Ulm": 0,
+    "Biberach an der Riß": 1,
+    "Ehingen (Donau)": 1,
+    "Stuttgart": 21,
+    "München": 13,
+    "Wernau": 1
+  },
+  "removed": 0,
+  "new_employers": {
+    "E. Breuninger GmbH & Co.": 7,
+    "Mercedes-Benz AG": 9,
+    "Liebherr-Hausgeräte Ochsenhausen GmbH": 1,
+    "Bosch Thermotechnik GmbH": 1,
+    "Dr. Ing. h.c. F. Porsche AG": 4,
+    "Bosch Rexroth AG": 1,
+    "Liebherr-Werk Ehingen GmbH": 1,
+    "Daimler Truck AG": 1,
+    "BMW Group": 12,
+    "Liebherr-Electronics and Drives GmbH": 1,
+    "BESTSECRET": 1,
+    "PUMA SE": 11,
+    "Robert Bosch GmbH": 2,
+    "BSH Hausgeräte GmbH": 1,
+    "Schwarz Corporate Solutions": 3,
+    "dm-drogerie markt GmbH + Co. KG": 3,
+    "Liebherr-Rostock GmbH": 1,
+    "Porsche Leipzig GmbH": 1
+  },
+  "seniority": {
+    "unknown": 8,
+    "Praktikum": 37,
+    "Lead": 3,
+    "Werkstudent": 5,
+    "Senior": 6,
+    "Leitung": 2
+  },
+  "role": {
+    "seo-organic": 3,
+    "crm-lifecycle": 4,
+    "paid-media": 2,
+    "digital-marketing": 5,
+    "cro-experimentation": 2,
+    "performance-marketing": 2,
+    "marketing-management": 22,
+    "social-media-marketing": 10,
+    "content-marketing": 3,
+    "brand-marketing": 5,
+    "influencer-marketing": 2,
+    "email-automation": 1
+  },
+  "added_profiles": 25,
+  "evaluated_profiles": 47,
+  "deferred_profiles": 22,
+  "sources": {
+    "before": 634,
+    "current": 653,
+    "new": 19,
+    "discovery_only": 5,
+    "curated_only": 3
+  },
+  "daily_measurements": [
+    {
+      "group": "employers",
+      "configured": 79,
+      "attempted": 69,
+      "successful": 69,
+      "failed": 0,
+      "skipped_empty": 10,
+      "skipped_fresh": 0,
+      "requests": 281,
+      "duration_ms": 190588,
+      "start": "2026-12-25T22:26:48.970Z"
+    },
+    {
+      "group": "networks",
+      "configured": 134,
+      "attempted": 109,
+      "successful": 109,
+      "failed": 0,
+      "skipped_empty": 25,
+      "skipped_fresh": 0,
+      "requests": 258,
+      "duration_ms": 72518,
+      "start": "2026-12-25T22:29:59.569Z"
+    },
+    {
+      "group": "regional",
+      "configured": 64,
+      "attempted": 63,
+      "successful": 63,
+      "failed": 0,
+      "skipped_empty": 1,
+      "skipped_fresh": 0,
+      "requests": 270,
+      "duration_ms": 78191,
+      "start": "2026-12-25T22:31:12.096Z"
+    },
+    {
+      "group": "platforms",
+      "configured": 109,
+      "attempted": 98,
+      "successful": 98,
+      "failed": 0,
+      "skipped_empty": 11,
+      "skipped_fresh": 0,
+      "requests": 196,
+      "duration_ms": 37915,
+      "start": "2026-12-25T22:32:30.300Z"
+    },
+    {
+      "group": "platforms-mz",
+      "configured": 90,
+      "attempted": 82,
+      "successful": 82,
+      "failed": 0,
+      "skipped_empty": 8,
+      "skipped_fresh": 0,
+      "requests": 164,
+      "duration_ms": 31725,
+      "start": "2026-12-25T22:33:08.225Z"
+    },
+    {
+      "group": "additional",
+      "configured": 123,
+      "attempted": 114,
+      "successful": 114,
+      "failed": 0,
+      "skipped_empty": 9,
+      "skipped_fresh": 0,
+      "requests": 261,
+      "duration_ms": 56001,
+      "start": "2026-12-25T22:33:39.954Z"
+    },
+    {
+      "group": "discovery",
+      "configured": 35,
+      "attempted": 34,
+      "successful": 34,
+      "failed": 0,
+      "skipped_empty": 0,
+      "skipped_fresh": 1,
+      "requests": 226,
+      "duration_ms": 117714,
+      "start": "2026-12-25T22:34:35.978Z"
+    },
+    {
+      "group": "corporate",
+      "configured": 19,
+      "attempted": 19,
+      "successful": 19,
+      "failed": 0,
+      "skipped_empty": 0,
+      "skipped_fresh": 0,
+      "requests": 155,
+      "duration_ms": 56800,
+      "start": "2026-12-25T22:39:27.611Z"
+    }
+  ],
+  "total": {
+    "requests": 1811,
+    "duration_ms": 641452,
+    "attempted": 588,
+    "successful": 588,
+    "failed": 0,
+    "skipped_empty": 64,
+    "skipped_fresh": 1
+  },
+  "push_jobs_seconds": [
+    {
+      "id": 51854731690,
+      "snapshot": 24,
+      "deploy": 30
+    },
+    {
+      "id": 51856044503,
+      "snapshot": 33,
+      "deploy": 28
+    },
+    {
+      "id": 51857142824,
+      "snapshot": 34,
+      "deploy": 31
+    },
+    {
+      "id": 51858063769,
+      "snapshot": 34,
+      "deploy": 29
+    },
+    {
+      "id": 51859019467,
+      "snapshot": 25,
+      "deploy": 28
+    }
+  ],
+  "projection": {
+    "days": 30,
+    "median_snapshot_seconds": 33,
+    "median_deploy_seconds": 29,
+    "rounded_runner_minutes": 810,
+    "code_push_minutes_separate": 10
+  },
+  "tests": 398,
+  "build": {
+    "public_hash": "3385755c588daab59f4c0d95c1a7539d7209eb7343b42e5f5eb5f62d1c5b3236",
+    "snapshot": "c72ac1c2134c1a54",
+    "pages": 4319,
+    "active_jobs": 1083,
+    "companies": 533,
+    "build_ms": 4405
+  },
+  "assets": {
+    "initial_js_gzip_bytes": 5295,
+    "search_index_gzip_bytes": 84045,
+    "css_gzip_bytes": 5424,
+    "js_limit_bytes": 80000,
+    "index_limit_bytes": 500000,
+    "files": 4330,
+    "bytes": 21778492,
+    "largest": 919629
+  },
+  "live_check": {
+    "start": "2026-12-25T22:42:57.337Z",
+    "finish": "2026-12-25T22:45:28.991Z",
+    "hash": "3385755c588daab59f4c0d95c1a7539d7209eb7343b42e5f5eb5f62d1c5b3236",
+    "total": 1083,
+    "confirmed": 1083,
+    "failed": [],
+    "dupes": []
+  }
+}

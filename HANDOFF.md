@@ -1,14 +1,14 @@
 # Current handoff
 
-## Vierte Veröffentlichung vom 25.12.2026
+## Fünfte Veröffentlichung vom 25.12.2026
 
-[1.022 aktive Stellen bei 515 Arbeitgebern](https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/). Gegenüber 909 Stellen sind 114 neu hinzugekommen. Eine alte Remote-Dublette entfiel, zwei bisherige Partneranzeigen haben jetzt direkte Arbeitgeberquellen. Der Bestand wuchs netto um 113 Stellen und 65 einstellende Firmen.
+[1.083 aktive Stellen bei 533 Arbeitgebern](https://marketingjob-atlas-de.shuu9599.workers.dev/jobs/). Hinzugekommen sind 61 Stellen bei 18 neuen Arbeitgebern, davon 59 Stellen in Bayern und Baden-Württemberg. 21 entfallen auf Stuttgart, 13 auf München, zwei auf Ulm und je eine auf Biberach und Ehingen.
 
-104 zusätzliche Quellen, davon 25 mit Bezug zu Ulm, der Alb, Günzburg oder dem Raum Biberach. Sieben neue Stellen in Ulm, Neu-Ulm, Langenau und Blaubeuren. Insgesamt 458 Stellen in Bayern oder Baden-Württemberg, 101 im Filter Ulm/Stuttgart und 242 im Raum München.
+Die 653 aktiven Quellen verteilen sich auf acht tägliche Gruppen. Die neue Gruppe `corporate` startet um 00:17 UTC. Von 19 neuen Quellen suchen elf automatisch nach passenden Stellen. Drei prüfen die vier bekannten Bosch-Anzeigen. Fünf melden mögliche Treffer ausschließlich zur internen Prüfung. Die separate BSH-Suche findet neue Stellen automatisch.
 
-Die 634 aktiven Quellen verteilen sich auf sieben tägliche Gruppen. Alle neuen Quellen werden auch ohne Treffer täglich geprüft. 18 neue Arbeitgeberlisten melden mögliche Stellen nur zur manuellen Prüfung. Je Import gelten 300 Abrufe und acht Minuten. Verifizierte Betreiberangaben bleiben offen.
+Alle 1.083 Detailseiten wurden live geprüft. 398 Tests bestanden. Je Import gelten 300 Abrufe und acht Minuten. Verifizierte Betreiberangaben bleiben offen.
 
-[Prüfbericht](docs/employer-onboarding-2026-12-25-r4.md) · [Cloudflare-Veröffentlichung](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/51850220428) · [Vorheriger Stand](docs/employer-onboarding-2026-12-25-r3.md)
+[Prüfbericht](docs/employer-onboarding-2026-12-25-r5.md) · [Cloudflare-Veröffentlichung](https://github.com/ThorfinnThor/marketingjobs-germany/actions/runs/51859019467) · [Vorheriger Stand](docs/employer-onboarding-2026-12-25-r4.md)
 
 ## Frühere Stände
 
