@@ -6,12 +6,14 @@
 const networks=new Set(['personio-html','ashby','greenhouse','softgarden']);
 const regional=new Set(['native-approved','bite-public']);
 const schedules=new Map([
+  ['17 0 * * *','corporate'],
   ['17 3 * * *','platforms'],['17 6 * * *','platforms-mz'],
   ['17 9 * * *','networks'],
   ['17 12 * * *','discovery'],
   ['17 15 * * *','employers'],['17 18 * * *','additional'],['17 21 * * *','regional']
 ]);
 export function dailyGroup({ats,detail_template,board_identifier}){
+  if(ats==='native-approved'&&['mercedes-de','porsche-de','daimler-truck-de','bosch-postings'].includes(detail_template))return 'corporate';
   if(ats==='bite-public'&&board_identifier==='werdich'||
      ats==='native-approved'&&detail_template==='swabia-watch'&&
        ['aurivus','aristaflow','blautalbau','uldo','hirsch-finningen','day4solutions',

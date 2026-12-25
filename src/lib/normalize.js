@@ -3,6 +3,13 @@ import { classify, extractSkills, seniority, categories } from './taxonomy.js';
 import { locations, germanyEligible, explicitGermanRemote } from './geo.js';
 
 export function normalizeJob(raw, source, now = new Date().toISOString()) {
+  if(raw.corporate_entity){
+    const entities=source.detail_template==='porsche-de'?['porsche-ag','porsche-leipzig']:
+      source.detail_template==='daimler-truck-de'?['daimler-truck','daimler-buses']:[];
+    if(source.ats!=='native-approved'||source.company_id!==entities[0]||!entities.includes(raw.corporate_entity))
+      throw new Error('Ungeprüfte Konzerngesellschaft');
+    source={...source,company_id:raw.corporate_entity};
+  }
   if(raw.verified_agency){
     const ajaska=source.detail_template==='agency-south'&&source.company_id==='ajaska';
     if((source.detail_template!=='fischerappelt-group'&&!ajaska)||!Object.hasOwn(source.agency_companies||{},raw.verified_agency))

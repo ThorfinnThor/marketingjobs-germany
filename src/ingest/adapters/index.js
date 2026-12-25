@@ -2,6 +2,9 @@ import {fetchDfa,fetchHensoldt} from './donau-marketing.js';
 import {fetchMahle} from './mahle.js';
 import {fetchSouthAgency,langenauJobs,alpJobs,karlsruheJobs} from './south-agencies.js';
 import {fetchHws} from './hws.js';
+import {fetchMercedes} from './mercedes.js';
+import {fetchAutomotive} from './automotive.js';
+import {fetchBosch} from './bosch.js';
 import {fetchMediaJobs} from './media-jobs.js';
 import {fetchEyes} from './eyes-more.js';
 import {fetchInnovationsregion} from './innovationsregion.js';
@@ -53,6 +56,7 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   // provenance is checked on onboarding; don't fetch the home page every day.
   if(source.ats==='regional-commerce'&&source.detail_template==='decathlon-public')return fetchCommerce(source,client,null,checkRobots,previous,now);
   const headers={};
+  if(source.ats==='native-approved'&&source.detail_template==='bosch-postings')return fetchBosch(source,client,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='aplantis-positions')return fetchAplantis(source,client,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='schapfenmuehle-posting')return fetchMill(source,client);
   const completeFeed=source.ats==='native-approved'&&['bergzeit-feed','rapunzel-feed','axians-feed','gruma-feed','pfeiffer-feed'].includes(source.detail_template);
@@ -60,6 +64,8 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   if(!detailBoard&&previous.complete_snapshot && previous.etag) headers['if-none-match']=previous.etag;
   else if(!detailBoard&&previous.complete_snapshot && previous.last_modified) headers['if-modified-since']=previous.last_modified;
   const response=await client.get(source.endpoint,{hosts:source.allowed_hosts,headers});
+  if(source.ats==='native-approved'&&source.detail_template==='mercedes-de')return fetchMercedes(source,client,response,checkRobots);
+  if(source.ats==='native-approved'&&['porsche-de','daimler-truck-de'].includes(source.detail_template))return fetchAutomotive(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='retail-media-de')return fetchMarketingSearch(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='mahle-de')return fetchMahle(source,client,response,checkRobots);
   if(source.ats==='yubhub-api')return fetchYubhub(source,client,response,checkRobots,now);

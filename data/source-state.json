@@ -7085,6 +7085,46 @@
       }
     }
   },
+  "bosch-native-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:02:51.874Z",
+    "last_success": "2026-12-25T22:02:51.874Z",
+    "complete_snapshot": true,
+    "raw_count": 2,
+    "accepted_count": 2,
+    "observed_ids": [
+      "744000168536169",
+      "744000161777040"
+    ],
+    "processing_version": "d895174777298f4fbb7f5f1979c137805a87a9e5142eaadd81efc214265f918b",
+    "error": null
+  },
+  "bosch-rexroth-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:02:51.874Z",
+    "last_success": "2026-12-25T22:02:51.874Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 1,
+    "observed_ids": [
+      "744000167887890"
+    ],
+    "processing_version": "650a2f107eb217826457a7c784d0f7384faaadae637fd3eace4bcdaf5c44b17e",
+    "error": null
+  },
+  "bosch-thermotechnik-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:02:51.874Z",
+    "last_success": "2026-12-25T22:02:51.874Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 1,
+    "observed_ids": [
+      "744000163690467"
+    ],
+    "processing_version": "1305bb65eb507e0b1277a23b139eef0315b3c56ef7f72476f19a8bb879e46262",
+    "error": null
+  },
   "boutique-agency-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:13:09.508Z",
@@ -9127,6 +9167,19 @@
         "verified_at": "2026-12-25T21:05:36.552Z"
       }
     }
+  },
+  "daimler-truck-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:02:51.874Z",
+    "last_success": "2026-12-25T22:02:51.874Z",
+    "complete_snapshot": true,
+    "raw_count": 280,
+    "accepted_count": 1,
+    "observed_ids": [
+      "427635"
+    ],
+    "processing_version": "adbf32013e19908b4fd2d2725cbd4f81117dafad196b96876efb4d3d607edf70",
+    "error": null
   },
   "daniels-direct": {
     "status": "complete",
@@ -16673,6 +16726,43 @@
     "last_modified": null,
     "error": null
   },
+  "mercedes-benz-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:02:51.874Z",
+    "last_success": "2026-12-25T22:02:51.874Z",
+    "complete_snapshot": true,
+    "raw_count": 923,
+    "accepted_count": 8,
+    "observed_ids": [
+      "mer0004agn",
+      "mer0004c73",
+      "mer0004b15",
+      "mer0004c7a",
+      "mer0004b5h",
+      "mer0004azv",
+      "mer0004c7b",
+      "mer0004bms",
+      "mer0004969",
+      "mer0004anx",
+      "mer0004awj",
+      "mer0004baz",
+      "mer0004bh6",
+      "mer0004b7v",
+      "mer0004bxs",
+      "mer0004biy",
+      "mer0004c69",
+      "mer0004bvr",
+      "mer0004blj",
+      "mer0004ba8",
+      "mer0004bsc",
+      "mer00049xo",
+      "mer0004b0y",
+      "mer0003ugf",
+      "mer0004btq"
+    ],
+    "processing_version": "0400e948834d119cf30636e790c37207feb185613ab4084d51b5b192097bae00",
+    "error": null
+  },
   "messe-friedrichshafen-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:08:46.444Z",
@@ -20383,6 +20473,24 @@
     "processing_version": "4b7f3fcc15fcd0f348cb0d1606466f6c133c4c95be7922802a9eed4a2f5ca05b",
     "etag": "\"679e30294f297eac3cd813895d0a31d4\"",
     "last_modified": null,
+    "error": null
+  },
+  "porsche-ag-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T22:02:51.874Z",
+    "last_success": "2026-12-25T22:02:51.874Z",
+    "complete_snapshot": true,
+    "raw_count": 591,
+    "accepted_count": 4,
+    "observed_ids": [
+      "18598",
+      "22122",
+      "19218",
+      "18123",
+      "18742",
+      "18122"
+    ],
+    "processing_version": "f550ee520752a3b82138c5a97a9cc8c943f8818917f6be4b99e1c73b071ff261",
     "error": null
   },
   "port-neo-regional": {

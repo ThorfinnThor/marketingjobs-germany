@@ -24,6 +24,7 @@ on:
         type: choice
         default: employers
         options:
+          - corporate
           - platforms
           - platforms-mz
           - networks
@@ -36,6 +37,7 @@ on:
         type: boolean
         default: false
   schedule:
+    - cron: '17 0 * * *'
     - cron: '17 3 * * *'
     - cron: '17 6 * * *'
     - cron: '17 9 * * *'

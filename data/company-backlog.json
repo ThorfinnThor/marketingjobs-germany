@@ -7990,22 +7990,56 @@
   },
   {
     "company_id": "bosch-native",
-    "name": "Bosch Group",
-    "official_website": null,
-    "careers_url": null,
-    "ats": null,
-    "status": "pending",
-    "verified_at": "2026-10-27T12:26:01.971038+00:00",
-    "publication_mode": "not-approved",
-    "official_link_verified": false,
+    "name": "Robert Bosch GmbH",
+    "official_website": "https://www.bosch.de/",
+    "careers_url": "https://jobs.bosch.com/de/job/REF303916H-praktikum-im-bereich-marketing-und-kommunikation-bosch-car-service",
+    "ats": "native-approved",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T22:02:51.618Z",
+    "publication_mode": "metadata-only-approved",
+    "official_link_verified": true,
     "terms": {
-      "urls": [],
-      "review_method": "See source-expansion-1000.md; runtime and rights verification still required.",
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:02:51.618Z",
+      "urls": [
+        "https://jobs.bosch.com/de/rechtliche-hinweise/?prevent-auto-open-privacy-settings=1"
+      ],
+      "review_method": "Bosch notice restricts commercial copying. Use only independently labelled facts, confirmed against public structured applicant-facing metadata. No recruitment form access or reproduction of employer text. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
       "full_description_republication": false
     },
-    "blockers": [
-      "Not approved for production import; estimates are not published jobs."
-    ]
+    "blockers": [],
+    "previous_review": {
+      "status": "pending",
+      "blockers": [
+        "Not approved for production import; estimates are not published jobs."
+      ],
+      "verified_at": "2026-10-27T12:26:01.971038+00:00"
+    },
+    "employer_type": "manufacturing",
+    "board_identifier": "bosch-native",
+    "board_url": "https://jobs.bosch.com/de/",
+    "endpoint": "https://jobs.smartrecruiters.com/BoschGroup/744000168536169-praktikum-im-bereich-marketing-und-kommunikation-bosch-car-service",
+    "source_id": "bosch-native-direct",
+    "official_link_evidence": {
+      "url": "https://jobs.bosch.com/de/job/REF303916H-praktikum-im-bereich-marketing-und-kommunikation-bosch-car-service",
+      "target": "https://jobs.bosch.com/de/",
+      "method": "Manually verified Bosch German job pages link the exact public SmartRecruiters postings. Daily revalidation of these individual URLs only. No discovery via private job search, no access to the robots-excluded API."
+    },
+    "endpoint_verified": true,
+    "requires_current_marketing_job": false,
+    "robots": {
+      "url": "https://jobs.smartrecruiters.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Karlsruhe",
+      "url": "https://jobs.bosch.com/de/job/REF303916H-praktikum-im-bereich-marketing-und-kommunikation-bosch-car-service"
+    },
+    "example_role": {
+      "title": "Digitalmarketing für Werkstätten",
+      "evidence_url": "https://jobs.smartrecruiters.com/BoschGroup/744000168536169-praktikum-im-bereich-marketing-und-kommunikation-bosch-car-service",
+      "status": "checked listing"
+    }
   },
   {
     "company_id": "attacke",
@@ -13032,9 +13066,9 @@
   {
     "company_id": "daimler-buses",
     "name": "Daimler Buses GmbH",
-    "status": "expired-core-detail-do-not-publish",
-    "publication_mode": "withheld",
-    "verified_at": "2026-10-27T21:50:46.139Z",
+    "status": "active_shared_board",
+    "publication_mode": "metadata-only-approved",
+    "verified_at": "2026-12-25T22:02:51.618Z",
     "latest_regional_research": {
       "id": "daimler-buses",
       "name": "Daimler Buses GmbH",
@@ -13050,6 +13084,44 @@
       },
       "terms": "Not probed further after explicit expiry.",
       "robots": "Not probed further after explicit expiry."
+    },
+    "previous_review": {
+      "status": "expired-core-detail-do-not-publish",
+      "verified_at": "2026-10-27T21:50:46.139Z"
+    },
+    "source_id": "daimler-truck-direct",
+    "official_website": "https://www.daimlertruck.com/",
+    "careers_url": "https://jobsearch.daimlertruck.com/index.php?ac=search_result",
+    "employer_type": "manufacturing",
+    "ats": "native-approved",
+    "endpoint": "https://global-jobboard-api-jobsearch.daimlertruck.com/search/?data=%7B%22LanguageCode%22%3A%22DE%22%2C%22SearchParameters%22%3A%7B%22FirstItem%22%3A1%2C%22CountItem%22%3A1000%2C%22Sort%22%3A%5B%7B%22Criterion%22%3A%22PublicationStartDate%22%2C%22Direction%22%3A%22DESC%22%7D%5D%2C%22MatchedObjectDescriptor%22%3A%5B%22ID%22%2C%22PositionTitle%22%2C%22PositionURI%22%2C%22PositionLocation.CityName%22%2C%22ParentOrganizationName%22%2C%22PositionLocation.Country%22%5D%7D%2C%22SearchCriteria%22%3A%5B%7B%22CriterionName%22%3A%22PublicationChannel.Code%22%2C%22CriterionValue%22%3A%5B%2212%22%5D%7D%2C%7B%22CriterionName%22%3A%22PositionLocation.Country%22%2C%22CriterionValue%22%3A%5B%2246%22%5D%7D%5D%7D",
+    "board_url": "https://jobsearch.daimlertruck.com/index.php?ac=search_result",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.daimlertruck.com/karriere/",
+      "target": "https://jobsearch.daimlertruck.com/index.php?ac=search_result",
+      "method": "Employer search form and linked /script/gjb_scripts.js specify public channel 12 and tenant. German facet 46 cross-checked against the city, company and application on employer detail pages. One complete filter response, no sessions."
+    },
+    "blockers": [],
+    "example_role": {
+      "title": "Produktionsprojektleitung",
+      "evidence_url": "https://jobsearch.daimlertruck.com//index.php?ac=jobad&id=427898",
+      "status": "location proof, no marketing match"
+    },
+    "de_connection": {
+      "evidence": "Neu-Ulm",
+      "url": "https://jobsearch.daimlertruck.com/index.php?ac=search_result"
+    },
+    "terms": {
+      "urls": [
+        "https://www.daimlertruck.com/anbieter-rechtliche-hinweise"
+      ],
+      "review_method": "Copyright notice restricts reproduction. Use only independently classified facts from the job search, with a matching direct link. Read detail transiently for duties, site and application checks. No original headlines or excerpts published. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "reviewed_at": "2026-12-25T22:02:51.618Z"
+    },
+    "robots": {
+      "url": "https://global-jobboard-api-jobsearch.daimlertruck.com/robots.txt",
+      "policy": "checked_at_import"
     }
   },
   {
@@ -17801,13 +17873,11 @@
   {
     "company_id": "bosch-rexroth",
     "name": "Bosch Rexroth AG",
-    "status": "blocked_technical_source_unverified",
-    "publication_mode": "withheld",
-    "verified_at": "2026-12-06T13:14:43.043Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "verified_at": "2026-12-25T22:02:51.618Z",
     "requires_current_marketing_job": false,
-    "blockers": [
-      "Safe direct source exceeds four-redirect limit; web reader does not establish concrete complete source endpoint. German legal page links9-page digital-service conditions; no applicability inferred from Swiss or marketplace sites."
-    ],
+    "blockers": [],
     "latest_dec06_onboarding": {
       "company_id": "bosch-rexroth",
       "name": "Bosch Rexroth AG",
@@ -17820,6 +17890,50 @@
         "Safe direct source exceeds four-redirect limit; web reader does not establish concrete complete source endpoint. German legal page links9-page digital-service conditions; no applicability inferred from Swiss or marketplace sites."
       ],
       "next_action": "Resolve exact original current source and completeness within existing access/host/TLS/robots budgets."
+    },
+    "previous_review": {
+      "status": "blocked_technical_source_unverified",
+      "blockers": [
+        "Safe direct source exceeds four-redirect limit; web reader does not establish concrete complete source endpoint. German legal page links9-page digital-service conditions; no applicability inferred from Swiss or marketplace sites."
+      ],
+      "verified_at": "2026-12-06T13:14:43.043Z"
+    },
+    "employer_type": "manufacturing",
+    "official_website": "https://www.bosch.de/",
+    "careers_url": "https://jobs.bosch.com/de/job/REF303719D-praktikum-im-bereich-marketing-content-creation-und-administration-fuer-kundentrainings",
+    "ats": "native-approved",
+    "board_identifier": "bosch-rexroth",
+    "board_url": "https://jobs.bosch.com/de/",
+    "endpoint": "https://jobs.smartrecruiters.com/BoschGroup/744000167887890-praktikum-im-bereich-marketing-content-creation-und-administration-fur-kundentrainings",
+    "source_id": "bosch-rexroth-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.bosch.com/de/job/REF303719D-praktikum-im-bereich-marketing-content-creation-und-administration-fuer-kundentrainings",
+      "target": "https://jobs.bosch.com/de/",
+      "method": "Manually verified Bosch German job pages link the exact public SmartRecruiters postings. Daily revalidation of these individual URLs only. No discovery via private job search, no access to the robots-excluded API."
+    },
+    "endpoint_verified": true,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:02:51.618Z",
+      "urls": [
+        "https://jobs.bosch.com/de/rechtliche-hinweise/?prevent-auto-open-privacy-settings=1"
+      ],
+      "review_method": "Bosch notice restricts commercial copying. Use only independently labelled facts, confirmed against public structured applicant-facing metadata. No recruitment form access or reproduction of employer text. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://jobs.smartrecruiters.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm",
+      "url": "https://jobs.bosch.com/de/job/REF303719D-praktikum-im-bereich-marketing-content-creation-und-administration-fuer-kundentrainings"
+    },
+    "example_role": {
+      "title": "Vermarktung von Kundentrainings",
+      "evidence_url": "https://jobs.smartrecruiters.com/BoschGroup/744000167887890-praktikum-im-bereich-marketing-content-creation-und-administration-fur-kundentrainings",
+      "status": "checked listing"
     }
   },
   {
@@ -40089,6 +40203,231 @@
       "checked_at": "2026-12-25T21:24:22.279Z",
       "board_size": 83,
       "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "mercedes-benz",
+    "name": "Mercedes-Benz AG",
+    "employer_type": "manufacturing",
+    "official_website": "https://group.mercedes-benz.com/",
+    "careers_url": "https://group.mercedes-benz.com/karriere/",
+    "ats": "native-approved",
+    "board_identifier": "mercedes-benz",
+    "board_url": "https://jobs.mercedes-benz.com/",
+    "endpoint": "https://jobs.mercedes-benz.com/de-sitemap.xml",
+    "source_id": "mercedes-benz-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://group.mercedes-benz.com/karriere/",
+      "target": "https://jobs.mercedes-benz.com/",
+      "method": "Corporate career link, jobs host robots sitemap, German job URL set, exact schema.org JobPosting, legal entity, DE address and matching application ID."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T22:02:51.618Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:02:51.618Z",
+      "urls": [
+        "https://group.mercedes-benz.com/anbieter/",
+        "https://group.mercedes-benz.com/karriere/general-terms-conditions.html"
+      ],
+      "review_method": "Corporate copyright and career conditions reviewed. Only the public job index and search-engine JobPosting fields for job discovery. No copying of creative content, site text, logos or application system access. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://jobs.mercedes-benz.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Stuttgart, Sindelfingen",
+      "url": "https://group.mercedes-benz.com/karriere/"
+    },
+    "example_role": {
+      "title": "Digitales Marketing und Websiteanalyse",
+      "evidence_url": "https://jobs.mercedes-benz.com/de/praktikant*in-digital-marketing-and-performance-management-(pflicht-praktikum)-250543-mer0004bh6",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "porsche-ag",
+    "name": "Dr. Ing. h.c. F. Porsche AG",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.porsche.com/",
+    "careers_url": "https://jobs.porsche.com/",
+    "ats": "native-approved",
+    "board_identifier": "porsche-ag",
+    "board_url": "https://jobs.porsche.com/index.php?ac=search_result",
+    "endpoint": "https://porsche-beesite-production-gjb.app.beesite.de/search/?data=%7B%22LanguageCode%22%3A%22DE%22%2C%22SearchParameters%22%3A%7B%22FirstItem%22%3A1%2C%22CountItem%22%3A1000%2C%22Sort%22%3A%5B%7B%22Criterion%22%3A%22PublicationStartDate%22%2C%22Direction%22%3A%22DESC%22%7D%5D%2C%22MatchedObjectDescriptor%22%3A%5B%22ID%22%2C%22PositionTitle%22%2C%22PositionURI%22%2C%22PositionLocation.CityName%22%2C%22ParentOrganizationName%22%2C%22PositionLocation.Country%22%5D%7D%2C%22SearchCriteria%22%3A%5B%7B%22CriterionName%22%3A%22PublicationChannel.Code%22%2C%22CriterionValue%22%3A%5B%2212%22%5D%7D%2C%7B%22CriterionName%22%3A%22PositionLocation.Country%22%2C%22CriterionValue%22%3A%5B%2246%22%5D%7D%5D%7D",
+    "source_id": "porsche-ag-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.porsche.com/",
+      "target": "https://jobs.porsche.com/index.php?ac=search_result",
+      "method": "Employer search form and linked /script/gjb_scripts.js specify public channel 12 and tenant. German facet 46 cross-checked against the city, company and application on employer detail pages. One complete filter response, no sessions."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T22:02:51.618Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:02:51.618Z",
+      "urls": [
+        "https://jobs.porsche.com/index.php?ac=imprint"
+      ],
+      "review_method": "Copyright notice restricts reproduction. Use only independently classified facts from the job search, with a matching direct link. Read detail transiently for duties, site and application checks. No original headlines or excerpts published. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://porsche-beesite-production-gjb.app.beesite.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Stuttgart-Zuffenhausen und Leipzig",
+      "url": "https://jobs.porsche.com/"
+    },
+    "example_role": {
+      "title": "Kundenbindung und Dialogmarketing",
+      "evidence_url": "https://jobs.porsche.com/index.php?ac=jobad&id=18742",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "daimler-truck",
+    "name": "Daimler Truck AG",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.daimlertruck.com/",
+    "careers_url": "https://www.daimlertruck.com/karriere/",
+    "ats": "native-approved",
+    "board_identifier": "daimler-truck",
+    "board_url": "https://jobsearch.daimlertruck.com/index.php?ac=search_result",
+    "endpoint": "https://global-jobboard-api-jobsearch.daimlertruck.com/search/?data=%7B%22LanguageCode%22%3A%22DE%22%2C%22SearchParameters%22%3A%7B%22FirstItem%22%3A1%2C%22CountItem%22%3A1000%2C%22Sort%22%3A%5B%7B%22Criterion%22%3A%22PublicationStartDate%22%2C%22Direction%22%3A%22DESC%22%7D%5D%2C%22MatchedObjectDescriptor%22%3A%5B%22ID%22%2C%22PositionTitle%22%2C%22PositionURI%22%2C%22PositionLocation.CityName%22%2C%22ParentOrganizationName%22%2C%22PositionLocation.Country%22%5D%7D%2C%22SearchCriteria%22%3A%5B%7B%22CriterionName%22%3A%22PublicationChannel.Code%22%2C%22CriterionValue%22%3A%5B%2212%22%5D%7D%2C%7B%22CriterionName%22%3A%22PositionLocation.Country%22%2C%22CriterionValue%22%3A%5B%2246%22%5D%7D%5D%7D",
+    "source_id": "daimler-truck-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.daimlertruck.com/karriere/",
+      "target": "https://jobsearch.daimlertruck.com/index.php?ac=search_result",
+      "method": "Employer search form and linked /script/gjb_scripts.js specify public channel 12 and tenant. German facet 46 cross-checked against the city, company and application on employer detail pages. One complete filter response, no sessions."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T22:02:51.618Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:02:51.618Z",
+      "urls": [
+        "https://www.daimlertruck.com/anbieter-rechtliche-hinweise"
+      ],
+      "review_method": "Copyright notice restricts reproduction. Use only independently classified facts from the job search, with a matching direct link. Read detail transiently for duties, site and application checks. No original headlines or excerpts published. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://global-jobboard-api-jobsearch.daimlertruck.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Leinfelden-Echterdingen und Neu-Ulm",
+      "url": "https://www.daimlertruck.com/karriere/"
+    },
+    "example_role": {
+      "title": "Social Media und Community",
+      "evidence_url": "https://jobsearch.daimlertruck.com//index.php?ac=jobad&id=427635",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "porsche-leipzig",
+    "name": "Porsche Leipzig GmbH",
+    "status": "active_shared_board",
+    "source_id": "porsche-ag-direct",
+    "official_website": "https://www.porsche-leipzig.com/",
+    "careers_url": "https://jobs.porsche.com/index.php?ac=search_result",
+    "employer_type": "manufacturing",
+    "ats": "native-approved",
+    "endpoint": "https://porsche-beesite-production-gjb.app.beesite.de/search/?data=%7B%22LanguageCode%22%3A%22DE%22%2C%22SearchParameters%22%3A%7B%22FirstItem%22%3A1%2C%22CountItem%22%3A1000%2C%22Sort%22%3A%5B%7B%22Criterion%22%3A%22PublicationStartDate%22%2C%22Direction%22%3A%22DESC%22%7D%5D%2C%22MatchedObjectDescriptor%22%3A%5B%22ID%22%2C%22PositionTitle%22%2C%22PositionURI%22%2C%22PositionLocation.CityName%22%2C%22ParentOrganizationName%22%2C%22PositionLocation.Country%22%5D%7D%2C%22SearchCriteria%22%3A%5B%7B%22CriterionName%22%3A%22PublicationChannel.Code%22%2C%22CriterionValue%22%3A%5B%2212%22%5D%7D%2C%7B%22CriterionName%22%3A%22PositionLocation.Country%22%2C%22CriterionValue%22%3A%5B%2246%22%5D%7D%5D%7D",
+    "board_url": "https://jobs.porsche.com/index.php?ac=search_result",
+    "verified_at": "2026-12-25T22:02:51.618Z",
+    "publication_mode": "metadata-only-approved",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.porsche.com/",
+      "target": "https://jobs.porsche.com/index.php?ac=search_result",
+      "method": "Employer search form and linked /script/gjb_scripts.js specify public channel 12 and tenant. German facet 46 cross-checked against the city, company and application on employer detail pages. One complete filter response, no sessions."
+    },
+    "blockers": [],
+    "example_role": {
+      "title": "Marketing über mehrere Kanäle",
+      "evidence_url": "https://jobs.porsche.com/index.php?ac=jobad&id=18598"
+    },
+    "de_connection": {
+      "evidence": "Leipzig",
+      "url": "https://jobs.porsche.com/index.php?ac=search_result"
+    },
+    "terms": {
+      "urls": [
+        "https://jobs.porsche.com/index.php?ac=imprint"
+      ],
+      "review_method": "Copyright notice restricts reproduction. Use only independently classified facts from the job search, with a matching direct link. Read detail transiently for duties, site and application checks. No original headlines or excerpts published. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "reviewed_at": "2026-12-25T22:02:51.618Z"
+    },
+    "robots": {
+      "url": "https://porsche-beesite-production-gjb.app.beesite.de/robots.txt",
+      "policy": "checked_at_import"
+    }
+  },
+  {
+    "company_id": "bosch-thermotechnik",
+    "name": "Bosch Thermotechnik GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.bosch.de/",
+    "careers_url": "https://jobs.bosch.com/de/job/REF301807T-praktikum-digital-performance-marketing-google-meta-ads",
+    "ats": "native-approved",
+    "board_identifier": "bosch-thermotechnik",
+    "board_url": "https://jobs.bosch.com/de/",
+    "endpoint": "https://jobs.smartrecruiters.com/BoschGroup/744000163690467-praktikum-digital-performance-marketing-google-meta-ads",
+    "source_id": "bosch-thermotechnik-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.bosch.com/de/job/REF301807T-praktikum-digital-performance-marketing-google-meta-ads",
+      "target": "https://jobs.bosch.com/de/",
+      "method": "Manually verified Bosch German job pages link the exact public SmartRecruiters postings. Daily revalidation of these individual URLs only. No discovery via private job search, no access to the robots-excluded API."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T22:02:51.618Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T22:02:51.618Z",
+      "urls": [
+        "https://jobs.bosch.com/de/rechtliche-hinweise/?prevent-auto-open-privacy-settings=1"
+      ],
+      "review_method": "Bosch notice restricts commercial copying. Use only independently labelled facts, confirmed against public structured applicant-facing metadata. No recruitment form access or reproduction of employer text. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://jobs.smartrecruiters.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Wernau (Neckar)",
+      "url": "https://jobs.bosch.com/de/job/REF301807T-praktikum-digital-performance-marketing-google-meta-ads"
+    },
+    "example_role": {
+      "title": "Kampagnen auf Google und Meta",
+      "evidence_url": "https://jobs.smartrecruiters.com/BoschGroup/744000163690467-praktikum-digital-performance-marketing-google-meta-ads",
+      "status": "checked listing"
     }
   }
 ]
