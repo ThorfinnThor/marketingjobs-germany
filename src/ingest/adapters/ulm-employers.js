@@ -4,6 +4,9 @@ import {PartialError} from '../http.js';
 import {reusableDetail} from '../detail-cache.js';
 
 export const ulmBoards={
+ 'vollmer-list':['vollmer-werke','https://www.vollmer-group.com/de/unternehmen/karriere/stellenangebote'],
+ 'sparkasse-ulm':['sparkasse-ulm','https://jobs.guidecom.de/jobportal/sparkasse-ulm/viewAusschreibungen.html'],
+ 'settele-list':['settele-kfz','https://www.settele-kfz.de/karriere'],
  'walther-cards':['carl-walther','https://carl-walther.de/unternehmen/karriere'],
  'bader-cards':['bader-gruppe','https://badergruppe.com/karriere/offene-stellen/'],
  'ingenics-list':['ingenics','https://career.ingenics.com/de/jobboerse/'],
@@ -29,6 +32,38 @@ export function parseUlmList(html,s){
     /rel="next"|class="(?:[^"]*\s)?(?:pagination|page-numbers|load-more)\b/i.test(h))fail('Unbekannte oder unvollständige Quelle');
  let jobs,count;
  switch(s.detail_template){
+ case 'vollmer-list':{
+   count=Number(body.match(/(\d+) aktuelle Stellenangebote/i)?.[1]);
+   if(!h.includes('rel="canonical" href="'+site+'"')||count!==(h.match(/class="job__title text--l"/g)||[]).length)
+     fail('Vollmer: abweichende Gesamtzahl');
+   jobs=[...h.matchAll(/<a href="(\/de\/unternehmen\/karriere\/stellenangebote\/([a-z0-9/-]+))" class="job">([\s\S]*?)<\/a>/g)]
+     .map(([,href,id,card])=>{
+       if(!/class="job__subtitle text--s">\s*STANDORT:\s*[^<]+<\/div>/.test(card))fail('Vollmer: Standort fehlt');
+       return row(hash(id).slice(0,20),card.match(/class="job__title text--l">([^<]+)<\/div>/)?.[1],href,s);
+     });
+   break;
+ }
+ case 'sparkasse-ulm':{
+   count=Number(body.match(/(\d+) aktuelle Jobangebote/)?.[1]);
+   if(count!==(h.match(/<a class="ausschreibung-container"/g)||[]).length)fail('Sparkasse: abweichende Gesamtzahl');
+   jobs=[...h.matchAll(/<a class="ausschreibung-container"[^>]+href="(https:\/\/jobs\.guidecom\.de\/jobportal\/sparkasse-ulm\/viewAusschreibung\/(\d{4}-\d+)\.html)"[^>]+aria-label="([^<>\r\n]+)"\s*>([\s\S]*?)<\/a>/g)]
+     .map(([,href,id,title,card])=>{
+       const place=text(card.match(/<standort [^>]+>([^<]+)<\/standort>/)?.[1]);
+       if(!place||!card.includes('<span>Sparkasse Ulm</span>')||!card.includes('<span>'+title+'</span>'))
+         fail('Sparkasse: Arbeitgeber, Ort oder Titel unklar');
+       return {...row(id,title,href,s),place};
+     });
+   break;
+ }
+ case 'settele-list':{
+   if(!body.includes('Offene Stellen')||!body.includes('Fragen beantworten wir Ihnen gerne')||
+      !h.includes('rel="canonical" href="'+site+'"'))fail('Settele: Stellenbereich fehlt');
+   count=(h.match(/class="h5 card-title"/g)||[]).length;
+   if(count!==(h.match(/href="\/blog\/stellenanzeigen-4\//g)||[]).length)fail('Settele: Detailverweise unvollständig');
+   jobs=[...h.matchAll(/<h3 class="h5 card-title">([^<]+)<\/h3>[\s\S]*?href="(\/blog\/stellenanzeigen-4\/[a-z0-9-]+-(\d+))">Zur (?:Stellenanzeige|Ausbildung)<\/a>/g)]
+     .map(([,title,href,id])=>row(id,title,href,s));
+   break;
+ }
  case 'walther-cards':
    if(!/Aktuelle Stellenangebote/i.test(body))fail('Walther: Überschrift fehlt');
    count=(h.match(/<h2 class="h5 mb-1">/g)||[]).length;
@@ -104,6 +139,23 @@ export function parseUlmList(html,s){
 
 export function parseUlmDetail(html,r,s){
  const h=visible(html),body=text(h);
+ if(['settele-list','sparkasse-ulm'].includes(s.detail_template)){
+   const auto=s.detail_template==='settele-list';
+   if(!h.includes('</html>')||text(h.match(/<h1[^>]*>([\s\S]*?)<\/h1>/)?.[1])!==r.title||
+      /Stelle (?:ist )?(?:leider )?(?:besetzt|nicht mehr|abgelaufen)|Bewerbungsfrist/i.test(body))
+     fail('Abweichender Stellentitel oder Befristung prüfen');
+   if(auto){
+     if(!h.includes('rel="canonical" href="'+r.url+'"')||!h.includes('data-blog-id="'+r.id+'"')||
+        !body.includes('in Neu-Ulm | Auto- und Motorradhaus Settele')||!body.includes('Bewerbung mit Lebenslauf')||
+        !h.includes('per E-Mail an <a href="mailto:'))fail('Settele: Arbeitgeber, Identität oder Bewerbung fehlt');
+   }else if(r.place!=='Ulm'||!h.includes('value="'+r.id+'"')||!body.includes('Jetzt bewerben Sparkasse Ulm')||
+      !/Standort: [^:]{1,65}89\d{3} Ulm /.test(body))fail('Sparkasse: Arbeitgeber, Identität oder Arbeitsort unklar');
+   const parts=auto?body.match(/Ihre Aufgaben (.+?) Ihr Profil (.+?) Wir bieten /):
+     body.match(/Machen Sie mit uns das Beste wahr! (.+?) Das zeichnet Sie aus (.+?) Weil.s um mehr als Geld geht/);
+   if(!parts||parts[1].length<40||parts[2].length<40)fail('Aufgaben oder Anforderungen verändert');
+   return {...r,locations:[{city:auto?'Neu-Ulm':'Ulm',country:'DE'}],
+     description:'Deine Aufgaben:\n'+parts[1]+'\nDein Profil:\n'+parts[2]};
+ }
  const records=[...html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)]
    .map(m=>JSON.parse(m[1])).filter(j=>j['@type']==='JobPosting');
  const j=records[0],name=j?.hiringOrganization?.name;
@@ -132,7 +184,7 @@ export async function fetchUlm(s,client,first,robots,previous={},now){
  const jobs=parseUlmList(first.body,s),observed_ids=jobs.map(r=>r.id),reused_ids=[],detail_cache={};
  for(const [i,r] of jobs.entries()){
    if(!shouldFetchMarketingDetail(r.title)&&!/content creator|head of growth|social strategist/i.test(r.title))continue;
-   if(!['walther-cards','bader-cards','ingenics-list'].includes(s.detail_template)){
+   if(!['walther-cards','bader-cards','ingenics-list','settele-list','sparkasse-ulm'].includes(s.detail_template)){
      // Discovery boards include PDFs, deep links into an application portal
      // and inline job cards. Do not equate any of these with a verified job.
      jobs[i]={...r,needs_detail_review:true};continue;

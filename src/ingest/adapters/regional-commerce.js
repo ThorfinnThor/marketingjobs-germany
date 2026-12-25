@@ -130,6 +130,34 @@ export function parseMotorDetail(html,r,s){
  const j=schema(html);if(!j||plain(j.title)!==r.title)fail('Motor Presse: abweichende Detailidentität');const body=plain(j.description),tasks=section(body,/Diese Aufgaben erwarten Dich/i,/Das bringst Du mit/i),profile=section(body,/Das bringst Du mit/i,/It's a match/i),ls=arr(j.jobLocation).map(l=>{const a=l.address;if(!a?.addressLocality)fail('Motor Presse: Arbeitsort fehlt');return{city:a.addressLocality,label:a.addressLocality,country:a.addressCountry||null};});
  return{...r,description:'Deine Aufgaben:\n'+tasks+'\nDein Profil:\n'+profile,locations:ls,employment_type:/Werkstudent/i.test(r.title)?'Werkstudent':null,remote_type:/hybrides Arbeiten/i.test(body)?'Hybrid':null,date_posted:j.datePosted||null,valid_through:j.validThrough||null};
 }
+export function parseMetzlerInline(html,s){
+ const root='https://metzlergmbh.de/jobs';
+ if(s.company_id!=='metzler'||s.endpoint!==root||!s.allow_source_sections||
+    !html.includes('rel="canonical" href="'+root+'"')||!html.includes('</html>')||
+    !plain(html).includes('Online bewerben und mit Metzler')||html.includes('rel="next"'))
+   fail('Metzler: Stellenbereich nicht bestätigt');
+ const cards=[...html.matchAll(/<details\s+class="mz-job" id="([a-z][a-z0-9-]+)">([\s\S]*?)<\/details>/g)];
+ if(!cards.length||cards.length!==(html.match(/class="mz-job__title"/g)||[]).length||
+    cards.length!==(html.match(/class="mz-job__body"/g)||[]).length||
+    !cards.some(m=>m[1]==='initiativbewerbung'))fail('Metzler: unvollständiger Stellenbereich');
+ return unique(cards.map(([,anchor,card])=>{
+   const title=plain(card.match(/class="mz-job__title">([^<]+)<\/span>/)?.[1]);
+   const [schedule,place]=plain(card.match(/class="mz-job__meta">([^<]+)<\/span>/)?.[1]).split(' · ');
+   if(!title||!schedule||!place||!/<a\s+class="btn btn-primary"[^>]+href="[^"]+">Jetzt per E-Mail bewerben<\/a>/.test(card))
+     fail('Metzler: Stellenidentität oder Bewerbung fehlt');
+   // Preserve the historical identity after the move from a separate WP page to a genuine HTML anchor.
+   const id=anchor==='werkstudent-content'&&title==='Werkstudent*in für Content Erstellung / Optimierung (m/w/d)'
+     ?hash('https://metzlergmbh.de/werkstudent-content-erstellung-optimierung/').slice(0,16):anchor;
+   const r=base(id,title,root+'#'+anchor,s,{section_id:anchor,locations:[]});
+   if(!candidate(title))return r;
+   if(place!=='Reutlingen – Deutschland')fail('Metzler: Arbeitsort verändert');
+   const body=plain(card),tasks=section(body,/Ihre Aufgaben/i,/Das bieten wir/i);
+   const profile=section(body,/Ihr Profil/i,/Jetzt per E-Mail bewerben/i);
+   return {...r,locations:[{city:'Reutlingen',country:'DE'}],
+     employment_type:/Werkstudent/i.test(title)?'Werkstudent':/^(Teilzeit|Vollzeit)$/.test(schedule)?schedule:null,
+     description:'Deine Aufgaben:\n'+tasks+'\nDein Profil:\n'+profile};
+ }));
+}
 export function parseMetzlerList(html,s){
  if(!html.includes('</html>')||!plain(html).includes('Online bewerben und mit Metzler'))fail('Metzler: vollständige Liste fehlt');
  const cards=[...html.matchAll(/<p><strong>([\s\S]*?)<\/strong><br\s*\/?>\s*([^<]*)<br\s*\/?>\s*([^<]*)<\/p>/g)];if(!cards.length)fail('Metzler: Stellenkarten fehlen');
@@ -151,6 +179,7 @@ export async function fetchCommerce(s,client,first,robots,previous,now){
   for(let page=1;page===1||(page-1)*20<total;page++){const endpoint=decathlonListUrl(page);await robots(s,endpoint);const n=parseDecathlonPage(JSON.parse((await client.post(endpoint,{filters:{brands:decathlonBrands}},{hosts:s.allowed_hosts})).body),s);if(total!==undefined&&n.total!==total)fail('Decathlon: Gesamtzahl verändert');total=n.total;if(n.jobs.length!==Math.min(20,total-(page-1)*20))fail('Decathlon: abgeschnittene Seite');jobs.push(...n.jobs);}
  }else if(type==='motor-native')jobs=parseMotorList(first.body,s);
  else if(type==='metzler-native')jobs=parseMetzlerList(first.body,s);
+ else if(type==='metzler-inline')jobs=parseMetzlerInline(first.body,s);
  else if(type==='carnegiea-native')jobs=parseCarnegieaList(first.body,s);
  else if(type==='zwick-native')jobs=parseZwickList(first.body,s);
  else if(type==='shopdirect-inline')jobs=parseShopDirect(first.body,s);

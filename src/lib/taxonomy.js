@@ -44,6 +44,8 @@ export function classify(title, description = '') {
   const campaignProject=/projektmanager\s*\/\s*projektassistenz/i.test(t)&&/Betreuung von SEO\s*\/\s*SEA Kampagnen/i.test(tasks)&&/Betreuung\s*\/\s*Beratung von Social-Media-Themen/i.test(tasks);
   if (excluded.test(t)&&!marketingSupportLead || /\b(?:engineer|developer|entwickler|product manager|decision scientist|data scientist|business development|new business|account executive|customer success|finance|financial|accounting|procurement|sourcing|FP&A|commercial media|IT inhouse|ERP|system administrator)\b/i.test(t)) return { decision:'reject', category:null, confidence:0.99, reasons:['Ausgeschlossene Rollenfamilie im Titel'], version:'marketing-de-en-v5' };
   const titleHits = categories.filter(c => c.pattern.test(t) && (c.id!=='crm-lifecycle'||/\bCRM\b|(?:customer|user|marketing|email) lifecycle|lifecycle marketing|retention marketing/i.test(t)));
+  if(/\bcontent\s*&\s*pr\b/i.test(t)&&/social media/i.test(tasks)&&/newsletter/i.test(tasks)&&/website/i.test(tasks))
+    titleHits.push(categories.find(c=>c.id==='content-marketing'));
   if(/\bcontent creation\b/i.test(t)&&/\bbrands?\b/i.test(tasks)&&/social|tiktok|instagram/i.test(tasks))
     titleHits.push(categories.find(c=>c.id==='content-marketing'));
   const taskHits = categories.filter(c => c.pattern.test(tasks) && (c.id!=='crm-lifecycle'||/\bCRM\b|(?:customer|user|marketing|email) lifecycle|lifecycle marketing|retention marketing/i.test(tasks)));
@@ -103,7 +105,7 @@ export function shouldFetchMarketingDetail(title) {
   const result=classify(title);
   if(result.decision!=='reject')return true;
   if(result.reasons.some(r=>/Ausgeschlossene|Talentpool/.test(r)))return false;
-  return /marketing|marketer|\bCRM\b|\bloyalty\b|social media|social commerce|content[ -]?(?:erstellung|optimierung)|digital analyst.*e[ -]?commerce|e[ -]?commerce.*(?:manager|specialist)|paid (?:social|media|search)|paid\s*&\s*(?:projektmanager|project manager)|performance (?:creative|designer|strateg)|creative strategist|(?:digital )?media (?:plann|consult|strateg|manager|investment)|mediaplan|campaign manage|kampagnenmanage|media & client|social.*(?:project manager|strategy|planning)|client service|consultant.*(?:strategy|transformation|insights)|conversion|growth (?:manager|lead)/i.test(title);
+  return /marketing|marketer|\bCRM\b|\bloyalty\b|social media|social commerce|content\s*&\s*pr\b|content[ -]?(?:erstellung|optimierung)|digital analyst.*e[ -]?commerce|e[ -]?commerce.*(?:manager|specialist)|paid (?:social|media|search)|paid\s*&\s*(?:projektmanager|project manager)|performance (?:creative|designer|strateg)|creative strategist|(?:digital )?media (?:plann|consult|strateg|manager|investment)|mediaplan|campaign manage|kampagnenmanage|media & client|social.*(?:project manager|strategy|planning)|client service|consultant.*(?:strategy|transformation|insights)|conversion|growth (?:manager|lead)/i.test(title);
 }
 export function seniority(title) {
   const t = keyText(title);

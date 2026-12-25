@@ -33,12 +33,25 @@ export function parsePersonioDetail(html,raw,source={}) {
     throw new Error('Personio-Detail ohne JobPosting-Inhalt');
   }
   if(plain(job.title)!==raw.title)throw new Error('Titelkonflikt Personio-Board/Detail');
-  if(source.detail_template==='travelworks-html'){
+  if(['travelworks-html','clesana-html'].includes(source.detail_template)){
+    const clesana=source.detail_template==='clesana-html';
+    const board=clesana?'https://clesanaag.jobs.personio.com/':'https://travelworks.jobs.personio.de/';
+    const employer=clesana?'Clesana':'TravelWorks';
     const canonical=html.match(/<link rel="canonical" href="([^"]+)"/)?.[1];
     const visible=plain(html.match(/<h1\b[^>]*class="[^"]*job-position-title[^"]*"[^>]*>([\s\S]*?)<\/h1>/)?.[1]);
-    if(source.board_url!=='https://travelworks.jobs.personio.de/'||job.hiringOrganization?.name!=='TravelWorks'||
+    if(source.board_url!==board||job.hiringOrganization?.name!==employer||raw.url!==board+'job/'+raw.id||
        !String(job.identifier?.value).startsWith(raw.id+'-')||canonical?.split('?')[0]!==raw.url||
-       visible!==raw.title||!html.includes('href="/job/'+raw.id+'/apply"'))throw new Error('TravelWorks: abweichende Detailidentität');
+       visible!==raw.title||!html.includes('href="/job/'+raw.id+'/apply"'))throw new Error(employer+': abweichende Detailidentität');
+    if(clesana){
+      const addresses=[job.jobLocation].flat().map(l=>l?.address);
+      const role=plain(job.description).match(/Was es anzupacken gilt\.([\s\S]{40,}?)Das bringst du mit\.([\s\S]{30,}?)Das erwartet dich\./i);
+      if(!role||!addresses.length||addresses.some(a=>!a?.addressLocality||!a.addressCountry))
+        throw new Error('Clesana: Standort oder Abschnitte verändert');
+      return {...raw,description:'Deine Aufgaben:\n'+role[1]+'\nDein Profil:\n'+role[2],
+        locations:addresses.map(a=>({city:a.addressLocality,region:a.addressRegion,country:a.addressCountry})),
+        date_posted:job.datePosted||null,valid_through:job.validThrough||null,
+        employment_type:/Werkstudent/i.test(raw.title)?'Werkstudent':({FULL_TIME:'Vollzeit',PART_TIME:'Teilzeit'})[job.employmentType]||null};
+    }
     const real=[job.jobLocation].flat().map(l=>l?.address).filter(a=>a?.addressCountry==='DE'&&
       a.addressLocality&&!/^(remote|home office)$/i.test(a.addressLocality));
     const body=plain(job.description),role=body.match(/Deine Aufgaben([\s\S]{30,}?)Dein Profil([\s\S]{30,}?)Was erwartet dich bei TravelWorks/i);

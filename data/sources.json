@@ -2587,10 +2587,10 @@
     "id": "metzler-commerce",
     "company_id": "metzler",
     "ats": "regional-commerce",
-    "detail_template": "metzler-native",
+    "detail_template": "metzler-inline",
     "board_identifier": "metzler",
-    "board_url": "https://metzlergmbh.de/jobs-und-karriere/",
-    "endpoint": "https://metzlergmbh.de/jobs-und-karriere/",
+    "board_url": "https://metzlergmbh.de/jobs",
+    "endpoint": "https://metzlergmbh.de/jobs",
     "allowed_hosts": [
       "metzlergmbh.de"
     ],
@@ -2600,18 +2600,20 @@
     "official_link_verified": true,
     "official_link_evidence": {
       "url": "https://metzlergmbh.de/jobs-und-karriere/",
-      "target": "https://metzlergmbh.de/jobs-und-karriere/",
-      "method": "Complete official native list: three actual job cards plus one speculative application, each with literal More-info URL and separate workplace/time. Current content job visible strong paragraph/canonical identity matches list. Actual work location Reutlingen–Deutschland; Swiss brand-shop content is not a Swiss workplace. Old WordPress Article date not a job posting date; unknown remains null. Productmanager is category/PIM, speculative application and support roles excluded."
+      "target": "https://metzlergmbh.de/jobs",
+      "method": "Former employer careers page has migrated to /jobs. Verified canonical and four inline cards, genuine section IDs, application CTA and respective workplace. Retain the prior Content vacancy identity at Reutlingen."
     },
-    "endpoint_verified_at": "2026-10-27T18:30:43.581Z",
-    "terms_reviewed_at": "2026-10-27T18:30:43.581Z",
+    "endpoint_verified_at": "2026-12-25T12:34:06.285Z",
+    "terms_reviewed_at": "2026-12-25T12:34:06.285Z",
     "terms_urls": [
-      "https://metzlergmbh.de/impressum/"
+      "https://metzlergmbh.de/impressum",
+      "https://metzlergmbh.de/AGB"
     ],
-    "terms_review_method": "Full linked imprint and relevant use/privacy conditions read. No explicit public metadata/automation restriction observed. Factual metadata, own short summaries and evidenced skill tags only; original descriptions/images/layout not republished; no licence asserted. No authentication, forms or applicant data accessed.",
+    "terms_review_method": "Checked careers page, linked legal notice and shop terms after migration. No explicit restriction on factual metadata found. No original text or application addresses collected for republication.",
     "robots_url": "https://metzlergmbh.de/robots.txt",
-    "robots_reviewed_at": "2026-10-27T18:30:43.581Z",
-    "verified_at": "2026-10-27T18:30:43.581Z"
+    "robots_reviewed_at": "2026-12-25T12:34:06.285Z",
+    "verified_at": "2026-12-25T12:34:06.285Z",
+    "allow_source_sections": true
   },
   {
     "id": "mihalca-native",
@@ -8186,5 +8188,406 @@
     "robots_url": "https://boards-api.greenhouse.io/robots.txt",
     "robots_reviewed_at": "2026-12-25T12:29:05.205Z",
     "verified_at": "2026-12-25T12:29:05.205Z"
+  },
+  {
+    "id": "riess-ambiente-direct",
+    "company_id": "riess-ambiente",
+    "ats": "personio",
+    "board_identifier": "riess-ambiente-gmbh",
+    "board_url": "https://riess-ambiente-gmbh.jobs.personio.de/",
+    "endpoint": "https://riess-ambiente-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "riess-ambiente-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.riess-ambiente.net/karriere/",
+      "target": "https://riess-ambiente-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:34:06.248Z",
+    "terms_reviewed_at": "2026-12-25T12:34:06.248Z",
+    "terms_urls": [
+      "https://www.riess-ambiente.net/agb/",
+      "https://www.riess-ambiente.net/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://riess-ambiente-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:34:06.248Z",
+    "verified_at": "2026-12-25T12:34:06.248Z",
+    "role_sections": {
+      "1166936": {
+        "tasks": "Welche Aufgaben erwarten Dich:",
+        "profile": "Was erwarten wir von Dir:"
+      }
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-25T12:34:06.248Z",
+      "urls": [
+        "https://riess-ambiente-gmbh.jobs.personio.de/job/1166936"
+      ],
+      "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
+    }
+  },
+  {
+    "id": "clesana-direct",
+    "company_id": "clesana",
+    "ats": "personio-html",
+    "board_identifier": "clesanaag",
+    "board_url": "https://clesanaag.jobs.personio.com/",
+    "endpoint": "https://clesanaag.jobs.personio.com/",
+    "allowed_hosts": [
+      "clesanaag.jobs.personio.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://clesana.com/karriere/",
+      "target": "https://clesanaag.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "detail_template": "clesana-html",
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:36:22.827Z",
+    "terms_reviewed_at": "2026-12-25T12:36:22.827Z",
+    "terms_urls": [
+      "https://clesana.com/agb/",
+      "https://clesana.com/impressum/",
+      "https://clesana.com/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://clesanaag.jobs.personio.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:36:22.827Z",
+    "verified_at": "2026-12-25T12:36:22.827Z"
+  },
+  {
+    "id": "denkwerk-direct",
+    "company_id": "denkwerk",
+    "ats": "personio",
+    "board_identifier": "denkwerk-gmbh",
+    "board_url": "https://denkwerk-gmbh.jobs.personio.de/",
+    "endpoint": "https://denkwerk-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "denkwerk-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.denkwerk.com/",
+      "target": "https://denkwerk-gmbh.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:36:22.827Z",
+    "terms_reviewed_at": "2026-12-25T12:36:22.827Z",
+    "terms_urls": [
+      "https://www.denkwerk.com/impressum-datenschutz"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://denkwerk-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:36:22.827Z",
+    "verified_at": "2026-12-25T12:36:22.827Z",
+    "role_sections": {
+      "2653237": {
+        "tasks": "Wer uns fehlt, bist du!",
+        "profile": "Wer uns fehlt, bist du!"
+      },
+      "2668595": {
+        "tasks": "Wer uns fehlt, bist du!",
+        "profile": "Wer uns fehlt, bist du!"
+      },
+      "2796833": {
+        "tasks": "Wer uns fehlt, bist du!",
+        "profile": "Wer uns fehlt, bist du!"
+      },
+      "2799897": {
+        "tasks": "Wer uns fehlt, bist du!",
+        "profile": "Wer uns fehlt, bist du!"
+      },
+      "2894597": {
+        "tasks": "Wer uns fehlt, bist du!",
+        "profile": "Wer uns fehlt, bist du!"
+      },
+      "2938220": {
+        "tasks": "Wer uns fehlt, bist du!",
+        "profile": "Wer uns fehlt, bist du!"
+      }
+    },
+    "position_aliases": {
+      "2653237": "senior-marketing-analyst",
+      "2668595": "senior-marketing-analyst",
+      "2894597": "marketing-analyst",
+      "2938220": "marketing-analyst"
+    },
+    "position_alias_evidence": {
+      "urls": [
+        "https://denkwerk-gmbh.jobs.personio.de/job/2894597",
+        "https://denkwerk-gmbh.jobs.personio.de/job/2938220",
+        "https://denkwerk-gmbh.jobs.personio.de/job/2653237",
+        "https://denkwerk-gmbh.jobs.personio.de/job/2668595"
+      ],
+      "reviewed_at": "2026-12-25T12:36:22.862Z",
+      "reason": "Je Senioritätsstufe gleicher Titel und nach Leerraumabgleich identische Aufgaben und Anforderungen in Berlin und Köln. Beide Standorte unter einer Stelle führen."
+    },
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-25T12:36:22.827Z",
+      "urls": [
+        "https://denkwerk-gmbh.jobs.personio.de/job/2894597",
+        "https://denkwerk-gmbh.jobs.personio.de/job/2938220",
+        "https://denkwerk-gmbh.jobs.personio.de/job/2799897",
+        "https://denkwerk-gmbh.jobs.personio.de/job/2653237",
+        "https://denkwerk-gmbh.jobs.personio.de/job/2668595",
+        "https://denkwerk-gmbh.jobs.personio.de/job/2796833"
+      ],
+      "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
+    }
+  },
+  {
+    "id": "settele-kfz-direct",
+    "company_id": "settele-kfz",
+    "ats": "native-approved",
+    "detail_template": "settele-list",
+    "board_identifier": "settele-kfz",
+    "board_url": "https://www.settele-kfz.de/karriere",
+    "endpoint": "https://www.settele-kfz.de/karriere",
+    "allowed_hosts": [
+      "www.settele-kfz.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.settele-kfz.de/karriere",
+      "target": "https://www.settele-kfz.de/karriere",
+      "method": "Neu-Ulm employer career cards and individual recruitment posts with matching titles, application and section headings."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:40:09.182Z",
+    "terms_reviewed_at": "2026-12-25T12:40:09.182Z",
+    "terms_urls": [
+      "https://www.settele-kfz.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.settele-kfz.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:40:09.182Z",
+    "verified_at": "2026-12-25T12:40:09.182Z"
+  },
+  {
+    "id": "sparkasse-ulm-direct",
+    "company_id": "sparkasse-ulm",
+    "ats": "native-approved",
+    "detail_template": "sparkasse-ulm",
+    "board_identifier": "sparkasse-ulm",
+    "board_url": "https://jobs.guidecom.de/jobportal/sparkasse-ulm/viewAusschreibungen.html",
+    "endpoint": "https://jobs.guidecom.de/jobportal/sparkasse-ulm/viewAusschreibungen.html",
+    "allowed_hosts": [
+      "jobs.guidecom.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.sparkasse-ulm.de/de/home/karriere.html",
+      "target": "https://jobs.guidecom.de/jobportal/sparkasse-ulm/viewAusschreibungen.html",
+      "method": "Ulm career page links exact GuideCom tenant. Total and title, company and work location checked against the cards. Only matching individual Ulm job templates with real application and local job ID."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:40:09.182Z",
+    "terms_reviewed_at": "2026-12-25T12:40:09.182Z",
+    "terms_urls": [
+      "https://www.sparkasse-ulm.de/de/home/toolbar/agb.html?n=true&stref=footer",
+      "https://www.sparkasse-ulm.de/de/home/toolbar/impressum.html?n=true&stref=footer",
+      "https://www.sparkasse-ulm.de/de/home/toolbar/impressum.html"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://jobs.guidecom.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:40:09.182Z",
+    "verified_at": "2026-12-25T12:40:09.182Z"
+  },
+  {
+    "id": "vollmer-werke-direct",
+    "company_id": "vollmer-werke",
+    "ats": "native-approved",
+    "detail_template": "vollmer-list",
+    "board_identifier": "vollmer-werke",
+    "board_url": "https://www.vollmer-group.com/de/unternehmen/karriere/stellenangebote",
+    "endpoint": "https://www.vollmer-group.com/de/unternehmen/karriere/stellenangebote",
+    "allowed_hosts": [
+      "www.vollmer-group.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.vollmer-group.com/de/unternehmen/karriere/stellenangebote",
+      "target": "https://www.vollmer-group.com/de/unternehmen/karriere/stellenangebote",
+      "method": "Corporate careers page with location and explicit total. The sample job application points at a different role, so queue future marketing titles for detail review only."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:40:09.182Z",
+    "terms_reviewed_at": "2026-12-25T12:40:09.182Z",
+    "terms_urls": [
+      "https://www.vollmer-group.com/de/common/impressum",
+      "https://www.vollmer-group.com/de/common/agb",
+      "https://www.vollmer-group.com/de/common/eula"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.vollmer-group.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:40:09.182Z",
+    "verified_at": "2026-12-25T12:40:09.182Z",
+    "discovery_only": true
+  },
+  {
+    "id": "zebes-direct",
+    "company_id": "zebes",
+    "ats": "personio",
+    "board_identifier": "zebes",
+    "board_url": "https://zebes.jobs.personio.de/",
+    "endpoint": "https://zebes.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "zebes.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.zebes.de/",
+      "target": "https://zebes.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:40:19.174Z",
+    "terms_reviewed_at": "2026-12-25T12:40:19.174Z",
+    "terms_urls": [
+      "https://www.zebes.de/de/agb.html",
+      "https://www.zebes.de/de/impressum.html"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://zebes.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:40:19.174Z",
+    "verified_at": "2026-12-25T12:40:19.174Z"
+  },
+  {
+    "id": "bitgrip-direct",
+    "company_id": "bitgrip",
+    "ats": "personio",
+    "board_identifier": "bitgrip-gmbh",
+    "board_url": "https://bitgrip-gmbh.jobs.personio.de/",
+    "endpoint": "https://bitgrip-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "bitgrip-gmbh.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.bitgrip.com/karriere",
+      "target": "https://bitgrip-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:40:19.174Z",
+    "terms_reviewed_at": "2026-12-25T12:40:19.174Z",
+    "terms_urls": [
+      "https://www.bitgrip.com/impressum",
+      "https://www.bitgrip.com/agb"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://bitgrip-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:40:19.174Z",
+    "verified_at": "2026-12-25T12:40:19.174Z"
+  },
+  {
+    "id": "edri-direct",
+    "company_id": "edri",
+    "ats": "personio",
+    "board_identifier": "edri",
+    "board_url": "https://edri.jobs.personio.com/",
+    "endpoint": "https://edri.jobs.personio.com/xml",
+    "allowed_hosts": [
+      "edri.jobs.personio.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.edri.com/de-de/careers",
+      "target": "https://edri.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:40:19.174Z",
+    "terms_reviewed_at": "2026-12-25T12:40:19.174Z",
+    "terms_urls": [
+      "https://www.edri.com/de-de/terms-of-use",
+      "https://www.edri.com/de-de/imprint"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://edri.jobs.personio.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:40:19.174Z",
+    "verified_at": "2026-12-25T12:40:19.174Z"
+  },
+  {
+    "id": "micronova-direct",
+    "company_id": "micronova",
+    "ats": "personio",
+    "board_identifier": "micronova",
+    "board_url": "https://micronova.jobs.personio.de/",
+    "endpoint": "https://micronova.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "micronova.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://karriere.micronova.de/index.html",
+      "target": "https://micronova.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T12:40:19.174Z",
+    "terms_reviewed_at": "2026-12-25T12:40:19.174Z",
+    "terms_urls": [
+      "https://www.micronova.de/impressum.html"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://micronova.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T12:40:19.174Z",
+    "verified_at": "2026-12-25T12:40:19.174Z",
+    "role_sections": {
+      "2849559": {
+        "tasks": "Deine Aufgaben",
+        "profile": "Dein Profil",
+        "remote_type": "Hybrid",
+        "hybrid_evidence": "Bürotag pro Woche"
+      }
+    },
+    "location_evidence": [
+      {
+        "country": "DE",
+        "label": "Vierkirchen",
+        "city": "Vierkirchen",
+        "region": "Bayern",
+        "evidence_url": "https://micronova.jobs.personio.de/job/2849559",
+        "verified_at": "2026-12-25T12:40:19.229Z",
+        "reason": "Role and structured data show Vierkirchen near Munich, 85256, Bayern. Not the municipality in Saxony."
+      }
+    ],
+    "role_section_evidence": {
+      "reviewed_at": "2026-12-25T12:40:19.174Z",
+      "urls": [
+        "https://micronova.jobs.personio.de/job/2849559"
+      ],
+      "reason": "Exact task and profile headings verified on the live job. Exclude benefits and company copy from skills. Hybrid only with role-specific supporting text."
+    }
   }
 ]

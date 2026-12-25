@@ -9579,19 +9579,19 @@
     "name": "Metzler GmbH",
     "employer_type": "ecommerce",
     "official_website": "https://metzlergmbh.de/",
-    "careers_url": "https://metzlergmbh.de/jobs-und-karriere/",
-    "board_url": "https://metzlergmbh.de/jobs-und-karriere/",
-    "endpoint": "https://metzlergmbh.de/jobs-und-karriere/",
+    "careers_url": "https://metzlergmbh.de/jobs",
+    "board_url": "https://metzlergmbh.de/jobs",
+    "endpoint": "https://metzlergmbh.de/jobs",
     "ats": "regional-commerce",
     "status": "active",
     "publication_mode": "metadata-only-approved",
     "official_link_verified": true,
     "official_link_evidence": {
       "url": "https://metzlergmbh.de/jobs-und-karriere/",
-      "target": "https://metzlergmbh.de/jobs-und-karriere/",
-      "method": "Complete official native list: three actual job cards plus one speculative application, each with literal More-info URL and separate workplace/time. Current content job visible strong paragraph/canonical identity matches list. Actual work location Reutlingen–Deutschland; Swiss brand-shop content is not a Swiss workplace. Old WordPress Article date not a job posting date; unknown remains null. Productmanager is category/PIM, speculative application and support roles excluded."
+      "target": "https://metzlergmbh.de/jobs",
+      "method": "Former employer careers page has migrated to /jobs. Verified canonical and four inline cards, genuine section IDs, application CTA and respective workplace. Retain the prior Content vacancy identity at Reutlingen."
     },
-    "verified_at": "2026-10-27T18:30:43.581Z",
+    "verified_at": "2026-12-25T12:34:06.285Z",
     "blockers": [],
     "terms": {
       "urls": [
@@ -9599,6 +9599,16 @@
       ],
       "reviewed_at": "2026-10-27T18:30:43.581Z",
       "note": "Full linked imprint and relevant use/privacy conditions read. No explicit public metadata/automation restriction observed. Factual metadata, own short summaries and evidenced skill tags only; original descriptions/images/layout not republished; no licence asserted. No authentication, forms or applicant data accessed."
+    },
+    "latest_dec25_recheck": {
+      "checked_at": "2026-12-25T12:34:06.285Z",
+      "terms_urls": [
+        "https://metzlergmbh.de/impressum",
+        "https://metzlergmbh.de/AGB"
+      ],
+      "source_id": "metzler-commerce",
+      "detail": "https://metzlergmbh.de/jobs#werkstudent-content",
+      "reason": "Same job, inline CMS migration. Work location Reutlingen, no inference from the Swiss customer market."
     }
   },
   {
@@ -19547,6 +19557,546 @@
       "registry_company_id": "feed-8a28929ac7f9a17e",
       "checked_at": "2026-12-25T12:29:05.205Z",
       "board_size": 81,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "riess-ambiente",
+    "name": "Riess-Ambiente.de GmbH",
+    "employer_type": "ecommerce",
+    "official_website": "https://www.riess-ambiente.net/",
+    "careers_url": "https://www.riess-ambiente.net/karriere/",
+    "ats": "personio",
+    "board_identifier": "riess-ambiente-gmbh",
+    "board_url": "https://riess-ambiente-gmbh.jobs.personio.de/",
+    "endpoint": "https://riess-ambiente-gmbh.jobs.personio.de/xml",
+    "source_id": "riess-ambiente-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.riess-ambiente.net/karriere/",
+      "target": "https://riess-ambiente-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:34:06.248Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:34:06.248Z",
+      "urls": [
+        "https://www.riess-ambiente.net/agb/",
+        "https://www.riess-ambiente.net/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://riess-ambiente-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Nützen, Schleswig-Holstein",
+      "url": "https://www.riess-ambiente.net/karriere/"
+    },
+    "example_role": {
+      "title": "SEO Manager (m/w/d)",
+      "evidence_url": "https://riess-ambiente-gmbh.jobs.personio.de/job/1166936",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "riess-ambiente-direct",
+      "registry_company_id": "riess-ambiente",
+      "checked_at": "2026-12-25T12:34:06.248Z",
+      "board_size": 14,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "clesana",
+    "name": "Clesana AG",
+    "employer_type": "manufacturing",
+    "official_website": "https://clesana.com/",
+    "careers_url": "https://clesana.com/karriere/",
+    "ats": "personio-html",
+    "board_identifier": "clesanaag",
+    "board_url": "https://clesanaag.jobs.personio.com/",
+    "endpoint": "https://clesanaag.jobs.personio.com/",
+    "source_id": "clesana-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://clesana.com/karriere/",
+      "target": "https://clesanaag.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:36:22.827Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:36:22.827Z",
+      "urls": [
+        "https://clesana.com/agb/",
+        "https://clesana.com/impressum/",
+        "https://clesana.com/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://clesanaag.jobs.personio.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München (Arbeitgeber mit Sitz in der Schweiz)",
+      "url": "https://clesana.com/karriere/"
+    },
+    "example_role": {
+      "title": "Senior Performance Marketing Manager (m/w/d)",
+      "evidence_url": "https://clesanaag.jobs.personio.com/job/2897222",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "clesana-direct",
+      "registry_company_id": "clesana",
+      "checked_at": "2026-12-25T12:36:22.827Z",
+      "board_size": 9,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "denkwerk",
+    "name": "denkwerk GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.denkwerk.com/",
+    "careers_url": "https://www.denkwerk.com/",
+    "ats": "personio",
+    "board_identifier": "denkwerk-gmbh",
+    "board_url": "https://denkwerk-gmbh.jobs.personio.de/",
+    "endpoint": "https://denkwerk-gmbh.jobs.personio.de/xml",
+    "source_id": "denkwerk-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.denkwerk.com/",
+      "target": "https://denkwerk-gmbh.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:36:22.827Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:36:22.827Z",
+      "urls": [
+        "https://www.denkwerk.com/impressum-datenschutz"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://denkwerk-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin und Köln",
+      "url": "https://www.denkwerk.com/"
+    },
+    "example_role": {
+      "title": "Marketing Data Analyst (all genders)",
+      "evidence_url": "https://denkwerk-gmbh.jobs.personio.de/job/2894597",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "denkwerk-direct",
+      "registry_company_id": "denkwerk",
+      "checked_at": "2026-12-25T12:36:22.827Z",
+      "board_size": 8,
+      "eligible_before_dedup": 6
+    }
+  },
+  {
+    "company_id": "settele-kfz",
+    "name": "Settele KFZ GmbH & Co. KG",
+    "employer_type": "retail",
+    "official_website": "https://www.settele-kfz.de/",
+    "careers_url": "https://www.settele-kfz.de/karriere",
+    "ats": "native-approved",
+    "board_identifier": "settele-kfz",
+    "board_url": "https://www.settele-kfz.de/karriere",
+    "endpoint": "https://www.settele-kfz.de/karriere",
+    "source_id": "settele-kfz-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.settele-kfz.de/karriere",
+      "target": "https://www.settele-kfz.de/karriere",
+      "method": "Neu-Ulm employer career cards and individual recruitment posts with matching titles, application and section headings."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:40:09.182Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:40:09.182Z",
+      "urls": [
+        "https://www.settele-kfz.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.settele-kfz.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Neu-Ulm",
+      "url": "https://www.settele-kfz.de/karriere"
+    },
+    "example_role": {
+      "title": "Serviceberater Motorrad (m/w/d)",
+      "evidence_url": "https://www.settele-kfz.de/blog/stellenanzeigen-4/serviceberater-motorrad-m-w-d-18",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "settele-kfz-direct",
+      "registry_company_id": "settele-kfz",
+      "checked_at": "2026-12-25T12:40:09.182Z",
+      "board_size": 8,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "sparkasse-ulm",
+    "name": "Sparkasse Ulm",
+    "employer_type": "finance",
+    "official_website": "https://www.sparkasse-ulm.de/",
+    "careers_url": "https://www.sparkasse-ulm.de/de/home/karriere.html",
+    "ats": "native-approved",
+    "board_identifier": "sparkasse-ulm",
+    "board_url": "https://jobs.guidecom.de/jobportal/sparkasse-ulm/viewAusschreibungen.html",
+    "endpoint": "https://jobs.guidecom.de/jobportal/sparkasse-ulm/viewAusschreibungen.html",
+    "source_id": "sparkasse-ulm-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.sparkasse-ulm.de/de/home/karriere.html",
+      "target": "https://jobs.guidecom.de/jobportal/sparkasse-ulm/viewAusschreibungen.html",
+      "method": "Ulm career page links exact GuideCom tenant. Total and title, company and work location checked against the cards. Only matching individual Ulm job templates with real application and local job ID."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:40:09.182Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:40:09.182Z",
+      "urls": [
+        "https://www.sparkasse-ulm.de/de/home/toolbar/agb.html?n=true&stref=footer",
+        "https://www.sparkasse-ulm.de/de/home/toolbar/impressum.html?n=true&stref=footer",
+        "https://www.sparkasse-ulm.de/de/home/toolbar/impressum.html"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://jobs.guidecom.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm und Blaustein",
+      "url": "https://www.sparkasse-ulm.de/de/home/karriere.html"
+    },
+    "example_role": {
+      "title": "Abteilungsleiter/-in (m/w/d) Produktmanagement",
+      "evidence_url": "https://jobs.guidecom.de/jobportal/sparkasse-ulm/viewAusschreibung/2026-106.html",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "sparkasse-ulm-direct",
+      "registry_company_id": "sparkasse-ulm",
+      "checked_at": "2026-12-25T12:40:09.182Z",
+      "board_size": 22,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "vollmer-werke",
+    "name": "VOLLMER WERKE Maschinenfabrik GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.vollmer-group.com/",
+    "careers_url": "https://www.vollmer-group.com/de/unternehmen/karriere/stellenangebote",
+    "ats": "native-approved",
+    "board_identifier": "vollmer-werke",
+    "board_url": "https://www.vollmer-group.com/de/unternehmen/karriere/stellenangebote",
+    "endpoint": "https://www.vollmer-group.com/de/unternehmen/karriere/stellenangebote",
+    "source_id": "vollmer-werke-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.vollmer-group.com/de/unternehmen/karriere/stellenangebote",
+      "target": "https://www.vollmer-group.com/de/unternehmen/karriere/stellenangebote",
+      "method": "Corporate careers page with location and explicit total. The sample job application points at a different role, so queue future marketing titles for detail review only."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:40:09.182Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:40:09.182Z",
+      "urls": [
+        "https://www.vollmer-group.com/de/common/impressum",
+        "https://www.vollmer-group.com/de/common/agb",
+        "https://www.vollmer-group.com/de/common/eula"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.vollmer-group.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Biberach an der Riß",
+      "url": "https://www.vollmer-group.com/de/unternehmen/karriere/stellenangebote"
+    },
+    "example_role": {
+      "title": "Bilanzbuchhalter (m/w/d)",
+      "evidence_url": "https://www.vollmer-group.com/de/unternehmen/karriere/stellenangebote/bilanzbuchhalter",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "vollmer-werke-direct",
+      "registry_company_id": "vollmer-werke",
+      "checked_at": "2026-12-25T12:40:09.182Z",
+      "board_size": 8,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "zebes",
+    "name": "ZEBES Aktiengesellschaft",
+    "employer_type": "technology",
+    "official_website": "https://www.zebes.de/",
+    "careers_url": "https://www.zebes.de/",
+    "ats": "personio",
+    "board_identifier": "zebes",
+    "board_url": "https://zebes.jobs.personio.de/",
+    "endpoint": "https://zebes.jobs.personio.de/xml",
+    "source_id": "zebes-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.zebes.de/",
+      "target": "https://zebes.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:40:19.174Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:40:19.174Z",
+      "urls": [
+        "https://www.zebes.de/de/agb.html",
+        "https://www.zebes.de/de/impressum.html"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://zebes.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Heddesheim, Baden-Württemberg",
+      "url": "https://www.zebes.de/"
+    },
+    "example_role": {
+      "title": "Social Media Marketing Minijob (m/w/d)",
+      "evidence_url": "https://zebes.jobs.personio.de/job/2806041",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "zebes-direct",
+      "registry_company_id": "zebes",
+      "checked_at": "2026-12-25T12:40:19.174Z",
+      "board_size": 4,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "bitgrip",
+    "name": "Bitgrip GmbH",
+    "employer_type": "digital_services",
+    "official_website": "https://www.bitgrip.com/",
+    "careers_url": "https://www.bitgrip.com/karriere",
+    "ats": "personio",
+    "board_identifier": "bitgrip-gmbh",
+    "board_url": "https://bitgrip-gmbh.jobs.personio.de/",
+    "endpoint": "https://bitgrip-gmbh.jobs.personio.de/xml",
+    "source_id": "bitgrip-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.bitgrip.com/karriere",
+      "target": "https://bitgrip-gmbh.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:40:19.174Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:40:19.174Z",
+      "urls": [
+        "https://www.bitgrip.com/impressum",
+        "https://www.bitgrip.com/agb"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://bitgrip-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://www.bitgrip.com/karriere"
+    },
+    "example_role": {
+      "title": "Digital Marketing Manager (m/w/d)",
+      "evidence_url": "https://bitgrip-gmbh.jobs.personio.de/job/2825447",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "bitgrip-direct",
+      "registry_company_id": "bitgrip",
+      "checked_at": "2026-12-25T12:40:19.174Z",
+      "board_size": 4,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "edri",
+    "name": "E.ON Drive Infrastructure GmbH",
+    "employer_type": "energy",
+    "official_website": "https://www.edri.com/",
+    "careers_url": "https://www.edri.com/de-de/careers",
+    "ats": "personio",
+    "board_identifier": "edri",
+    "board_url": "https://edri.jobs.personio.com/",
+    "endpoint": "https://edri.jobs.personio.com/xml",
+    "source_id": "edri-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.edri.com/de-de/careers",
+      "target": "https://edri.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:40:19.174Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:40:19.174Z",
+      "urls": [
+        "https://www.edri.com/de-de/terms-of-use",
+        "https://www.edri.com/de-de/imprint"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://edri.jobs.personio.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Essen (aktuell nur dänische Stellen, keine deutschen Treffer)",
+      "url": "https://www.edri.com/de-de/careers"
+    },
+    "example_role": {
+      "title": "Working Student Customer Care (m/f/d)",
+      "evidence_url": "https://edri.jobs.personio.com/job/2780717",
+      "status": "Foreign board example only, not counted as German marketing"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "edri-direct",
+      "registry_company_id": "edri",
+      "checked_at": "2026-12-25T12:40:19.174Z",
+      "board_size": 2,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "micronova",
+    "name": "MicroNova AG",
+    "employer_type": "technology",
+    "official_website": "https://karriere.micronova.de/",
+    "careers_url": "https://karriere.micronova.de/index.html",
+    "ats": "personio",
+    "board_identifier": "micronova",
+    "board_url": "https://micronova.jobs.personio.de/",
+    "endpoint": "https://micronova.jobs.personio.de/xml",
+    "source_id": "micronova-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://karriere.micronova.de/index.html",
+      "target": "https://micronova.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T12:40:19.174Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T12:40:19.174Z",
+      "urls": [
+        "https://www.micronova.de/impressum.html"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://micronova.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Vierkirchen bei München, Bayern",
+      "url": "https://karriere.micronova.de/index.html"
+    },
+    "example_role": {
+      "title": "(Senior) Online Marketing Manager (m/w/x) IT-Solutions",
+      "evidence_url": "https://micronova.jobs.personio.de/job/2849559",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_onboarding": {
+      "source_id": "micronova-direct",
+      "registry_company_id": "micronova",
+      "checked_at": "2026-12-25T12:40:19.174Z",
+      "board_size": 10,
       "eligible_before_dedup": 1
     }
   }

@@ -5361,6 +5361,24 @@
     "last_modified": null,
     "error": null
   },
+  "bitgrip-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:40:23.837Z",
+    "last_success": "2026-12-25T12:40:23.837Z",
+    "complete_snapshot": true,
+    "raw_count": 4,
+    "accepted_count": 1,
+    "observed_ids": [
+      "1167032",
+      "2825447",
+      "1177186",
+      "1167042"
+    ],
+    "processing_version": "927ec934c816d0b47b2c52518daa1ff7dc85109c9721044addf1766b3806574a",
+    "etag": "\"9545e3aec75056fafa1047e23cfa12fc\"",
+    "last_modified": null,
+    "error": null
+  },
   "bitop-personio": {
     "status": "not_modified",
     "last_attempt": "2026-12-25T10:27:04.535Z",
@@ -5715,6 +5733,39 @@
       "REF694M": {
         "fingerprint": "31accd3cb40ec88a91124c75037cdf7ec956f588dc41d927497f0bc8aa9115a1",
         "verified_at": "2026-12-25T11:57:30.569Z"
+      }
+    }
+  },
+  "clesana-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:36:22.965Z",
+    "last_success": "2026-12-25T12:36:22.965Z",
+    "complete_snapshot": true,
+    "raw_count": 9,
+    "accepted_count": 2,
+    "observed_ids": [
+      "2897231",
+      "2897152",
+      "2897223",
+      "2897222",
+      "2897194",
+      "2920485",
+      "2896909",
+      "2896996",
+      "2930542"
+    ],
+    "processing_version": "1f64a92eb7e7d1280642fbc2a1cb685ac820c4ec1c7ad102b1c730fdf4aa6f96",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {
+      "2897194": {
+        "fingerprint": "fa515240b52f914be3cd4bb305def1667594d91ef61b7fddc702b9b2c4320790",
+        "verified_at": "2026-12-25T12:36:22.965Z"
+      },
+      "2897222": {
+        "fingerprint": "bd617c8aa2d1b528e9e6cd1f3f9df459e645943c806b3601e420f33d19f869f6",
+        "verified_at": "2026-12-25T12:36:22.965Z"
       }
     }
   },
@@ -6818,6 +6869,28 @@
       }
     }
   },
+  "denkwerk-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:36:22.965Z",
+    "last_success": "2026-12-25T12:36:22.965Z",
+    "complete_snapshot": true,
+    "raw_count": 8,
+    "accepted_count": 6,
+    "observed_ids": [
+      "2894597",
+      "2938220",
+      "2799897",
+      "2909969",
+      "2653237",
+      "2668595",
+      "2796833",
+      "2931412"
+    ],
+    "processing_version": "22e9566a629a9b8adaa4c22a0fa431cf7390b6de82c75986be5d904f83999860",
+    "etag": "\"f19d87c1bcbfa07c69bf3e913d5eac70\"",
+    "last_modified": null,
+    "error": null
+  },
   "dept-greenhouse": {
     "status": "complete",
     "last_attempt": "2026-12-25T10:27:04.535Z",
@@ -7185,6 +7258,22 @@
     ],
     "processing_version": "74d9105d586779484f3cefe2945f264461e4b1d849d7163380642ec4d92c79f0",
     "etag": "W/\"job-board:4245d1edadeb69a6a7d51790c0a8668f5e1bbf2335c8cf9b5b589dde2f793d20\"",
+    "last_modified": null,
+    "error": null
+  },
+  "edri-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:40:23.837Z",
+    "last_success": "2026-12-25T12:40:23.837Z",
+    "complete_snapshot": true,
+    "raw_count": 2,
+    "accepted_count": 0,
+    "observed_ids": [
+      "2868867",
+      "2780717"
+    ],
+    "processing_version": "71eef5e7041a1c2f915ff1eb8bc01878e0fd226976e3eb06d3f2765ac413e73d",
+    "etag": "\"93709ebbba2eb354d429a56a9158d410\"",
     "last_modified": null,
     "error": null
   },
@@ -10126,28 +10215,23 @@
     "error": null
   },
   "metzler-commerce": {
-    "status": "partial",
-    "last_attempt": "2026-12-25T10:27:04.535Z",
-    "last_success": "2026-12-14T19:08:31.817Z",
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:34:06.369Z",
+    "last_success": "2026-12-25T12:34:06.369Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 1,
     "observed_ids": [
-      "ae6fcd720b4e1e99",
-      "96a318254f0dad53",
+      "kundensupport",
+      "produktmanager",
       "c3d991cb91a31a1c",
-      "df162ca7c8003de1"
+      "initiativbewerbung"
     ],
-    "processing_version": "df79d54c6a14fb1c9d36ee1bce769a513475e78c2c9af588e5f232ccce652f7a",
+    "processing_version": "ba7f81bfc7c0c58deaee73122575f0ad128fbc560dec1da4a67d59c397d417a9",
     "etag": null,
     "last_modified": null,
-    "error": "Metzler: Stellenkarten fehlen",
-    "detail_cache": {
-      "c3d991cb91a31a1c": {
-        "fingerprint": "179d655f76218e7260a0327420ef5feb5845a1d9bebd8c00717dbec76413df11",
-        "verified_at": "2026-12-14T19:08:31.817Z"
-      }
-    }
+    "error": null,
+    "detail_cache": {}
   },
   "mey-direct": {
     "status": "complete",
@@ -10169,6 +10253,30 @@
         "verified_at": "2026-12-25T11:57:30.569Z"
       }
     }
+  },
+  "micronova-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:40:23.837Z",
+    "last_success": "2026-12-25T12:40:23.837Z",
+    "complete_snapshot": true,
+    "raw_count": 10,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2849559",
+      "2856827",
+      "2748082",
+      "2704181",
+      "2814816",
+      "2814441",
+      "2820824",
+      "2815150",
+      "2870957",
+      "2871056"
+    ],
+    "processing_version": "9dfeec7d3597055c82bb1d6e7e4a3a44e91400422bb2779c67ef1cb8cca8b384",
+    "etag": "\"6c0601b05ea50e2d1a960d8c4da1a228\"",
+    "last_modified": null,
+    "error": null
   },
   "mihalca-native": {
     "status": "complete",
@@ -13013,6 +13121,34 @@
     "last_modified": null,
     "error": null
   },
+  "riess-ambiente-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:34:06.369Z",
+    "last_success": "2026-12-25T12:34:06.369Z",
+    "complete_snapshot": true,
+    "raw_count": 14,
+    "accepted_count": 1,
+    "observed_ids": [
+      "1166260",
+      "2439508",
+      "1167527",
+      "1206184",
+      "2719847",
+      "2513590",
+      "1418049",
+      "2777479",
+      "2909320",
+      "2392759",
+      "1166936",
+      "1167041",
+      "1414917",
+      "1154895"
+    ],
+    "processing_version": "f3c2bc8d84157d0938279ad948009cf85bf8277cf9df3b1a495a9e5729c22db4",
+    "etag": "\"a542eb0331fa61acf488ebfa7f10fdf6\"",
+    "last_modified": null,
+    "error": null
+  },
   "robco-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T12:07:52.495Z",
@@ -13695,6 +13831,29 @@
       }
     }
   },
+  "settele-kfz-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:40:09.368Z",
+    "last_success": "2026-12-25T12:40:09.368Z",
+    "complete_snapshot": true,
+    "raw_count": 8,
+    "accepted_count": 0,
+    "observed_ids": [
+      "18",
+      "19",
+      "20",
+      "21",
+      "6",
+      "8",
+      "17",
+      "10"
+    ],
+    "processing_version": "43a0fadd393b15143636456f2c03b6446a4c9f4f4dcaa0a2e7eaee4e4c22b74b",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {}
+  },
   "sfxonline-native": {
     "status": "partial",
     "last_attempt": "2026-12-25T10:27:04.535Z",
@@ -13939,6 +14098,43 @@
     "etag": "W/\"job-board:b61999d860aac0c69b511b1e5f9202006946d9f04861998f14b1aeabdd832dba\"",
     "last_modified": null,
     "error": "Request-/Laufzeitbudget erreicht"
+  },
+  "sparkasse-ulm-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:40:09.368Z",
+    "last_success": "2026-12-25T12:40:09.368Z",
+    "complete_snapshot": true,
+    "raw_count": 22,
+    "accepted_count": 0,
+    "observed_ids": [
+      "2026-106",
+      "2026-105",
+      "2026-047",
+      "2026-048",
+      "2026-115",
+      "2026-116",
+      "2026-053",
+      "2026-118",
+      "2026-092",
+      "2026-102",
+      "2026-114",
+      "2026-037",
+      "2026-109",
+      "2026-100",
+      "2026-107",
+      "2026-108",
+      "2026-017",
+      "2026-112",
+      "2026-103",
+      "2026-062",
+      "2026-110",
+      "2026-085"
+    ],
+    "processing_version": "c344d0085c8262fb779691d154652a6885ca2496fdfd546b53184c5d7e591af5",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {}
   },
   "sport-sohn-direct": {
     "status": "complete",
@@ -15525,6 +15721,29 @@
       }
     }
   },
+  "vollmer-werke-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:40:09.368Z",
+    "last_success": "2026-12-25T12:40:09.368Z",
+    "complete_snapshot": true,
+    "raw_count": 8,
+    "accepted_count": 0,
+    "observed_ids": [
+      "fc0bb8cc8a9ec8344f7d",
+      "0cc782556ce55907315e",
+      "fe39d160ef098bcbeb51",
+      "a17ed216e5a1fcc88635",
+      "e6809bc4c993b9475923",
+      "5f1d4a4e525a5cbcdb7e",
+      "c09492e9139c87cf0b93",
+      "97a237e9acab0e87c60b"
+    ],
+    "processing_version": "cb818a38d171795e131fef11621aaa1aa84a885a871cbac540abff3550dda91f",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {}
+  },
   "wanzl-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T11:57:30.569Z",
@@ -15757,6 +15976,24 @@
     ],
     "processing_version": "62aeed4ee7d9ec043502aa76335dcf6471b8bd003d25baf3e2e50e5da2b540c1",
     "etag": "\"73de361fbe7e8046958f2f77e18b68a2\"",
+    "last_modified": null,
+    "error": null
+  },
+  "zebes-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T12:40:23.837Z",
+    "last_success": "2026-12-25T12:40:23.837Z",
+    "complete_snapshot": true,
+    "raw_count": 4,
+    "accepted_count": 1,
+    "observed_ids": [
+      "1792686",
+      "1622977",
+      "2639268",
+      "2806041"
+    ],
+    "processing_version": "3d6d752d89a6cf2c5854efb23a5bcbb8ab64547744bbcf84d245ce06edeaf2ac",
+    "etag": "\"ff1f5993f44d87af86bc7cdfa9fd098b\"",
     "last_modified": null,
     "error": null
   },

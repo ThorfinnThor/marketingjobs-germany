@@ -16,7 +16,8 @@ export function parsePersonio(xml,source) {
     const sections=source.role_sections?.[id];
     if(sections){
       const one=name=>{const matches=parts.filter(p=>p.name===name);if(matches.length!==1||!matches[0].value)throw new Error('Personio: geprüfte Aufgaben-/Profilabschnitte verändert');return matches[0].value;};
-      descriptions=`Deine Aufgaben:\n${one(sections.tasks)}\nDein Profil:\n${one(sections.profile)}`;
+      const tasks=one(sections.tasks);
+      descriptions='Deine Aufgaben:\n'+tasks+(sections.profile===sections.tasks?'':'\nDein Profil:\n'+one(sections.profile));
     }
     const office=field(block,'office');
     const others=[...field(block,'additionalOffices').matchAll(/<office>([\s\S]*?)<\/office>/gi)].map(([,v])=>plain(v));
