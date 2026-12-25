@@ -8,6 +8,11 @@ export function normalizeJob(raw, source, now = new Date().toISOString()) {
       throw new Error('Ungeprüfte Agenturzuordnung');
     source={...source,company_id:source.agency_companies[raw.verified_agency]};
   }
+  if(raw.verified_retail_employer){
+    if(source.detail_template!=='rewe-marketing'||!Object.hasOwn(source.retail_companies,raw.verified_retail_employer))
+      throw new Error('Ungeprüfte Handelsgesellschaft');
+    source={...source,company_id:source.retail_companies[raw.verified_retail_employer]};
+  }
   if(raw.verified_publisher){
     const company_id=source.publisher_companies?.[raw.verified_publisher];
     if(source.detail_template!=='bonnier-publishers'||!company_id)throw new Error('Ungeprüfte Verlagszuordnung');

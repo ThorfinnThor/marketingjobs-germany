@@ -1019,6 +1019,37 @@
     "last_modified": null,
     "error": null
   },
+  "akanni-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T16:28:54.344Z",
+    "last_success": "2026-12-25T16:28:54.344Z",
+    "complete_snapshot": true,
+    "raw_count": 17,
+    "accepted_count": 0,
+    "observed_ids": [
+      "2885191",
+      "2854604",
+      "2721724",
+      "2721596",
+      "2690976",
+      "2680383",
+      "2679216",
+      "2679205",
+      "2656344",
+      "2656323",
+      "2654985",
+      "2379587",
+      "2379585",
+      "2379581",
+      "2379563",
+      "2251496",
+      "2251468"
+    ],
+    "processing_version": "06acf9d037741110c5d74ceca911ef3e32e8bfea6c578e0419c9f14222963238",
+    "etag": null,
+    "last_modified": null,
+    "error": null
+  },
   "allright-group-personio": {
     "status": "complete",
     "last_attempt": "2026-12-25T15:31:55.033Z",
@@ -8956,6 +8987,47 @@
     "last_modified": null,
     "error": null
   },
+  "energie-schwaben-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T16:28:54.344Z",
+    "last_success": "2026-12-25T16:28:54.344Z",
+    "complete_snapshot": true,
+    "raw_count": 21,
+    "accepted_count": 1,
+    "observed_ids": [
+      "59962585",
+      "68735323",
+      "68672953",
+      "66390953",
+      "66660988",
+      "67006645",
+      "66332743",
+      "67406897",
+      "67844062",
+      "67406877",
+      "69223707",
+      "69211862",
+      "69143672",
+      "63927036",
+      "63706444",
+      "69060856",
+      "69060486",
+      "69052611",
+      "69019021",
+      "68322698",
+      "68733373"
+    ],
+    "processing_version": "871d01088dfe8dd0d3de276bed77c323f940bb9335e8dffcee95e033e417b7c8",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {
+      "68672953": {
+        "fingerprint": "2e59131843f78586ff4fb87ca59818764959ceeeee06346a150ed8ea7df8181f",
+        "verified_at": "2026-12-25T16:28:54.344Z"
+      }
+    }
+  },
   "entityx-personio": {
     "status": "complete",
     "last_attempt": "2026-12-25T15:31:55.033Z",
@@ -11115,6 +11187,22 @@
     ],
     "processing_version": "a56ba2db27234124844d481a2fd91192f9582d7664fe30079ddef568682f163b",
     "etag": "\"fba602cd31015aaed31f2427f629bb38\"",
+    "last_modified": null,
+    "error": null
+  },
+  "intermate-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T16:28:54.344Z",
+    "last_success": "2026-12-25T16:28:54.344Z",
+    "complete_snapshot": true,
+    "raw_count": 2,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2761938",
+      "2642965"
+    ],
+    "processing_version": "cd6d849c1f6d1c0f76e22f56fe181b9499d35e9b8b166cfb8adc48c84e274311",
+    "etag": null,
     "last_modified": null,
     "error": null
   },
@@ -16951,6 +17039,32 @@
     "last_modified": null,
     "error": null
   },
+  "rewe-group-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T16:32:12.010Z",
+    "last_success": "2026-12-25T16:32:12.010Z",
+    "complete_snapshot": true,
+    "raw_count": 24,
+    "accepted_count": 14,
+    "observed_ids": [
+      "990362-de_DE",
+      "990300-de_DE",
+      "990076-de_DE",
+      "989810-de_DE",
+      "987806-de_DE",
+      "987686-de_DE",
+      "987343-de_DE",
+      "985588-de_DE",
+      "986088-de_DE",
+      "984757-de_DE",
+      "983173-de_DE",
+      "975403-de_DE",
+      "965276-de_DE",
+      "dertour-26932"
+    ],
+    "processing_version": "83ffc2a880fad4b865536bd1b2adec9d7b6f1f60f0b46c422cf1bae8c42a648b",
+    "error": null
+  },
   "riess-ambiente-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T15:31:55.033Z",
@@ -20148,6 +20262,24 @@
     "error": null,
     "detail_cache": {}
   },
+  "unn-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T16:28:54.344Z",
+    "last_success": "2026-12-25T16:28:54.344Z",
+    "complete_snapshot": true,
+    "raw_count": 4,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2828094",
+      "2724818",
+      "2724810",
+      "1090207"
+    ],
+    "processing_version": "dde58a5aa806893c5be7cb6f8e6d3b38b2fe5b1e848c6bacc275fea50eb90143",
+    "etag": null,
+    "last_modified": null,
+    "error": null
+  },
   "userwerk-native": {
     "status": "complete",
     "last_attempt": "2026-12-25T15:34:04.690Z",
@@ -21001,6 +21133,22 @@
       "85333659b685fd7a53c9"
     ],
     "processing_version": "714f31a13ce1f1e950c6111e2d0a42a5049173f4d959874edc4d2afbbe1bb67f",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {}
+  },
+  "winlocal-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T16:28:54.344Z",
+    "last_success": "2026-12-25T16:28:54.344Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 0,
+    "observed_ids": [
+      "55720862"
+    ],
+    "processing_version": "08eeb2f45c8cec9ac57e117de8553d035f1657f22d0fcccae7e44874f3cbdf03",
     "etag": null,
     "last_modified": null,
     "error": null,

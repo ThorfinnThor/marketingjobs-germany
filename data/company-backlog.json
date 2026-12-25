@@ -28705,5 +28705,326 @@
       "board_size": 17,
       "eligible_before_dedup": 0
     }
+  },
+  {
+    "company_id": "energie-schwaben",
+    "name": "energie schwaben gmbh",
+    "employer_type": "utilities",
+    "official_website": "https://www.energie-schwaben.de/",
+    "careers_url": "https://www.es-jobs.de/alle-jobs/",
+    "ats": "softgarden",
+    "board_identifier": "energie-schwaben",
+    "board_url": "https://energie-schwaben.softgarden.io/vacancies",
+    "endpoint": "https://energie-schwaben.softgarden.io/vacancies",
+    "source_id": "energie-schwaben-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.es-jobs.de/alle-jobs/",
+      "target": "https://energie-schwaben.softgarden.io/job/68672953",
+      "method": "Employer career portal links to this exact performance marketing posting. Softgarden board imprint links to its vacancies. Matched requisition, employer name and Augsburg location."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T16:28:53.844Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T16:28:53.844Z",
+      "urls": [
+        "https://www.energie-schwaben.de/impressum",
+        "https://energie-schwaben.softgarden.io/imprint",
+        "https://www.es-jobs.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://energie-schwaben.softgarden.io/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Augsburg",
+      "url": "https://www.es-jobs.de/alle-jobs/"
+    },
+    "example_role": {
+      "title": "Managerin Performance Marketing & Leadmanagement (m/w/d) - energie schwaben solar gmbh",
+      "evidence_url": "https://energie-schwaben.softgarden.io/job/68672953/Managerin-Performance-Marketing-Leadmanagement-m-w-d-energie-schwaben-solar-gmbh?jobDbPVId=293273572&l=de",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "energie-schwaben-direct",
+      "registry_company_id": "energie-schwaben",
+      "checked_at": "2026-12-25T16:28:53.844Z",
+      "board_size": 21,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "feed-ed3a459517f11904",
+    "name": "Intermate Media GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.intermate.de/",
+    "careers_url": "https://www.intermate.de/career",
+    "ats": "recruitee",
+    "board_identifier": "intermategroupgmbh",
+    "board_url": "https://intermategroupgmbh.recruitee.com/",
+    "endpoint": "https://intermategroupgmbh.recruitee.com/api/offers.xml",
+    "source_id": "intermate-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.intermate.de/career",
+      "target": "https://intermategroupgmbh.recruitee.com/",
+      "method": "Employer links directly to the Recruitee board. Checked employer identity, public XML board, locations and posting URLs."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T16:28:53.844Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T16:28:53.844Z",
+      "urls": [
+        "https://www.intermate.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://intermategroupgmbh.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin, Köln und Hamburg",
+      "url": "https://www.intermate.de/career"
+    },
+    "example_role": {
+      "title": "Social Media Manager:in (gn)",
+      "evidence_url": "https://intermategroupgmbh.recruitee.com/o/social-media-managerin-gn-5",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "intermate-direct",
+      "registry_company_id": "feed-ed3a459517f11904",
+      "checked_at": "2026-12-25T16:28:53.844Z",
+      "board_size": 2,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "unn",
+    "name": "unn | UNITED NEWS NETWORK GmbH",
+    "employer_type": "media",
+    "official_website": "https://www.unn-online.de/",
+    "careers_url": "https://www.unn-online.de/",
+    "ats": "recruitee",
+    "board_identifier": "unnunitednewsnetworkgmbh",
+    "board_url": "https://unnunitednewsnetworkgmbh.recruitee.com/",
+    "endpoint": "https://unnunitednewsnetworkgmbh.recruitee.com/api/offers.xml",
+    "source_id": "unn-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.unn-online.de/",
+      "target": "https://unnunitednewsnetworkgmbh.recruitee.com/",
+      "method": "Employer links directly to the Recruitee board. Checked employer identity, public XML board, locations and posting URLs."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T16:28:53.844Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T16:28:53.844Z",
+      "urls": [
+        "https://www.unn-online.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://unnunitednewsnetworkgmbh.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Karlsruhe",
+      "url": "https://www.unn-online.de/"
+    },
+    "example_role": {
+      "title": "Werkstudent Content Marketing &amp; Social Media (m/w/d)",
+      "evidence_url": "https://unnunitednewsnetworkgmbh.recruitee.com/o/werkstudent-content-marketing-social-media-mwd",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "unn-direct",
+      "registry_company_id": "unn",
+      "checked_at": "2026-12-25T16:28:53.844Z",
+      "board_size": 4,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "akanni",
+    "name": "AKANNI Healthcare GmbH",
+    "employer_type": "healthcare",
+    "official_website": "https://akanni.de/",
+    "careers_url": "https://akanni.de/karriere",
+    "ats": "recruitee",
+    "board_identifier": "akanni",
+    "board_url": "https://akanni.recruitee.com/",
+    "endpoint": "https://akanni.recruitee.com/api/offers.xml",
+    "source_id": "akanni-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://akanni.de/karriere",
+      "target": "https://akanni.recruitee.com/o/wundexperte",
+      "method": "Employer links to this exact public job posting also present on its Recruitee XML feed."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T16:28:53.844Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T16:28:53.844Z",
+      "urls": [
+        "https://akanni.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://akanni.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Iphofen und weitere deutsche Standorte",
+      "url": "https://akanni.de/karriere"
+    },
+    "example_role": {
+      "title": "Senior Medizinprodukteberater/in (m/w/d) und zukünftige Teamleitung - Heidelberg und Umgebung",
+      "evidence_url": "https://akanni.recruitee.com/o/senior-medizinprodukteberaterin-mwd-und-zukunftige-teamleitung-heidelberg-und-umgebung",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "akanni-direct",
+      "registry_company_id": "akanni",
+      "checked_at": "2026-12-25T16:28:53.844Z",
+      "board_size": 17,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "winlocal",
+    "name": "WinLocal GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.winlocal.de/",
+    "careers_url": "https://www.winlocal.de/karriere",
+    "ats": "softgarden",
+    "board_identifier": "winlocal",
+    "board_url": "https://winlocal.softgarden.io/vacancies",
+    "endpoint": "https://winlocal.softgarden.io/vacancies",
+    "source_id": "winlocal-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.winlocal.de/karriere",
+      "target": "https://winlocal.softgarden.io/widgets/jobs",
+      "method": "Employer embeds the public Softgarden widget on this host. The portal imprint and its vacancies link confirm the complete board."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T16:28:53.844Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T16:28:53.844Z",
+      "urls": [
+        "https://www.winlocal.de/impressum",
+        "https://winlocal.softgarden.io/imprint"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://winlocal.softgarden.io/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Frankfurt am Main",
+      "url": "https://www.winlocal.de/karriere"
+    },
+    "example_role": {
+      "title": "(Junior) Sales Manager B2B (m/w/d) Hybrid",
+      "evidence_url": "https://winlocal.softgarden.io/job/55720862/-Junior-Sales-Manager-B2B-m-w-d-Hybrid?jobDbPVId=291816491&l=de",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "winlocal-direct",
+      "registry_company_id": "winlocal",
+      "checked_at": "2026-12-25T16:28:53.844Z",
+      "board_size": 1,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "rewe-group",
+    "name": "REWE Group",
+    "employer_type": "retail",
+    "official_website": "https://www.rewe-group.com/",
+    "careers_url": "https://jobs.rewe-group.com/",
+    "ats": "native-approved",
+    "board_identifier": "rewe-group-marketing",
+    "board_url": "https://jobs.rewe-group.com/jobs/suchen",
+    "endpoint": "https://jobs.rewe-group.com/jobs/suchen?facilities%5B%5D=Marketing%2CUnternehmenskommunikation",
+    "source_id": "rewe-group-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://jobs.rewe-group.com/",
+      "target": "https://jobs.rewe-group.com/jobs/suchen",
+      "method": "REWE Group career site links directly to the shared job search. Exact Marketing & Kommunikation filter from the form. List count, title, identifier, hiring company, German workplace, canonical posting URL and matching application link checked on each detail."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T16:32:11.648Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T16:32:11.648Z",
+      "urls": [
+        "https://jobs.rewe-group.com/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Group portal imprint gives photo credits. No images, corporate content or original job text. Individual facts and employer canonical link only. One search across all four hiring entities. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://jobs.rewe-group.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Köln und Frankfurt am Main",
+      "url": "https://jobs.rewe-group.com/"
+    },
+    "example_role": {
+      "title": "Werkstudent Social Media mit Schwerpunkt Contentproduktion | Unternehmenskommunikation (m/w/d)",
+      "evidence_url": "https://jobs.rewe-group.com/jobs/rewe/990362-de_DE/Werkstudent-Social-Media-mit-Schwerpunkt-Contentproduktion-Unternehmenskommunikation-m-w-d-Koeln.html",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r3_onboarding": {
+      "source_id": "rewe-group-direct",
+      "registry_company_id": "rewe-group",
+      "checked_at": "2026-12-25T16:32:11.648Z",
+      "board_size": 14,
+      "eligible_before_dedup": 14
+    }
   }
 ]

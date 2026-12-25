@@ -14019,5 +14019,198 @@
     "robots_url": "https://wwm.jobs.personio.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T16:20:52.495Z",
     "verified_at": "2026-12-25T16:20:52.495Z"
+  },
+  {
+    "id": "energie-schwaben-direct",
+    "company_id": "energie-schwaben",
+    "ats": "softgarden",
+    "board_url": "https://energie-schwaben.softgarden.io/vacancies",
+    "endpoint": "https://energie-schwaben.softgarden.io/vacancies",
+    "board_identifier": "energie-schwaben",
+    "allowed_hosts": [
+      "energie-schwaben.softgarden.io"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.es-jobs.de/alle-jobs/",
+      "target": "https://energie-schwaben.softgarden.io/job/68672953",
+      "method": "Employer career portal links to this exact performance marketing posting. Softgarden board imprint links to its vacancies. Matched requisition, employer name and Augsburg location."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:28:53.844Z",
+    "terms_reviewed_at": "2026-12-25T16:28:53.844Z",
+    "terms_urls": [
+      "https://www.energie-schwaben.de/impressum",
+      "https://energie-schwaben.softgarden.io/imprint",
+      "https://www.es-jobs.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://energie-schwaben.softgarden.io/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:28:53.844Z",
+    "verified_at": "2026-12-25T16:28:53.844Z"
+  },
+  {
+    "id": "intermate-direct",
+    "company_id": "feed-ed3a459517f11904",
+    "ats": "recruitee",
+    "board_url": "https://intermategroupgmbh.recruitee.com/",
+    "endpoint": "https://intermategroupgmbh.recruitee.com/api/offers.xml",
+    "board_identifier": "intermategroupgmbh",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "allowed_hosts": [
+      "intermategroupgmbh.recruitee.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.intermate.de/career",
+      "target": "https://intermategroupgmbh.recruitee.com/",
+      "method": "Employer links directly to the Recruitee board. Checked employer identity, public XML board, locations and posting URLs."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:28:53.844Z",
+    "terms_reviewed_at": "2026-12-25T16:28:53.844Z",
+    "terms_urls": [
+      "https://www.intermate.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://intermategroupgmbh.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:28:53.844Z",
+    "verified_at": "2026-12-25T16:28:53.844Z"
+  },
+  {
+    "id": "unn-direct",
+    "company_id": "unn",
+    "ats": "recruitee",
+    "board_url": "https://unnunitednewsnetworkgmbh.recruitee.com/",
+    "endpoint": "https://unnunitednewsnetworkgmbh.recruitee.com/api/offers.xml",
+    "board_identifier": "unnunitednewsnetworkgmbh",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "allowed_hosts": [
+      "unnunitednewsnetworkgmbh.recruitee.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.unn-online.de/",
+      "target": "https://unnunitednewsnetworkgmbh.recruitee.com/",
+      "method": "Employer links directly to the Recruitee board. Checked employer identity, public XML board, locations and posting URLs."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:28:53.844Z",
+    "terms_reviewed_at": "2026-12-25T16:28:53.844Z",
+    "terms_urls": [
+      "https://www.unn-online.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://unnunitednewsnetworkgmbh.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:28:53.844Z",
+    "verified_at": "2026-12-25T16:28:53.844Z"
+  },
+  {
+    "id": "akanni-direct",
+    "company_id": "akanni",
+    "ats": "recruitee",
+    "board_url": "https://akanni.recruitee.com/",
+    "endpoint": "https://akanni.recruitee.com/api/offers.xml",
+    "board_identifier": "akanni",
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "allowed_hosts": [
+      "akanni.recruitee.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://akanni.de/karriere",
+      "target": "https://akanni.recruitee.com/o/wundexperte",
+      "method": "Employer links to this exact public job posting also present on its Recruitee XML feed."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:28:53.844Z",
+    "terms_reviewed_at": "2026-12-25T16:28:53.844Z",
+    "terms_urls": [
+      "https://akanni.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://akanni.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:28:53.844Z",
+    "verified_at": "2026-12-25T16:28:53.844Z"
+  },
+  {
+    "id": "winlocal-direct",
+    "company_id": "winlocal",
+    "ats": "softgarden",
+    "board_url": "https://winlocal.softgarden.io/vacancies",
+    "endpoint": "https://winlocal.softgarden.io/vacancies",
+    "board_identifier": "winlocal",
+    "allowed_hosts": [
+      "winlocal.softgarden.io"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.winlocal.de/karriere",
+      "target": "https://winlocal.softgarden.io/widgets/jobs",
+      "method": "Employer embeds the public Softgarden widget on this host. The portal imprint and its vacancies link confirm the complete board."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:28:53.844Z",
+    "terms_reviewed_at": "2026-12-25T16:28:53.844Z",
+    "terms_urls": [
+      "https://www.winlocal.de/impressum",
+      "https://winlocal.softgarden.io/imprint"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://winlocal.softgarden.io/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:28:53.844Z",
+    "verified_at": "2026-12-25T16:28:53.844Z"
+  },
+  {
+    "id": "rewe-group-direct",
+    "company_id": "rewe-group",
+    "ats": "native-approved",
+    "board_url": "https://jobs.rewe-group.com/jobs/suchen",
+    "board_identifier": "rewe-group-marketing",
+    "endpoint": "https://jobs.rewe-group.com/jobs/suchen?facilities%5B%5D=Marketing%2CUnternehmenskommunikation",
+    "allowed_hosts": [
+      "jobs.rewe-group.com"
+    ],
+    "detail_template": "rewe-marketing",
+    "retail_companies": {
+      "REWE Markt GmbH": "rewe-markt",
+      "PENNY Markt GmbH": "penny-markt",
+      "ZooRoyal Petcare GmbH": "zooroyal-petcare",
+      "DERTOUR Deutschland GmbH": "dertour-deutschland"
+    },
+    "official_link_evidence": {
+      "url": "https://jobs.rewe-group.com/",
+      "target": "https://jobs.rewe-group.com/jobs/suchen",
+      "method": "REWE Group career site links directly to the shared job search. Exact Marketing & Kommunikation filter from the form. List count, title, identifier, hiring company, German workplace, canonical posting URL and matching application link checked on each detail."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T16:32:11.648Z",
+    "terms_reviewed_at": "2026-12-25T16:32:11.648Z",
+    "terms_urls": [
+      "https://jobs.rewe-group.com/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Group portal imprint gives photo credits. No images, corporate content or original job text. Individual facts and employer canonical link only. One search across all four hiring entities. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://jobs.rewe-group.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T16:32:11.648Z",
+    "verified_at": "2026-12-25T16:32:11.648Z"
   }
 ]

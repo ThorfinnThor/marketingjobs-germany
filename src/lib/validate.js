@@ -20,6 +20,9 @@ export function validateData({jobs,sources,companies,state={},review=[]}) {
     if(s.agency_companies)assert(s.ats==='native-approved'&&s.detail_template==='fischerappelt-group'&&
       Object.entries(s.agency_companies).every(([name,id])=>companies.some(c=>c.id===id&&c.name===name)),
       'Ungültige Agenturzuordnung');
+    if(s.retail_companies)assert(s.ats==='native-approved'&&s.detail_template==='rewe-marketing'&&s.company_id==='rewe-group'&&
+      Object.entries(s.retail_companies).every(([name,id])=>companies.some(c=>c.id===id&&c.name===name)),
+      'Ungültige Handelsgesellschaft');
     if(s.publisher_companies)assert(s.ats==='softgarden'&&s.detail_template==='bonnier-publishers'&&
       Object.entries(s.publisher_companies).every(([name,id])=>companies.some(c=>c.id===id&&c.name===name)),
       'Ungültige Verlagszuordnung');
