@@ -5,6 +5,26 @@ import {normalizeJob} from '../src/lib/normalize.js';
 import {classify} from '../src/lib/taxonomy.js';
 
 const endpoint='https://www.analyticaa.com/online-marketing-karriere/';
+test('OneTwoSocial checks the published list, exact role and Munich job location',()=>{
+  const url='https://www.1-2-social.de/jobs/example/',title='Performance Marketing';
+  const endpoint='https://www.1-2-social.de/karriere/',s={company_id:'onetwosocial',endpoint,board_url:endpoint};
+  const list='<title>OneTwoSocial</title><article class="job type-job status-publish"><a class="darken embed-responsive-item" href="'+url+'"><div class="entry-summary"><h3 class="entry-title">'+title+'<span class="gender">all</span></h3></div></a></article></html>';
+  const [card]=southAgencyCards(list,s);
+  const detail='<link rel="canonical" href="'+url+'"><h1>Job im Social Media '+title+'</h1>WAS DU BEI UNS MACHST Verantworte den Aufbau von neuen Paid-Social-Kampagnen. WAS DU MITBRINGST Du arbeitest gerne im Team. WAS DICH BEI UNS ERWARTET Bonus. Wir freuen uns auf deine Bewerbung! Standort: München <a href="mailto:working@1-2-social.de">Kontakt</a></html>';
+  assert.equal(southAgencyJob(detail,card,s).locations[0].city,'München');
+  assert.throws(()=>southAgencyJob(detail.replace('München','Berlin'),card,s));
+  assert.throws(()=>southAgencyCards(list.replace('entry-summary','changed'),s));
+});
+test('YAEZ uses Stuttgart job metadata, checks the hiring organisation and separates benefits',()=>{
+  const endpoint='https://yaez.com/jobs',s={company_id:'yaez',endpoint,board_url:endpoint},url=endpoint+'/test',title='Praxissemester Content (Social Media)';
+  const [card]=southAgencyCards('<title>Agentur YAEZ</title><a href="'+url+'"><span class="p-t-p1">'+title+'</span></a></html>',s);
+  const record={'@type':'JobPosting',title,datePosted:'2026-01-15',hiringOrganization:{name:'YAEZ GmbH'},jobLocation:{address:{addressLocality:'Stuttgart',addressCountry:'DE'}}};
+  const h='<link rel="canonical" href="'+url+'"><h1>'+title+'</h1> · Stuttgart Pflichtpraktikum Das sind deine Aufgaben: Erstelle Inhalte und betreue unsere Social Media Kanäle. Das bringst du mit: Freude am kreativen Schreiben. Das bieten wir dir: Bonus. <a href="mailto:jobs@yaez.com">Jetzt bewerben</a><script type="application/ld+json">'+JSON.stringify(record)+'</script></html>';
+  const job=southAgencyJob(h,card,s);
+  assert.equal(job.employment_type,'Praktikum');
+  assert.ok(!job.description.includes('Bonus'));
+  assert.throws(()=>southAgencyJob(h.replace('YAEZ GmbH','Other'),card,s));
+});
 test('Content and general marketing require actual duties, never qualifications alone',()=>{
   const tasks='Aufgabenbereich:\nSocial Media mit Redaktionsplänen, Auswertung der Performance. Abstimmung mit der Performance-Agentur zu CTR und Conversion.';
   for(const name of ['Praktikant Content Creation','Werkstudent Marketing','Videographer & Social Content Producer']){

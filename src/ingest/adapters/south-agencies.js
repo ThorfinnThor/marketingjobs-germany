@@ -6,6 +6,10 @@ const label=x=>plain(x||'').replace(/[\u200b\u00ad]/g,'').replace(/\s+/g,' ').tr
 const visible=h=>h.replace(/<(script|svg|style)\b[^>]*>[\s\S]*?<\/\1>/gi,'');
 const fail=m=>{throw new PartialError('Agenturportal: '+m);};
 const profiles={
+ onetwosocial:{url:'https://www.1-2-social.de/karriere/',city:'München',name:/OneTwoSocial/,apply:/Wir freuen uns auf deine Bewerbung!/,
+   marker:/job type-job status-publish/g,link:/<a class="darken embed-responsive-item" href="(https:\/\/www\.1-2-social\.de\/jobs\/[^"]+)"[^>]*>\s*<div class="entry-summary">\s*<h3 class="entry-title">([^<]+)<span class="gender">/g},
+ yaez:{url:'https://yaez.com/jobs',city:'Stuttgart',name:/Agentur YAEZ/,employer:/^YAEZ GmbH$/,apply:/Jetzt bewerben/,
+   marker:/<a href="https:\/\/yaez\.com\/jobs\//g,link:/<a href="(https:\/\/yaez\.com\/jobs\/[^"]+)"><span class="p-t-p1">([^<]+)<\/span>/g},
  ajaska:{url:'https://ajaska.de/karriere/',city:'München',name:/Ajaska/,apply:/Jetzt bewerben/,
    marker:/class="jobcard__title"/g,link:/class="jobcard__title">([^<]+)<\/div><div class="jobcard__meta"><span class="jobcard__chip is-live">Live<\/span><span class="jobcard__chip">München<\/span><span class="jobcard__chip">[^<]+<\/span><\/div><\/div><div class="jobcard__cta"><a href="([^"]+)"/g},
  trustfactory:{url:'https://trustfactory.de/karriere/',city:'Mannheim',name:/Trustfactory/,employer:/^Trustfactory$/,apply:/Jetzt bewerben/,
@@ -52,6 +56,8 @@ export function southAgencyCards(html,s){
 
 function sections(company,id,t){
  const formats={
+   onetwosocial:/WAS DU BEI UNS MACHST (.+?) WAS DU MITBRINGST (.+?) WAS DICH BEI UNS ERWARTET/,
+   yaez:/Das sind deine Aufgaben: (.+?) Das bringst du mit: (.+?) Das bieten wir dir:/,
    ajaska:/Das sind deine Aufgaben (.+?) Das erwarten wir von dir (.+?) (?:Nice to have|Deine Bewerbung|Tech-Stack)/,
    tprime:/Was sind deine Aufgaben\? (.+?) Was bringst du mit\? (.+?) Was bieten wir dir\?/,
    trustfactory:/Deine Aufgaben (.+?) Dein Profil Passt du zu uns\? Das bringst du mit (.+?) Warum Trustfactory/,
@@ -80,7 +86,10 @@ export function southAgencyJob(html,card,s){
  const j=records[0],address=j?.jobLocation?.address;
  if((canonical||j?.url)!==card.url||j?.url&&j.url!==card.url)fail('Detailziel unbestätigt');
  let title=card.title,verified_agency,employment;
- if(company==='ajaska'){
+ if(company==='onetwosocial'){
+   if(records.length||heading!=='Job im Social Media '+title||!t.includes('Standort: München')||
+      !h.includes('href="mailto:working@1-2-social.de"'))fail('OneTwoSocial: Titel, Bewerbung oder Ort');
+ }else if(company==='ajaska'){
    const work=t.match(/Aktiv · live 📍 München (Vollzeit|Werkstudent|Praktikum)(?: · vor Ort)? (Ajaska GmbH|Einfach zum Angebot GmbH) /);
    if(records.length||heading!==title||!work||!h.includes('mailto:jobs@ajaska.de')||!s.agency_companies?.[work[2]])fail('Ajaska: Status oder Gesellschaft');
    [,employment,verified_agency]=work;
@@ -91,7 +100,10 @@ export function southAgencyJob(html,card,s){
       !['DE','Deutschland'].includes(address.addressCountry)||!Number.isFinite(Date.parse(j.datePosted))||
       (j.validThrough&&!Number.isFinite(Date.parse(j.validThrough))))fail('Stellen-Metadaten prüfen');
    const schema=label(j.title);
-   if(company==='trustfactory'){
+   if(company==='yaez'){
+     if(heading!==title||schema!==title||!t.includes('· Stuttgart')||!decode(h).includes('href="mailto:jobs@yaez.com"'))fail('YAEZ: Bewerbung oder Ort');
+     if(t.includes('Pflichtpraktikum'))employment='Praktikum';
+   }else if(company==='trustfactory'){
      if(!heading.endsWith(title)||schema!==title||!j.validThrough||!h.includes('<form')||!t.match(/Standort (?:Raum )?Mannheim/))fail('Trustfactory: Bewerbung');
    }else if(company==='tprime'){
      if(heading!==title||schema!==title||!t.includes('Standort Augsburg')||!h.includes('mailto:'))fail('tprime: Standort');

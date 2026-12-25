@@ -34629,5 +34629,856 @@
       "board_size": 5,
       "eligible_before_dedup": 0
     }
+  },
+  {
+    "company_id": "welectron",
+    "name": "Welectron",
+    "employer_type": "retail",
+    "official_website": "https://www.welectron.com/",
+    "careers_url": "https://www.welectron.com/Jobs",
+    "ats": "personio",
+    "board_identifier": "welectron",
+    "board_url": "https://welectron.jobs.personio.de/",
+    "endpoint": "https://welectron.jobs.personio.de/xml",
+    "source_id": "welectron-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.welectron.com/Jobs",
+      "target": "https://welectron.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T19:45:23.389Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T19:45:23.389Z",
+      "urls": [
+        "https://welectron.com/Impressum",
+        "https://www.welectron.com/Impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Consent language relates to embedded videos only. Only structured public Personio vacancy facts. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://welectron.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Karlsruhe und Forst",
+      "url": "https://www.welectron.com/Jobs"
+    },
+    "example_role": {
+      "title": "Praktikum: Social Media / Content Creator (w/m/d)",
+      "evidence_url": "https://welectron.jobs.personio.de/job/2879471",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "welectron-direct",
+      "registry_company_id": "welectron",
+      "checked_at": "2026-12-25T19:45:23.389Z",
+      "board_size": 25,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "kyon-energy",
+    "name": "Kyon Energy Solutions GmbH",
+    "employer_type": "energy",
+    "official_website": "https://kyon-energy.de/",
+    "careers_url": "https://kyon-energy.de/karriere",
+    "ats": "personio",
+    "board_identifier": "kyon-energy-gmbh",
+    "board_url": "https://kyon-energy-gmbh.jobs.personio.com/",
+    "endpoint": "https://kyon-energy-gmbh.jobs.personio.com/xml",
+    "source_id": "kyon-energy-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://kyon-energy.de/karriere",
+      "target": "https://kyon-energy-gmbh.jobs.personio.com/?language=",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T19:45:23.389Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T19:45:23.389Z",
+      "urls": [
+        "https://kyon-energy.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://kyon-energy-gmbh.jobs.personio.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://kyon-energy.de/karriere"
+    },
+    "example_role": {
+      "title": "(Junior) Technical Asset Manager (m/w/d)",
+      "evidence_url": "https://kyon-energy-gmbh.jobs.personio.com/job/2877153",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "kyon-energy-direct",
+      "registry_company_id": "kyon-energy",
+      "checked_at": "2026-12-25T19:45:23.389Z",
+      "board_size": 7,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "feed-3d7e3394222b21d8",
+    "name": "Yoummday GmbH",
+    "employer_type": "software",
+    "official_website": "https://www.yoummday.com/",
+    "careers_url": "https://www.yoummday.com/jobs/",
+    "ats": "ashby",
+    "board_identifier": "yoummday",
+    "board_url": "https://jobs.ashbyhq.com/yoummday",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/yoummday",
+    "source_id": "yoummday-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.yoummday.com/jobs/",
+      "target": "https://jobs.ashbyhq.com/yoummday/embed?version=2",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T19:45:23.389Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T19:45:23.389Z",
+      "urls": [
+        "https://www.yoummday.com/imprint/",
+        "https://www.yoummday.com/terms-conditions-for-customer/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Automation clauses concern AI systems used to deliver services to customers. Only public Ashby job facts are indexed. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München und Berlin",
+      "url": "https://www.yoummday.com/jobs/"
+    },
+    "example_role": {
+      "title": "VP Marketing (m/f/d) Go-to-Market | B2B | Brand",
+      "evidence_url": "https://jobs.ashbyhq.com/yoummday/1e436a1b-f7cd-45e0-b998-9f4b6051b047",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "yoummday-direct",
+      "registry_company_id": "feed-3d7e3394222b21d8",
+      "checked_at": "2026-12-25T19:45:23.389Z",
+      "board_size": 15,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "avelios-medical",
+    "name": "Avelios Medical GmbH",
+    "employer_type": "software",
+    "official_website": "https://avelios.com/",
+    "careers_url": "https://avelios.com/careers",
+    "ats": "ashby",
+    "board_identifier": "avelios-medical",
+    "board_url": "https://jobs.ashbyhq.com/avelios-medical",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/avelios-medical",
+    "source_id": "avelios-medical-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://avelios.com/careers",
+      "target": "https://jobs.ashbyhq.com/avelios-medical",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T19:45:23.389Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T19:45:23.389Z",
+      "urls": [
+        "https://avelios.com/imprint"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://avelios.com/careers"
+    },
+    "example_role": {
+      "title": "Field Marketing Manager (all genders)",
+      "evidence_url": "https://jobs.ashbyhq.com/avelios-medical/32f442c9-a55b-4da7-8f3d-25cba368a0f3",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "avelios-medical-direct",
+      "registry_company_id": "avelios-medical",
+      "checked_at": "2026-12-25T19:45:23.389Z",
+      "board_size": 50,
+      "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "tngtech",
+    "name": "TNG Technology Consulting GmbH",
+    "employer_type": "technology",
+    "official_website": "https://tngtech.com/",
+    "careers_url": "https://tngtech.com/",
+    "ats": "personio",
+    "board_identifier": "tngtech",
+    "board_url": "https://tngtech.jobs.personio.de/",
+    "endpoint": "https://tngtech.jobs.personio.de/xml",
+    "source_id": "tngtech-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://tngtech.com/",
+      "target": "https://tngtech.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T19:45:23.389Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T19:45:23.389Z",
+      "urls": [
+        "https://tngtech.com/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://tngtech.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Unterföhring, München und Karlsruhe",
+      "url": "https://tngtech.com/"
+    },
+    "example_role": {
+      "title": "Legal Professional (m/w/d)",
+      "evidence_url": "https://tngtech.jobs.personio.de/job/2649297",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "tngtech-direct",
+      "registry_company_id": "tngtech",
+      "checked_at": "2026-12-25T19:45:23.389Z",
+      "board_size": 16,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "onetwosocial",
+    "name": "OneTwoSocial (shobbits GmbH)",
+    "employer_type": "agency",
+    "official_website": "https://1-2-social.de/",
+    "careers_url": "https://1-2-social.de/",
+    "ats": "native-approved",
+    "board_identifier": "onetwosocial",
+    "board_url": "https://www.1-2-social.de/karriere/",
+    "endpoint": "https://www.1-2-social.de/karriere/",
+    "source_id": "onetwosocial-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://1-2-social.de/",
+      "target": "https://www.1-2-social.de/karriere/",
+      "method": "Employer links directly to the jobs overview. Checked all listed job links, exact titles, canonical URLs, application paths and job locations."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T19:45:59.016Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T19:45:59.016Z",
+      "urls": [
+        "https://1-2-social.de/impressum",
+        "https://www.1-2-social.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.1-2-social.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München",
+      "url": "https://1-2-social.de/"
+    },
+    "example_role": {
+      "title": "Senior Social Media Manager*in",
+      "evidence_url": "https://www.1-2-social.de/jobs/senior-social-media-managerin-2/",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "onetwosocial-direct",
+      "registry_company_id": "onetwosocial",
+      "checked_at": "2026-12-25T19:45:59.016Z",
+      "board_size": 4,
+      "eligible_before_dedup": 4
+    }
+  },
+  {
+    "company_id": "yaez",
+    "name": "YAEZ GmbH",
+    "employer_type": "agency",
+    "official_website": "https://yaez.com/",
+    "careers_url": "https://yaez.com/",
+    "ats": "native-approved",
+    "board_identifier": "yaez",
+    "board_url": "https://yaez.com/jobs",
+    "endpoint": "https://yaez.com/jobs",
+    "source_id": "yaez-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://yaez.com/",
+      "target": "https://yaez.com/jobs",
+      "method": "Employer links directly to the jobs overview. Checked all listed job links, exact titles, canonical URLs, application paths and job locations."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T19:45:59.016Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T19:45:59.016Z",
+      "urls": [
+        "https://yaez.com/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://yaez.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Stuttgart",
+      "url": "https://yaez.com/"
+    },
+    "example_role": {
+      "title": "Praxissemester Content (Social Media) (m/w/d)",
+      "evidence_url": "https://yaez.com/jobs/praxissemester-content-social-media",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "yaez-direct",
+      "registry_company_id": "yaez",
+      "checked_at": "2026-12-25T19:45:59.016Z",
+      "board_size": 2,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "feed-75d63ed718ba2c6c",
+    "name": "STAN STUDIOS GmbH & Co. KG",
+    "employer_type": "agency",
+    "official_website": "https://stanworldwide.com/",
+    "careers_url": "https://stanworldwide.com/careers",
+    "ats": "personio",
+    "board_identifier": "stan-studios-gmbh-co-kg",
+    "board_url": "https://stan-studios-gmbh-co-kg.jobs.personio.de/",
+    "endpoint": "https://stan-studios-gmbh-co-kg.jobs.personio.de/xml",
+    "source_id": "stan-studios-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://stanworldwide.com/careers",
+      "target": "https://stan-studios-gmbh-co-kg.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T19:46:19.111Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T19:46:19.111Z",
+      "urls": [
+        "https://stanworldwide.com/imprint"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://stan-studios-gmbh-co-kg.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Stuttgart",
+      "url": "https://stanworldwide.com/careers"
+    },
+    "example_role": {
+      "title": "Pflichtpraktikum Content Creator & Social Media Manager | ab März 2027",
+      "evidence_url": "https://stan-studios-gmbh-co-kg.jobs.personio.de/job/2841014",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "stan-studios-direct",
+      "registry_company_id": "feed-75d63ed718ba2c6c",
+      "checked_at": "2026-12-25T19:46:19.111Z",
+      "board_size": 7,
+      "eligible_before_dedup": 4
+    }
+  },
+  {
+    "company_id": "fnz-bank",
+    "name": "FNZ Bank SE",
+    "employer_type": "finance",
+    "official_website": "https://fnz.de/",
+    "careers_url": "https://fnz.de/karriere/stellenangebote/",
+    "ats": "personio",
+    "board_identifier": "fnz-bank-se",
+    "board_url": "https://fnz-bank-se.jobs.personio.com/",
+    "endpoint": "https://fnz-bank-se.jobs.personio.com/xml",
+    "source_id": "fnz-bank-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://fnz.de/karriere/stellenangebote/",
+      "target": "https://fnz-bank-se.jobs.personio.com/job/2901472",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T19:46:19.111Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T19:46:19.111Z",
+      "urls": [
+        "https://fnz.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://fnz-bank-se.jobs.personio.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München und Augsburg",
+      "url": "https://fnz.de/karriere/stellenangebote/"
+    },
+    "example_role": {
+      "title": "Werkstudent Marketing (m/w/d)",
+      "evidence_url": "https://fnz-bank-se.jobs.personio.com/job/2594538",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "fnz-bank-direct",
+      "registry_company_id": "fnz-bank",
+      "checked_at": "2026-12-25T19:46:19.111Z",
+      "board_size": 18,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "intilion",
+    "name": "INTILION GmbH",
+    "employer_type": "energy",
+    "official_website": "https://intilion.com/",
+    "careers_url": "https://intilion.com/karriere",
+    "ats": "personio",
+    "board_identifier": "intilion",
+    "board_url": "https://intilion.jobs.personio.de/",
+    "endpoint": "https://intilion.jobs.personio.de/xml",
+    "source_id": "intilion-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://intilion.com/karriere",
+      "target": "https://intilion.jobs.personio.de/job/940741?language=de&display=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T19:46:19.111Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T19:46:19.111Z",
+      "urls": [
+        "https://intilion.com/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://intilion.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Paderborn",
+      "url": "https://intilion.com/karriere"
+    },
+    "example_role": {
+      "title": "Bauingenieur (m/w/d) – Tiefbau & Energieinfrastruktur",
+      "evidence_url": "https://intilion.jobs.personio.de/job/2721751",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "intilion-direct",
+      "registry_company_id": "intilion",
+      "checked_at": "2026-12-25T19:46:19.111Z",
+      "board_size": 18,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "statworx",
+    "name": "statworx GmbH",
+    "employer_type": "technology",
+    "official_website": "https://statworx.com/",
+    "careers_url": "https://statworx.com/karriere",
+    "ats": "personio",
+    "board_identifier": "statworx",
+    "board_url": "https://statworx.jobs.personio.de/",
+    "endpoint": "https://statworx.jobs.personio.de/xml",
+    "source_id": "statworx-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://statworx.com/karriere",
+      "target": "https://statworx.jobs.personio.de/job/$%7Bjob.id%7D?language=en&display=${displayLanguage}",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T19:46:19.111Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T19:46:19.111Z",
+      "urls": [
+        "https://statworx.com/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Corporate website limits downloads of its pages. Only isolated vacancy facts from the separate public Personio XML feed activated by the employer. No corporate page content, text, images or HTML fallback. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://statworx.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Frankfurt am Main",
+      "url": "https://statworx.com/karriere"
+    },
+    "example_role": {
+      "title": "Werkstudent:in Marketing – Schwerpunkt Video-Content (m/w/d)",
+      "evidence_url": "https://statworx.jobs.personio.de/job/2943312",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "statworx-direct",
+      "registry_company_id": "statworx",
+      "checked_at": "2026-12-25T19:46:19.111Z",
+      "board_size": 27,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "taw",
+    "name": "Technische Akademie Wuppertal e.V.",
+    "employer_type": "education",
+    "official_website": "https://taw.de/",
+    "careers_url": "https://taw.de/karriere/trainerin-werden",
+    "ats": "personio",
+    "board_identifier": "taw",
+    "board_url": "https://taw.jobs.personio.de/",
+    "endpoint": "https://taw.jobs.personio.de/xml",
+    "source_id": "taw-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://taw.de/karriere/trainerin-werden",
+      "target": "https://taw.jobs.personio.de/?filters=eyJkZXBhcnRtZW50X2lkIjpbMTA1MDc3MDRdfQ==",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T19:46:19.111Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T19:46:19.111Z",
+      "urls": [
+        "https://taw.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://taw.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Wuppertal",
+      "url": "https://taw.de/karriere/trainerin-werden"
+    },
+    "example_role": {
+      "title": "Werkstudent - Grafikdesign & Social Media 20h / Woche (m/w/d)",
+      "evidence_url": "https://taw.jobs.personio.de/job/2924225",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "taw-direct",
+      "registry_company_id": "taw",
+      "checked_at": "2026-12-25T19:46:19.111Z",
+      "board_size": 11,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "focused-energy",
+    "name": "Focused Energy GmbH",
+    "employer_type": "energy",
+    "official_website": "https://www.focused-energy.co/",
+    "careers_url": "https://www.focused-energy.co/careers",
+    "ats": "ashby",
+    "board_identifier": "focused",
+    "board_url": "https://jobs.ashbyhq.com/focused",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/focused",
+    "source_id": "focused-energy-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.focused-energy.co/careers",
+      "target": "https://jobs.ashbyhq.com/focused",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T19:46:19.111Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T19:46:19.111Z",
+      "urls": [
+        "https://www.focused-energy.co/imprint"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Darmstadt und Berlin",
+      "url": "https://www.focused-energy.co/careers"
+    },
+    "example_role": {
+      "title": "Social Media Manager (f/m/d)",
+      "evidence_url": "https://jobs.ashbyhq.com/focused/02166f8e-ec40-4ea5-9582-cfb29ee4c5c4",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "focused-energy-direct",
+      "registry_company_id": "focused-energy",
+      "checked_at": "2026-12-25T19:46:19.111Z",
+      "board_size": 36,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "medialabel",
+    "name": "medialabel network GmbH",
+    "employer_type": "agency",
+    "official_website": "https://medialabel.com/",
+    "careers_url": "https://medialabel.com/karriere/",
+    "ats": "personio",
+    "board_identifier": "medialabel-network-gmbh",
+    "board_url": "https://medialabel-network-gmbh.jobs.personio.de/",
+    "endpoint": "https://medialabel-network-gmbh.jobs.personio.de/xml",
+    "source_id": "medialabel-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://medialabel.com/karriere/",
+      "target": "https://medialabel-network-gmbh.jobs.personio.de/job/2614544",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T19:46:19.111Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T19:46:19.111Z",
+      "urls": [
+        "https://medialabel.com/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Corporate website limits downloads of its pages. Only isolated vacancy facts from the separate public Personio XML feed activated by the employer. No corporate page content, text, images or HTML fallback. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://medialabel-network-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://medialabel.com/karriere/"
+    },
+    "example_role": {
+      "title": "Pflichtpraktikum im Influencer Marketing (m/w/d) | Campaign Management Deutsch + Spanisch oder Französisch",
+      "evidence_url": "https://medialabel-network-gmbh.jobs.personio.de/job/2614544",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "medialabel-direct",
+      "registry_company_id": "medialabel",
+      "checked_at": "2026-12-25T19:46:19.111Z",
+      "board_size": 1,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "feed-bd428a876d08ceb0",
+    "name": "ProjectTogether gGmbH",
+    "employer_type": "nonprofit",
+    "official_website": "https://projecttogether.org/",
+    "careers_url": "https://projecttogether.org/jobs-und-karriere",
+    "ats": "personio",
+    "board_identifier": "projecttogether-ggmbh",
+    "board_url": "https://projecttogether-ggmbh.jobs.personio.de/",
+    "endpoint": "https://projecttogether-ggmbh.jobs.personio.de/xml",
+    "source_id": "projecttogether-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://projecttogether.org/jobs-und-karriere",
+      "target": "https://projecttogether-ggmbh.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T19:46:19.111Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T19:46:19.111Z",
+      "urls": [
+        "https://projecttogether.org/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Corporate website limits downloads of its pages. Only isolated vacancy facts from the separate public Personio XML feed activated by the employer. No corporate page content, text, images or HTML fallback. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://projecttogether-ggmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://projecttogether.org/jobs-und-karriere"
+    },
+    "example_role": {
+      "title": "Social Media und Communications Praktikant:in bei Re:Form (d/m/w)",
+      "evidence_url": "https://projecttogether-ggmbh.jobs.personio.de/job/2931497",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "projecttogether-direct",
+      "registry_company_id": "feed-bd428a876d08ceb0",
+      "checked_at": "2026-12-25T19:46:19.111Z",
+      "board_size": 2,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "koro",
+    "name": "KoRo Handels GmbH",
+    "employer_type": "retail",
+    "official_website": "https://korodrogerie.de/",
+    "careers_url": "https://korodrogerie.de/",
+    "ats": "ashby",
+    "board_identifier": "koro",
+    "board_url": "https://jobs.ashbyhq.com/koro",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/koro",
+    "source_id": "koro-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://korodrogerie.de/",
+      "target": "https://jobs.ashbyhq.com/koro",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T19:46:19.111Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T19:46:19.111Z",
+      "urls": [
+        "https://korodrogerie.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://korodrogerie.de/"
+    },
+    "example_role": {
+      "title": "Senior Web Analytics & Tracking Specialist (f/m/d)",
+      "evidence_url": "https://jobs.ashbyhq.com/koro/6e97df9b-22c2-49d3-ad09-78493a0ccbaf",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "koro-direct",
+      "registry_company_id": "koro",
+      "checked_at": "2026-12-25T19:46:19.111Z",
+      "board_size": 18,
+      "eligible_before_dedup": 2
+    }
   }
 ]
