@@ -1641,6 +1641,54 @@
     "processing_version": "71ebb6b75e961080a22cfb5d7efe3a3d08f699d7cdd00be16388a12f3261031f",
     "error": null
   },
+  "anfragenfluss-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:47:07.693Z",
+    "last_success": "2026-12-25T23:47:07.693Z",
+    "complete_snapshot": true,
+    "raw_count": 34,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2886406",
+      "2878377",
+      "2859630",
+      "2844829",
+      "2844750",
+      "2844749",
+      "2844747",
+      "2844745",
+      "2844744",
+      "2844743",
+      "2844739",
+      "2844737",
+      "2844731",
+      "2844730",
+      "2844728",
+      "2844727",
+      "2844726",
+      "2844725",
+      "2844724",
+      "2844723",
+      "2844722",
+      "2844719",
+      "2844718",
+      "2844717",
+      "2844716",
+      "2838621",
+      "2838746",
+      "2838755",
+      "2839462",
+      "2838761",
+      "2839839",
+      "2839841",
+      "2839844",
+      "2839847"
+    ],
+    "processing_version": "a8b40ab1a8f2e4d5bc4814915384d108e43220a2148ab2df1002c6b62132ff95",
+    "etag": null,
+    "last_modified": null,
+    "error": null
+  },
   "anitahass-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:05:36.552Z",
@@ -14060,6 +14108,19 @@
     "processing_version": "607bbcdf144a7505e37712592a41fd979e0ce333758cf597824ac8468177a03c",
     "etag": "\"679e30294f297eac3cd813895d0a31d4\"",
     "last_modified": null,
+    "error": null
+  },
+  "huebner-lee-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:47:07.693Z",
+    "last_success": "2026-12-25T23:47:07.693Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 1,
+    "observed_ids": [
+      "digital"
+    ],
+    "processing_version": "a385a43fcec67aefd5caf2a9f54862b3a25d7f853bbda1e660fab07e0213c670",
     "error": null
   },
   "hugendubel-direct": {
@@ -27069,6 +27130,19 @@
     "processing_version": "8148b9a9a65c86b946a1dc727b5ecf25124b95e6b45d0ffdbab36a76d669015d",
     "error": null
   },
+  "welzhofer-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:47:07.693Z",
+    "last_success": "2026-12-25T23:47:07.693Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 1,
+    "observed_ids": [
+      "crm"
+    ],
+    "processing_version": "ce975efe22f78a81f287479938142dbcd90cd513ce9bdaaa46ba1fdc213af13e",
+    "error": null
+  },
   "wemolo-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:05:36.552Z",
@@ -27589,11 +27663,11 @@
   },
   "yubhub-de": {
     "status": "complete",
-    "last_attempt": "2026-12-25T21:10:38.930Z",
-    "last_success": "2026-12-25T21:10:38.930Z",
+    "last_attempt": "2026-12-25T23:47:13.551Z",
+    "last_success": "2026-12-25T23:47:13.551Z",
     "complete_snapshot": true,
     "raw_count": 94,
-    "accepted_count": 53,
+    "accepted_count": 52,
     "observed_ids": [
       "job_ae0f1ec2-f3f",
       "job_a9f0d8d0-96f",
@@ -27626,7 +27700,6 @@
       "job_7020155d-c73",
       "job_cbdf2a32-d95",
       "job_fc8a82b4-06c",
-      "job_49a9917a-d4b",
       "job_1ebabc3c-f45",
       "job_e1340d16-255",
       "job_d3f7fd5d-3a1",
@@ -27688,9 +27761,10 @@
       "job_05b053ca-f36",
       "job_d3c00980-3c3",
       "job_7f33f2cf-10f",
-      "job_42c429fd-6ed"
+      "job_42c429fd-6ed",
+      "job_49a9917a-d4b"
     ],
-    "processing_version": "47335b52b3f68d5385826d575d1c267953933913ec1f46feba05a5282ea9fd9a",
+    "processing_version": "7b295a6e3f25d74423ee44203236c2c3ad54c050fd36c35c53b67904f59e420e",
     "error": null
   },
   "zahneins-direct": {

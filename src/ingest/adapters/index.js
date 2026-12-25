@@ -80,7 +80,7 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   if(source.ats==='native-approved'&&['porsche-de','daimler-truck-de'].includes(source.detail_template))return fetchAutomotive(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='retail-media-de')return fetchMarketingSearch(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='mahle-de')return fetchMahle(source,client,response,checkRobots);
-  if(source.ats==='yubhub-api')return fetchYubhub(source,client,response,checkRobots,now);
+  if(source.ats==='yubhub-api')return fetchYubhub(source,client,response,checkRobots,now,previous.observed_ids);
   if(source.ats==='bite-public'&&source.detail_template==='esta-positions')return fetchEsta(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&['iller-positions','swabia-watch'].includes(source.detail_template))return fetchIller(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='dfa-jobs')return fetchDfa(source,client,response,checkRobots);

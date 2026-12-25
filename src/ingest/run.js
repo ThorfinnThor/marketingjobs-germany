@@ -59,7 +59,9 @@ export async function ingest({rootDir=root,client=new HttpClient(),now=new Date(
     try {
       if(source.approval!=='metadata-only-approved'||!source.official_link_verified||!source.endpoint_verified_at||!source.terms_reviewed_at)throw new Error('Quellenfreigabe unvollständig');
       await checkRobots(source,source.endpoint);
-      const cache=prev.processing_version===sourceProcessingVersion?prev:source.ats==='jobicy-api'?{accepted_ids:prev.accepted_ids}:{};
+      const cache=prev.processing_version===sourceProcessingVersion?prev:
+        source.ats==='jobicy-api'?{accepted_ids:prev.accepted_ids}:
+        source.ats==='yubhub-api'&&prev.complete_snapshot?{observed_ids:prev.observed_ids}:{};
       const result=await fetchBoard(source,client,cache,checkRobots,now);
       const discovered=[];
       const normalized=result.jobs.map(j=>{

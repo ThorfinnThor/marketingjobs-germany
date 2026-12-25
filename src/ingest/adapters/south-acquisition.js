@@ -3,6 +3,10 @@ import {collect,expiry,posting,requireData,text} from './corporate.js';
 // Small first-party lists with stable, individually reviewed job paths. Only
 // follow a path if the CURRENT careers page still advertises that exact link.
 const boards={
+  welzhofer:{marker:/Aktuelle Stellenangebote.*Jobs bei Welzhofer/i,
+    roles:[['crm','/jobs/e-commerce-crm-manager',/Kundenservice & CRM im E-Commerce/i]]},
+  'huebner-lee':{marker:/Karriere bei H(?:&Uuml;|Ü)BNER-LEE/i,
+    roles:[['digital','/digitales-marketing-management.html',/Digital Marketing Manager/i]]},
   dcyphr:{marker:/Offene Stellen.*dcyphr/i,
     roles:[['paid-acquisition','/stelle-growth-marketing.html',/Growth Marketing Manager .*Paid Acquisition/i]]},
   'sp-consulting':{marker:/Karriere.*Jonas Strambach/i,
@@ -57,8 +61,17 @@ function parse(row,html){
   const t=visible(html),heading=text(html.match(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i)?.[1]);
   requireData(html.includes('</html>')&&row.titlePattern.test(heading),'Rolle auf Arbeitgeberseite geändert');
   if(/Stelle (?:ist |wurde )?(?:bereits )?(?:vergeben|besetzt)|nicht mehr ausgeschrieben|keine Bewerbungen mehr/i.test(t))return {closed:true};
-  requireData(/Jetzt bewerben/i.test(t),'Bewerbungsoption fehlt');
   const job={id:row.id,url:row.url,employment_type:'Vollzeit'};
+  if(row.company==='huebner-lee'){
+    const section=t.match(/Digitales Marketing (SEO & SEM .+?) Marketing-Management & Team-Assistenz/)?.[1];
+    requireData(row.board.includes('Aktuelle Stellenausschreibung: Digital Marketing Manager')&&
+      /Vollzeit Standort: Holzg(?:&uuml;|ü)nz bei Memmingen Vollzeit/.test(t)&&
+      html.includes('href="mailto:bewerbung@huebner-lee.de"')&&/Performance Marketing.*Google Ads.*Marketing Automation/.test(section),
+      'HÜBNER-LEE: Bewerbung, Aufgaben oder Standort prüfen');
+    return {...job,title:'Digital Marketing – Performance Marketing, E-Mail und Teamassistenz',
+      locations:[{city:'Holzgünz',region:'Bayern',country:'DE'}],description:tasks(section)};
+  }
+  requireData((row.company==='welzhofer'?/Jetzt per E-Mail bewerben/:/Jetzt bewerben/i).test(t),'Bewerbungsoption fehlt');
   if(row.company==='sp-consulting')return fullstack(html,row.board,t,job);
   if(row.company==='beyond-products'){
     requireData(/Anstellung Vollzeit, unbefristet Standort Ravensburg\b/.test(t)&&/<form\b/i.test(html)&&
@@ -79,6 +92,19 @@ function parse(row,html){
   requireData(j.url===row.url&&row.titlePattern.test(j.title),'Stellenidentität widersprüchlich');
   if(![].concat(j.employmentType).includes('FULL_TIME'))return {closed:true};
   Object.assign(job,{date_posted:j.datePosted,valid_through:expiry(j.validThrough)});
+  if(row.company==='welzhofer'){
+    const addr=j.jobLocation?.address;
+    const section=t.match(/Kundenbindung: (Newsletter, WhatsApp und Kampagnen .+?) So arbeiten wir zusammen/)?.[1];
+    requireData(j.hiringOrganization?.name==='Welzhofer GmbH'&&addr?.addressLocality==='Ziemetshausen'&&
+      addr.postalCode==='86473'&&addr.addressCountry==='DE'&&j.directApply===true&&
+      /86473 Schönebach \(Landkreis Günzburg\) · Vollzeit · Vor Ort mit 1 bis 2 Homeoffice-Tagen/.test(t)&&
+      row.titlePattern.test(row.board)&&/Brevo.*Automatische E-Mails/.test(section)&&
+      /^\d{4}-\d\d-\d\dT23:59$/.test(j.validThrough),'Welzhofer: Ort, Aufgaben oder Frist überprüfen');
+    // Employer supplies 23:59 without an offset. Use the end of the German day.
+    return {...job,title:'CRM und Kundenservice – Newsletter, WhatsApp und E-Commerce',
+      locations:[{city:addr.addressLocality,region:'Bayern',country:'DE'}],remote_type:'Hybrid',
+      valid_through:expiry(j.validThrough.slice(0,10)),description:tasks(section)};
+  }
   if(row.company==='dcyphr'){
     const place=j.jobLocation?.address;
     requireData(j.hiringOrganization?.name==='dcyphr.® GmbH'&&place?.addressLocality==='Heidelberg'&&place.addressCountry==='DE'&&
@@ -158,6 +184,9 @@ export async function fetchSouthAcquisition(s,client,{body},robots){
   const board=visible(body);
   requireData(conf&&body.includes('</html>')&&conf.marker.test(board),'Karriereliste unvollständig');
   const links=new Set([...body.matchAll(/<a\b[^>]*\shref=["']([^"']+)["']/gi)].map(m=>new URL(m[1],s.board_url).href));
+  // HÜBNER-LEE also links the detail from global navigation.
+  if(s.company_id==='huebner-lee'&&!board.includes('Aktuelle Stellenausschreibung: Digital Marketing Manager'))
+    links.clear();
   const rows=[];
   for(const [id,path,titlePattern] of conf.roles){
     const url=new URL(path,s.board_url).href;

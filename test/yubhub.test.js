@@ -53,6 +53,19 @@ test('reject incomplete lists, changed identities, external redirects and stale 
    assert.equal(yubhubJob({...detail,source_url},{...card,source_url},now),null);
  await assert.rejects(fetchYubhub(source,{}, {...json(first),headers:{'x-kv-cache':'STALE'}},()=>{},now));
 });
+test('one missing card needs a complete previous ID set and a matching expired detail',async()=>{
+ const id='job_aabbccdd-999',ids=[id,card.id];
+ const expired={...detail,id,status:'expired',is_stale:true,expired_at:Date.parse(now)-100};
+ const check=(patch={},prev=ids)=>fetchYubhub(source,{get:async u=>json(u.endsWith(id)?{...expired,...patch}:detail)},json({...first,count:2}),()=>{},now,prev);
+ const r=await check();
+ assert.deepEqual(r.closed_ids,[id]);
+ assert.deepEqual(r.observed_ids,[card.id,id]);
+ assert.equal(r.jobs.length,1);
+ for(const patch of [{id:card.id},{status:'enriched'},{expired_at:null},{expired_at:Date.parse(now)+10},{is_stale:false},{address_country:'AT'}])
+   await assert.rejects(check(patch));
+ await assert.rejects(check({},[id,id]));
+ await assert.rejects(check({},[id,'job_aaaabbbb-666']));
+});
 test('a changing facet never merges partial results across pages',async()=>{
  const cards=Array.from({length:101},(_,i)=>({...card,id:'job_'+String(i).padStart(8,'0')+'-aaa'}));
  const page={...first,jobs:cards.slice(0,100),count:101,totalPages:2};

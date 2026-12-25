@@ -56,7 +56,7 @@ export function yubhubJob(j,card,now){
     needs_detail_review:mismatch||!description};
 }
 
-export async function fetchYubhub(source,client,response,robots,now){
+export async function fetchYubhub(source,client,response,robots,now,previousIds=[]){
   if(source.endpoint!==yubhubEndpoint||!source.multi_employer||source.company_id!=='yubhub')fail('Quelle unbekannt');
   const get=async url=>{
     await robots(source,url);
@@ -69,10 +69,28 @@ export async function fetchYubhub(source,client,response,robots,now){
     if(page===1)total=p.count;
     if(p.facet?.type!=='category'||p.facet.value!=='marketing'||!Number.isSafeInteger(total)||total<1||
       total>180||p.count!==total||p.page!==page||p.perPage!==100||p.totalPages!==Math.ceil(total/100)||
-      !Array.isArray(p.jobs)||p.jobs.length!==Math.min(total-cards.length,100))fail('Anzahl oder Seite ungültig');
+      !Array.isArray(p.jobs))fail('Anzahl oder Seite ungültig');
+    const gap=Math.min(total-cards.length,100)-p.jobs.length;
+    if(gap!==0&&!(gap===1&&p.totalPages===1&&total>1&&previousIds.length===total))
+      fail('Anzahl oder Seite ungültig');
     for(const c of p.jobs){
       if(!validId(c.id)||ids.has(c.id)||c.category!=='Marketing'||!c.title||!c.company||!c.source_url)fail('Stellenkarte unvollständig oder doppelt');
       ids.add(c.id);cards.push(c);
+    }
+    // The total may still include a just-expired position. Reconcile only a
+    // single missing ID from an otherwise identical, complete single page.
+    // Retain its ID until the counter catches up. Never infer a closure.
+    if(gap){
+      const missing=previousIds.filter(id=>!ids.has(id));
+      if(new Set(previousIds).size!==total||missing.length!==1||!validId(missing[0]))fail('ID-Lücke nicht eindeutig');
+      const [id]=missing;
+      const d=payload(await get('https://api.yubhub.co/stats/job/'+id));
+      if(d.id!==id||d.status!=='expired'||d.is_stale!==true||d.category!=='Marketing'||
+        d.address_country!=='DE'||!Number.isSafeInteger(d.expired_at)||d.expired_at<=0||d.expired_at>Date.parse(now))
+        fail('Fehlende Stelle nicht als abgelaufen bestätigt');
+      ids.add(id);
+      closed_ids.push(id);
+      break;
     }
     if(cards.length===total)break;
     response=await get(yubhubEndpoint+'&page='+(page+1));

@@ -42153,5 +42153,146 @@
       "evidence_url": "https://vetain.jobs.personio.com/job/2937556",
       "status": "checked listing"
     }
+  },
+  {
+    "company_id": "welzhofer",
+    "name": "Welzhofer GmbH",
+    "employer_type": "consumer_brand",
+    "official_website": "https://www.welzhofer.de/",
+    "careers_url": "https://www.welzhofer.de/jobs",
+    "ats": "native-approved",
+    "board_identifier": "welzhofer",
+    "board_url": "https://www.welzhofer.de/jobs",
+    "endpoint": "https://www.welzhofer.de/jobs",
+    "source_id": "welzhofer-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.welzhofer.de/jobs",
+      "target": "https://www.welzhofer.de/jobs",
+      "method": "Employer jobs list and linked structured posting confirm 40 hours, postcode, Ziemetshausen municipality, Schönebach workplace and a Germany-local deadline. Customer service is part of the role alongside campaign ownership."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:47:07.581Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:47:07.581Z",
+      "urls": [
+        "https://www.welzhofer.de/impressum/",
+        "https://www.welzhofer.de/agb/"
+      ],
+      "review_method": "Imprint and customer shop terms reviewed. Private page-copying restriction observed. Only structured job facts used for display with independently written short label. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.welzhofer.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "86473 Ziemetshausen, Schönebach, Landkreis Günzburg, Bayern",
+      "url": "https://www.welzhofer.de/jobs"
+    },
+    "example_role": {
+      "title": "CRM und Kundenservice im E-Commerce",
+      "evidence_url": "https://www.welzhofer.de/jobs/e-commerce-crm-manager",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "huebner-lee",
+    "name": "HÜBNER-LEE GmbH & Co. KG",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.huebner-lee.de/",
+    "careers_url": "https://www.huebner-lee.de/jobs.html",
+    "ats": "native-approved",
+    "board_identifier": "huebner-lee",
+    "board_url": "https://www.huebner-lee.de/jobs.html",
+    "endpoint": "https://www.huebner-lee.de/jobs.html",
+    "source_id": "huebner-lee-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.huebner-lee.de/jobs.html",
+      "target": "https://www.huebner-lee.de/jobs.html",
+      "method": "Employer clearly marks the full-time digital marketing role as current and links to a dedicated page with application address. Performance and email automation responsibilities plus team assistance confirmed."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:47:07.581Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:47:07.581Z",
+      "urls": [
+        "https://www.huebner-lee.de/impressum.html",
+        "https://www.huebner-lee.de/agb.html"
+      ],
+      "review_method": "Imprint and commercial terms reviewed. No republication of website copy or branded materials. Factual fields only, including explicit scope of mixed duties. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.huebner-lee.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Holzgünz bei Memmingen, Bayern",
+      "url": "https://www.huebner-lee.de/jobs.html"
+    },
+    "example_role": {
+      "title": "Digital Marketing mit Performance, E-Mail und Teamassistenz",
+      "evidence_url": "https://www.huebner-lee.de/digitales-marketing-management.html",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "feed-13195d2b2db9ad4b",
+    "name": "Anfragenfluss GmbH",
+    "employer_type": "agency",
+    "official_website": "https://anfragenfluss.de/",
+    "careers_url": "https://anfragenfluss.de/karriere",
+    "ats": "recruitee",
+    "board_identifier": "anfragenfluss",
+    "board_url": "https://karriere.anfragenfluss.de/",
+    "endpoint": "https://karriere.anfragenfluss.de/api/offers.xml",
+    "source_id": "anfragenfluss-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://anfragenfluss.de/karriere",
+      "target": "https://karriere.anfragenfluss.de/",
+      "method": "Company site links the careers subdomain directly. Matching Recruitee XML and live public details verified for position 2844731 in Bad Krozingen."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:47:07.581Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:47:07.581Z",
+      "urls": [
+        "https://anfragenfluss.de/impressum",
+        "https://anfragenfluss.de/agb"
+      ],
+      "review_method": "Company imprint and commercial client terms reviewed. Private page-copying restriction observed. No corporate text or client materials used, only facts from the separate public ATS feed. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://karriere.anfragenfluss.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Bad Krozingen bei Freiburg, Baden-Württemberg",
+      "url": "https://anfragenfluss.de/karriere"
+    },
+    "example_role": {
+      "title": "Performance Marketing mit Meta und Google",
+      "evidence_url": "https://karriere.anfragenfluss.de/o/performance-marketing-manager-vollzeit-mwd",
+      "status": "checked listing"
+    }
   }
 ]

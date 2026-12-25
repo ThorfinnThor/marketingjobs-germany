@@ -2,11 +2,39 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {fetchBoard} from '../src/ingest/adapters/index.js';
 import {normalizeJob} from '../src/lib/normalize.js';
+import {inLocalRegion} from '../src/lib/search.js';
 
 const root='https://example.org/karriere';
 const s={endpoint:root,board_url:root,ats:'native-approved',focus_fulltime:true,
   id:'careers',company_id:'beyond-products',allowed_hosts:['example.org'],detail_template:'south-acquisition'};
 const load=(list,detail,source=s)=>fetchBoard(source,{get:async u=>({body:u===root?list:detail})});
+
+test('Schönebach: match municipal address and German deadline for the combined CRM role',async()=>{
+  const source={...s,company_id:'welzhofer'};
+  const title='Kundenservice & CRM im E-Commerce';
+  const list='Aktuelle Stellenangebote <a href="/jobs/e-commerce-crm-manager">'+title+'</a> Jobs bei Welzhofer</html>';
+  const data={'@type':'JobPosting',title,url:'https://example.org/jobs/e-commerce-crm-manager',directApply:true,employmentType:['FULL_TIME'],jobLocation:{address:{addressLocality:'Ziemetshausen',postalCode:'86473',addressCountry:'DE'}},hiringOrganization:{name:'Welzhofer GmbH'},validThrough:'2031-12-31T23:59'};
+  const job='<h1>'+title+'</h1> 86473 Schönebach (Landkreis Günzburg) · Vollzeit · Vor Ort mit 1 bis 2 Homeoffice-Tagen Kundenbindung: Newsletter, WhatsApp und Kampagnen mit Brevo. Automatische E-Mails So arbeiten wir zusammen Jetzt per E-Mail bewerben <script type="application/ld+json">'+JSON.stringify(data)+'</script></html>';
+  const n=normalizeJob((await load(list,job,source)).jobs[0],source);
+  assert.equal(n.valid_through,'2031-12-31T22:59:59.999Z');
+  assert.equal(n.category,'crm-lifecycle');
+  assert.equal(n.locations[0].city,'Ziemetshausen');
+  assert.ok(inLocalRegion(n));
+  await assert.rejects(load(list,job.replace('Ziemetshausen','Ulm'),source),/Welzhofer/);
+  await assert.rejects(load(list,job.replace('Jetzt per E-Mail bewerben',''),source),/Bewerbungsoption/);
+});
+
+test('Holzgünz: a navigation link alone cannot establish an active vacancy',async()=>{
+  const source={...s,company_id:'huebner-lee'};
+  const nav='Karriere bei HÜBNER-LEE <a href="/digitales-marketing-management.html">Digitales Marketing-Management</a>';
+  const list=nav+' Aktuelle Stellenausschreibung: Digital Marketing Manager</html>';
+  const job='<h1>Digital Marketing Manager</h1> Vollzeit Standort: Holzgünz bei Memmingen Vollzeit Digitales Marketing SEO & SEM / Performance Marketing Google Ads Marketing Automation Marketing-Management & Team-Assistenz <a href="mailto:bewerbung@huebner-lee.de">Kontakt</a></html>';
+  const n=normalizeJob((await load(list,job,source)).jobs[0],source);
+  assert.ok(inLocalRegion(n));
+  assert.equal(n.locations[0].city,'Holzgünz');
+  assert.equal((await load(nav+'</html>',null,source)).jobs.length,0);
+  await assert.rejects(load(list,job.replace('Memmingen Vollzeit','Memmingen Teilzeit'),source),/HÜBNER/);
+});
 
 test('Ravensburg: exact open role, application form and on-page hours required',async()=>{
   const listing='Offene Stellen am Standort Ravensburg <a href="/karriere/performance-marketing-manager">Performance Marketing Manager (m/w/d) Vertrieb Vollzeit</a></html>';

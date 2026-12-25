@@ -22500,5 +22500,111 @@
     "robots_reviewed_at": "2026-12-25T23:42:10.262Z",
     "verified_at": "2026-12-25T23:42:10.262Z",
     "focus_fulltime": true
+  },
+  {
+    "id": "welzhofer-direct",
+    "company_id": "welzhofer",
+    "ats": "native-approved",
+    "detail_template": "south-acquisition",
+    "board_identifier": "welzhofer",
+    "board_url": "https://www.welzhofer.de/jobs",
+    "endpoint": "https://www.welzhofer.de/jobs",
+    "allowed_hosts": [
+      "www.welzhofer.de"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.welzhofer.de/jobs",
+      "target": "https://www.welzhofer.de/jobs",
+      "method": "Employer jobs list and linked structured posting confirm 40 hours, postcode, Ziemetshausen municipality, Schönebach workplace and a Germany-local deadline. Customer service is part of the role alongside campaign ownership."
+    },
+    "endpoint_verified_at": "2026-12-25T23:47:07.581Z",
+    "terms_reviewed_at": "2026-12-25T23:47:07.581Z",
+    "terms_urls": [
+      "https://www.welzhofer.de/impressum/",
+      "https://www.welzhofer.de/agb/"
+    ],
+    "terms_review_method": "Imprint and customer shop terms reviewed. Private page-copying restriction observed. Only structured job facts used for display with independently written short label. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://www.welzhofer.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:47:07.581Z",
+    "verified_at": "2026-12-25T23:47:07.581Z",
+    "focus_fulltime": true
+  },
+  {
+    "id": "huebner-lee-direct",
+    "company_id": "huebner-lee",
+    "ats": "native-approved",
+    "detail_template": "south-acquisition",
+    "board_identifier": "huebner-lee",
+    "board_url": "https://www.huebner-lee.de/jobs.html",
+    "endpoint": "https://www.huebner-lee.de/jobs.html",
+    "allowed_hosts": [
+      "www.huebner-lee.de"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.huebner-lee.de/jobs.html",
+      "target": "https://www.huebner-lee.de/jobs.html",
+      "method": "Employer clearly marks the full-time digital marketing role as current and links to a dedicated page with application address. Performance and email automation responsibilities plus team assistance confirmed."
+    },
+    "endpoint_verified_at": "2026-12-25T23:47:07.581Z",
+    "terms_reviewed_at": "2026-12-25T23:47:07.581Z",
+    "terms_urls": [
+      "https://www.huebner-lee.de/impressum.html",
+      "https://www.huebner-lee.de/agb.html"
+    ],
+    "terms_review_method": "Imprint and commercial terms reviewed. No republication of website copy or branded materials. Factual fields only, including explicit scope of mixed duties. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://www.huebner-lee.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:47:07.581Z",
+    "verified_at": "2026-12-25T23:47:07.581Z",
+    "focus_fulltime": true
+  },
+  {
+    "id": "anfragenfluss-direct",
+    "company_id": "feed-13195d2b2db9ad4b",
+    "ats": "recruitee",
+    "board_identifier": "anfragenfluss",
+    "board_url": "https://karriere.anfragenfluss.de/",
+    "endpoint": "https://karriere.anfragenfluss.de/api/offers.xml",
+    "allowed_hosts": [
+      "karriere.anfragenfluss.de"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://anfragenfluss.de/karriere",
+      "target": "https://karriere.anfragenfluss.de/",
+      "method": "Company site links the careers subdomain directly. Matching Recruitee XML and live public details verified for position 2844731 in Bad Krozingen."
+    },
+    "endpoint_verified_at": "2026-12-25T23:47:07.581Z",
+    "terms_reviewed_at": "2026-12-25T23:47:07.581Z",
+    "terms_urls": [
+      "https://anfragenfluss.de/impressum",
+      "https://anfragenfluss.de/agb"
+    ],
+    "terms_review_method": "Company imprint and commercial client terms reviewed. Private page-copying restriction observed. No corporate text or client materials used, only facts from the separate public ATS feed. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://karriere.anfragenfluss.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:47:07.581Z",
+    "verified_at": "2026-12-25T23:47:07.581Z",
+    "focus_fulltime": true,
+    "withheld_job_ids": [
+      "2839844",
+      "2844730"
+    ],
+    "withheld_job_reasons": {
+      "2839844": "Nahezu identische Aufgaben, Konditionen und Standort wie bei 2844731. Eigene Vakanz vor Aufnahme prüfen.",
+      "2844730": "Nahezu identische Aufgaben, Konditionen und Standort wie bei 2844731. Eigene Vakanz vor Aufnahme prüfen."
+    }
   }
 ]
