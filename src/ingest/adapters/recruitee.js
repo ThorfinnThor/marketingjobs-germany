@@ -35,9 +35,10 @@ export function parseRecruitee(payload) {
   });
 }
 
-// Two XML feeds currently advertise unavailable vanity domains. Resolve a
+// Some XML feeds advertise different domains. Resolve a
 // public job link only when the tenant itself lists the same ID and slug.
 const customDomains={
+ wellsterhealthtechgroup:['feed-3d65f60c7cbc14bc','wellsterhealth.recruitee.com',127880],
  karriereteachingsocials:['teaching-socials','karriere.teachingsocials.de',127445],
  itnunweiler:['it-nunweiler','karriere.it-nunweiler.de',54505]
 };
@@ -71,7 +72,7 @@ export function publicRecruiteeLinks(xml,html,s){
        if(!role)throw new PartialError('Teaching Socials: Content-Profil prüfen');
        row.description='Deine Aufgaben: '+role[1];
      }
-   }else if(/^(?:Agentic )?(?:Online|Performance) Marketing Manager\b/.test(job.title)){
+   }else if(tenant==='itnunweiler'&&/^(?:Agentic )?(?:Online|Performance) Marketing Manager\b/.test(job.title)){
      const role=t.match(/Was du machst (.+?) So arbeiten wir mit KI/);
      if(!role)throw new PartialError('IT-Nunweiler: Tätigkeiten prüfen');
      row.description='Deine Aufgaben: '+role[1];

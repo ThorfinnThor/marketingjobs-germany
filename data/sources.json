@@ -21760,5 +21760,246 @@
     "robots_reviewed_at": "2026-12-25T22:38:39.534Z",
     "verified_at": "2026-12-25T22:38:39.534Z",
     "discovery_only": true
+  },
+  {
+    "id": "rsu-direct",
+    "company_id": "rsu",
+    "ats": "native-approved",
+    "detail_template": "ulm-acquisition",
+    "board_identifier": "rsu",
+    "board_url": "https://www.rsu-jobs.de/de",
+    "endpoint": "https://www.rsu-jobs.de/de",
+    "allowed_hosts": [
+      "www.rsu-jobs.de"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.rsu-group.de/jobs",
+      "target": "https://www.rsu-jobs.de/de",
+      "method": "RSU Group Jobs links directly to the HRworks board on www.rsu-jobs.de. Active Ulm job links to a structured vacancy with an application form."
+    },
+    "endpoint_verified_at": "2026-12-25T23:12:43.556Z",
+    "terms_reviewed_at": "2026-12-25T23:12:43.556Z",
+    "terms_urls": [
+      "https://www.rsu-group.de/kontakt",
+      "https://www.rsu-group.de/datenschutz"
+    ],
+    "terms_review_method": "Group contact page and privacy notice reviewed. Copyright reservation and restrictions on commercial copying. Use structured HRworks facts only with independent label and original deep link. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://www.rsu-jobs.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:12:43.556Z",
+    "verified_at": "2026-12-25T23:12:43.556Z",
+    "focus_fulltime": true
+  },
+  {
+    "id": "rossi-group-direct",
+    "company_id": "rossi-group",
+    "ats": "native-approved",
+    "detail_template": "ulm-acquisition",
+    "board_identifier": "rossi-group",
+    "board_url": "https://rossigroup.de/karriere",
+    "endpoint": "https://rossigroup.de/karriere",
+    "allowed_hosts": [
+      "rossigroup.de"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://rossigroup.de/karriere",
+      "target": "https://rossigroup.de/karriere",
+      "method": "Employer directly lists positions with a distinct job posting URL and matching article id. Marketing has both FULL_TIME and PART_TIME. Check both markup and visible schedule."
+    },
+    "endpoint_verified_at": "2026-12-25T23:12:43.556Z",
+    "terms_reviewed_at": "2026-12-25T23:12:43.556Z",
+    "terms_urls": [
+      "https://rossigroup.de/impressum"
+    ],
+    "terms_review_method": "Imprint reviewed. Private-use page copying limit retained. Use only author-published JobPosting facts with independently written role name, no page reproduction. Article checked for active section and schedule consistency. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://rossigroup.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:12:43.556Z",
+    "verified_at": "2026-12-25T23:12:43.556Z",
+    "focus_fulltime": true,
+    "allow_source_sections": true
+  },
+  {
+    "id": "lavita-direct",
+    "company_id": "lavita",
+    "ats": "personio",
+    "board_identifier": "lavita-gmbh",
+    "board_url": "https://lavita-gmbh.jobs.personio.de/",
+    "endpoint": "https://lavita-gmbh.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "lavita-gmbh.jobs.personio.de",
+      "lavita-gmbh.jobs.personio.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.lavita.com/de-de/karriere",
+      "target": "https://lavita-gmbh.jobs.personio.de/",
+      "method": "Employer links the exact Personio tenant from its careers page. Confirmed public XML and live application for the same position."
+    },
+    "endpoint_verified_at": "2026-12-25T23:12:43.556Z",
+    "terms_reviewed_at": "2026-12-25T23:12:43.556Z",
+    "terms_urls": [
+      "https://www.lavita.com/de-de/impressum",
+      "https://www.lavita.com/de-de/agb"
+    ],
+    "terms_review_method": "Imprint and customer terms reviewed. Corporate page downloads and copies restricted to private use. Only the separate public ATS XML vacancy facts and links are used. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://lavita-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:12:43.556Z",
+    "verified_at": "2026-12-25T23:12:43.556Z",
+    "focus_fulltime": true
+  },
+  {
+    "id": "baramundi-direct",
+    "company_id": "baramundi",
+    "ats": "personio",
+    "board_identifier": "baramundi-software-ag",
+    "board_url": "https://baramundi-software-ag.jobs.personio.de/",
+    "endpoint": "https://baramundi-software-ag.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "baramundi-software-ag.jobs.personio.de",
+      "baramundi-software-ag.jobs.personio.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.baramundi.com/karriere/offene-stellen",
+      "target": "https://baramundi-software-ag.jobs.personio.de/",
+      "method": "Official baramundi page (Offene Stellen entdecken, checked via public web reader) links to baramundi-software-ag.jobs.personio.de. Matching German XML and live application with Augsburg location verified."
+    },
+    "endpoint_verified_at": "2026-12-25T23:12:43.556Z",
+    "terms_reviewed_at": "2026-12-25T23:12:43.556Z",
+    "terms_urls": [
+      "https://www.baramundi.com/de-de/impressum/"
+    ],
+    "terms_review_method": "Official imprint reviewed via public web reader. No grant to republish advertising copy assumed. Use public Personio facts. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://baramundi-software-ag.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:12:43.556Z",
+    "verified_at": "2026-12-25T23:12:43.556Z",
+    "focus_fulltime": true
+  },
+  {
+    "id": "allnatura-direct",
+    "company_id": "allnatura",
+    "ats": "personio",
+    "board_identifier": "allnatura-vertriebs-gmbh-co-kg",
+    "board_url": "https://allnatura-vertriebs-gmbh-co-kg.jobs.personio.com/",
+    "endpoint": "https://allnatura-vertriebs-gmbh-co-kg.jobs.personio.com/xml",
+    "allowed_hosts": [
+      "allnatura-vertriebs-gmbh-co-kg.jobs.personio.com",
+      "allnatura-vertriebs-gmbh-co-kg.jobs.personio.de"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.allnatura.de/ueber-uns/karriere-bei-allnatura",
+      "target": "https://allnatura-vertriebs-gmbh-co-kg.jobs.personio.com/",
+      "method": "Employer links the exact Personio tenant from its careers page. Confirmed public XML and live application for the same position."
+    },
+    "endpoint_verified_at": "2026-12-25T23:12:43.556Z",
+    "terms_reviewed_at": "2026-12-25T23:12:43.556Z",
+    "terms_urls": [
+      "https://www.allnatura.de/service/impressum",
+      "https://www.allnatura.de/service/agb"
+    ],
+    "terms_review_method": "Imprint and shop terms checked, limited to public ATS metadata. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://allnatura-vertriebs-gmbh-co-kg.jobs.personio.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:12:43.556Z",
+    "verified_at": "2026-12-25T23:12:43.556Z",
+    "focus_fulltime": true,
+    "location_evidence": [
+      {
+        "job_id": "2332116",
+        "label": "allnatura Heubach",
+        "country": "DE",
+        "city": "Heubach",
+        "region": "Baden-Württemberg",
+        "verified_at": "2026-12-25T23:04:42.032Z",
+        "evidence_url": "https://allnatura-vertriebs-gmbh-co-kg.jobs.personio.com/job/2332116",
+        "reason": "JobPosting.jobLocation.address confirms this German location for this exact position."
+      }
+    ]
+  },
+  {
+    "id": "laserhub-direct",
+    "company_id": "laserhub",
+    "ats": "personio",
+    "board_identifier": "laserhub-gmbh",
+    "board_url": "https://laserhub-gmbh.jobs.personio.de/",
+    "endpoint": "https://laserhub-gmbh.jobs.personio.de/xml?language=en",
+    "allowed_hosts": [
+      "laserhub-gmbh.jobs.personio.de",
+      "laserhub-gmbh.jobs.personio.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://laserhub.com/career/",
+      "target": "https://laserhub-gmbh.jobs.personio.de/",
+      "method": "Employer links the exact Personio tenant from its careers page. Confirmed public XML and live application for the same position."
+    },
+    "endpoint_verified_at": "2026-12-25T23:12:43.556Z",
+    "terms_reviewed_at": "2026-12-25T23:12:43.556Z",
+    "terms_urls": [
+      "https://laserhub.com/impressum/",
+      "https://laserhub.com/agb/"
+    ],
+    "terms_review_method": "Imprint and commercial terms checked. Corporate page download and copying restrictions respected. Only independent English-language structured Personio vacancy facts. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://laserhub-gmbh.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:12:43.556Z",
+    "verified_at": "2026-12-25T23:12:43.556Z",
+    "focus_fulltime": true
+  },
+  {
+    "id": "wellster-direct",
+    "company_id": "feed-3d65f60c7cbc14bc",
+    "ats": "recruitee",
+    "detail_template": "recruitee-public-links",
+    "board_identifier": "wellsterhealthtechgroup",
+    "board_url": "https://wellsterhealthtechgroup.recruitee.com/",
+    "endpoint": "https://wellsterhealthtechgroup.recruitee.com/api/offers.xml",
+    "allowed_hosts": [
+      "wellsterhealthtechgroup.recruitee.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.wellsterhealth.com/de/career",
+      "target": "https://wellsterhealthtechgroup.recruitee.com/",
+      "method": "Official Wellster career entries link to the wellsterhealthtechgroup Recruitee tenant for both CRM and paid social. The XML references an alias. Require same tenant, offer ID and live public slug before returning the employer-linked URL."
+    },
+    "endpoint_verified_at": "2026-12-25T23:12:43.556Z",
+    "terms_reviewed_at": "2026-12-25T23:12:43.556Z",
+    "terms_urls": [
+      "https://www.wellsterhealth.com/de/impressum"
+    ],
+    "terms_review_method": "Corporate website has a private page copying limitation. No company website content imported. Independently published, structured Recruitee vacancy metadata only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://wellsterhealthtechgroup.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:12:43.556Z",
+    "verified_at": "2026-12-25T23:12:43.556Z",
+    "focus_fulltime": true
   }
 ]

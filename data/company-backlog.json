@@ -8198,20 +8198,55 @@
     "company_id": "rossi-group",
     "name": "Rossi Group",
     "careers_url": "https://rossigroup.de/karriere",
-    "status": "held-policy",
-    "verified_at": "2026-10-27T13:11:11.760Z",
-    "reason": "Imprint explicitly limits page downloads/copies to private, noncommercial use; held pending permission.",
+    "status": "active_metadata_only",
+    "verified_at": "2026-12-25T23:12:43.556Z",
     "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:12:43.556Z",
       "urls": [
         "https://rossigroup.de/impressum"
       ],
-      "reviewed_at": "2026-10-27T13:21:03.297Z",
-      "review_method": "Explicit private/noncommercial page-copy restriction; not activated and no alternate ATS bypass.",
+      "review_method": "Imprint reviewed. Private-use page copying limit retained. Use only author-published JobPosting facts with independently written role name, no page reproduction. Article checked for active section and schedule consistency. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
       "full_description_republication": false
     },
-    "blockers": [
-      "explicit_private_noncommercial_copy_restriction"
-    ]
+    "blockers": [],
+    "previous_review": {
+      "status": "held-policy",
+      "blockers": [
+        "explicit_private_noncommercial_copy_restriction"
+      ],
+      "reason": "Imprint explicitly limits page downloads/copies to private, noncommercial use; held pending permission.",
+      "verified_at": "2026-10-27T13:11:11.760Z"
+    },
+    "employer_type": "agency",
+    "official_website": "https://rossigroup.de/",
+    "ats": "native-approved",
+    "board_identifier": "rossi-group",
+    "board_url": "https://rossigroup.de/karriere",
+    "endpoint": "https://rossigroup.de/karriere",
+    "source_id": "rossi-group-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://rossigroup.de/karriere",
+      "target": "https://rossigroup.de/karriere",
+      "method": "Employer directly lists positions with a distinct job posting URL and matching article id. Marketing has both FULL_TIME and PART_TIME. Check both markup and visible schedule."
+    },
+    "endpoint_verified": true,
+    "publication_mode": "metadata-only-approved",
+    "requires_current_marketing_job": false,
+    "robots": {
+      "url": "https://rossigroup.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm, Baden-Württemberg",
+      "url": "https://rossigroup.de/karriere"
+    },
+    "example_role": {
+      "title": "Leitung Performance Marketing",
+      "evidence_url": "https://rossigroup.de/karriere#marketing",
+      "status": "checked listing"
+    }
   },
   {
     "company_id": "unitex",
@@ -8549,20 +8584,57 @@
   },
   {
     "company_id": "laserhub",
-    "name": "Laserhub",
+    "name": "Laserhub GmbH",
     "careers_url": "https://laserhub.com/career/",
-    "verified_at": "2026-10-27T14:11:16.193Z",
-    "status": "held-policy",
-    "reason": "Explicit private/noncommercial copy restriction; excellent Head of Growth role not imported under current policy.",
-    "blockers": [
-      "explicit_use_restriction"
-    ],
+    "verified_at": "2026-12-25T23:12:43.556Z",
+    "status": "active_metadata_only",
+    "blockers": [],
     "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:12:43.556Z",
       "urls": [
-        "https://laserhub.com/impressum/"
+        "https://laserhub.com/impressum/",
+        "https://laserhub.com/agb/"
       ],
-      "reviewed_at": "2026-10-27T14:11:16.193Z",
-      "note": "Explicit private/noncommercial copy restriction; excellent Head of Growth role not imported under current policy."
+      "review_method": "Imprint and commercial terms checked. Corporate page download and copying restrictions respected. Only independent English-language structured Personio vacancy facts. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "previous_review": {
+      "status": "held-policy",
+      "blockers": [
+        "explicit_use_restriction"
+      ],
+      "reason": "Explicit private/noncommercial copy restriction; excellent Head of Growth role not imported under current policy.",
+      "verified_at": "2026-10-27T14:11:16.193Z"
+    },
+    "employer_type": "technology",
+    "official_website": "https://laserhub.com/",
+    "ats": "personio",
+    "board_identifier": "laserhub-gmbh",
+    "board_url": "https://laserhub-gmbh.jobs.personio.de/",
+    "endpoint": "https://laserhub-gmbh.jobs.personio.de/xml?language=en",
+    "source_id": "laserhub-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://laserhub.com/career/",
+      "target": "https://laserhub-gmbh.jobs.personio.de/",
+      "method": "Employer links the exact Personio tenant from its careers page. Confirmed public XML and live application for the same position."
+    },
+    "endpoint_verified": true,
+    "publication_mode": "metadata-only-approved",
+    "requires_current_marketing_job": false,
+    "robots": {
+      "url": "https://laserhub-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Stuttgart, Baden-Württemberg",
+      "url": "https://laserhub.com/career/"
+    },
+    "example_role": {
+      "title": "Performance Marketing – B2B Growth",
+      "evidence_url": "https://laserhub-gmbh.jobs.personio.de/job/2011655",
+      "status": "checked listing"
     }
   },
   {
@@ -11517,9 +11589,9 @@
   {
     "company_id": "rsu",
     "name": "RSU GmbH",
-    "status": "held-policy",
-    "publication_mode": "withheld",
-    "verified_at": "2026-10-27T21:10:54.528Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "verified_at": "2026-12-25T23:12:43.556Z",
     "latest_local_research": {
       "id": "rsu",
       "name": "RSU GmbH",
@@ -11544,9 +11616,53 @@
       },
       "excluded": "Old indexed SEA-Manager and Head of Online Marketing PDFs are absent from current list and cannot establish current openings."
     },
-    "blockers": [
-      "Corporate imprint explicitly prohibits commercial copying/distribution of website contents; not onboarded."
-    ]
+    "blockers": [],
+    "previous_review": {
+      "status": "held-policy",
+      "blockers": [
+        "Corporate imprint explicitly prohibits commercial copying/distribution of website contents; not onboarded."
+      ],
+      "verified_at": "2026-10-27T21:10:54.528Z"
+    },
+    "employer_type": "ecommerce",
+    "official_website": "https://www.rsu-group.de/",
+    "careers_url": "https://www.rsu-group.de/jobs",
+    "ats": "native-approved",
+    "board_identifier": "rsu",
+    "board_url": "https://www.rsu-jobs.de/de",
+    "endpoint": "https://www.rsu-jobs.de/de",
+    "source_id": "rsu-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.rsu-group.de/jobs",
+      "target": "https://www.rsu-jobs.de/de",
+      "method": "RSU Group Jobs links directly to the HRworks board on www.rsu-jobs.de. Active Ulm job links to a structured vacancy with an application form."
+    },
+    "endpoint_verified": true,
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:12:43.556Z",
+      "urls": [
+        "https://www.rsu-group.de/kontakt",
+        "https://www.rsu-group.de/datenschutz"
+      ],
+      "review_method": "Group contact page and privacy notice reviewed. Copyright reservation and restrictions on commercial copying. Use structured HRworks facts only with independent label and original deep link. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.rsu-jobs.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm, Baden-Württemberg",
+      "url": "https://www.rsu-group.de/jobs"
+    },
+    "example_role": {
+      "title": "E-Mail-Marketing – Newsletter",
+      "evidence_url": "https://www.rsu-jobs.de/de?id=c93e2d",
+      "status": "checked listing"
+    }
   },
   {
     "company_id": "vomfass",
@@ -15993,11 +16109,11 @@
     }
   },
   {
-    "company_id": "wellster",
-    "name": "Wellster Healthtech Group GmbH",
-    "verified_at": "2026-10-28T16:42:57.003Z",
-    "status": "HOLD_explicit_private_noncommercial_copy_restriction",
-    "publication_mode": "withheld",
+    "company_id": "feed-3d65f60c7cbc14bc",
+    "name": "Wellster Healthtech Group",
+    "verified_at": "2026-12-25T23:12:43.556Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
     "latest_southern_round6_research": {
       "name": "Wellster Healthtech Group GmbH",
       "official_website": "https://www.wellsterhealth.com/",
@@ -16039,6 +16155,46 @@
       },
       "parser_notes": "No onboarding. Distinguish CMS from authoritative ATS membership; current CMS details have native application forms but no explicit workplace on Performance/CRM details.",
       "id": "wellster"
+    },
+    "original_id": "wellster",
+    "employer_type": "digital_health",
+    "official_website": "https://www.wellsterhealth.com/",
+    "careers_url": "https://www.wellsterhealth.com/de/career",
+    "ats": "recruitee",
+    "board_identifier": "wellsterhealthtechgroup",
+    "board_url": "https://wellsterhealthtechgroup.recruitee.com/",
+    "endpoint": "https://wellsterhealthtechgroup.recruitee.com/api/offers.xml",
+    "source_id": "wellster-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.wellsterhealth.com/de/career",
+      "target": "https://wellsterhealthtechgroup.recruitee.com/",
+      "method": "Official Wellster career entries link to the wellsterhealthtechgroup Recruitee tenant for both CRM and paid social. The XML references an alias. Require same tenant, offer ID and live public slug before returning the employer-linked URL."
+    },
+    "endpoint_verified": true,
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:12:43.556Z",
+      "urls": [
+        "https://www.wellsterhealth.com/de/impressum"
+      ],
+      "review_method": "Corporate website has a private page copying limitation. No company website content imported. Independently published, structured Recruitee vacancy metadata only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://wellsterhealthtechgroup.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München, Bayern",
+      "url": "https://www.wellsterhealth.com/de/career"
+    },
+    "example_role": {
+      "title": "CRM Management",
+      "evidence_url": "https://wellsterhealthtechgroup.recruitee.com/o/crm-manager-mfd-1",
+      "status": "checked listing"
     }
   },
   {
@@ -41170,6 +41326,146 @@
       "title": "E-Mail-Marketing",
       "evidence_url": "https://jobs.bechtle.com/job/Neckarsulm-E-Mail-Marketing-Manager-%28wmd%29-74172/813317802/",
       "status": "candidate only; details required"
+    }
+  },
+  {
+    "company_id": "lavita",
+    "name": "LaVita GmbH",
+    "employer_type": "consumer_brand",
+    "official_website": "https://www.lavita.com/de-de/",
+    "careers_url": "https://www.lavita.com/de-de/karriere",
+    "ats": "personio",
+    "board_identifier": "lavita-gmbh",
+    "board_url": "https://lavita-gmbh.jobs.personio.de/",
+    "endpoint": "https://lavita-gmbh.jobs.personio.de/xml",
+    "source_id": "lavita-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.lavita.com/de-de/karriere",
+      "target": "https://lavita-gmbh.jobs.personio.de/",
+      "method": "Employer links the exact Personio tenant from its careers page. Confirmed public XML and live application for the same position."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:12:43.556Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:12:43.556Z",
+      "urls": [
+        "https://www.lavita.com/de-de/impressum",
+        "https://www.lavita.com/de-de/agb"
+      ],
+      "review_method": "Imprint and customer terms reviewed. Corporate page downloads and copies restricted to private use. Only the separate public ATS XML vacancy facts and links are used. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://lavita-gmbh.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Kumhausen, Bayern",
+      "url": "https://www.lavita.com/de-de/karriere"
+    },
+    "example_role": {
+      "title": "Senior CRM & Lifecycle Management",
+      "evidence_url": "https://lavita-gmbh.jobs.personio.de/job/2616798",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "baramundi",
+    "name": "baramundi software GmbH",
+    "employer_type": "software",
+    "official_website": "https://www.baramundi.com/",
+    "careers_url": "https://www.baramundi.com/karriere/offene-stellen",
+    "ats": "personio",
+    "board_identifier": "baramundi-software-ag",
+    "board_url": "https://baramundi-software-ag.jobs.personio.de/",
+    "endpoint": "https://baramundi-software-ag.jobs.personio.de/xml",
+    "source_id": "baramundi-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.baramundi.com/karriere/offene-stellen",
+      "target": "https://baramundi-software-ag.jobs.personio.de/",
+      "method": "Official baramundi page (Offene Stellen entdecken, checked via public web reader) links to baramundi-software-ag.jobs.personio.de. Matching German XML and live application with Augsburg location verified."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:12:43.556Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:12:43.556Z",
+      "urls": [
+        "https://www.baramundi.com/de-de/impressum/"
+      ],
+      "review_method": "Official imprint reviewed via public web reader. No grant to republish advertising copy assumed. Use public Personio facts. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://baramundi-software-ag.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Augsburg, Bayern",
+      "url": "https://www.baramundi.com/karriere/offene-stellen"
+    },
+    "example_role": {
+      "title": "Digital Marketing – Marketing Automation",
+      "evidence_url": "https://baramundi-software-ag.jobs.personio.de/job/2936509",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "allnatura",
+    "name": "allnatura Vertriebs GmbH & Co. KG",
+    "employer_type": "ecommerce",
+    "official_website": "https://www.allnatura.de/",
+    "careers_url": "https://www.allnatura.de/ueber-uns/karriere-bei-allnatura",
+    "ats": "personio",
+    "board_identifier": "allnatura-vertriebs-gmbh-co-kg",
+    "board_url": "https://allnatura-vertriebs-gmbh-co-kg.jobs.personio.com/",
+    "endpoint": "https://allnatura-vertriebs-gmbh-co-kg.jobs.personio.com/xml",
+    "source_id": "allnatura-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.allnatura.de/ueber-uns/karriere-bei-allnatura",
+      "target": "https://allnatura-vertriebs-gmbh-co-kg.jobs.personio.com/",
+      "method": "Employer links the exact Personio tenant from its careers page. Confirmed public XML and live application for the same position."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:12:43.556Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:12:43.556Z",
+      "urls": [
+        "https://www.allnatura.de/service/impressum",
+        "https://www.allnatura.de/service/agb"
+      ],
+      "review_method": "Imprint and shop terms checked, limited to public ATS metadata. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://allnatura-vertriebs-gmbh-co-kg.jobs.personio.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Heubach, Baden-Württemberg",
+      "url": "https://www.allnatura.de/ueber-uns/karriere-bei-allnatura"
+    },
+    "example_role": {
+      "title": "Performance Marketing – SEA",
+      "evidence_url": "https://allnatura-vertriebs-gmbh-co-kg.jobs.personio.com/job/2332116",
+      "status": "checked listing"
     }
   }
 ]

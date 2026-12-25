@@ -1461,6 +1461,24 @@
     "last_modified": null,
     "error": null
   },
+  "allnatura-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:12:43.695Z",
+    "last_success": "2026-12-25T23:12:43.695Z",
+    "complete_snapshot": true,
+    "raw_count": 4,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2740494",
+      "2729917",
+      "2332116",
+      "2784097"
+    ],
+    "processing_version": "81f1f776ca19956a247bb8a114c8c651e5cef349ac8e74357a45d6c63662c896",
+    "etag": "\"6dba2e93bfe0a0bd2d76c4d3b7912ddb\"",
+    "last_modified": null,
+    "error": null
+  },
   "allright-group-personio": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:09:18.001Z",
@@ -6498,6 +6516,29 @@
     ],
     "processing_version": "2681dd314af445f2f03793a3e02194e41e66f8e0ad828aaf9109689306c05623",
     "etag": "\"c39ac60f32af208ce7ee843c485a3a47\"",
+    "last_modified": null,
+    "error": null
+  },
+  "baramundi-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:12:43.695Z",
+    "last_success": "2026-12-25T23:12:43.695Z",
+    "complete_snapshot": true,
+    "raw_count": 9,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2838017",
+      "2909653",
+      "2936509",
+      "2878712",
+      "2945650",
+      "2700883",
+      "2850541",
+      "2775920",
+      "2533076"
+    ],
+    "processing_version": "abe13d4e0d9c52efcd54ef5cedff2279561a0b90037c65fd7dd11a8a34104f2a",
+    "etag": "\"53c69fce234e17d8f88a54d7c0fc30cc\"",
     "last_modified": null,
     "error": null
   },
@@ -15819,6 +15860,49 @@
       }
     }
   },
+  "laserhub-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:12:43.695Z",
+    "last_success": "2026-12-25T23:12:43.695Z",
+    "complete_snapshot": true,
+    "raw_count": 6,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2946987",
+      "2791768",
+      "2896028",
+      "2011655",
+      "2563443",
+      "2921786"
+    ],
+    "processing_version": "1a651b357f02b1f928ff8df93f4fcfa3f08c84e048378e50bc41138edce96aef",
+    "etag": "\"880fe0e83b4f9a98330c85202466ea06\"",
+    "last_modified": null,
+    "error": null
+  },
+  "lavita-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:12:43.695Z",
+    "last_success": "2026-12-25T23:12:43.695Z",
+    "complete_snapshot": true,
+    "raw_count": 9,
+    "accepted_count": 1,
+    "observed_ids": [
+      "97827",
+      "2742084",
+      "2250896",
+      "2616798",
+      "2250656",
+      "2422966",
+      "1658689",
+      "1947378",
+      "2643960"
+    ],
+    "processing_version": "669a31f17d7bbe4a8492d0177a429722b6e5371e420f19acaa6388fc60f7ed9f",
+    "etag": "\"f966b8b2edc275146df9595a35d95e3f\"",
+    "last_modified": null,
+    "error": null
+  },
   "le-roux-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:02:33.399Z",
@@ -21959,6 +22043,19 @@
     "last_modified": null,
     "error": null
   },
+  "rossi-group-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:12:43.695Z",
+    "last_success": "2026-12-25T23:12:43.695Z",
+    "complete_snapshot": true,
+    "raw_count": 3,
+    "accepted_count": 1,
+    "observed_ids": [
+      "marketing"
+    ],
+    "processing_version": "2dd80d24f6c643f2b49d1a16d144b6e3a665ee8e5160d25599b7b7fca092df4d",
+    "error": null
+  },
   "rrc-power-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:09:18.001Z",
@@ -21983,6 +22080,19 @@
     "processing_version": "cc606e9b935bf352f447aac62afcad79b21e9915dd5940406ace58a3045e69c5",
     "etag": "\"fff08d9e32a55993196c7c73cb615c5b\"",
     "last_modified": null,
+    "error": null
+  },
+  "rsu-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:12:43.695Z",
+    "last_success": "2026-12-25T23:12:43.695Z",
+    "complete_snapshot": true,
+    "raw_count": 12,
+    "accepted_count": 1,
+    "observed_ids": [
+      "c93e2d"
+    ],
+    "processing_version": "5c49fb755ec8be02621ab6479cc764712f888d0e6cddbdf6527aabd697e4708e",
     "error": null
   },
   "rulemapping-direct": {
@@ -26710,6 +26820,23 @@
     "processing_version": "b29dba53c873b24824a67adaa0875dad3ad984f1c01bab07704f4ea398899899",
     "etag": "\"7e700f3893b941bcca99e67f3b5c057a\"",
     "last_modified": null,
+    "error": null
+  },
+  "wellster-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:12:43.695Z",
+    "last_success": "2026-12-25T23:12:43.695Z",
+    "complete_snapshot": true,
+    "raw_count": 5,
+    "accepted_count": 2,
+    "observed_ids": [
+      "2889114",
+      "2886932",
+      "2885272",
+      "2857472",
+      "2847974"
+    ],
+    "processing_version": "8148b9a9a65c86b946a1dc727b5ecf25124b95e6b45d0ffdbab36a76d669015d",
     "error": null
   },
   "wemolo-direct": {

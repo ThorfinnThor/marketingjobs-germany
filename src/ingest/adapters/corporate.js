@@ -8,12 +8,17 @@ export const text=value=>plain(value).replace(/\s+/g,' ').trim();
 export const marketing=/marketing|martech|\bcrm\b|loyalty|markenstrateg|brand[ -](?:strategy|manage)|social[ -]media|paid[ -](?:social|media|search)|kampagnen|growth[ -]manager|performance[ -]manager|user[ -]acquisition|\bseo\b|content[ -](?:marketing|production)|demand[ -]gen/i;
 export const unrelated=/employer[ -]brand|personalmarketing|recruit|ausbildung zum|talent pool|initiativbewerbung|hr[ -]marketing|salesforce developer|crm[ -](?:entwickler|developer|administrator|architect)|eventmarketing/i;
 
-export function posting(html) {
+export function postings(html) {
   const values=[];
   for(const [,body] of html.matchAll(/<script\b[^>]*type=["']application\/ld\+json["'][^>]*>([\s\S]*?)<\/script>/gi)){
     const obj=JSON.parse(body);
     for(const entry of [].concat(obj?.['@graph']??obj))if(entry?.['@type']==='JobPosting')values.push(entry);
   }
+  return values;
+}
+
+export function posting(html) {
+  const values=postings(html);
   requireData(values.length===1,'keine eindeutigen Stellendaten');
   return values[0];
 }

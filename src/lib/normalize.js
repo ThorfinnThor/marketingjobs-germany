@@ -2,6 +2,19 @@ import { hash, plain, canonicalJobUrl, httpUrl, slugify, isoDate, keyText } from
 import { classify, extractSkills, seniority, categories } from './taxonomy.js';
 import { locations, germanyEligible, explicitGermanRemote } from './geo.js';
 
+const acquisitionRoles=new Set(['performance-marketing','growth-marketing','crm-lifecycle',
+  'paid-search','paid-social','paid-media','user-acquisition','email-automation']);
+
+// Only the explicitly scoped boards use this restriction. An ATS may mark a
+// student, intern or freelance assignment as full-time in its schedule field.
+function matchesFullTimeScope(job) {
+  if(!acquisitionRoles.has(job.category))return false;
+  const mixed=job.employment_type==='Vollzeit / Teilzeit';
+  return (mixed||['Vollzeit','Vollzeit · Befristet'].includes(job.employment_type))&&
+    (mixed||!/(?:teilzeit|part[ -]?time)/i.test(job.title))&&
+    !/(?:praktik|internship|\bintern\b|werkstudent|working[ -]?student|trainee|ausbildung|duales studium|freelan|studentische|minijob|sales development|crm[ -](?:developer|administrator|architect|entwickl))/i.test(job.title);
+}
+
 export function normalizeJob(raw, source, now = new Date().toISOString()) {
   if(raw.corporate_entity){
     const entities=source.detail_template==='porsche-de'?['porsche-ag','porsche-leipzig']:
@@ -32,7 +45,7 @@ export function normalizeJob(raw, source, now = new Date().toISOString()) {
   const partner=source.multi_employer||source.ats==='arbeitnow-api'||source.detail_template==='innovationsregion',partnerLabel=source.partner_label||'Arbeitnow',partnerHome=source.partner_home||'https://www.arbeitnow.com/';
   const located=(raw.locations||[]).map(value=>{
     const row=typeof value==='string'?{label:value}:value;
-    const evidence=source.location_evidence?.find(e=>keyText(e.label)===keyText(row.label||'')&&e.country==='DE'&&e.verified_at&&httpUrl(e.evidence_url));
+    const evidence=source.location_evidence?.find(e=>(!e.job_id||e.job_id===String(raw.id))&&keyText(e.label)===keyText(row.label||'')&&e.country==='DE'&&e.verified_at&&httpUrl(e.evidence_url));
     return evidence&&!row.country?{...row,country:evidence.country,city:evidence.city||row.city,region:evidence.region||row.region}:row;
   });
   const locationRows = locations(located);
@@ -76,6 +89,8 @@ export function normalizeJob(raw, source, now = new Date().toISOString()) {
   if(source.withheld_job_ids?.includes(String(raw.id)))job.classification={...job.classification,decision:'review',reasons:[...job.classification.reasons,source.withheld_job_reasons?.[String(raw.id)]||'Widersprüchliche Statusangabe auf offizieller Karriereseite; manuelle Prüfung erforderlich']};
   if(raw.needs_detail_review===true)job.classification={...job.classification,decision:'review',
     reasons:['Stellenkarte mit möglichem Marketingbezug. Aufgaben, Arbeitsort und Bewerbungsstatus vor Veröffentlichung prüfen.']};
+  if(source.focus_fulltime&&!matchesFullTimeScope(job))job.classification={...job.classification,
+    decision:'reject',reasons:[...job.classification.reasons,'Außerhalb des Vollzeit-Schwerpunkts für Performance, Growth und CRM']};
   job.content_hash = hash(publicContent(job));
   return job;
 }

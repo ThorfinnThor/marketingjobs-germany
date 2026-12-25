@@ -23,6 +23,7 @@ export function parsePersonio(xml,source) {
     const others=[...field(block,'additionalOffices').matchAll(/<office>([\s\S]*?)<\/office>/gi)].map(([,v])=>plain(v));
     const employment=field(block,'employmentType'),schedule=field(block,'schedule');
     const student=/werkstudent|working.?student/i.test(title),intern=/praktikum|internship|\bintern\b/i.test(title);
+    const nonEmployee=source.focus_fulltime&&/freelanc|trainee|apprentice|student/i.test(employment);
     const mixedSchedule=/full/i.test(schedule)&&/part/i.test(schedule)||
       /full/i.test(schedule)&&/\bteilzeit\b/i.test(title)||/part/i.test(schedule)&&/\bvollzeit\b/i.test(title);
     const employment_type=student&&intern?null:student?'Werkstudent':/intern/i.test(employment)?'Praktikum':/working.?student|werkstudent/i.test(employment)?'Werkstudent':mixedSchedule?null:/part.?time/i.test(schedule)?'Teilzeit':/full.?time/i.test(schedule)?'Vollzeit':/freelanc/i.test(employment)?'Freelance':null;
@@ -34,7 +35,7 @@ export function parsePersonio(xml,source) {
     const hybrid=sections?.remote_type==='Hybrid'&&sections.hybrid_evidence&&parts.some(p=>p.value.includes(sections.hybrid_evidence));
     return {id,title,locations:roleOffices.filter(p=>!(sections?.remote_type==='Hybrid'&&/^(?:remote|home ?office)$/i.test(p))).map(label=>({label})),description:descriptions,
       ...(source.position_aliases?.[id]?{position_id:source.position_aliases[id]}:{}),
-      employment_type,remote_type:remoteDE?'Remote':sections?.remote_type==='Hybrid'?(hybrid?'Hybrid':null):(/\bremote\b/i.test(office)||/remote in (?:DE\b|germany|deutschland)/i.test(title)?'Remote':/hybrid/i.test(office)?'Hybrid':null),
+      employment_type:nonEmployee?null:employment_type,remote_type:remoteDE?'Remote':sections?.remote_type==='Hybrid'?(hybrid?'Hybrid':null):(/\bremote\b/i.test(office)||/remote in (?:DE\b|germany|deutschland)/i.test(title)?'Remote':/hybrid/i.test(office)?'Hybrid':null),
       eligible_countries:remoteDE||/remote[^\n]{0,25}(?:germany|deutschland|\bDE\b)|(?:germany|deutschland)[\s,(-]*remote/i.test(office+'\n'+title)?['DE']:[],
       // createdAt is an ATS creation date, not necessarily the publication date.
       date_posted:field(block,'publishedAt')||null,

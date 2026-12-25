@@ -4,6 +4,7 @@ import {fetchSouthAgency,langenauJobs,alpJobs,karlsruheJobs} from './south-agenc
 import {fetchHws} from './hws.js';
 import {fetchMercedes} from './mercedes.js';
 import {fetchSouthernGroup} from './southern-groups.js';
+import {fetchUlmAcquisition} from './ulm-acquisition.js';
 import {groupWatch} from './group-watch.js';
 import {fetchIndustrial} from './industrial-groups.js';
 import {fetchFashion} from './fashion-groups.js';
@@ -70,6 +71,7 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   const response=await client.get(source.endpoint,{hosts:source.allowed_hosts,headers});
   if(source.ats==='native-approved'&&source.detail_template==='mercedes-de')return fetchMercedes(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='group-sitemap')return fetchSouthernGroup(source,client,response,checkRobots);
+  if(source.ats==='native-approved'&&source.detail_template==='ulm-acquisition')return fetchUlmAcquisition(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='group-watch')return groupWatch(source,response.body);
   if(source.ats==='native-approved'&&source.detail_template==='industrial-groups')return fetchIndustrial(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='fashion-groups')return fetchFashion(source,client,response,checkRobots);
