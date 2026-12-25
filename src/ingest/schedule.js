@@ -14,7 +14,8 @@ const schedules=new Map([
 export function dailyGroup({ats,detail_template,board_identifier}){
   if(ats==='bite-public'&&board_identifier==='werdich'||
      ats==='native-approved'&&detail_template==='swabia-watch'&&
-       ['aurivus','aristaflow','blautalbau','uldo','hirsch-finningen','day4solutions'].includes(board_identifier))return 'discovery';
+       ['aurivus','aristaflow','blautalbau','uldo','hirsch-finningen','day4solutions',
+        'neugebauer-kabel','knupfer-metallbau','tkv-ulm','hawe-laupheim'].includes(board_identifier))return 'discovery';
   if(ats==='bite-public'&&['gustav-gerster','fritz-stiefel','gloria-garten','hamburg-media-school','prophete','bohnacker-studium'].includes(board_identifier))return 'additional';
   if(ats==='recruitee'||ats==='personio'&&/^[e-grs]/i.test(board_identifier||'')||
     ats==='native-approved'&&['mahle-de','solidus-pdf','langenau-inline','eyes-more','alp-inline','media-jobs'].includes(detail_template))return 'additional';

@@ -76,6 +76,8 @@ export function karlsruheJobs(html,s){
  });
 }
 const profiles={
+ bayerwaldzahn:{maxCards:40,url:'https://bayerwaldzahn-mvz.de/karriere/stellenangebote/',city:'Tittling',name:/Jobs bei Bayerwaldzahn/,employer:/^Bayerwaldzahn MVZ GmbH$/,apply:/Jetzt bewerben/,
+   marker:/id="job-title-\d+"/g,link:/<h5><a href="([^"]+)" id="job-title-\d+" target="_self"><span>([^<]+)<\/span><\/a><\/h5>/g},
  'boutique-agency':{url:'https://www.the-boutique-agency.de/de/karriere',city:'München',name:/The Boutique Agency/,apply:/Jetzt bewerben!/,
    marker:/<a href="\/de\/karriere\/stellenangebote\//g,
    link:/<a href="(\/de\/karriere\/stellenangebote\/[a-z-]+)"\s+class="level-3\s*"\s*>\s*· ([^<]+)<\/a>/g},
@@ -136,11 +138,16 @@ export function southAgencyCards(html,s){
    // Nakaryu's image grid has slugs only. Use these for selection, never as job titles.
    return {id,title:s.company_id==='nakaryu'?title.replaceAll('-',' '):title,url:url.href};
  });
- if(!cards.length||cards.length!==(h.match(p.marker)||[]).length||cards.length>25)fail('Anzahl ungeprüft');
+ if(!cards.length||cards.length!==(h.match(p.marker)||[]).length||cards.length>(p.maxCards??25))fail('Anzahl ungeprüft');
  return cards;
 }
 
 function sections(company,id,t){
+ if(company==='bayerwaldzahn'){
+   const m=t.match(/Dein Profil: (.+?) Deine Aufgaben: (.+?) Gute Gründe, warum Du bei Bayerwaldzahn arbeiten solltest!/);
+   if(!m||m[1].length<40||m[2].length<40)fail('Bayerwaldzahn: Aufgaben oder Profil fehlen');
+   return 'Deine Aufgaben:\n'+m[2]+'\nDein Profil:\n'+m[1];
+ }
  if(company==='boutique-agency'){
    const trainee=id==='seo-geo-trainee';
    const m=trainee?t.match(/Das erwartet dich in der Rolle: (.+?) was wir suchen Das bringst du mit: (.+?) WARUM ZU THE BOUTIQUE AGENCY\?/):
@@ -205,7 +212,14 @@ export function southAgencyJob(html,card,s){
       !['DE','Deutschland'].includes(address.addressCountry)||!Number.isFinite(Date.parse(j.datePosted))||
       (j.validThrough&&!Number.isFinite(Date.parse(j.validThrough))))fail('Stellen-Metadaten prüfen');
    const schema=label(j.title);
-   if(company==='ironshark'){
+   if(company==='bayerwaldzahn'){
+     if(schema!==title||address.addressRegion!=='Bayern'||address.postalCode!=='94104'||!t.includes('Stellenbezeichnung '+title+' Beschreibung')||
+        !t.includes('Tittling, Bayern, 94104, Deutschland Arbeitspensum Vollzeit')||
+        !h.includes('<form id="jobs-modal-form" method="post"')||
+        !Array.isArray(j.employmentType)||j.employmentType.length!==1||j.employmentType[0]!=='FULL_TIME')
+       fail('Bayerwaldzahn: Stellenbezeichnung, Ort oder Bewerbung prüfen');
+     employment='Vollzeit';
+   }else if(company==='ironshark'){
      if(schema!==title||heading!==title||!j.validThrough||!t.includes('Büro in Jena oder Homeoffice')||
         !h.includes('<form action="'+new URL(card.url).pathname+'#wpcf7-')||!h.includes('type="file"')||
         !t.includes('Voll- oder Teilzeit')||j.employmentType!=='FULL_TIME, PART_TIME')fail('IronShark: Titel, Ort oder Bewerbung');
@@ -237,7 +251,9 @@ export function southAgencyJob(html,card,s){
      if(schema!==title||!t.includes('Stellenbezeichnung '+title))fail('ProPerform: Stellenbezeichnung');
    }else if(schema!==title||heading!==schema+' (m/w/d)')fail('Echomotion: Titel');
  }
- return {id:card.id,title,url:card.url,locations:[{city:p.city,country:'DE'}],language:'de',
+ const location={city:p.city,country:'DE'};
+ if(company==='bayerwaldzahn')location.region=address.addressRegion;
+ return {id:card.id,title,url:card.url,locations:[location],language:'de',
    date_posted:j?.datePosted||null,valid_through:j?.validThrough||null,
    ...(verified_agency?{verified_agency}:{}),
    employment_type:employment||(company==='nakaryu'?'Praktikum':j?.employmentType==='FULL_TIME'||company==='properform'?'Vollzeit':null),

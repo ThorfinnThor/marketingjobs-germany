@@ -5,6 +5,14 @@ import {PartialError} from '../http.js';
 // job location, deadline, tasks or publication status. Each profile is tied
 // to one reviewed employer URL. A changed card must not look like a closure.
 const boards={
+ 'neugebauer-kabel':['https://www.neugebauer-kabel.com/jobs',/^Neugebauer Kabel - Karriere$/,
+  /aria-controls="collapseStelle\w+">/g,/^([^<]+)<\/button>/,null,/^\/jobs$/],
+ 'knupfer-metallbau':['https://www.knupfer-metallbau.de/karriere',/^Karriere bei Knupfer Metallbau/,
+  /href="(?=\/karriere\/[\w-]+" class="blog-card-title-wrapper w-inline-block")/g,/<h2 class="heading-style-h3 blog-card-title">([^<]+)<\/h2>/,/^([^"]+)"/,/^\/karriere\/[\w-]+$/],
+ 'tkv-ulm':['https://www.thermoking-sued.de/jobs.html',/^Jobs - tkv.*Transport-Kälte-Vertrieb GmbH/,
+  /<a href="(?=[^"]+\.html" target="_blank" rel="noopener"><strong>)/g,/<strong>([^<]+)<\/strong>/,/^([^"]+)"/,/^\/[\w%-]+\.html$/],
+ 'hawe-laupheim':['https://hawe-werkzeuge.de/karriere/',/^Karriere - HaWe$/,
+  /<a class="icon arrow" title="[^"]+" href="[^"]+"[^>]*>/g,/^([^<]+)<\/a>/,null,/^\/karriere\/$/],
  'day4solutions':['https://day4solutions.de/jobs',/^Jobs - Day4Solutions$/,
   /<h3>/g,/^([\s\S]*?)<\/h3>/,null,/^\/jobs$/],
  'aurivus':['https://aurivus.com/careers/',/^Careers . aurivus$/i,
@@ -68,7 +76,9 @@ export function swabiaList(html,s){
     !profile[1].test(label(html.match(/<title\b[^>]*>([\s\S]+?)<\/title>/i)?.[1]))||
     !html.includes('</html>')||/rel=["']next["']|weitere Stellen laden|mehr Stellen anzeigen/i.test(html))
    fail('Portal nicht bestätigt oder unvollständig');
- const h=html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi,'');
+ let h=html.replace(/<(script|style)\b[^>]*>[\s\S]*?<\/\1>/gi,'');
+ // HaWe keeps links to historic ads inside hidden paragraphs.
+ if(key==='hawe-laupheim')h=h.replace(/<p\b[^>]*\shidden(?:\s[^>]*)?>[\s\S]*?<\/p>/gi,'');
  if(key==='adlatus-robotics'&&!h.includes('fusion-blog-rollover" data-pages="1"'))fail('weitere Seiten');
  if(key==='cellofoam'&&label(h.match(/<ul class="pagination[^"]*">([\s\S]*?)<\/ul>/)?.[1])!=='1')fail('Seitenzahl');
  const cards=h.split(profile[2]).slice(1),ids=new Set();

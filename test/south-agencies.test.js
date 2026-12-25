@@ -5,6 +5,25 @@ import {normalizeJob} from '../src/lib/normalize.js';
 import {classify} from '../src/lib/taxonomy.js';
 
 const endpoint='https://www.analyticaa.com/online-marketing-karriere/';
+test('Bayerwaldzahn verifies the Tittling workplace and excludes other practice locations and benefits',()=>{
+ const board='https://bayerwaldzahn-mvz.de/karriere/stellenangebote/',url='https://bayerwaldzahn-mvz.de/job/beispiel/';
+ const s={company_id:'bayerwaldzahn',id:'bayerwaldzahn',endpoint:board,board_url:board},title='Social Media & Online Marketing Manager (m/w/d)';
+ const card='<h5><a href="'+url+'" id="job-title-123" target="_self"><span>'+title+'</span></a></h5>';
+ const list='<title>Jobs bei Bayerwaldzahn</title>'+card+'</html>';
+ const [row]=southAgencyCards(list,s);
+ const job={'@type':'JobPosting',title,hiringOrganization:{name:'Bayerwaldzahn MVZ GmbH'},employmentType:['FULL_TIME'],
+   jobLocation:{address:{addressLocality:'Tittling',addressCountry:'Deutschland',addressRegion:'Bayern',postalCode:'94104'}},datePosted:'2026-04-28'};
+ const html='<link rel="canonical" href="'+url+'"><script type="application/ld+json">'+JSON.stringify(job)+'</script>'+
+   'Stellenbezeichnung '+title+' Beschreibung Dein Profil: Erfahrung in der Konzeption kreativer Formate und im Reporting '+
+   'Deine Aufgaben: Erstelle Kampagnen für Social Ads und Inhalte für die Kanäle der Praxis '+
+   'Gute Gründe, warum Du bei Bayerwaldzahn arbeiten solltest! SQL Tittling, Bayern, 94104, Deutschland Arbeitspensum Vollzeit '+
+   'Jetzt bewerben <form id="jobs-modal-form" method="post">Weitere Standorte München</form></html>';
+ const n=normalizeJob(southAgencyJob(html,row,s),s);
+ assert.deepEqual(n.locations.map(l=>[l.city,l.region]),[['Tittling','Bayern']]);
+ assert.ok(!n.tags.includes('SQL'));
+ for(const part of ['94104','Tittling','jobs-modal-form','Stellenbezeichnung','Deine Aufgaben:','FULL_TIME'])
+   assert.throws(()=>southAgencyJob(html.replace(part,'changed'),row,s));
+});
 test('Karlsruhe ties a remote option, city and Meta skills to the exact open role',()=>{
  const board='https://we-make-marketing.com/karriere',title='Social Media Advertising Manager';
  const s={company_id:'we-make-marketing',id:'wmm',board_url:board,endpoint:board,allow_source_sections:true};

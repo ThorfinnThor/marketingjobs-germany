@@ -20930,5 +20930,166 @@
     "robots_reviewed_at": "2026-12-25T21:12:51.729Z",
     "verified_at": "2026-12-25T21:12:51.729Z",
     "allow_source_sections": true
+  },
+  {
+    "id": "neugebauer-kabel-direct",
+    "company_id": "neugebauer-kabel",
+    "ats": "native-approved",
+    "board_identifier": "neugebauer-kabel",
+    "board_url": "https://www.neugebauer-kabel.com/jobs",
+    "endpoint": "https://www.neugebauer-kabel.com/jobs",
+    "detail_template": "swabia-watch",
+    "allowed_hosts": [
+      "www.neugebauer-kabel.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.neugebauer-kabel.com/",
+      "target": "https://www.neugebauer-kabel.com/jobs",
+      "method": "Company links directly to the jobs overview. Check actual job links internally, review all potential marketing roles before publication."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T21:16:16.022Z",
+    "terms_reviewed_at": "2026-12-25T21:16:16.022Z",
+    "terms_urls": [
+      "https://www.neugebauer-kabel.com/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.neugebauer-kabel.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T21:16:16.022Z",
+    "verified_at": "2026-12-25T21:16:16.022Z",
+    "discovery_only": true
+  },
+  {
+    "id": "knupfer-metallbau-direct",
+    "company_id": "knupfer-metallbau",
+    "ats": "native-approved",
+    "board_identifier": "knupfer-metallbau",
+    "board_url": "https://www.knupfer-metallbau.de/karriere",
+    "endpoint": "https://www.knupfer-metallbau.de/karriere",
+    "detail_template": "swabia-watch",
+    "allowed_hosts": [
+      "www.knupfer-metallbau.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.knupfer-metallbau.de/",
+      "target": "https://www.knupfer-metallbau.de/karriere",
+      "method": "Company links directly to the jobs overview. Check actual job links internally, review all potential marketing roles before publication."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T21:16:16.022Z",
+    "terms_reviewed_at": "2026-12-25T21:16:16.022Z",
+    "terms_urls": [
+      "https://www.knupfer-metallbau.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.knupfer-metallbau.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T21:16:16.022Z",
+    "verified_at": "2026-12-25T21:16:16.022Z",
+    "discovery_only": true
+  },
+  {
+    "id": "tkv-ulm-direct",
+    "company_id": "tkv-ulm",
+    "ats": "native-approved",
+    "board_identifier": "tkv-ulm",
+    "board_url": "https://www.thermoking-sued.de/jobs.html",
+    "endpoint": "https://www.thermoking-sued.de/jobs.html",
+    "detail_template": "swabia-watch",
+    "allowed_hosts": [
+      "www.thermoking-sued.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.thermoking-sued.de/",
+      "target": "https://www.thermoking-sued.de/jobs.html",
+      "method": "Company links directly to the jobs overview. Check actual job links internally, review all potential marketing roles before publication."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T21:16:16.022Z",
+    "terms_reviewed_at": "2026-12-25T21:16:16.022Z",
+    "terms_urls": [
+      "https://www.thermoking-sued.de/rechtliches.html",
+      "https://www.thermoking-sued.de/impressum.html"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.thermoking-sued.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T21:16:16.022Z",
+    "verified_at": "2026-12-25T21:16:16.022Z",
+    "discovery_only": true
+  },
+  {
+    "id": "hawe-laupheim-direct",
+    "company_id": "hawe-laupheim",
+    "ats": "native-approved",
+    "board_identifier": "hawe-laupheim",
+    "board_url": "https://hawe-werkzeuge.de/karriere/",
+    "endpoint": "https://hawe-werkzeuge.de/karriere/",
+    "detail_template": "swabia-watch",
+    "allowed_hosts": [
+      "hawe-werkzeuge.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://hawe-werkzeuge.de/",
+      "target": "https://hawe-werkzeuge.de/karriere/",
+      "method": "Company links directly to the jobs overview. Check actual job links internally, review all potential marketing roles before publication."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T21:16:16.022Z",
+    "terms_reviewed_at": "2026-12-25T21:16:16.022Z",
+    "terms_urls": [
+      "https://hawe-werkzeuge.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://hawe-werkzeuge.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T21:16:16.022Z",
+    "verified_at": "2026-12-25T21:16:16.022Z",
+    "discovery_only": true
+  },
+  {
+    "id": "bayerwaldzahn-direct",
+    "company_id": "bayerwaldzahn",
+    "ats": "native-approved",
+    "detail_template": "agency-south",
+    "board_identifier": "bayerwaldzahn",
+    "board_url": "https://bayerwaldzahn-mvz.de/karriere/stellenangebote/",
+    "endpoint": "https://bayerwaldzahn-mvz.de/karriere/stellenangebote/",
+    "allowed_hosts": [
+      "bayerwaldzahn-mvz.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://bayerwaldzahn-mvz.de/",
+      "target": "https://bayerwaldzahn-mvz.de/karriere/stellenangebote/",
+      "method": "Employer links directly to the open positions. Matched listing, specific JobPosting, hiring entity, ZIP code and work location, task section, work hours and application form. Other offices in footer or application choices do not establish location."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T21:16:16.022Z",
+    "terms_reviewed_at": "2026-12-25T21:16:16.022Z",
+    "terms_urls": [
+      "https://bayerwaldzahn-mvz.de/impressum",
+      "https://bayerwaldzahn-mvz.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://bayerwaldzahn-mvz.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T21:16:16.022Z",
+    "verified_at": "2026-12-25T21:16:16.022Z"
   }
 ]

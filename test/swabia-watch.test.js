@@ -19,6 +19,12 @@ test('e.wa riss requires its own live empty message, full template and both offi
 const title='Performance Marketing Manager (m/w/d)';
 const make=(company_id,url)=>({id:company_id+'-direct',company_id,ats:'native-approved',detail_template:'swabia-watch',discovery_only:true,board_url:url,endpoint:url});
 const cases=[
+ ['neugebauer-kabel','https://www.neugebauer-kabel.com/jobs','Neugebauer Kabel - Karriere',
+  '<button aria-controls="collapseStelleVier">ROLE</button>'],
+ ['knupfer-metallbau','https://www.knupfer-metallbau.de/karriere','Karriere bei Knupfer Metallbau',
+  '<a href="/karriere/beispiel" class="blog-card-title-wrapper w-inline-block"><h2 class="heading-style-h3 blog-card-title">ROLE</h2></a>'],
+ ['tkv-ulm','https://www.thermoking-sued.de/jobs.html','Jobs - tkv* Transport-Kälte-Vertrieb GmbH',
+  '<a href="beispiel.html" target="_blank" rel="noopener"><strong>ROLE</strong></a>'],
  ['day4solutions','https://day4solutions.de/jobs','Jobs - Day4Solutions','<h3>ROLE</h3>'],
  ['aurivus','https://aurivus.com/careers/','Careers – aurivus',
   '<div data-per_page="10"><li class="post-12 job_listing type-job_listing status-publish"><a href="https://aurivus.com/job/beispiel/"><div class="position"><h3>ROLE</h3></div></a></li></div>'],
@@ -79,6 +85,15 @@ for(const [id,url,page,sample] of cases)test(id+' monitors only matching positio
  assert.throws(()=>swabiaList(html.replace(title,''),source));
  assert.throws(()=>swabiaList(html.replace('</html>','<a rel="next">weiter</a></html>'),source));
  if(sample.includes('href='))assert.throws(()=>swabiaList(html.replace(/href="[^"]+"/,'href="https://example.com/job/1"'),source));
+});
+test('HaWe Laupheim ignores the archived PDF inside a hidden paragraph',()=>{
+ const s=make('hawe-laupheim','https://hawe-werkzeuge.de/karriere/');
+ const link=t=>'<a class="icon arrow" title="Link" href="#job">'+t+'</a>';
+ const html='<title>Karriere - HaWe</title>'+link('Ausbildung')+'<p hidden>'+link(title)+'</p></html>';
+ assert.deepEqual(swabiaList(html,s).map(j=>j.title),['Ausbildung']);
+ const [,row]=swabiaList(html.replace(' hidden',''),s);
+ assert.equal(row.title,title);
+ assert.equal(row.needs_detail_review,true);
 });
 test('Reisacher keeps incomplete country evidence out of automated publication',()=>{
  const s={company_id:'autohaus-reisacher',endpoint:'https://cs-assets.b-ite.com/autohaus-reisacher/jobs-api/fach-fuehrugnskraefte-listing.min.js'};
