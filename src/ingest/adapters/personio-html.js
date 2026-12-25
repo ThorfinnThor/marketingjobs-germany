@@ -32,6 +32,23 @@ function observedNativeDetail(html,raw,source){
   };
   if(!actual||actual.origin!==expected.origin||actual.pathname!==expected.pathname||title!==raw.title||!html.includes(`href="/job/${raw.id}/apply"`))throw new Error('Personio-HTML Detailidentität nicht bestätigt');
   const description=section(/<div\b[^>]*class="page_jobDescription__[^"]*"[^>]*>/g),place=plain(section(/<div\b[^>]*class="[^"]*JobAttributes_jobMetaItemLocation__[^"]*"[^>]*>/g));
+  if(source.detail_template==='frankfurt-native-personio'){
+    const gen=expected.origin==='https://gen-up.jobs.personio.de'&&source.board_identifier==='gen-up';
+    const clear=expected.origin==='https://eclear.jobs.personio.de'&&source.board_identifier==='eclear';
+    const body=plain(description).replace(/\s+/g,' ').trim();
+    const role=gen?body.match(/Deine Aufgaben (.{40,}?)\s*⚙️? Das bringst du mit (.{40,}?)\s*✨ (?:Wohin du dich entwickeln kannst|Wie Führung bei uns funktioniert)/):
+      body.match(/Deine Rolle (.{80,}?) Open Application/);
+    // The airport metadata misspells Frankfurt. Require independent confirmation
+    // in the actual position title, including the airport and part-time schedule.
+    const location=place.replace(/\s+/g,' ').trim();
+    if(expected.pathname!=='/job/'+raw.id||!role||!html.includes('</html>')||
+       !(gen&&location==='Frankfurt am Main'&&plain(html).replace(/\s+/g,' ').includes('Frankfurt am Main Vollzeit Festanstellung')||
+         clear&&plain(html).replace(/\s+/g,' ').includes('(Flughafen) Teilzeit Festanstellung')&&/^Frankfur?t am Main \(Flughafen\)$/.test(location)&&/in Frankfurt am Main\/ Flughafen .*Teilzeit/.test(title)))
+      throw new Error('Frankfurt: Aufgaben oder Arbeitsort unbestätigt');
+    return {...raw,locations:[{city:'Frankfurt am Main',country:'DE',region:'Hessen'}],
+      description:'Deine Aufgaben:\n'+role[1]+(gen?'\nDein Profil:\n'+role[2]:''),
+      employment_type:gen?'Vollzeit':'Teilzeit',date_posted:null,valid_through:null,remote_type:null};
+  }
   if(source.detail_template==='wenko-native-personio'){
     const body=plain(description).replace(/\s+/g,' ').trim();
     const parts=body.match(/Ihr Profil (.{30,}?) Ihre Aufgaben (.{40,})$/);
@@ -73,7 +90,7 @@ export function parsePersonioDetail(html,raw,source={}) {
   const records=blocks.flatMap(([,text])=>{const v=JSON.parse(text);return Array.isArray(v)?v:v['@graph']||[v];});
   const job=records.find(j=>j['@type']==='JobPosting');
   if(!job?.title||!job.description){
-    if(['verified-native-personio','apo-native-personio','orca-native-personio','wenko-native-personio'].includes(source.detail_template))return observedNativeDetail(html,raw,source);
+    if(['verified-native-personio','apo-native-personio','orca-native-personio','wenko-native-personio','frankfurt-native-personio'].includes(source.detail_template))return observedNativeDetail(html,raw,source);
     throw new Error('Personio-Detail ohne JobPosting-Inhalt');
   }
   if(plain(job.title)!==raw.title)throw new Error('Titelkonflikt Personio-Board/Detail');
