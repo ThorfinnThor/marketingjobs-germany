@@ -4,7 +4,24 @@ import {createHash} from 'node:crypto';
 import {parsePersonioDetail} from '../src/ingest/adapters/personio-html.js';
 import {parseSouthernList,reviewedVfbPosting} from '../src/ingest/adapters/southern-careers.js';
 import {swabiaList} from '../src/ingest/adapters/swabia-watch.js';
-import {langenauJobs} from '../src/ingest/adapters/south-agencies.js';
+import {langenauJobs,alpJobs} from '../src/ingest/adapters/south-agencies.js';
+test('ALPSTÜRMER requires job-specific remote eligibility, matching public anchor and application',()=>{
+ const url='https://alpstuermer.de/jobs/',s={company_id:'alpstuermer',board_url:url,endpoint:url,allow_source_sections:true};
+ const title='Performance Marketing Manager',id='performance-marketing-manager';
+ const ld={'@graph':[{'@type':'JobPosting','@id':url+'#'+id,title,datePosted:'2026-10-06',validThrough:'2027-04-06',
+   jobLocationType:'TELECOMMUTE',applicantLocationRequirements:{'@type':'Country',name:'DE'},
+   hiringOrganization:{name:'ALPSTÜRMER',sameAs:'https://alpstuermer.de/'},
+   description:'Deine Aufgaben Google Ads betreuen Das solltest du mitbringen Erfahrung mit Kampagnen Was wir bieten SQL'}]};
+ const page='<link rel="canonical" href="'+url+'"><script type="application/ld+json">'+JSON.stringify(ld)+'</script>'+
+   '<details class="stelle" id="'+id+'"><span class="stelle__name">'+title+'</span><span class="stelle__ort">Remote</span>'+
+   '<a href="mailto:test@example.org">Auf diese Stelle bewerben</a></details>'+
+   '<form class="test" action="/formular.php"><option value="'+title+'"></option></form></html>';
+ const [job]=alpJobs(page,s);
+ assert.deepEqual(job.locations,[{country:'DE'}]);
+ assert.equal(job.valid_through,'2027-04-06');
+ assert.doesNotMatch(job.description,/SQL/);
+ for(const part of ['"DE"','mailto:','value=','#'+id,'Remote','validThrough'])assert.throws(()=>alpJobs(page.replace(part,'changed'),s));
+});
 import {normalizeJob} from '../src/lib/normalize.js';
 import {classify} from '../src/lib/taxonomy.js';
 

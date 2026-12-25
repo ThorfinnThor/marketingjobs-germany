@@ -22,6 +22,16 @@ function detail(r){
 }
 const job=raw();
 const page=(j=job,offset=0,total=1)=>({page:{offset,total},jobPostings:[j]});
+test('Gerster in Biberach requires the Heimtex listing and its own hiring entity',()=>{
+ const company_id='gustav-gerster',tenant={...s,company_id,endpoint:'https://cs-assets.b-ite.com/gustav-gerster/jobs-api/gerster-heimtex-listing.min.js'};
+ const item=raw(),origin='https://karriere.gerster.com';
+ Object.assign(item,{employer:{name:'Gustav Gerster GmbH & Co. KG'},address:{city:'Biberach a. d. Riss',country:'de'},
+   url:origin+'/jobposting/'+item.id+'0',applyUrl:origin+'/de/jobposting/'+item.id+'0/apply'});
+ const [row]=localBitePage(page(item),0,tenant);
+ assert.equal(localBiteDetail(detail(item),row).locations[0].city,'Biberach a. d. Riss');
+ assert.throws(()=>localBitePage(page({...item,employer:{name:'Other'}}),0,tenant));
+ assert.throws(()=>localBitePage(page(item),0,{...tenant,endpoint:tenant.endpoint.replace('gerster-heimtex','main')}));
+});
 test('CORTEX shared widget requires the hiring subsidiary in the detail heading and schema',()=>{
  const company_id='cortex-biophysik',tenant={...s,company_id,endpoint:'https://cs-assets.b-ite.com/htp-maximum/jobs-api/main-listing.min.js'};
  const item=raw(),origin='https://jobs.htp-maximum.de',name='CORTEX Biophysik GmbH';

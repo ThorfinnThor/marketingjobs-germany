@@ -19100,5 +19100,496 @@
     "robots_reviewed_at": "2026-12-25T20:05:19.610Z",
     "verified_at": "2026-12-25T20:05:19.610Z",
     "discovery_only": true
+  },
+  {
+    "id": "christ-capital-direct",
+    "company_id": "christ-capital",
+    "ats": "personio",
+    "board_identifier": "christundcompany",
+    "board_url": "https://christundcompany.jobs.personio.de/",
+    "endpoint": "https://christundcompany.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "christundcompany.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://christ-capital.com/karriere/",
+      "target": "https://christundcompany.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "public_api_documentation": "https://support.personio.de/hc/de/articles/207576365-Einbindung-von-Stellen-in-Personio-in-Ihre-Webseite",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:08:27.997Z",
+    "terms_reviewed_at": "2026-12-25T20:08:27.997Z",
+    "terms_urls": [
+      "https://christ-capital.com/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Corporate website limits downloads of its pages. Only isolated vacancy facts from the separate public Personio XML feed activated by the employer. No corporate page content, text, images or HTML fallback. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://christundcompany.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:08:27.997Z",
+    "verified_at": "2026-12-25T20:08:27.997Z"
+  },
+  {
+    "id": "schmidt-diehler-direct",
+    "company_id": "schmidt-diehler",
+    "ats": "personio",
+    "board_identifier": "schmidt-diehler",
+    "board_url": "https://schmidt-diehler.jobs.personio.de/",
+    "endpoint": "https://schmidt-diehler.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "schmidt-diehler.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://schmidt-diehler.de/karriere/",
+      "target": "https://schmidt-diehler.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:08:27.997Z",
+    "terms_reviewed_at": "2026-12-25T20:08:27.997Z",
+    "terms_urls": [
+      "https://schmidt-diehler.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://schmidt-diehler.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:08:27.997Z",
+    "verified_at": "2026-12-25T20:08:27.997Z"
+  },
+  {
+    "id": "aspect-interior-design-direct",
+    "company_id": "aspect-interior-design",
+    "ats": "personio",
+    "board_identifier": "aspect-interior-design",
+    "board_url": "https://aspect-interior-design.jobs.personio.de/",
+    "endpoint": "https://aspect-interior-design.jobs.personio.de/xml",
+    "allowed_hosts": [
+      "aspect-interior-design.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.aspect-shop.de/Karriere",
+      "target": "https://aspect-interior-design.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:08:27.997Z",
+    "terms_reviewed_at": "2026-12-25T20:08:27.997Z",
+    "terms_urls": [
+      "https://www.aspect-shop.de/Impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Media consent notices relate only to video players. Public structured Personio vacancy facts only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://aspect-interior-design.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:08:27.997Z",
+    "verified_at": "2026-12-25T20:08:27.997Z"
+  },
+  {
+    "id": "partspace-direct",
+    "company_id": "partspace",
+    "ats": "personio",
+    "board_identifier": "partspace",
+    "board_url": "https://partspace.jobs.personio.com/",
+    "endpoint": "https://partspace.jobs.personio.com/xml",
+    "allowed_hosts": [
+      "partspace.jobs.personio.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://partspace.io/career",
+      "target": "https://partspace.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:08:27.997Z",
+    "terms_reviewed_at": "2026-12-25T20:08:27.997Z",
+    "terms_urls": [
+      "https://partspace.io/legal/terms-and-conditions",
+      "https://partspace.io/legal/data-protection"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Reference to automated systems describes website logging, not an access restriction. Public job facts only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://partspace.jobs.personio.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:08:27.997Z",
+    "verified_at": "2026-12-25T20:08:27.997Z"
+  },
+  {
+    "id": "uplane-direct",
+    "company_id": "feed-efae166032e36e2a",
+    "ats": "ashby",
+    "board_identifier": "uplane",
+    "board_url": "https://jobs.ashbyhq.com/uplane",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/uplane",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://uplane.com/careers/",
+      "target": "https://jobs.ashbyhq.com/uplane",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:08:27.997Z",
+    "terms_reviewed_at": "2026-12-25T20:08:27.997Z",
+    "terms_urls": [
+      "https://uplane.com/terms-of-service/",
+      "https://uplane.com/privacy/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. License terms relate to content supplied by users of the service, bot checks to user forms. Use only the distinct employer-linked public Ashby API for vacancy facts. No user content or corporate copy. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:08:27.997Z",
+    "verified_at": "2026-12-25T20:08:27.997Z"
+  },
+  {
+    "id": "secfix-direct",
+    "company_id": "feed-7ce6fb2138746d68",
+    "ats": "ashby",
+    "board_identifier": "secfix",
+    "board_url": "https://jobs.ashbyhq.com/secfix",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/secfix",
+    "public_api_documentation": "https://developers.ashbyhq.com/docs/public-job-posting-api",
+    "allowed_hosts": [
+      "api.ashbyhq.com",
+      "jobs.ashbyhq.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.secfix.com/",
+      "target": "https://jobs.ashbyhq.com/secfix",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:08:27.997Z",
+    "terms_reviewed_at": "2026-12-25T20:08:27.997Z",
+    "terms_urls": [
+      "https://www.secfix.com/legal/terms-of-service",
+      "https://www.secfix.com/legal/end-user-license-agreement",
+      "https://www.secfix.com/legal/imprint"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Private copying limit on corporate site and confidentiality of customer materials respected. No corporate page or private materials used. Only vacancy facts from the separate public Ashby posting API, without HTML fallback. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://api.ashbyhq.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:08:27.997Z",
+    "verified_at": "2026-12-25T20:08:27.997Z"
+  },
+  {
+    "id": "gustav-gerster-direct",
+    "company_id": "gustav-gerster",
+    "ats": "bite-public",
+    "detail_template": "donau-widget",
+    "board_identifier": "gustav-gerster",
+    "endpoint": "https://cs-assets.b-ite.com/gustav-gerster/jobs-api/gerster-heimtex-listing.min.js",
+    "board_url": "https://www.gerster.com/karriere/stellenangebote/",
+    "allowed_hosts": [
+      "cs-assets.b-ite.com",
+      "jobs.b-ite.com",
+      "karriere.gerster.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.gerster.com/karriere/stellenangebote/",
+      "target": "https://cs-assets.b-ite.com/gustav-gerster/jobs-api/gerster-heimtex-listing.min.js",
+      "method": "Employer embeds gustav-gerster:gerster-heimtex-listing. Checked the published BITE loader, matching widget, exact channel and filter, count, employer IDs, and individual job link. No browser tokens or application data persisted."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:11:45.320Z",
+    "terms_reviewed_at": "2026-12-25T20:11:45.320Z",
+    "terms_urls": [
+      "https://www.gerster.com/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://cs-assets.b-ite.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:11:45.320Z",
+    "verified_at": "2026-12-25T20:11:45.320Z",
+    "location_evidence": [
+      {
+        "label": "Biberach a. d. Riss",
+        "city": "Biberach an der Riß",
+        "region": "Baden-Württemberg",
+        "country": "DE",
+        "verified_at": "2026-12-25T20:11:45.329Z",
+        "evidence_url": "https://karriere.gerster.com/jobposting/98647dae93dc3d02dd6f738c1a5d32ccdabe083b0",
+        "reason": "Gustav Gerster vacancy shows 88400 Biberach a. d. Riss. Require the exact city label, never default to a headquarters."
+      }
+    ]
+  },
+  {
+    "id": "fritz-stiefel-direct",
+    "company_id": "fritz-stiefel",
+    "ats": "bite-public",
+    "detail_template": "donau-widget",
+    "board_identifier": "fritz-stiefel",
+    "endpoint": "https://cs-assets.b-ite.com/fritz-stiefel/jobs-api/stellen-listing.min.js",
+    "board_url": "https://stiefel.de/team-karriere",
+    "allowed_hosts": [
+      "cs-assets.b-ite.com",
+      "jobs.b-ite.com",
+      "bewerbermanagement.net"
+    ],
+    "official_link_evidence": {
+      "url": "https://stiefel.de/team-karriere",
+      "target": "https://cs-assets.b-ite.com/fritz-stiefel/jobs-api/stellen-listing.min.js",
+      "method": "Employer embeds fritz-stiefel:stellen-listing. Checked the published BITE loader, matching widget, exact channel and filter, count, employer IDs, and individual job link. No browser tokens or application data persisted."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:11:45.320Z",
+    "terms_reviewed_at": "2026-12-25T20:11:45.320Z",
+    "terms_urls": [
+      "https://stiefel.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Only internal title and link checks of the employer-embedded public BITE listing. No job content from the employer site reused or republished. Individual detail review required before activation for publication. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://cs-assets.b-ite.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:11:45.320Z",
+    "verified_at": "2026-12-25T20:11:45.320Z",
+    "discovery_only": true
+  },
+  {
+    "id": "gloria-garten-direct",
+    "company_id": "gloria-garten",
+    "ats": "bite-public",
+    "detail_template": "donau-widget",
+    "board_identifier": "gloria-garten",
+    "endpoint": "https://cs-assets.b-ite.com/gloria-haus-gartengeraete/jobs-api/stellenangebote.min.js",
+    "board_url": "https://www.gloriagarten.de/unternehmen/ueber-uns/karriere/",
+    "allowed_hosts": [
+      "cs-assets.b-ite.com",
+      "jobs.b-ite.com",
+      "karriere.gloriagarten.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.gloriagarten.de/unternehmen/ueber-uns/karriere/",
+      "target": "https://cs-assets.b-ite.com/gloria-haus-gartengeraete/jobs-api/stellenangebote.min.js",
+      "method": "Employer embeds gloria-haus-gartengeraete:stellenangebote. Checked the published BITE loader, matching widget, exact channel and filter, count, employer IDs, and individual job link. No browser tokens or application data persisted."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:11:45.320Z",
+    "terms_reviewed_at": "2026-12-25T20:11:45.320Z",
+    "terms_urls": [
+      "https://www.gloriagarten.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Only internal title and link checks of the employer-embedded public BITE listing. No job content from the employer site reused or republished. Individual detail review required before activation for publication. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://cs-assets.b-ite.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:11:45.320Z",
+    "verified_at": "2026-12-25T20:11:45.320Z",
+    "discovery_only": true
+  },
+  {
+    "id": "prophete-direct",
+    "company_id": "prophete",
+    "ats": "bite-public",
+    "detail_template": "donau-widget",
+    "board_identifier": "prophete",
+    "endpoint": "https://cs-assets.b-ite.com/prophete/jobs-api/main-listing-direkteinstieg-prophete-v5.min.js",
+    "board_url": "https://www.prophete.de/karriere",
+    "allowed_hosts": [
+      "cs-assets.b-ite.com",
+      "jobs.b-ite.com",
+      "bewerbung.prophete.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.prophete.de/karriere",
+      "target": "https://cs-assets.b-ite.com/prophete/jobs-api/main-listing-direkteinstieg-prophete-v5.min.js",
+      "method": "Employer embeds prophete:main-listing-direkteinstieg-prophete-v5. Checked the published BITE loader, matching widget, exact channel and filter, count, employer IDs, and individual job link. No browser tokens or application data persisted."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:11:45.320Z",
+    "terms_reviewed_at": "2026-12-25T20:11:45.320Z",
+    "terms_urls": [
+      "https://www.prophete.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Only internal title and link checks of the employer-embedded public BITE listing. No job content from the employer site reused or republished. Individual detail review required before activation for publication. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://cs-assets.b-ite.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:11:45.320Z",
+    "verified_at": "2026-12-25T20:11:45.320Z",
+    "discovery_only": true
+  },
+  {
+    "id": "hamburg-media-school-direct",
+    "company_id": "hamburg-media-school",
+    "ats": "bite-public",
+    "detail_template": "donau-widget",
+    "board_identifier": "hamburg-media-school",
+    "endpoint": "https://cs-assets.b-ite.com/hamburg-media-school/jobs-api/main-listing.min.js",
+    "board_url": "https://www.hamburgmediaschool.com/ueber-uns/jobs",
+    "allowed_hosts": [
+      "cs-assets.b-ite.com",
+      "jobs.b-ite.com",
+      "jobs.hamburgmediaschool.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.hamburgmediaschool.com/ueber-uns/jobs",
+      "target": "https://cs-assets.b-ite.com/hamburg-media-school/jobs-api/main-listing.min.js",
+      "method": "Employer embeds hamburg-media-school:main-listing. Checked the published BITE loader, matching widget, exact channel and filter, count, employer IDs, and individual job link. No browser tokens or application data persisted."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:11:45.320Z",
+    "terms_reviewed_at": "2026-12-25T20:11:45.320Z",
+    "terms_urls": [
+      "https://www.hamburgmediaschool.com/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://cs-assets.b-ite.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:11:45.320Z",
+    "verified_at": "2026-12-25T20:11:45.320Z"
+  },
+  {
+    "id": "gsl-it-solutions-direct",
+    "company_id": "gsl-it-solutions",
+    "ats": "personio",
+    "board_identifier": "gsl-it-solutions",
+    "board_url": "https://gsl-it-solutions.jobs.personio.com/",
+    "endpoint": "https://gsl-it-solutions.jobs.personio.com/xml",
+    "allowed_hosts": [
+      "gsl-it-solutions.jobs.personio.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.gsl-computer.de/karriere/",
+      "target": "https://gsl-it-solutions.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:11:45.320Z",
+    "terms_reviewed_at": "2026-12-25T20:11:45.320Z",
+    "terms_urls": [
+      "https://www.gsl-computer.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://gsl-it-solutions.jobs.personio.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:11:45.320Z",
+    "verified_at": "2026-12-25T20:11:45.320Z"
+  },
+  {
+    "id": "joviva-direct",
+    "company_id": "joviva",
+    "ats": "personio-html",
+    "board_identifier": "joviva",
+    "board_url": "https://joviva.jobs.personio.de/",
+    "endpoint": "https://joviva.jobs.personio.de/",
+    "allowed_hosts": [
+      "joviva.jobs.personio.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.joviva.de/",
+      "target": "https://joviva.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:11:45.320Z",
+    "terms_reviewed_at": "2026-12-25T20:11:45.320Z",
+    "terms_urls": [
+      "https://www.joviva.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Corporate page copying restriction respected. Only structured vacancy facts from the separate public Personio JobPosting with no descriptions or page content reproduced. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://joviva.jobs.personio.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:11:45.320Z",
+    "verified_at": "2026-12-25T20:11:45.320Z"
+  },
+  {
+    "id": "freiheitmedia-direct",
+    "company_id": "freiheitmedia",
+    "ats": "recruitee",
+    "board_identifier": "freiheitmedia",
+    "board_url": "https://freiheitmedia.recruitee.com/",
+    "endpoint": "https://freiheitmedia.recruitee.com/api/offers.xml",
+    "allowed_hosts": [
+      "freiheitmedia.recruitee.com"
+    ],
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "official_link_evidence": {
+      "url": "https://freiheitmedia.com/karriere",
+      "target": "https://freiheitmedia.recruitee.com/",
+      "method": "Employer links to this Recruitee board. All ten offer URLs from its public XML confirmed on this board during review. Ignore older role links on the corporate page."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:16:17.341Z",
+    "terms_reviewed_at": "2026-12-25T20:16:17.341Z",
+    "terms_urls": [
+      "https://freiheitmedia.com/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://freiheitmedia.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:16:17.341Z",
+    "verified_at": "2026-12-25T20:16:17.341Z"
+  },
+  {
+    "id": "alpstuermer-direct",
+    "company_id": "alpstuermer",
+    "ats": "native-approved",
+    "board_identifier": "alpstuermer",
+    "board_url": "https://alpstuermer.de/jobs/",
+    "endpoint": "https://alpstuermer.de/jobs/",
+    "detail_template": "alp-inline",
+    "allowed_hosts": [
+      "alpstuermer.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://alpstuermer.de/",
+      "target": "https://alpstuermer.de/jobs/",
+      "method": "Verified the separately labelled open section, real job anchor, role-specific location, duties and existing application option. Confirm the German remote eligibility, publisher, and expiry from the JobPosting with matching anchor."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:17:11.067Z",
+    "terms_reviewed_at": "2026-12-25T20:17:11.067Z",
+    "terms_urls": [
+      "https://alpstuermer.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://alpstuermer.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:17:11.067Z",
+    "verified_at": "2026-12-25T20:17:11.067Z",
+    "allow_source_sections": true
   }
 ]

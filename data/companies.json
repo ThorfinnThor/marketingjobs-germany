@@ -280,6 +280,14 @@
     "careers_url": "https://www.alpha.pet/de/karriere/jobs-und-bewerbung"
   },
   {
+    "id": "alpstuermer",
+    "slug": "alpstuermer",
+    "name": "ALPSTÜRMER (ALP BRANDS – FZCO)",
+    "website": "https://alpstuermer.de/",
+    "careers_url": "https://alpstuermer.de/",
+    "employer_type": "agency"
+  },
+  {
     "id": "amberra",
     "slug": "amberra",
     "name": "amberra GmbH",
@@ -358,6 +366,14 @@
     "employer_type": "ecommerce",
     "website": "https://asellerate.com/",
     "careers_url": "https://asellerate.com/jobs"
+  },
+  {
+    "id": "aspect-interior-design",
+    "slug": "aspect-interior-design",
+    "name": "aspect interior design",
+    "website": "https://www.aspect-shop.de/",
+    "careers_url": "https://www.aspect-shop.de/Karriere",
+    "employer_type": "retail"
   },
   {
     "id": "athereon",
@@ -749,6 +765,14 @@
     "website": "https://jobs.check24.de/",
     "careers_url": "https://jobs.check24.de/de/teams/marketing-kommunikation/",
     "employer_type": "ecommerce"
+  },
+  {
+    "id": "christ-capital",
+    "slug": "christ-capital",
+    "name": "Christ Capital GmbH",
+    "website": "https://christ-capital.com/",
+    "careers_url": "https://christ-capital.com/karriere/",
+    "employer_type": "finance"
   },
   {
     "id": "clesana",
@@ -7831,11 +7855,11 @@
   },
   {
     "id": "feed-7ce6fb2138746d68",
-    "name": "Secfix",
+    "name": "Secfix GmbH",
     "slug": "secfix-c35f48",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "software",
+    "website": "https://www.secfix.com/",
+    "careers_url": "https://www.secfix.com/",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -13909,11 +13933,11 @@
   },
   {
     "id": "feed-efae166032e36e2a",
-    "name": "Uplane",
+    "name": "Uplane, Inc.",
     "slug": "uplane-c2b4f6",
-    "employer_type": null,
-    "website": null,
-    "careers_url": null,
+    "employer_type": "software",
+    "website": "https://uplane.com/",
+    "careers_url": "https://uplane.com/careers/",
     "discovered_via": "arbeitnow-api"
   },
   {
@@ -14732,6 +14756,22 @@
     "employer_type": "saas"
   },
   {
+    "id": "freiheitmedia",
+    "slug": "freiheitmedia",
+    "name": "Freiheit Media GmbH",
+    "website": "https://freiheitmedia.com/",
+    "careers_url": "https://freiheitmedia.com/karriere",
+    "employer_type": "agency"
+  },
+  {
+    "id": "fritz-stiefel",
+    "slug": "fritz-stiefel",
+    "name": "Fritz Stiefel Industrie-Vertretungen GmbH",
+    "website": "https://stiefel.de/",
+    "careers_url": "https://stiefel.de/team-karriere",
+    "employer_type": "industry"
+  },
+  {
     "id": "fruchthof",
     "slug": "fruchthof",
     "name": "Fruchthof Nagel GmbH",
@@ -14828,6 +14868,14 @@
     "careers_url": "https://www.getyourguide.careers/open-roles"
   },
   {
+    "id": "gloria-garten",
+    "slug": "gloria-garten",
+    "name": "GLORIA Haus- und Gartengeräte GmbH",
+    "website": "https://www.gloriagarten.de/",
+    "careers_url": "https://www.gloriagarten.de/unternehmen/ueber-uns/karriere/",
+    "employer_type": "manufacturing"
+  },
+  {
     "id": "glorious",
     "slug": "glorious",
     "name": "Glorious Art",
@@ -14860,12 +14908,28 @@
     "employer_type": "industrial_services"
   },
   {
+    "id": "gsl-it-solutions",
+    "slug": "gsl-it-solutions",
+    "name": "GSL Groß GmbH",
+    "website": "https://www.gsl-computer.de/",
+    "careers_url": "https://www.gsl-computer.de/karriere/",
+    "employer_type": "technology"
+  },
+  {
     "id": "gus-group",
     "slug": "gus-group",
     "name": "GUS Group",
     "website": "https://www.gus-group.com/",
     "careers_url": "https://www.gus-group.com/stellenangebot/erp-consultant-m-w-d/",
     "employer_type": "software"
+  },
+  {
+    "id": "gustav-gerster",
+    "slug": "gustav-gerster",
+    "name": "Gustav Gerster GmbH & Co. KG",
+    "website": "https://www.gerster.com/",
+    "careers_url": "https://www.gerster.com/karriere/stellenangebote/",
+    "employer_type": "manufacturing"
   },
   {
     "id": "haefft",
@@ -14890,6 +14954,14 @@
     "employer_type": "consumer_brand",
     "website": "https://www.hama.com/de/de/unternehmen",
     "careers_url": "https://www.hama-karriere.de/jobs"
+  },
+  {
+    "id": "hamburg-media-school",
+    "slug": "hamburg-media-school",
+    "name": "Hamburg Media School",
+    "website": "https://www.hamburgmediaschool.com/",
+    "careers_url": "https://www.hamburgmediaschool.com/ueber-uns/jobs",
+    "employer_type": "education"
   },
   {
     "id": "hammer-sport",
@@ -15186,6 +15258,14 @@
     "employer_type": null,
     "website": "https://jobicy.com/",
     "careers_url": "https://jobicy.com/api/jobs?count=200&geo=germany&industry=marketing"
+  },
+  {
+    "id": "joviva",
+    "slug": "joviva",
+    "name": "joviva.de (Sani Future GmbH & Co. KG)",
+    "website": "https://www.joviva.de/",
+    "careers_url": "https://www.joviva.de/",
+    "employer_type": "healthcare"
   },
   {
     "id": "julius-gaiser",
@@ -16078,6 +16158,14 @@
     "careers_url": "https://www.paperandtea.de/pages/stellenangebote"
   },
   {
+    "id": "partspace",
+    "slug": "partspace",
+    "name": "PartSpace GmbH",
+    "website": "https://partspace.io/",
+    "careers_url": "https://partspace.io/career",
+    "employer_type": "software"
+  },
+  {
     "id": "peakace",
     "name": "Peak Ace AG",
     "slug": "peak-ace-ag",
@@ -16260,6 +16348,14 @@
     "website": "https://www.properform.de/",
     "careers_url": "https://www.properform.de/",
     "employer_type": "agency"
+  },
+  {
+    "id": "prophete",
+    "slug": "prophete",
+    "name": "Prophete In Moving GmbH",
+    "website": "https://www.prophete.de/",
+    "careers_url": "https://www.prophete.de/karriere",
+    "employer_type": "manufacturing"
   },
   {
     "id": "prosiebensat1",
@@ -16660,6 +16756,14 @@
     "website": "https://www.schiederwerk.de/",
     "careers_url": "https://www.schiederwerk.de/de/stellenangebot/werkstudent-m-w-d-marketing/",
     "employer_type": "manufacturing"
+  },
+  {
+    "id": "schmidt-diehler",
+    "slug": "schmidt-diehler",
+    "name": "W. Schmidt-Diehler GmbH",
+    "website": "https://schmidt-diehler.de/",
+    "careers_url": "https://schmidt-diehler.de/karriere/",
+    "employer_type": "construction"
   },
   {
     "id": "schoene-neue-kinder",

@@ -12,6 +12,20 @@ const rule=(widget,host,names,signature,extra={})=>({
   origin:'https://'+host,names,signature,channel:0,sort:asc('title'),filter:{},...extra
 });
 const rules={
+ 'gustav-gerster':rule('gustav-gerster:gerster-heimtex-listing','karriere.gerster.com',
+   ['Gustav Gerster GmbH & Co. KG'],'i=0,o="homepage",r="gerster_heimtex",',
+   {filter:{'custom.zuordnung':{in:['gerster_heimtex']}}}),
+ 'fritz-stiefel':rule('fritz-stiefel:stellen-listing','bewerbermanagement.net',
+   ['Fritz Stiefel Industrie-Vertretungen GmbH'],'t=0,o="stellen",',
+   {sort:asc('jobSite'),filter:{'custom.zuordnung':{in:['stellen']}}}),
+ 'gloria-garten':rule('gloria-haus-gartengeraete:stellenangebote','karriere.gloriagarten.de',
+   ['GLORIA Haus- und Gartengeräte GmbH'],'e=0,n="stellenangebote",',
+   {filter:{'custom.zuordnung':{in:['stellenangebote']}}}),
+ 'hamburg-media-school':rule('hamburg-media-school:main-listing','jobs.hamburgmediaschool.com',
+   ['Hamburg Media School'],'e=0,o="homepage",'),
+ 'prophete':rule('prophete:main-listing-direkteinstieg-prophete-v5','bewerbung.prophete.de',
+   ['Prophete In Moving GmbH'],'i=0,t={titleLabel:"Direkteinstieg",customField1:"Prophete",customField2:"Direkteinstieg"}',
+   {filter:{'custom.custom_field1':{in:['Prophete']},'custom.custom_field2':{in:['Direkteinstieg']}}}),
  'autohaus-reisacher':rule('autohaus-reisacher:fach-fuehrugnskraefte-listing','karriere.reisacher.de',
    ['Autohaus Reisacher GmbH'],'o=0,b="homepage",n="fach_fuehrungskraefte",',
    {filter:{'custom.zuordnung_homepage':{in:['fach_fuehrungskraefte']}}}),

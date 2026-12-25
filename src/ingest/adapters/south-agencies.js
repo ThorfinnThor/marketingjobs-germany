@@ -27,6 +27,31 @@ export function langenauJobs(html,s){
      language:'de',remote_type:'Hybrid',employment_type:'Voll- oder Teilzeit',description:'Deine Aufgaben:\n'+label(role[1])};
  });
 }
+export function alpJobs(html,s){
+ const root='https://alpstuermer.de/jobs/',h=visible(html);
+ if(s.company_id!=='alpstuermer'||s.board_url!==root||s.endpoint!==root||!s.allow_source_sections||
+    !h.includes('rel="canonical" href="'+root+'"')||!h.includes('</html>'))fail('ALPSTÜRMER: Jobseite verändert');
+ const entries=[...html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/gi)]
+   .flatMap(m=>JSON.parse(m[1])['@graph']||[]).filter(j=>j['@type']==='JobPosting');
+ const cards=[...h.matchAll(/<details class="stelle" id="([a-z-]+)">([\s\S]*?)<\/details>/g)];
+ const form=h.match(/<form [^>]+action="\/formular\.php"[^>]*>([\s\S]*?)<\/form>/)?.[1];
+ if(!form||!cards.length||cards.length!==entries.length||new Set(cards.map(m=>m[1])).size!==cards.length||
+    cards.length!==(h.match(/<details class="stelle"/g)||[]).length)fail('ALPSTÜRMER: unvollständige Übersicht');
+ return cards.map(([,id,body])=>{
+   const url=root+'#'+id,j=entries.find(x=>x['@id']===url);
+   const title=label(body.match(/<span class="stelle__name">([^<]+)<\/span>/)?.[1]);
+   if(!title||j?.title!==title||j.hiringOrganization?.name!=='ALPSTÜRMER'||j.hiringOrganization.sameAs!=='https://alpstuermer.de/'||
+      !form.includes('value="'+title+'"')||!/href="mailto:[^"]+">\s*Auf diese Stelle bewerben/.test(body))fail('ALPSTÜRMER: Bewerbung prüfen');
+   const card={id,title,url,section_id:id,locations:[],description:''};
+   if(!shouldFetchMarketingDetail(title))return card;
+   const duties=label(j.description).match(/Deine Aufgaben\s+(.+?)\s+Das solltest du mitbringen\s+(.+?)\s+Was wir bieten/);
+   if(!duties||!j.validThrough||!j.datePosted||j.jobLocationType!=='TELECOMMUTE'||j.applicantLocationRequirements?.name!=='DE'||
+     j.applicantLocationRequirements['@type']!=='Country'||!body.includes('class="stelle__ort">Remote</span>'))fail('ALPSTÜRMER: Profil oder Land prüfen');
+   return {...card,locations:[{country:'DE'}],eligible_countries:['DE'],language:'de',remote_type:'Remote',
+     date_posted:j.datePosted,valid_through:j.validThrough,employment_type:j.employmentType==='FULL_TIME'?'Vollzeit':null,
+     description:'Deine Aufgaben:\n'+duties[1]+'\nDein Profil:\n'+duties[2]};
+ });
+}
 const profiles={
  onetwosocial:{url:'https://www.1-2-social.de/karriere/',city:'München',name:/OneTwoSocial/,apply:/Wir freuen uns auf deine Bewerbung!/,
    marker:/job type-job status-publish/g,link:/<a class="darken embed-responsive-item" href="(https:\/\/www\.1-2-social\.de\/jobs\/[^"]+)"[^>]*>\s*<div class="entry-summary">\s*<h3 class="entry-title">([^<]+)<span class="gender">/g},

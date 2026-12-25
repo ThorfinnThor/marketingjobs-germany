@@ -1520,6 +1520,21 @@
     "last_modified": null,
     "error": null
   },
+  "alpstuermer-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:17:11.208Z",
+    "last_success": "2026-12-25T20:17:11.208Z",
+    "complete_snapshot": true,
+    "raw_count": 3,
+    "accepted_count": 1,
+    "observed_ids": [
+      "performance-marketing-manager",
+      "mediendesigner",
+      "initiativbewerbung"
+    ],
+    "processing_version": "ef6a4ff69e0bab0e08cd9b9346c9d574c3ba39f8ec35145da202ad36b03152e7",
+    "error": null
+  },
   "amberra-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T17:39:56.619Z",
@@ -5744,6 +5759,21 @@
     "last_modified": null,
     "error": null
   },
+  "aspect-interior-design-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:08:28.477Z",
+    "last_success": "2026-12-25T20:08:28.477Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2907889"
+    ],
+    "processing_version": "25a6bdc457e1c24011bed1442c6c3ab3537ebc5c8dfb242043b86b3116824897",
+    "etag": "\"dd432b38993b713acbcc9d54b3a66ffd\"",
+    "last_modified": null,
+    "error": null
+  },
   "athereon-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T17:39:56.619Z",
@@ -7409,6 +7439,32 @@
         "verified_at": "2026-12-25T17:38:33.114Z"
       }
     }
+  },
+  "christ-capital-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:08:28.477Z",
+    "last_success": "2026-12-25T20:08:28.477Z",
+    "complete_snapshot": true,
+    "raw_count": 12,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2917331",
+      "2736795",
+      "2902473",
+      "2946300",
+      "2940952",
+      "2836566",
+      "2863673",
+      "2946148",
+      "2690469",
+      "2922645",
+      "2909458",
+      "2782512"
+    ],
+    "processing_version": "7e3f7b8bc341300132226168c6682efcf28f0038ea4de4ab346c29d7f8fd6269",
+    "etag": "\"5c82ac66bf0840940aa146a68e264d12\"",
+    "last_modified": null,
+    "error": null
   },
   "clesana-direct": {
     "status": "complete",
@@ -11448,6 +11504,55 @@
     "last_modified": null,
     "error": null
   },
+  "freiheitmedia-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:16:17.502Z",
+    "last_success": "2026-12-25T20:16:17.502Z",
+    "complete_snapshot": true,
+    "raw_count": 10,
+    "accepted_count": 7,
+    "observed_ids": [
+      "2880074",
+      "2879204",
+      "2870910",
+      "2870905",
+      "2870894",
+      "2870887",
+      "2870836",
+      "2870826",
+      "2870806",
+      "2853477"
+    ],
+    "processing_version": "7736e801c9a58ec4ec589e9e08c551bade45532338f099ed9c72e4f843110808",
+    "etag": null,
+    "last_modified": null,
+    "error": null
+  },
+  "fritz-stiefel-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:11:45.604Z",
+    "last_success": "2026-12-25T20:11:45.604Z",
+    "complete_snapshot": true,
+    "raw_count": 10,
+    "accepted_count": 0,
+    "observed_ids": [
+      "369a62c0ffd8f64b2b7b81d1c456bf9836925660",
+      "054b54cc7ab780e409e80d4e96d099b03f4d5e9b",
+      "8f31147f48d0b6ce710f3bc740ab64769835e035",
+      "0665139839149f2b6c9accfecc249012a7671ab6",
+      "d06d46ce67578ffb6b30506faed42deb3b2b31d5",
+      "c7a4b7010c6c8143de276b213bfe2976c9242e5d",
+      "85d9efaa50cfc5f6a1f102608060b500c13f3e5f",
+      "1f837f9ca7b0a6d1eef99240059b76ce2b2fb672",
+      "22624bfe844f58d57cef284a04c51f60e77132e8",
+      "8a04dd47f3d2f07f0e554bd7a92694733743c887"
+    ],
+    "processing_version": "62a6ea7723524387d2d62d27cd0346e36f7b43aad3ac9de6f81b535b2fe8f764",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {}
+  },
   "fruchthof-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T17:38:33.114Z",
@@ -11991,6 +12096,25 @@
     "last_modified": null,
     "error": null
   },
+  "gloria-garten-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:11:45.604Z",
+    "last_success": "2026-12-25T20:11:45.604Z",
+    "complete_snapshot": true,
+    "raw_count": 4,
+    "accepted_count": 0,
+    "observed_ids": [
+      "6c7ccc7102b4de041b0e2cc379a286882b33d169",
+      "e0a5702b455b5a7ccd4f4fd5341b8ab2095cfb79",
+      "e1ad94391ed1c5bd9750dd5d707368adfe1c1dc1",
+      "909d1d1dcbd1c8930426a2baa263e67dba3d93da"
+    ],
+    "processing_version": "4be0ec407524f1deb7708a0ada9393187af88357ba876c40413b5725c7400b42",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {}
+  },
   "glorious-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T17:39:56.619Z",
@@ -12108,6 +12232,26 @@
     "last_modified": null,
     "error": null
   },
+  "gsl-it-solutions-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:11:45.604Z",
+    "last_success": "2026-12-25T20:11:45.604Z",
+    "complete_snapshot": true,
+    "raw_count": 6,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2675483",
+      "2630441",
+      "2630460",
+      "2531641",
+      "2668407",
+      "2855142"
+    ],
+    "processing_version": "fea3827bd123eddd64d261363dbcbfba16d75235a361917fd017afb21f6c75ba",
+    "etag": "\"1ef4b4b190986c2d4da30022d9bede2a\"",
+    "last_modified": null,
+    "error": null
+  },
   "gus-group-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T17:39:56.619Z",
@@ -12131,6 +12275,26 @@
     "etag": "\"b35bfca116b70392c25395558235199a\"",
     "last_modified": null,
     "error": null
+  },
+  "gustav-gerster-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:11:45.604Z",
+    "last_success": "2026-12-25T20:11:45.604Z",
+    "complete_snapshot": true,
+    "raw_count": 5,
+    "accepted_count": 0,
+    "observed_ids": [
+      "98647dae93dc3d02dd6f738c1a5d32ccdabe083b",
+      "21147f2b64a8787a3adafc9e479779fc84db2391",
+      "55a69b6d116ce043e11cae9bc436fd5b2f583ee9",
+      "2f5aab77f7021b027355d92416a3bc8deaf786ea",
+      "1829ac70c21b81f2a534d50322363ec58854defe"
+    ],
+    "processing_version": "0310d316f4658adfe936a7eff7fa110955c4a4550dd60b5a1dcd9c1bb1e1861a",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {}
   },
   "gusti-leder-direct": {
     "status": "complete",
@@ -12328,6 +12492,29 @@
     "last_modified": null,
     "error": null,
     "detail_cache": {}
+  },
+  "hamburg-media-school-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:11:45.604Z",
+    "last_success": "2026-12-25T20:11:45.604Z",
+    "complete_snapshot": true,
+    "raw_count": 3,
+    "accepted_count": 1,
+    "observed_ids": [
+      "fdc53dfb79dc6ce464a2fe9571af772514f4678e",
+      "5ed17cab22c536a37b2a5ac79f54341b60db73fc",
+      "7c8623c659e3ceef77df756f7ae2fe5db76a2b1b"
+    ],
+    "processing_version": "043559ba6fe4ec7487ea9e020a01e66b56a50215ca33800e53a65c9d7ba7bb2e",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {
+      "7c8623c659e3ceef77df756f7ae2fe5db76a2b1b": {
+        "fingerprint": "73e54093648add47b8e8a4de937232fec9118e094e05641960279a5fe8b84985",
+        "verified_at": "2026-12-25T20:11:45.604Z"
+      }
+    }
   },
   "hammer-sport-native": {
     "status": "complete",
@@ -13634,6 +13821,29 @@
       "167855",
       "169885"
     ]
+  },
+  "joviva-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:11:45.604Z",
+    "last_success": "2026-12-25T20:11:45.604Z",
+    "complete_snapshot": true,
+    "raw_count": 3,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2437636",
+      "2272617",
+      "2838493"
+    ],
+    "processing_version": "ee0871461ba9a51406bfe3cf2092656b88623af2fdbd0659386bf4a63326cdfc",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {
+      "2838493": {
+        "fingerprint": "e37240a8cb323fb7671c90e066f939f921836fdab506a1fbb66fad77cbad1abc",
+        "verified_at": "2026-12-25T20:11:45.604Z"
+      }
+    }
   },
   "julius-gaiser-direct": {
     "status": "complete",
@@ -18543,6 +18753,25 @@
     "last_modified": null,
     "error": null
   },
+  "partspace-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:08:28.477Z",
+    "last_success": "2026-12-25T20:08:28.477Z",
+    "complete_snapshot": true,
+    "raw_count": 5,
+    "accepted_count": 0,
+    "observed_ids": [
+      "2694034",
+      "2784696",
+      "2390516",
+      "2693717",
+      "2458814"
+    ],
+    "processing_version": "6c4492b1b54d0fe2cc2453aeb4b43609728e0a69079e90d44bf10fc8aaf338da",
+    "etag": "\"b5bb78cb602d4aff7a44a7e894a359f7\"",
+    "last_modified": null,
+    "error": null
+  },
   "peakace-personio": {
     "status": "complete",
     "last_attempt": "2026-12-25T17:40:36.653Z",
@@ -19476,6 +19705,24 @@
     ],
     "processing_version": "08b6137fe607daf3fabf5e41c6d055c08dc8a1d65d80cdb684926c3af00ce7dd",
     "error": null
+  },
+  "prophete-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:11:45.604Z",
+    "last_success": "2026-12-25T20:11:45.604Z",
+    "complete_snapshot": true,
+    "raw_count": 3,
+    "accepted_count": 0,
+    "observed_ids": [
+      "2f8b2b9db91accc38b42cfbad899c22fedbf1e15",
+      "53425f544ef3055d3b04a391048e45ca1601f4f8",
+      "13b41aa40dd365b5ebfb32960a8447e6153ad14e"
+    ],
+    "processing_version": "9b6a0a9bcde301034e21b2cbe7ea5262c43822288d89e04d92d964ec33a43bd7",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {}
   },
   "prosiebensat1-direct": {
     "status": "complete",
@@ -20768,6 +21015,23 @@
     "last_modified": null,
     "error": null
   },
+  "schmidt-diehler-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:08:28.477Z",
+    "last_success": "2026-12-25T20:08:28.477Z",
+    "complete_snapshot": true,
+    "raw_count": 3,
+    "accepted_count": 1,
+    "observed_ids": [
+      "2882318",
+      "1712517",
+      "2568242"
+    ],
+    "processing_version": "76943482fff9e883962bbb180e233afb76fd9da89cba19ff617c71cc5bdd6e6e",
+    "etag": "\"c417f548983b9bc2e723fb9d1875eb12\"",
+    "last_modified": null,
+    "error": null
+  },
   "schoene-neue-kinder-personio": {
     "status": "not_modified",
     "last_attempt": "2026-12-25T10:27:04.535Z",
@@ -21002,6 +21266,35 @@
     ],
     "processing_version": "c5ec2827fdfb39357da0447d42d0ab6a4110d5563f4dbac6cbbdf4541cc04abe",
     "etag": "W/\"job-board:e7120069743c5dd23845d3a90b5d2b9cf62094e6376e5bfe02b87c815f9b0159\"",
+    "last_modified": null,
+    "error": null
+  },
+  "secfix-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:08:28.477Z",
+    "last_success": "2026-12-25T20:08:28.477Z",
+    "complete_snapshot": true,
+    "raw_count": 15,
+    "accepted_count": 1,
+    "observed_ids": [
+      "4b870c58-d8dc-452e-b703-9efb5f4beb63",
+      "0a77b39b-2436-4bc4-b502-06570c75b0b5",
+      "c0f6f131-8a87-4657-90f2-7d68a2683487",
+      "62ec36b4-26fa-4249-928f-82faf89c137a",
+      "9b1c3195-ac16-49c4-a091-033d34f57db9",
+      "e234edcc-1cfd-428f-9c84-a39ce01adb0a",
+      "21e3cb50-d51c-414c-b1bf-a8c6b38290e3",
+      "64322bdb-0479-4eb0-b1c0-cc97558c517b",
+      "2b0656e4-0827-4e29-a84b-795d2aa14edb",
+      "3c60628d-4158-4a8a-810f-57942a2a0bfd",
+      "48a44a00-58c8-489c-a3ed-06e56c6df669",
+      "43c4ba9d-5865-41df-be2c-9bc391f0e926",
+      "583140f4-b26c-47b4-a9be-c7a88dc3c0f5",
+      "59670476-4f25-48a3-a11e-66c7a72416bf",
+      "ae7b618c-d81b-4fc2-a265-8314b5e4e997"
+    ],
+    "processing_version": "ed92916cef76de155765561e95f945c477f1545a639ed08fcff7a58e7ef46626",
+    "etag": "W/\"job-board:321791ba506f35de1c5f23afa9eeac57e72d6169d992e93b15b4cdbc421033cd\"",
     "last_modified": null,
     "error": null
   },
@@ -24163,6 +24456,37 @@
     ],
     "processing_version": "3e2789758d0312636246d4dae3e6ae3984ad8c28bcb0a53edec9232a9b694176",
     "etag": null,
+    "last_modified": null,
+    "error": null
+  },
+  "uplane-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T20:08:28.477Z",
+    "last_success": "2026-12-25T20:08:28.477Z",
+    "complete_snapshot": true,
+    "raw_count": 17,
+    "accepted_count": 2,
+    "observed_ids": [
+      "49df14a1-3321-4e82-b85f-d0ecc51ef982",
+      "7c2e963a-01bb-4007-8b66-4e46521049f4",
+      "81f8563e-1159-4600-9167-99279b570e05",
+      "14af59ec-6dd0-4d32-a7d7-8506ba93d5a0",
+      "edd4872b-6182-4dca-a495-d91a133aaa49",
+      "85ccbd46-0320-464a-836d-c7f6c5e967ed",
+      "6b6da759-84bc-47e9-b51c-296eff0afb26",
+      "71bc77a3-17d0-4d30-86c8-59b860d6a776",
+      "0d809505-ce0c-49c3-9621-b996808d0433",
+      "d4e9fcf6-15f8-421d-a0b2-45e4ae87a3b6",
+      "b427eb4b-ba9e-409c-818a-cefe746fbb92",
+      "1400d1a6-6638-4a3e-bff7-1899e3769af2",
+      "352f5057-6931-4dbf-a1b4-f77d29fb0ab6",
+      "4c3816c9-41b7-4a76-a2a3-0de693a7d536",
+      "17ba535b-f19a-4081-a513-4831481fc8ba",
+      "59ed9c30-26a6-4a72-bf8a-48af7bbafd75",
+      "f077bbbb-fc68-46e8-a8e4-8e476deb3fe0"
+    ],
+    "processing_version": "e0ee6d717c4d2c8d1f270433e588c9ec4bae18dda1352937fc46aed4c920e07e",
+    "etag": "W/\"job-board:4975f053321f98c0d86ecf0397ed17286a7c423c6a7a2e203ec53aecf68fa8ea\"",
     "last_modified": null,
     "error": null
   },

@@ -36949,5 +36949,804 @@
       "board_size": 3,
       "eligible_before_dedup": 1
     }
+  },
+  {
+    "company_id": "christ-capital",
+    "name": "Christ Capital GmbH",
+    "employer_type": "finance",
+    "official_website": "https://christ-capital.com/",
+    "careers_url": "https://christ-capital.com/karriere/",
+    "ats": "personio",
+    "board_identifier": "christundcompany",
+    "board_url": "https://christundcompany.jobs.personio.de/",
+    "endpoint": "https://christundcompany.jobs.personio.de/xml",
+    "source_id": "christ-capital-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://christ-capital.com/karriere/",
+      "target": "https://christundcompany.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:08:27.997Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:08:27.997Z",
+      "urls": [
+        "https://christ-capital.com/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Corporate website limits downloads of its pages. Only isolated vacancy facts from the separate public Personio XML feed activated by the employer. No corporate page content, text, images or HTML fallback. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://christundcompany.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://christ-capital.com/karriere/"
+    },
+    "example_role": {
+      "title": "(Senior) Performance Marketing Manager (m/w/d) – in Teilzeit",
+      "evidence_url": "https://christundcompany.jobs.personio.de/job/2902473",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "christ-capital-direct",
+      "registry_company_id": "christ-capital",
+      "checked_at": "2026-12-25T20:08:27.997Z",
+      "board_size": 12,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "schmidt-diehler",
+    "name": "W. Schmidt-Diehler GmbH",
+    "employer_type": "construction",
+    "official_website": "https://schmidt-diehler.de/",
+    "careers_url": "https://schmidt-diehler.de/karriere/",
+    "ats": "personio",
+    "board_identifier": "schmidt-diehler",
+    "board_url": "https://schmidt-diehler.jobs.personio.de/",
+    "endpoint": "https://schmidt-diehler.jobs.personio.de/xml",
+    "source_id": "schmidt-diehler-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://schmidt-diehler.de/karriere/",
+      "target": "https://schmidt-diehler.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:08:27.997Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:08:27.997Z",
+      "urls": [
+        "https://schmidt-diehler.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://schmidt-diehler.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Bad Soden am Taunus",
+      "url": "https://schmidt-diehler.de/karriere/"
+    },
+    "example_role": {
+      "title": "Werkstudent (m/w/d) Social Media & Content Creation",
+      "evidence_url": "https://schmidt-diehler.jobs.personio.de/job/2568242",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "schmidt-diehler-direct",
+      "registry_company_id": "schmidt-diehler",
+      "checked_at": "2026-12-25T20:08:27.997Z",
+      "board_size": 3,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "aspect-interior-design",
+    "name": "aspect interior design",
+    "employer_type": "retail",
+    "official_website": "https://www.aspect-shop.de/",
+    "careers_url": "https://www.aspect-shop.de/Karriere",
+    "ats": "personio",
+    "board_identifier": "aspect-interior-design",
+    "board_url": "https://aspect-interior-design.jobs.personio.de/",
+    "endpoint": "https://aspect-interior-design.jobs.personio.de/xml",
+    "source_id": "aspect-interior-design-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.aspect-shop.de/Karriere",
+      "target": "https://aspect-interior-design.jobs.personio.de/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:08:27.997Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:08:27.997Z",
+      "urls": [
+        "https://www.aspect-shop.de/Impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Media consent notices relate only to video players. Public structured Personio vacancy facts only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://aspect-interior-design.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Bad Vilbel und Karben",
+      "url": "https://www.aspect-shop.de/Karriere"
+    },
+    "example_role": {
+      "title": "Marketing Manager (m/w/d) – Digital Marketing & E-Commerce",
+      "evidence_url": "https://aspect-interior-design.jobs.personio.de/job/2907889",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "aspect-interior-design-direct",
+      "registry_company_id": "aspect-interior-design",
+      "checked_at": "2026-12-25T20:08:27.997Z",
+      "board_size": 1,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "partspace",
+    "name": "PartSpace GmbH",
+    "employer_type": "software",
+    "official_website": "https://partspace.io/",
+    "careers_url": "https://partspace.io/career",
+    "ats": "personio",
+    "board_identifier": "partspace",
+    "board_url": "https://partspace.jobs.personio.com/",
+    "endpoint": "https://partspace.jobs.personio.com/xml",
+    "source_id": "partspace-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://partspace.io/career",
+      "target": "https://partspace.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:08:27.997Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:08:27.997Z",
+      "urls": [
+        "https://partspace.io/legal/terms-and-conditions",
+        "https://partspace.io/legal/data-protection"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Reference to automated systems describes website logging, not an access restriction. Public job facts only. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://partspace.jobs.personio.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Deggendorf und München",
+      "url": "https://partspace.io/career"
+    },
+    "example_role": {
+      "title": "Enterprise Account Executive (m/w/d) Manufacturing",
+      "evidence_url": "https://partspace.jobs.personio.com/job/2694034",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "partspace-direct",
+      "registry_company_id": "partspace",
+      "checked_at": "2026-12-25T20:08:27.997Z",
+      "board_size": 5,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "feed-efae166032e36e2a",
+    "name": "Uplane, Inc.",
+    "employer_type": "software",
+    "official_website": "https://uplane.com/",
+    "careers_url": "https://uplane.com/careers/",
+    "ats": "ashby",
+    "board_identifier": "uplane",
+    "board_url": "https://jobs.ashbyhq.com/uplane",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/uplane",
+    "source_id": "uplane-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://uplane.com/careers/",
+      "target": "https://jobs.ashbyhq.com/uplane",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:08:27.997Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:08:27.997Z",
+      "urls": [
+        "https://uplane.com/terms-of-service/",
+        "https://uplane.com/privacy/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. License terms relate to content supplied by users of the service, bot checks to user forms. Use only the distinct employer-linked public Ashby API for vacancy facts. No user content or corporate copy. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Berlin",
+      "url": "https://uplane.com/careers/"
+    },
+    "example_role": {
+      "title": "AI Marketing Strategist Intern",
+      "evidence_url": "https://jobs.ashbyhq.com/uplane/49df14a1-3321-4e82-b85f-d0ecc51ef982",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "uplane-direct",
+      "registry_company_id": "feed-efae166032e36e2a",
+      "checked_at": "2026-12-25T20:08:27.997Z",
+      "board_size": 17,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "feed-7ce6fb2138746d68",
+    "name": "Secfix GmbH",
+    "employer_type": "software",
+    "official_website": "https://www.secfix.com/",
+    "careers_url": "https://www.secfix.com/",
+    "ats": "ashby",
+    "board_identifier": "secfix",
+    "board_url": "https://jobs.ashbyhq.com/secfix",
+    "endpoint": "https://api.ashbyhq.com/posting-api/job-board/secfix",
+    "source_id": "secfix-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.secfix.com/",
+      "target": "https://jobs.ashbyhq.com/secfix",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:08:27.997Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:08:27.997Z",
+      "urls": [
+        "https://www.secfix.com/legal/terms-of-service",
+        "https://www.secfix.com/legal/end-user-license-agreement",
+        "https://www.secfix.com/legal/imprint"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Private copying limit on corporate site and confidentiality of customer materials respected. No corporate page or private materials used. Only vacancy facts from the separate public Ashby posting API, without HTML fallback. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://api.ashbyhq.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München und Berlin",
+      "url": "https://www.secfix.com/"
+    },
+    "example_role": {
+      "title": "Head of Marketing",
+      "evidence_url": "https://jobs.ashbyhq.com/secfix/ae7b618c-d81b-4fc2-a265-8314b5e4e997",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "secfix-direct",
+      "registry_company_id": "feed-7ce6fb2138746d68",
+      "checked_at": "2026-12-25T20:08:27.997Z",
+      "board_size": 15,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "gustav-gerster",
+    "name": "Gustav Gerster GmbH & Co. KG",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.gerster.com/",
+    "careers_url": "https://www.gerster.com/karriere/stellenangebote/",
+    "ats": "bite-public",
+    "board_identifier": "gustav-gerster",
+    "board_url": "https://www.gerster.com/karriere/stellenangebote/",
+    "endpoint": "https://cs-assets.b-ite.com/gustav-gerster/jobs-api/gerster-heimtex-listing.min.js",
+    "source_id": "gustav-gerster-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.gerster.com/karriere/stellenangebote/",
+      "target": "https://cs-assets.b-ite.com/gustav-gerster/jobs-api/gerster-heimtex-listing.min.js",
+      "method": "Employer embeds gustav-gerster:gerster-heimtex-listing. Checked the published BITE loader, matching widget, exact channel and filter, count, employer IDs, and individual job link. No browser tokens or application data persisted."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:11:45.320Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:11:45.320Z",
+      "urls": [
+        "https://www.gerster.com/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Biberach an der Riß",
+      "url": "https://www.gerster.com/karriere/stellenangebote/"
+    },
+    "example_role": {
+      "title": "Ausbildung zum Kaufmann im E-Commerce (m/w/d) 2027",
+      "evidence_url": "https://karriere.gerster.com/jobposting/98647dae93dc3d02dd6f738c1a5d32ccdabe083b0",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "gustav-gerster-direct",
+      "registry_company_id": "gustav-gerster",
+      "checked_at": "2026-12-25T20:11:45.320Z",
+      "board_size": 5,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "fritz-stiefel",
+    "name": "Fritz Stiefel Industrie-Vertretungen GmbH",
+    "employer_type": "industry",
+    "official_website": "https://stiefel.de/",
+    "careers_url": "https://stiefel.de/team-karriere",
+    "ats": "bite-public",
+    "board_identifier": "fritz-stiefel",
+    "board_url": "https://stiefel.de/team-karriere",
+    "endpoint": "https://cs-assets.b-ite.com/fritz-stiefel/jobs-api/stellen-listing.min.js",
+    "source_id": "fritz-stiefel-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://stiefel.de/team-karriere",
+      "target": "https://cs-assets.b-ite.com/fritz-stiefel/jobs-api/stellen-listing.min.js",
+      "method": "Employer embeds fritz-stiefel:stellen-listing. Checked the published BITE loader, matching widget, exact channel and filter, count, employer IDs, and individual job link. No browser tokens or application data persisted."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:11:45.320Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:11:45.320Z",
+      "urls": [
+        "https://stiefel.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Only internal title and link checks of the employer-embedded public BITE listing. No job content from the employer site reused or republished. Individual detail review required before activation for publication. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Neu-Ulm, Burlafingen und Waiblingen",
+      "url": "https://stiefel.de/team-karriere"
+    },
+    "example_role": {
+      "title": "Produktions- und Montagemitarbeiter Schlauchfertigung (m/w/d)",
+      "evidence_url": "https://bewerbermanagement.net/jobposting/369a62c0ffd8f64b2b7b81d1c456bf98369256600",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "fritz-stiefel-direct",
+      "registry_company_id": "fritz-stiefel",
+      "checked_at": "2026-12-25T20:11:45.320Z",
+      "board_size": 10,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "gloria-garten",
+    "name": "GLORIA Haus- und Gartengeräte GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.gloriagarten.de/",
+    "careers_url": "https://www.gloriagarten.de/unternehmen/ueber-uns/karriere/",
+    "ats": "bite-public",
+    "board_identifier": "gloria-garten",
+    "board_url": "https://www.gloriagarten.de/unternehmen/ueber-uns/karriere/",
+    "endpoint": "https://cs-assets.b-ite.com/gloria-haus-gartengeraete/jobs-api/stellenangebote.min.js",
+    "source_id": "gloria-garten-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.gloriagarten.de/unternehmen/ueber-uns/karriere/",
+      "target": "https://cs-assets.b-ite.com/gloria-haus-gartengeraete/jobs-api/stellenangebote.min.js",
+      "method": "Employer embeds gloria-haus-gartengeraete:stellenangebote. Checked the published BITE loader, matching widget, exact channel and filter, count, employer IDs, and individual job link. No browser tokens or application data persisted."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:11:45.320Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:11:45.320Z",
+      "urls": [
+        "https://www.gloriagarten.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Only internal title and link checks of the employer-embedded public BITE listing. No job content from the employer site reused or republished. Individual detail review required before activation for publication. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Witten und Berlin",
+      "url": "https://www.gloriagarten.de/unternehmen/ueber-uns/karriere/"
+    },
+    "example_role": {
+      "title": "Fachliche Leitung Qualitätssicherung (m/w/d)",
+      "evidence_url": "https://karriere.gloriagarten.de/jobposting/6c7ccc7102b4de041b0e2cc379a286882b33d1690",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "gloria-garten-direct",
+      "registry_company_id": "gloria-garten",
+      "checked_at": "2026-12-25T20:11:45.320Z",
+      "board_size": 4,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "prophete",
+    "name": "Prophete In Moving GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.prophete.de/",
+    "careers_url": "https://www.prophete.de/karriere",
+    "ats": "bite-public",
+    "board_identifier": "prophete",
+    "board_url": "https://www.prophete.de/karriere",
+    "endpoint": "https://cs-assets.b-ite.com/prophete/jobs-api/main-listing-direkteinstieg-prophete-v5.min.js",
+    "source_id": "prophete-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.prophete.de/karriere",
+      "target": "https://cs-assets.b-ite.com/prophete/jobs-api/main-listing-direkteinstieg-prophete-v5.min.js",
+      "method": "Employer embeds prophete:main-listing-direkteinstieg-prophete-v5. Checked the published BITE loader, matching widget, exact channel and filter, count, employer IDs, and individual job link. No browser tokens or application data persisted."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:11:45.320Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:11:45.320Z",
+      "urls": [
+        "https://www.prophete.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Only internal title and link checks of the employer-embedded public BITE listing. No job content from the employer site reused or republished. Individual detail review required before activation for publication. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Rheda-Wiedenbrück und Mülheim an der Ruhr",
+      "url": "https://www.prophete.de/karriere"
+    },
+    "example_role": {
+      "title": "Mitarbeiter/in Live Shopping Support TikTok (m/w/d)",
+      "evidence_url": "https://bewerbung.prophete.de/jobposting/2f8b2b9db91accc38b42cfbad899c22fedbf1e150",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "prophete-direct",
+      "registry_company_id": "prophete",
+      "checked_at": "2026-12-25T20:11:45.320Z",
+      "board_size": 3,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "hamburg-media-school",
+    "name": "Hamburg Media School",
+    "employer_type": "education",
+    "official_website": "https://www.hamburgmediaschool.com/",
+    "careers_url": "https://www.hamburgmediaschool.com/ueber-uns/jobs",
+    "ats": "bite-public",
+    "board_identifier": "hamburg-media-school",
+    "board_url": "https://www.hamburgmediaschool.com/ueber-uns/jobs",
+    "endpoint": "https://cs-assets.b-ite.com/hamburg-media-school/jobs-api/main-listing.min.js",
+    "source_id": "hamburg-media-school-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.hamburgmediaschool.com/ueber-uns/jobs",
+      "target": "https://cs-assets.b-ite.com/hamburg-media-school/jobs-api/main-listing.min.js",
+      "method": "Employer embeds hamburg-media-school:main-listing. Checked the published BITE loader, matching widget, exact channel and filter, count, employer IDs, and individual job link. No browser tokens or application data persisted."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:11:45.320Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:11:45.320Z",
+      "urls": [
+        "https://www.hamburgmediaschool.com/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://cs-assets.b-ite.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Hamburg",
+      "url": "https://www.hamburgmediaschool.com/ueber-uns/jobs"
+    },
+    "example_role": {
+      "title": "Werkstudent:in Marketing & Content (m/w/d)",
+      "evidence_url": "https://jobs.hamburgmediaschool.com/jobposting/7c8623c659e3ceef77df756f7ae2fe5db76a2b1b0",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "hamburg-media-school-direct",
+      "registry_company_id": "hamburg-media-school",
+      "checked_at": "2026-12-25T20:11:45.320Z",
+      "board_size": 3,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "gsl-it-solutions",
+    "name": "GSL Groß GmbH",
+    "employer_type": "technology",
+    "official_website": "https://www.gsl-computer.de/",
+    "careers_url": "https://www.gsl-computer.de/karriere/",
+    "ats": "personio",
+    "board_identifier": "gsl-it-solutions",
+    "board_url": "https://gsl-it-solutions.jobs.personio.com/",
+    "endpoint": "https://gsl-it-solutions.jobs.personio.com/xml",
+    "source_id": "gsl-it-solutions-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.gsl-computer.de/karriere/",
+      "target": "https://gsl-it-solutions.jobs.personio.com/",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:11:45.320Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:11:45.320Z",
+      "urls": [
+        "https://www.gsl-computer.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://gsl-it-solutions.jobs.personio.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Idar-Oberstein",
+      "url": "https://www.gsl-computer.de/karriere/"
+    },
+    "example_role": {
+      "title": "Marketing Manager B2B (m/w/d) – KI-gestütztes Marketing",
+      "evidence_url": "https://gsl-it-solutions.jobs.personio.com/job/2855142",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "gsl-it-solutions-direct",
+      "registry_company_id": "gsl-it-solutions",
+      "checked_at": "2026-12-25T20:11:45.320Z",
+      "board_size": 6,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "joviva",
+    "name": "joviva.de (Sani Future GmbH & Co. KG)",
+    "employer_type": "healthcare",
+    "official_website": "https://www.joviva.de/",
+    "careers_url": "https://www.joviva.de/",
+    "ats": "personio-html",
+    "board_identifier": "joviva",
+    "board_url": "https://joviva.jobs.personio.de/",
+    "endpoint": "https://joviva.jobs.personio.de/",
+    "source_id": "joviva-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.joviva.de/",
+      "target": "https://joviva.jobs.personio.de/?language=de",
+      "method": "Employer careers page links or embeds this exact ATS tenant. Public board checked for complete structured positions and matching company identity."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:11:45.320Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:11:45.320Z",
+      "urls": [
+        "https://www.joviva.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Corporate page copying restriction respected. Only structured vacancy facts from the separate public Personio JobPosting with no descriptions or page content reproduced. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://joviva.jobs.personio.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Köln",
+      "url": "https://www.joviva.de/"
+    },
+    "example_role": {
+      "title": "SEO Manager (m/w/d)",
+      "evidence_url": "https://joviva.jobs.personio.de/job/2838493",
+      "status": "Official board example. Only a successfully parsed and validated detail can enter the public index."
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "joviva-direct",
+      "registry_company_id": "joviva",
+      "checked_at": "2026-12-25T20:11:45.320Z",
+      "board_size": 1,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "freiheitmedia",
+    "name": "Freiheit Media GmbH",
+    "employer_type": "agency",
+    "official_website": "https://freiheitmedia.com/",
+    "careers_url": "https://freiheitmedia.com/karriere",
+    "ats": "recruitee",
+    "board_identifier": "freiheitmedia",
+    "board_url": "https://freiheitmedia.recruitee.com/",
+    "endpoint": "https://freiheitmedia.recruitee.com/api/offers.xml",
+    "source_id": "freiheitmedia-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://freiheitmedia.com/karriere",
+      "target": "https://freiheitmedia.recruitee.com/",
+      "method": "Employer links to this Recruitee board. All ten offer URLs from its public XML confirmed on this board during review. Ignore older role links on the corporate page."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:16:17.341Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:16:17.341Z",
+      "urls": [
+        "https://freiheitmedia.com/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://freiheitmedia.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Hamburg",
+      "url": "https://freiheitmedia.com/karriere"
+    },
+    "example_role": {
+      "title": "TikTok Shop Growth Manager",
+      "evidence_url": "https://freiheitmedia.recruitee.com/o/tiktok-shop-growth-manager",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "freiheitmedia-direct",
+      "registry_company_id": "freiheitmedia",
+      "checked_at": "2026-12-25T20:16:17.341Z",
+      "board_size": 10,
+      "eligible_before_dedup": 7
+    }
+  },
+  {
+    "company_id": "alpstuermer",
+    "name": "ALPSTÜRMER (ALP BRANDS – FZCO)",
+    "employer_type": "agency",
+    "official_website": "https://alpstuermer.de/",
+    "careers_url": "https://alpstuermer.de/",
+    "ats": "native-approved",
+    "board_identifier": "alpstuermer",
+    "board_url": "https://alpstuermer.de/jobs/",
+    "endpoint": "https://alpstuermer.de/jobs/",
+    "source_id": "alpstuermer-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://alpstuermer.de/",
+      "target": "https://alpstuermer.de/jobs/",
+      "method": "Verified the separately labelled open section, real job anchor, role-specific location, duties and existing application option. Confirm the German remote eligibility, publisher, and expiry from the JobPosting with matching anchor."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:17:11.067Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:17:11.067Z",
+      "urls": [
+        "https://alpstuermer.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://alpstuermer.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Remote deutschlandweit",
+      "url": "https://alpstuermer.de/"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager (m/w/d)",
+      "evidence_url": "https://alpstuermer.de/jobs/#performance-marketing-manager",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "alpstuermer-direct",
+      "registry_company_id": "alpstuermer",
+      "checked_at": "2026-12-25T20:17:11.067Z",
+      "board_size": 3,
+      "eligible_before_dedup": 1
+    }
   }
 ]
