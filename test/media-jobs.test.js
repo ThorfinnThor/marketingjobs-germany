@@ -1,9 +1,43 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {mediaCards,mediaJob,fetchMediaJobs} from '../src/ingest/adapters/media-jobs.js';
+import {dedupeJobs} from '../src/lib/normalize.js';
+test('Deep Media: use role-specific cities and replace a single-city partner copy only where they overlap',()=>{
+ const s={...source('deep-media','https://www.deepmedia.de/karriere/'),company_id:'feed-7fe615fb8ba4e1fb'};
+ const title='(Junior) Online Marketing Manager:in',url='https://www.deepmedia.de/jobs/young-professionals/junior-online-marketing-managerin/';
+ const board=shell('Offene Stellen | Karriere bei Deep Media',s.endpoint,'<a class="title" href="'+url+'">'+title+'</a><div class="post-footer">'+
+    '<div class="cats">Professionals</div><div class="tags">Hamburg / Köln / München</div></div>');
+ const [card]=mediaCards(board,s);
+ const page=shell(title,url,'<h1>'+title+'</h1>Unser Büro in Stuttgart. Was sind deine Aufgaben? '+
+   'Entwicklung und Optimierung digitaler Werbekampagnen. Was sind deine Benefits? Möglichkeit für Homeoffice SQL '+
+   'Was bringst du idealerweise mit? Du hast Erfahrung mit der Planung redaktioneller Inhalte. Wie arbeiten wir? '+
+   'Anfragen an unser People & Culture Team <a href="mailto:jobs@deepmedia.de">Bewerbung</a>');
+ const job=mediaJob(page,card,s);
+ assert.deepEqual(job.locations.map(l=>l.city),['Hamburg','Köln','München']);
+ assert.doesNotMatch(job.description,/SQL/);
+ const direct={...job,company_id:s.company_id,source_url:url};
+ const partner={...direct,id:'other',source_type:'partner-feed',source_url:'https://example.org/job',title:'(Junior) Online Marketing Manager (all genders)'};
+ assert.equal(dedupeJobs([{...partner,locations:[job.locations[0]]},direct]).length,1);
+ assert.equal(dedupeJobs([{...partner,locations:[{city:'Stuttgart',country:'DE'}]},direct]).length,2);
+ assert.throws(()=>mediaCards(board.replace('class="tags"','class="other"'),s));
+});
 
 const source=(key,url)=>({board_url:url,endpoint:url,company_id:key,board_identifier:key,allowed_hosts:[new URL(url).hostname]});
 const shell=(title,url,body)=>'<title>'+title+'</title><link rel="canonical" href="'+url+'">'+body+'</html>';
+test('mso digital: two listings with identical role and locations count once',async()=>{
+ const s=source('mso-digital','https://www.mso-digital.de/karriere/jobs/');
+ const title='Paid Advertising Manager (m/w/d)',base='https://www.mso-digital.de/jobs/paid-advertising-manager-m-w-d';
+ const board=shell('Online Marketing Jobs – Wir suchen Dich! | mso digital',s.endpoint,[base+'/',base+'-2/'].map(u=>'<a href="'+u+'">'+title+'</a>').join(''));
+ const render=url=>shell(title,url,'Wir suchen am Standort Osnabrück oder Hamburg in Vollzeit eine:n <h1>'+title+'</h1>'+
+   ' · Hamburg · Osnabrück · Hybrides Arbeiten möglich So bringst Du Dich ein: Du steuerst die Google Ads Kampagnen und das Budget. '+
+   'Das bringst Du mit: Erfahrung mit großen internationalen Kampagnen. Das bieten wir Dir: SQL '+
+   '<a href="https://noz.onlyfy.jobs/application/apply/abc123">Jetzt bewerben</a>');
+ const result=await fetchMediaJobs(s,{get:async u=>({body:render(u)})},{body:board},async()=>{});
+ assert.equal(result.raw_count,2);
+ assert.equal(dedupeJobs(result.jobs.map(j=>({...j,source_url:j.url,company_id:s.company_id}))).length,1);
+ const card=mediaCards(board,s)[0];
+ assert.throws(()=>mediaJob(render(card.url).replace('onlyfy.jobs','example.org'),card,s));
+});
 test('INNOIT ignores repeated image links and checks the vacancy, address and application',async()=>{
  const s=source('innoit','https://www.weareinnoit.com/jobs');
  const id='online-performance-marketer',url='https://www.weareinnoit.com/stellenausschreibung-'+id;

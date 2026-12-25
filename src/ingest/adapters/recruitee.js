@@ -1,5 +1,6 @@
 import {XMLParser,XMLValidator} from 'fast-xml-parser';
-import {plain} from '../../lib/safe.js';
+import {plain,decode} from '../../lib/safe.js';
+import {PartialError} from '../http.js';
 const array=value=>value==null||value===''?[]:Array.isArray(value)?value:[value];
 function xmlOffers(xml){
   if(/<!DOCTYPE|<!ENTITY/i.test(xml)||XMLValidator.validate(xml)!==true||!/<\/hash>\s*$/.test(xml))throw new Error('Ungültiger/unvollständiger Recruitee-XML-Feed');
@@ -32,4 +33,49 @@ export function parseRecruitee(payload) {
       employment_type:({fulltime_permanent:'Vollzeit',fulltime_fixed_term:'Vollzeit · Befristet',parttime_permanent:'Teilzeit',internship:'Praktikum'})[j.employment_type_code]||null,
       url:j.careers_url,apply_url:j.careers_apply_url||j.careers_url};
   });
+}
+
+// Two XML feeds currently advertise unavailable vanity domains. Resolve a
+// public job link only when the tenant itself lists the same ID and slug.
+const customDomains={
+ karriereteachingsocials:['teaching-socials','karriere.teachingsocials.de',127445],
+ itnunweiler:['it-nunweiler','karriere.it-nunweiler.de',54505]
+};
+export function publicRecruiteeLinks(xml,html,s){
+ const tenant=s.board_identifier,origin='https://'+tenant+'.recruitee.com';
+ const conf=Object.hasOwn(customDomains,tenant)&&customDomains[tenant];
+ if(!conf||conf[0]!==s.company_id||s.board_url!==origin+'/'||s.endpoint!==origin+'/api/offers.xml'||
+   !html.includes('</html>')||!html.includes('"companyId":'+conf[2]+','))throw new PartialError('Recruitee: Jobportal prüfen');
+ const props=html.match(/data-component="PublicApp" data-props="([^"]+)"/);
+ const offers=props&&JSON.parse(decode(props[1])).appConfig?.offers;
+ const jobs=parseRecruitee(xml);
+ if(!Array.isArray(offers)||offers.length!==jobs.length||new Set(offers.map(o=>o.externalId)).size!==jobs.length)
+   throw new PartialError('Recruitee: Portal und XML weichen ab');
+ return jobs.map(job=>{
+   const offer=offers.find(o=>String(o.externalId)===job.id);
+   const path='/o/'+offer?.slug;
+   if(!offer||!/^[a-z0-9-]+$/.test(offer.slug)||job.url!=='https://'+conf[1]+path||
+      !html.includes('href="'+path+'"'))throw new PartialError('Recruitee: Stelle nicht bestätigt');
+   const row={...job,url:origin+path,apply_url:origin+path};
+   const t=plain(job.description).replace(/\s+/g,' ');
+   if(tenant==='karriereteachingsocials'){
+     if(job.title==='Senior Online Marketing Manager'){
+       const role=t.match(/(übernimmst du die Verantwortung für unsere Performance-Marketing.+?Deine täglichen To-Dos.+?) Warum Teaching Socials\?/i);
+       if(!role||job.remote_type!=='Remote'||!job.locations.length||!job.locations.every(l=>l.country?.toUpperCase()==='DE'))
+         throw new PartialError('Teaching Socials: Remote-Profil prüfen');
+       // The board names many possible German cities, not office locations.
+       row.locations=[{country:'DE'}];row.eligible_countries=['DE'];
+       row.description='Deine Aufgaben: '+role[1];
+     }else if(job.title==='Head of Content (m/w/d)'){
+       const role=t.match(/So sieht dein Job bei uns aus (.+?) Was für dich drin ist/);
+       if(!role)throw new PartialError('Teaching Socials: Content-Profil prüfen');
+       row.description='Deine Aufgaben: '+role[1];
+     }
+   }else if(/^(?:Agentic )?(?:Online|Performance) Marketing Manager\b/.test(job.title)){
+     const role=t.match(/Was du machst (.+?) So arbeiten wir mit KI/);
+     if(!role)throw new PartialError('IT-Nunweiler: Tätigkeiten prüfen');
+     row.description='Deine Aufgaben: '+role[1];
+   }
+   return row;
+ });
 }

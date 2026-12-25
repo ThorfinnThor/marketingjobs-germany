@@ -1,6 +1,29 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {parseRecruitee} from '../src/ingest/adapters/recruitee.js';
+import {parseRecruitee,publicRecruiteeLinks} from '../src/ingest/adapters/recruitee.js';
+import {classify} from '../src/lib/taxonomy.js';
+test('Recruitee: vanity domain fallback requires current public job ID, link, tenant and slug',()=>{
+ const board_url='https://karriereteachingsocials.recruitee.com/';
+ const s={company_id:'teaching-socials',board_identifier:'karriereteachingsocials',board_url,endpoint:board_url+'api/offers.xml'};
+ const job={id:123,title:'Senior Online Marketing Manager',careers_url:'https://karriere.teachingsocials.de/o/role',
+   remote:true,locations:[{city:'Hockenheim',country_code:'DE'},{city:'Berlin',country_code:'DE'}],
+   description:'Hier übernimmst du die Verantwortung für unsere Performance-Marketing-Aktivitäten. Deine täglichen To-Dos umfassen Kampagnen und Google Ads. Warum Teaching Socials? SQL.'};
+ const html='<script>var tenant={"companyId":127445,"other":0}</script><a href="/o/role">Job</a>'+
+   '<div data-component="PublicApp" data-props="'+JSON.stringify({appConfig:{offers:[{externalId:123,slug:'role'}]}}).replaceAll('"','&quot;')+'"></div></html>';
+ const [row]=publicRecruiteeLinks({offers:[job]},html,s);
+ assert.deepEqual(row.locations,[{country:'DE'}]);
+ assert.equal(row.url,board_url+'o/role');
+ assert.equal(row.apply_url,row.url);
+ assert.doesNotMatch(row.description,/SQL/);
+ for(const part of ['127445','123','href','slug','</html>'])assert.throws(()=>publicRecruiteeLinks({offers:[job]},html.replace(part,'x'),s));
+ assert.throws(()=>publicRecruiteeLinks({offers:[{...job,locations:[{country_code:'AT'}]}]},html,s));
+ assert.throws(()=>publicRecruiteeLinks({offers:[{...job,careers_url:'https://example.org/o/role'}]},html,s));
+});
+test('Campaign sales alone are excluded and Head of Content needs concrete brand and demand responsibility',()=>{
+ assert.equal(classify('Vertriebsmitarbeiter Online Marketing','Deine Aufgaben: Verkaufe Meta Ads Kampagnen').decision,'reject');
+ assert.notEqual(classify('Head of Content','Deine Aufgaben: Leitung des Content-Teams').decision,'publish');
+ assert.equal(classify('Head of Content','Deine Aufgaben: Content-Strategie für alle unsere Brands, Performance aller Kanäle. Reichweite, Engagement und Anfragen steigern.').decision,'publish');
+});
 import {parseSoftgardenBoard,parseSoftgardenDetail} from '../src/ingest/adapters/softgarden.js';
 import {parseHavasBoard} from '../src/ingest/adapters/havas.js';
 import {fetchBoard} from '../src/ingest/adapters/index.js';

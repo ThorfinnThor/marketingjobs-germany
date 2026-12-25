@@ -5,6 +5,14 @@ import {shouldFetchMarketingDetail} from '../../lib/taxonomy.js';
 // Only job links on the current vacancies page qualify. Navigation menus and
 // "other jobs" sidebars on individual ads can still point to closed positions.
 const boards={
+ 'deep-media':{url:'https://www.deepmedia.de/karriere/',name:/Offene Stellen \| Karriere bei Deep Media/,path:'/jobs/',
+   link:/<a class="title" href="([^"]+)">([^<]+)<\/a>\s*<div class="post-footer">\s*<div class="cats">[^<]*<\/div>\s*<div class="tags">([^<]+)<\/div>/g,
+   roles:/^(?:junior-seo-managerin|senior-seo-managerin|junior-online-marketing-managerin)$/,
+   sections:/Was sind deine Aufgaben\? (.+?) Was sind deine Benefits\? .+? Was bringst du idealerweise mit\? (.+?) Wie arbeiten wir\?/},
+ 'mso-digital':{url:'https://www.mso-digital.de/karriere/jobs/',name:/Online Marketing Jobs .+ mso digital/i,path:'/jobs/',
+   link:/<a href="(https:\/\/www\.mso-digital\.de\/jobs\/[^"]+\/)">([^<]+)<\/a>/g,
+   roles:/^(?:(?:senior-)?paid-social|(?:junior-)?paid-advertising)-manager-m-w-d(?:-\d+)?$/,
+   sections:/So bringst Du Dich ein: (.+?) Das bringst Du mit: (.+?) Das bieten wir Dir:/i},
  letsads:{url:'https://www.letsads.de/jobs/',name:/Jobs bei einer Performance Marketing Agentur \| Let's Ads/,
    path:'/jobs/',link:/<a href="([^"]+)">Zum Job gehts hier entlang/g,
    roles:/^(?:performance-marketing-manager-s[em]a|web-analytics-manager)$/,
@@ -32,7 +40,7 @@ const text=h=>plain(h||'').replace(/&(auml|Auml|ouml|Ouml|uuml|Uuml|szlig);/g,(_
 const titleTag=h=>text(h.match(/<title\b[^>]*>([\s\S]+?)<\/title>/i)?.[1]);
 function profile(s){
  // Retain company identities that predate the direct employer connection.
- const existing={adslab:'feed-77d4c6f4d8eb4e34',spctr:'feed-6d31659ae5e7870b'};
+ const existing={adslab:'feed-77d4c6f4d8eb4e34',spctr:'feed-6d31659ae5e7870b','deep-media':'feed-7fe615fb8ba4e1fb'};
  const key=s.board_identifier,p=Object.hasOwn(boards,key)&&boards[key];
  if(!p||s.company_id!==(existing[key]||key)||s.endpoint!==p.url||s.board_url!==p.url)fail('unbekanntes Portal');
  return p;
@@ -48,15 +56,23 @@ export function mediaCards(html,s){
  const p=profile(s),h=visible(html),links=new Map(),base=new URL(p.url);
  identity(h,s,p.url);
  if(!p.name.test(titleTag(h))||/rel=["']next["']|weitere (?:Jobs|Stellen) (?:laden|anzeigen)|load.more.jobs/i.test(h))fail('Übersicht prüfen');
- for(const [,href] of h.matchAll(p.link||/<a\b[^>]*\shref="([^"]+)"[^>]*>/gi)){
+ const matches=[...h.matchAll(p.link||/<a\b[^>]*\shref="([^"]+)"[^>]*>/gi)];
+ const deep=s.board_identifier==='deep-media',mso=s.board_identifier==='mso-digital';
+ if(deep&&matches.length!==(h.match(/<a class="title" href="/g)||[]).length||
+    mso&&matches.length!==(h.match(/<a href="https:\/\/www\.mso-digital\.de\/jobs\//g)||[]).length)fail('abweichende Kartenanzahl');
+ for(const [,href,caption,cities] of matches){
    const str=decode(href);
    if(!p.link&&!str.startsWith(p.path)&&!str.startsWith(base.origin+p.path))continue;
    const u=new URL(str,base);
    if(!p.link&&u.pathname===p.path)continue;
-   const id=u.pathname.slice(p.path.length).replace(/\/$/,'');
-   if(u.origin!==base.origin||u.username||u.password||u.search||u.hash||!u.pathname.startsWith(p.path)||!/^[-a-z0-9]+$/.test(id))fail('unerwarteter Stellenlink');
+   const path=u.pathname.slice(p.path.length).replace(/\/$/,'');
+   const id=deep?path.match(/^(?:young-professionals|professionals-jobs|duale-studentinnen)\/([a-z0-9-]+)$/)?.[1]:path;
+   if(u.origin!==base.origin||u.username||u.password||u.search||u.hash||!u.pathname.startsWith(p.path)||!id||!/^[-a-z0-9]+$/.test(id))fail('unerwarteter Stellenlink');
    if(links.has(id)&&links.get(id).url!==u.href)fail('abweichende Linkvarianten');
-   links.set(id,{id,url:u.href});
+   const card={id,url:u.href};
+   if(deep||mso)card.caption=text(caption);
+   if(deep)card.cities=text(cities).split(' / ');
+   links.set(id,card);
  }
  if(!links.size||links.size>40)fail('keine bestätigte Liste');
  return [...links.values()];
@@ -82,7 +98,19 @@ export function mediaJob(html,card,s){
       !j.datePosted||j.title!==title.replace(/\.$/,'')||j.employmentType!=='FULL_TIME')fail('abweichende Stellendaten');
    title=j.title;places=[p.city];employment_type='Vollzeit';
  }
- if(key==='letsads'){
+ if(key==='deep-media'){
+   if(title!==card.caption||!/^\((?:Junior|Senior)\) (?:Online Marketing|SEO) Manager:in$/.test(title)||
+     !h.includes('mailto:jobs@deepmedia.de')||!t.includes('an unser People & Culture Team')||
+     !card.cities.length||!card.cities.every(c=>['Hamburg','Köln','München','Stuttgart'].includes(c)))fail('Deep Media: Stellenprofil prüfen');
+   // The employer introduction mentions four offices regardless of the role.
+   places=card.cities;
+   if(t.includes('Möglichkeit für Homeoffice'))remote_type='Hybrid';
+ }else if(key==='mso-digital'){
+   const match=t.match(/Wir suchen(?: am Standort Osnabrück oder Hamburg)? in (Voll- oder Teilzeit|Vollzeit) eine:n (.+?) · Hamburg · Osnabrück · Hybrides Arbeiten möglich/);
+   if(!match||match[2]!==title||title!==card.caption||!t.includes('Jetzt bewerben')||
+      !/href="https:\/\/noz\.onlyfy\.jobs\/application\/apply\/[a-z0-9]+"/.test(h))fail('mso digital: Stellenprofil prüfen');
+   places=['Hamburg','Osnabrück'];remote_type='Hybrid';employment_type=match[1];
+ }else if(key==='letsads'){
    title=titleTag(h);
    const titlesById={
      'performance-marketing-manager-sea':['Performance Marketing Manager - Fokus Google & Bing Ads (gn)','Performance-Marketing-Manager mit Fokus auf Search Engine Advertising (gn)'],

@@ -19903,5 +19903,316 @@
     "robots_url": "https://career.eyesandmore.de/robots.txt",
     "robots_reviewed_at": "2026-12-25T20:28:42.346Z",
     "verified_at": "2026-12-25T20:28:42.346Z"
+  },
+  {
+    "id": "abbate-gastro-direct",
+    "company_id": "abbate-gastro",
+    "ats": "recruitee",
+    "board_identifier": "abbategastrogmbh",
+    "board_url": "https://abbategastrogmbh.recruitee.com/",
+    "endpoint": "https://abbategastrogmbh.recruitee.com/api/offers.xml",
+    "allowed_hosts": [
+      "abbategastrogmbh.recruitee.com"
+    ],
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "official_link_evidence": {
+      "url": "https://abbate-group.de/karriere",
+      "target": "https://abbategastrogmbh.recruitee.com/",
+      "method": "Verified employer career widget tenant 132003 matches public Recruitee companyId. Public Recruitee XML and live board compared."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:35:55.819Z",
+    "terms_reviewed_at": "2026-12-25T20:35:55.819Z",
+    "terms_urls": [
+      "https://abbate-group.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://abbategastrogmbh.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:35:55.819Z",
+    "verified_at": "2026-12-25T20:35:55.819Z"
+  },
+  {
+    "id": "falk-berberich-direct",
+    "company_id": "falk-berberich",
+    "ats": "recruitee",
+    "board_identifier": "falkberberich",
+    "board_url": "https://falkberberich.recruitee.com/",
+    "endpoint": "https://falkberberich.recruitee.com/api/offers.xml",
+    "allowed_hosts": [
+      "falkberberich.recruitee.com"
+    ],
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "official_link_evidence": {
+      "url": "https://www.falkberberich.com/karriereseite",
+      "target": "https://falkberberich.recruitee.com/",
+      "method": "Verified employer career widget tenant 54908 matches public Recruitee companyId. Public Recruitee XML and live board compared."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:35:55.819Z",
+    "terms_reviewed_at": "2026-12-25T20:35:55.819Z",
+    "terms_urls": [
+      "https://www.falkberberich.com/rechtliches/impressum",
+      "https://www.falkberberich.com/rechtliches/agb"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No reuse of the employer homepage, articles, copyrighted content, pictures or descriptions. Index factual vacancy metadata only from the separate public Recruitee XML and link back to its public job board. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://falkberberich.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:35:55.819Z",
+    "verified_at": "2026-12-25T20:35:55.819Z"
+  },
+  {
+    "id": "teaching-socials-direct",
+    "company_id": "teaching-socials",
+    "ats": "recruitee",
+    "board_identifier": "karriereteachingsocials",
+    "board_url": "https://karriereteachingsocials.recruitee.com/",
+    "endpoint": "https://karriereteachingsocials.recruitee.com/api/offers.xml",
+    "allowed_hosts": [
+      "karriereteachingsocials.recruitee.com"
+    ],
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "official_link_evidence": {
+      "url": "https://www.teachingsocials.de/karriere",
+      "target": "https://karriereteachingsocials.recruitee.com/",
+      "method": "Direct link to the public job portal. Feed vanity domain unavailable. Use only actual links on the tenant board with matching offer ID and slug. JobPosting IDs and application buttons verified."
+    },
+    "detail_template": "recruitee-public-links",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:35:55.819Z",
+    "terms_reviewed_at": "2026-12-25T20:35:55.819Z",
+    "terms_urls": [
+      "https://www.teachingsocials.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No reuse of the employer homepage, articles, copyrighted content, pictures or descriptions. Index factual vacancy metadata only from the separate public Recruitee XML and link back to its public job board. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://karriereteachingsocials.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:35:55.819Z",
+    "verified_at": "2026-12-25T20:35:55.819Z"
+  },
+  {
+    "id": "it-nunweiler-direct",
+    "company_id": "it-nunweiler",
+    "ats": "recruitee",
+    "board_identifier": "itnunweiler",
+    "board_url": "https://itnunweiler.recruitee.com/",
+    "endpoint": "https://itnunweiler.recruitee.com/api/offers.xml",
+    "allowed_hosts": [
+      "itnunweiler.recruitee.com"
+    ],
+    "public_api_documentation": "https://support.recruitee.com/en/articles/8213076-faq-api",
+    "official_link_evidence": {
+      "url": "https://it-nunweiler.de/it-jobs-hannover/",
+      "target": "https://itnunweiler.recruitee.com/",
+      "method": "Verified employer career widget tenant 54505 matches public Recruitee companyId. Feed vanity domain unavailable. Use only actual links on the tenant board with matching offer ID and slug. JobPosting IDs and application buttons verified."
+    },
+    "detail_template": "recruitee-public-links",
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:35:55.819Z",
+    "terms_reviewed_at": "2026-12-25T20:35:55.819Z",
+    "terms_urls": [
+      "https://it-nunweiler.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No reuse of the employer homepage, articles, copyrighted content, pictures or descriptions. Index factual vacancy metadata only from the separate public Recruitee XML and link back to its public job board. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://itnunweiler.recruitee.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:35:55.819Z",
+    "verified_at": "2026-12-25T20:35:55.819Z"
+  },
+  {
+    "id": "hanse-haus-direct",
+    "company_id": "hanse-haus",
+    "ats": "softgarden",
+    "board_identifier": "hanse-haus-karriere",
+    "board_url": "https://hanse-haus-karriere.softgarden.io/vacancies",
+    "endpoint": "https://hanse-haus-karriere.softgarden.io/vacancies",
+    "allowed_hosts": [
+      "hanse-haus-karriere.softgarden.io"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.hanse-haus.de/de/karriere/stellenangebote/",
+      "target": "https://short.sg/j/68601702",
+      "method": "Official jobs list links to Softgarden short job 68601702. Its redirect to jobdb.softgarden.de confirms the same job, original tenant and imprint. Imprint links to the full vacancies board."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:36:30.656Z",
+    "terms_reviewed_at": "2026-12-25T20:36:30.656Z",
+    "terms_urls": [
+      "https://hanse-haus-karriere.softgarden.io/imprint",
+      "https://www.hanse-haus.de/de/impressum-agb/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Corporate notices and job portal imprint checked. Only individual factual metadata from public Softgarden JobPosting. Do not copy articles, creative work, descriptions, images or original texts. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://hanse-haus-karriere.softgarden.io/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:36:30.656Z",
+    "verified_at": "2026-12-25T20:36:30.656Z"
+  },
+  {
+    "id": "brangs-heinrich-direct",
+    "company_id": "brangs-heinrich",
+    "ats": "softgarden",
+    "board_identifier": "brangs-heinrich",
+    "board_url": "https://brangs-heinrich.softgarden.io/vacancies",
+    "endpoint": "https://brangs-heinrich.softgarden.io/vacancies",
+    "allowed_hosts": [
+      "brangs-heinrich.softgarden.io"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.brangs-heinrich.de/karriere/jobs/",
+      "target": "https://brangs-heinrich.softgarden.io/widgets/jobs?config=eyJzaG93Sm9iTGlzdCI6eyJhdWRpZW5jZSI6dHJ1ZSwiam9iY2F0ZWdvcnkiOnRydWUsIlByb2plY3RHZW9Mb2NhdGlvbkNpdHkiOnRydWUsInNob3dEYXRlSW5Gcm9udGVuZCI6dHJ1ZX0sInNob3dGaWx0ZXIiOnsiYXVkaWVuY2UiOnRydWUsImpvYmNhdGVnb3J5Ijp0cnVlLCJQcm9qZWN0R2VvTG9jYXRpb25DaXR5Ijp0cnVlfSwicHJlZmlsbEZpbHRlciI6eyJhdWRpZW5jZSI6IiIsImpvYmNhdGVnb3J5IjoiIiwiUHJvamVjdEdlb0xvY2F0aW9uQ2l0eSI6IiIsIlByb2plY3RHZW9Mb2NhdGlvbkNpdHlSYWRpdXMiOiIyNSJ9LCJudW1iZXJPZkpvYnMiOjEwfQ==",
+      "method": "Employer embeds Softgarden widget linking to job 69186862. Detail links to employer imprint and imprint to this full public board. Verify the complete board, not the widget subset."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:36:30.656Z",
+    "terms_reviewed_at": "2026-12-25T20:36:30.656Z",
+    "terms_urls": [
+      "https://brangs-heinrich.softgarden.io/imprint",
+      "https://www.brangs-heinrich.de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Corporate notices and job portal imprint checked. Only individual factual metadata from public Softgarden JobPosting. Do not copy articles, creative work, descriptions, images or original texts. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://brangs-heinrich.softgarden.io/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:36:30.656Z",
+    "verified_at": "2026-12-25T20:36:30.656Z"
+  },
+  {
+    "id": "bvb-direct",
+    "company_id": "bvb",
+    "ats": "softgarden",
+    "board_identifier": "bvb",
+    "board_url": "https://bvb.softgarden.io/vacancies",
+    "endpoint": "https://bvb.softgarden.io/vacancies",
+    "allowed_hosts": [
+      "bvb.softgarden.io"
+    ],
+    "official_link_evidence": {
+      "url": "https://karriere.bvb.de/",
+      "target": "https://bvb.softgarden.io/imprint",
+      "method": "Corporate jobs website links to this Softgarden imprint, imprint links to this exact public listing. ID count and current individual positions verified."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:36:30.656Z",
+    "terms_reviewed_at": "2026-12-25T20:36:30.656Z",
+    "terms_urls": [
+      "https://bvb.softgarden.io/imprint"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Corporate notices and job portal imprint checked. Only individual factual metadata from public Softgarden JobPosting. Do not copy articles, creative work, descriptions, images or original texts. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://bvb.softgarden.io/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:36:30.656Z",
+    "verified_at": "2026-12-25T20:36:30.656Z"
+  },
+  {
+    "id": "blume2000-direct",
+    "company_id": "feed-11d41ae3f8b594f7",
+    "ats": "softgarden",
+    "board_identifier": "blume2000",
+    "board_url": "https://blume2000.softgarden.io/vacancies",
+    "endpoint": "https://blume2000.softgarden.io/vacancies",
+    "allowed_hosts": [
+      "blume2000.softgarden.io"
+    ],
+    "official_link_evidence": {
+      "url": "https://karriere.blume2000.de/",
+      "target": "https://blume2000.softgarden.io/imprint",
+      "method": "Corporate jobs website links to this Softgarden imprint, imprint links to this exact public listing. ID count and current individual positions verified."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:36:30.656Z",
+    "terms_reviewed_at": "2026-12-25T20:36:30.656Z",
+    "terms_urls": [
+      "https://blume2000.softgarden.io/imprint"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Corporate notices and job portal imprint checked. Only individual factual metadata from public Softgarden JobPosting. Do not copy articles, creative work, descriptions, images or original texts. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://blume2000.softgarden.io/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:36:30.656Z",
+    "verified_at": "2026-12-25T20:36:30.656Z"
+  },
+  {
+    "id": "mso-digital-direct",
+    "company_id": "mso-digital",
+    "ats": "native-approved",
+    "detail_template": "media-jobs",
+    "board_identifier": "mso-digital",
+    "board_url": "https://www.mso-digital.de/karriere/jobs/",
+    "endpoint": "https://www.mso-digital.de/karriere/jobs/",
+    "allowed_hosts": [
+      "www.mso-digital.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.mso-digital.de/",
+      "target": "https://www.mso-digital.de/karriere/jobs/",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:38:07.589Z",
+    "terms_reviewed_at": "2026-12-25T20:38:07.589Z",
+    "terms_urls": [
+      "https://www.mso-digital.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.mso-digital.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:38:07.589Z",
+    "verified_at": "2026-12-25T20:38:07.589Z"
+  },
+  {
+    "id": "deep-media-direct",
+    "company_id": "feed-7fe615fb8ba4e1fb",
+    "ats": "native-approved",
+    "detail_template": "media-jobs",
+    "board_identifier": "deep-media",
+    "board_url": "https://www.deepmedia.de/karriere/",
+    "endpoint": "https://www.deepmedia.de/karriere/",
+    "allowed_hosts": [
+      "www.deepmedia.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.deepmedia.de/",
+      "target": "https://www.deepmedia.de/karriere/",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T20:38:07.589Z",
+    "terms_reviewed_at": "2026-12-25T20:38:07.589Z",
+    "terms_urls": [
+      "https://www.deepmedia.de/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://www.deepmedia.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T20:38:07.589Z",
+    "verified_at": "2026-12-25T20:38:07.589Z"
   }
 ]

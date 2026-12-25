@@ -38266,5 +38266,538 @@
       "board_size": 1,
       "eligible_before_dedup": 1
     }
+  },
+  {
+    "company_id": "abbate-gastro",
+    "name": "Abbate Gastro GmbH",
+    "employer_type": "hospitality",
+    "official_website": "https://abbate-group.de/",
+    "careers_url": "https://abbate-group.de/karriere",
+    "ats": "recruitee",
+    "board_identifier": "abbategastrogmbh",
+    "board_url": "https://abbategastrogmbh.recruitee.com/",
+    "endpoint": "https://abbategastrogmbh.recruitee.com/api/offers.xml",
+    "source_id": "abbate-gastro-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://abbate-group.de/karriere",
+      "target": "https://abbategastrogmbh.recruitee.com/",
+      "method": "Verified employer career widget tenant 132003 matches public Recruitee companyId. Public Recruitee XML and live board compared."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:35:55.819Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:35:55.819Z",
+      "urls": [
+        "https://abbate-group.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://abbategastrogmbh.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Ulm und Memmingen",
+      "url": "https://abbate-group.de/karriere"
+    },
+    "example_role": {
+      "title": "Leitung Verwaltung &amp; Organisation (m/w/d)",
+      "evidence_url": "https://abbategastrogmbh.recruitee.com/o/leitung-verwaltung-organisation-mwd",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "abbate-gastro-direct",
+      "registry_company_id": "abbate-gastro",
+      "checked_at": "2026-12-25T20:35:55.819Z",
+      "board_size": 4,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "falk-berberich",
+    "name": "Falk Berberich Consulting GmbH",
+    "employer_type": "consulting",
+    "official_website": "https://www.falkberberich.com/",
+    "careers_url": "https://www.falkberberich.com/karriereseite",
+    "ats": "recruitee",
+    "board_identifier": "falkberberich",
+    "board_url": "https://falkberberich.recruitee.com/",
+    "endpoint": "https://falkberberich.recruitee.com/api/offers.xml",
+    "source_id": "falk-berberich-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.falkberberich.com/karriereseite",
+      "target": "https://falkberberich.recruitee.com/",
+      "method": "Verified employer career widget tenant 54908 matches public Recruitee companyId. Public Recruitee XML and live board compared."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:35:55.819Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:35:55.819Z",
+      "urls": [
+        "https://www.falkberberich.com/rechtliches/impressum",
+        "https://www.falkberberich.com/rechtliches/agb"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No reuse of the employer homepage, articles, copyrighted content, pictures or descriptions. Index factual vacancy metadata only from the separate public Recruitee XML and link back to its public job board. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://falkberberich.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Villingen-Schwenningen",
+      "url": "https://www.falkberberich.com/karriereseite"
+    },
+    "example_role": {
+      "title": "Trainee Media Buying für Social Media und Google - Vollzeit (m/w/d)",
+      "evidence_url": "https://falkberberich.recruitee.com/o/trainee-media-buying-fur-social-media-und-google-vollzeit-mwd-5",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "falk-berberich-direct",
+      "registry_company_id": "falk-berberich",
+      "checked_at": "2026-12-25T20:35:55.819Z",
+      "board_size": 14,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "teaching-socials",
+    "name": "Teaching Socials (Teaching Finance GmbH & Co. KG)",
+    "employer_type": "consulting",
+    "official_website": "https://www.teachingsocials.de/",
+    "careers_url": "https://www.teachingsocials.de/karriere",
+    "ats": "recruitee",
+    "board_identifier": "karriereteachingsocials",
+    "board_url": "https://karriereteachingsocials.recruitee.com/",
+    "endpoint": "https://karriereteachingsocials.recruitee.com/api/offers.xml",
+    "source_id": "teaching-socials-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.teachingsocials.de/karriere",
+      "target": "https://karriereteachingsocials.recruitee.com/",
+      "method": "Direct link to the public job portal. Feed vanity domain unavailable. Use only actual links on the tenant board with matching offer ID and slug. JobPosting IDs and application buttons verified."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:35:55.819Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:35:55.819Z",
+      "urls": [
+        "https://www.teachingsocials.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No reuse of the employer homepage, articles, copyrighted content, pictures or descriptions. Index factual vacancy metadata only from the separate public Recruitee XML and link back to its public job board. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://karriereteachingsocials.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Hockenheim und remote in Deutschland",
+      "url": "https://www.teachingsocials.de/karriere"
+    },
+    "example_role": {
+      "title": "Head of Content (m/w/d)",
+      "evidence_url": "https://karriereteachingsocials.recruitee.com/o/head-of-content-mwd",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "teaching-socials-direct",
+      "registry_company_id": "teaching-socials",
+      "checked_at": "2026-12-25T20:35:55.819Z",
+      "board_size": 11,
+      "eligible_before_dedup": 2
+    }
+  },
+  {
+    "company_id": "it-nunweiler",
+    "name": "IT-Nunweiler GmbH",
+    "employer_type": "technology",
+    "official_website": "https://it-nunweiler.de/",
+    "careers_url": "https://it-nunweiler.de/it-jobs-hannover/",
+    "ats": "recruitee",
+    "board_identifier": "itnunweiler",
+    "board_url": "https://itnunweiler.recruitee.com/",
+    "endpoint": "https://itnunweiler.recruitee.com/api/offers.xml",
+    "source_id": "it-nunweiler-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://it-nunweiler.de/it-jobs-hannover/",
+      "target": "https://itnunweiler.recruitee.com/",
+      "method": "Verified employer career widget tenant 54505 matches public Recruitee companyId. Feed vanity domain unavailable. Use only actual links on the tenant board with matching offer ID and slug. JobPosting IDs and application buttons verified."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:35:55.819Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:35:55.819Z",
+      "urls": [
+        "https://it-nunweiler.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. No reuse of the employer homepage, articles, copyrighted content, pictures or descriptions. Index factual vacancy metadata only from the separate public Recruitee XML and link back to its public job board. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://itnunweiler.recruitee.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Hannover",
+      "url": "https://it-nunweiler.de/it-jobs-hannover/"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager (m/w/d) | Vollzeit",
+      "evidence_url": "https://itnunweiler.recruitee.com/o/performance-marketing-manager-mwd-vollzeit-1",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "it-nunweiler-direct",
+      "registry_company_id": "it-nunweiler",
+      "checked_at": "2026-12-25T20:35:55.819Z",
+      "board_size": 42,
+      "eligible_before_dedup": 3
+    }
+  },
+  {
+    "company_id": "hanse-haus",
+    "name": "Hanse Haus GmbH",
+    "employer_type": "construction",
+    "official_website": "https://www.hanse-haus.de/",
+    "careers_url": "https://www.hanse-haus.de/de/karriere/stellenangebote/",
+    "ats": "softgarden",
+    "board_identifier": "hanse-haus-karriere",
+    "board_url": "https://hanse-haus-karriere.softgarden.io/vacancies",
+    "endpoint": "https://hanse-haus-karriere.softgarden.io/vacancies",
+    "source_id": "hanse-haus-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.hanse-haus.de/de/karriere/stellenangebote/",
+      "target": "https://short.sg/j/68601702",
+      "method": "Official jobs list links to Softgarden short job 68601702. Its redirect to jobdb.softgarden.de confirms the same job, original tenant and imprint. Imprint links to the full vacancies board."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:36:30.656Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:36:30.656Z",
+      "urls": [
+        "https://hanse-haus-karriere.softgarden.io/imprint",
+        "https://www.hanse-haus.de/de/impressum-agb/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Corporate notices and job portal imprint checked. Only individual factual metadata from public Softgarden JobPosting. Do not copy articles, creative work, descriptions, images or original texts. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://hanse-haus-karriere.softgarden.io/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Oberleichtersbach in Bayern",
+      "url": "https://www.hanse-haus.de/de/karriere/stellenangebote/"
+    },
+    "example_role": {
+      "title": "Teamleitung Brand Marketing (m/w/d)",
+      "evidence_url": "https://hanse-haus-karriere.softgarden.io/job/68601702/Teamleitung-Brand-Marketing-m-w-d-?jobDbPVId=292725237&l=de",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "hanse-haus-direct",
+      "registry_company_id": "hanse-haus",
+      "checked_at": "2026-12-25T20:36:30.656Z",
+      "board_size": 40,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "brangs-heinrich",
+    "name": "Brangs + Heinrich GmbH",
+    "employer_type": "manufacturing",
+    "official_website": "https://www.brangs-heinrich.de/",
+    "careers_url": "https://www.brangs-heinrich.de/karriere/jobs/",
+    "ats": "softgarden",
+    "board_identifier": "brangs-heinrich",
+    "board_url": "https://brangs-heinrich.softgarden.io/vacancies",
+    "endpoint": "https://brangs-heinrich.softgarden.io/vacancies",
+    "source_id": "brangs-heinrich-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.brangs-heinrich.de/karriere/jobs/",
+      "target": "https://brangs-heinrich.softgarden.io/widgets/jobs?config=eyJzaG93Sm9iTGlzdCI6eyJhdWRpZW5jZSI6dHJ1ZSwiam9iY2F0ZWdvcnkiOnRydWUsIlByb2plY3RHZW9Mb2NhdGlvbkNpdHkiOnRydWUsInNob3dEYXRlSW5Gcm9udGVuZCI6dHJ1ZX0sInNob3dGaWx0ZXIiOnsiYXVkaWVuY2UiOnRydWUsImpvYmNhdGVnb3J5Ijp0cnVlLCJQcm9qZWN0R2VvTG9jYXRpb25DaXR5Ijp0cnVlfSwicHJlZmlsbEZpbHRlciI6eyJhdWRpZW5jZSI6IiIsImpvYmNhdGVnb3J5IjoiIiwiUHJvamVjdEdlb0xvY2F0aW9uQ2l0eSI6IiIsIlByb2plY3RHZW9Mb2NhdGlvbkNpdHlSYWRpdXMiOiIyNSJ9LCJudW1iZXJPZkpvYnMiOjEwfQ==",
+      "method": "Employer embeds Softgarden widget linking to job 69186862. Detail links to employer imprint and imprint to this full public board. Verify the complete board, not the widget subset."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:36:30.656Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:36:30.656Z",
+      "urls": [
+        "https://brangs-heinrich.softgarden.io/imprint",
+        "https://www.brangs-heinrich.de/impressum"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Corporate notices and job portal imprint checked. Only individual factual metadata from public Softgarden JobPosting. Do not copy articles, creative work, descriptions, images or original texts. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://brangs-heinrich.softgarden.io/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Solingen",
+      "url": "https://www.brangs-heinrich.de/karriere/jobs/"
+    },
+    "example_role": {
+      "title": "Performance Marketing Manager (m/w/d)",
+      "evidence_url": "https://brangs-heinrich.softgarden.io/job/69186862/Performance-Marketing-Manager-m-w-d-?jobDbPVId=292579947&l=de",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "brangs-heinrich-direct",
+      "registry_company_id": "brangs-heinrich",
+      "checked_at": "2026-12-25T20:36:30.656Z",
+      "board_size": 4,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "bvb",
+    "name": "Borussia Dortmund GmbH & Co. KGaA",
+    "employer_type": "sports",
+    "official_website": "https://karriere.bvb.de/",
+    "careers_url": "https://karriere.bvb.de/",
+    "ats": "softgarden",
+    "board_identifier": "bvb",
+    "board_url": "https://bvb.softgarden.io/vacancies",
+    "endpoint": "https://bvb.softgarden.io/vacancies",
+    "source_id": "bvb-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://karriere.bvb.de/",
+      "target": "https://bvb.softgarden.io/imprint",
+      "method": "Corporate jobs website links to this Softgarden imprint, imprint links to this exact public listing. ID count and current individual positions verified."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:36:30.656Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:36:30.656Z",
+      "urls": [
+        "https://bvb.softgarden.io/imprint"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Corporate notices and job portal imprint checked. Only individual factual metadata from public Softgarden JobPosting. Do not copy articles, creative work, descriptions, images or original texts. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://bvb.softgarden.io/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Dortmund",
+      "url": "https://karriere.bvb.de/"
+    },
+    "example_role": {
+      "title": "Online Marketing Manager (m/w/d)",
+      "evidence_url": "https://bvb.softgarden.io/job/69449408/Online-Marketing-Manager-m-w-d-?jobDbPVId=293738088&l=en",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "bvb-direct",
+      "registry_company_id": "bvb",
+      "checked_at": "2026-12-25T20:36:30.656Z",
+      "board_size": 36,
+      "eligible_before_dedup": 1
+    }
+  },
+  {
+    "company_id": "feed-11d41ae3f8b594f7",
+    "name": "BLUME2000 SE",
+    "employer_type": "retail",
+    "official_website": "https://karriere.blume2000.de/",
+    "careers_url": "https://karriere.blume2000.de/",
+    "ats": "softgarden",
+    "board_identifier": "blume2000",
+    "board_url": "https://blume2000.softgarden.io/vacancies",
+    "endpoint": "https://blume2000.softgarden.io/vacancies",
+    "source_id": "blume2000-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://karriere.blume2000.de/",
+      "target": "https://blume2000.softgarden.io/imprint",
+      "method": "Corporate jobs website links to this Softgarden imprint, imprint links to this exact public listing. ID count and current individual positions verified."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:36:30.656Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:36:30.656Z",
+      "urls": [
+        "https://blume2000.softgarden.io/imprint"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Corporate notices and job portal imprint checked. Only individual factual metadata from public Softgarden JobPosting. Do not copy articles, creative work, descriptions, images or original texts. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://blume2000.softgarden.io/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Norderstedt und deutsche Filialen",
+      "url": "https://karriere.blume2000.de/"
+    },
+    "example_role": {
+      "title": "Business Development Manager (m/w/d)",
+      "evidence_url": "https://blume2000.softgarden.io/job/68941626/Business-Development-Manager-m-w-d-?jobDbPVId=294530168&l=en",
+      "status": "board example only, not counted as marketing"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "blume2000-direct",
+      "registry_company_id": "feed-11d41ae3f8b594f7",
+      "checked_at": "2026-12-25T20:36:30.656Z",
+      "board_size": 133,
+      "eligible_before_dedup": 0
+    }
+  },
+  {
+    "company_id": "mso-digital",
+    "name": "mso digital GmbH & Co. KG",
+    "employer_type": "agency",
+    "official_website": "https://www.mso-digital.de/",
+    "careers_url": "https://www.mso-digital.de/",
+    "ats": "native-approved",
+    "board_identifier": "mso-digital",
+    "board_url": "https://www.mso-digital.de/karriere/jobs/",
+    "endpoint": "https://www.mso-digital.de/karriere/jobs/",
+    "source_id": "mso-digital-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.mso-digital.de/",
+      "target": "https://www.mso-digital.de/karriere/jobs/",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:38:07.589Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:38:07.589Z",
+      "urls": [
+        "https://www.mso-digital.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.mso-digital.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Osnabrück und Hamburg",
+      "url": "https://www.mso-digital.de/"
+    },
+    "example_role": {
+      "title": "Senior Paid Social Manager (m/w/d)",
+      "evidence_url": "https://www.mso-digital.de/jobs/senior-paid-social-manager-m-w-d-2/",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "mso-digital-direct",
+      "registry_company_id": "mso-digital",
+      "checked_at": "2026-12-25T20:38:07.589Z",
+      "board_size": 7,
+      "eligible_before_dedup": 6
+    }
+  },
+  {
+    "company_id": "feed-7fe615fb8ba4e1fb",
+    "name": "Deep Media Technologies GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.deepmedia.de/",
+    "careers_url": "https://www.deepmedia.de/",
+    "ats": "native-approved",
+    "board_identifier": "deep-media",
+    "board_url": "https://www.deepmedia.de/karriere/",
+    "endpoint": "https://www.deepmedia.de/karriere/",
+    "source_id": "deep-media-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.deepmedia.de/",
+      "target": "https://www.deepmedia.de/karriere/",
+      "method": "Employer links to its current vacancies. Matching job-specific links, titles, canonical URL or Webflow collection identity, application option, role sections and locations checked directly."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T20:38:07.589Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T20:38:07.589Z",
+      "urls": [
+        "https://www.deepmedia.de/impressum/"
+      ],
+      "review_method": "Checked employer career page, imprint and applicable usage notices. Checked the employer and job portal notices for collection and reuse restrictions. No specific objection to indexing individual vacancy facts identified. Do not copy articles, original job text or images. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://www.deepmedia.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Hamburg, Köln, München und Stuttgart",
+      "url": "https://www.deepmedia.de/"
+    },
+    "example_role": {
+      "title": "(Junior) SEO Manager:in",
+      "evidence_url": "https://www.deepmedia.de/jobs/young-professionals/junior-seo-managerin/",
+      "status": "verified current marketing vacancy"
+    },
+    "latest_dec25_r4_onboarding": {
+      "source_id": "deep-media-direct",
+      "registry_company_id": "feed-7fe615fb8ba4e1fb",
+      "checked_at": "2026-12-25T20:38:07.589Z",
+      "board_size": 4,
+      "eligible_before_dedup": 3
+    }
   }
 ]

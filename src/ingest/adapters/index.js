@@ -16,7 +16,7 @@ import { parsePersonioBoard,parsePersonioDetail } from './personio-html.js';
 import { parseSmarketerBoard,parseSmarketerDetail } from './smarketer.js';
 import { shouldFetchMarketingDetail } from '../../lib/taxonomy.js';
 import { parseSoftgardenBoard,parseSoftgardenDetail } from './softgarden.js';
-import { parseRecruitee } from './recruitee.js';
+import { parseRecruitee,publicRecruiteeLinks } from './recruitee.js';
 import { parseHavasBoard } from './havas.js';
 import { fetchArbeitnow } from './arbeitnow.js';
 import { fetchVodafone } from './vodafone.js';
@@ -123,6 +123,12 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   }
   const parser={personio:parsePersonio,ashby:parseAshby,greenhouse:parseGreenhouse,recruitee:parseRecruitee,'havas-html':parseHavasBoard}[source.ats];
   if(!parser) throw new Error(`Nicht aktivierter Adapter: ${source.ats}`);
+  if(source.ats==='recruitee'&&source.detail_template==='recruitee-public-links'){
+    await checkRobots(source,source.board_url);
+    const board=await client.get(source.board_url,{hosts:source.allowed_hosts});
+    const jobs=publicRecruiteeLinks(response.body,board.body,source);
+    return {status:'complete',jobs,raw_count:jobs.length};
+  }
   const payload=['personio','havas-html','recruitee'].includes(source.ats)?response.body:JSON.parse(response.body);
   const jobs=parser(payload,source);
   if(new Set(jobs.map(j=>String(j.id))).size!==jobs.length)throw new Error('Doppelte Quell-IDs im Board');

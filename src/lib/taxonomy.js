@@ -42,7 +42,7 @@ export function classify(title, description = '') {
     return {decision:'review',category:null,confidence:0.3,reasons:['SAP-Beratung mit CRM-Bezug, Marketingverantwortung unklar'],version:'marketing-de-en-v5'};
   if(/\bCMO\b/i.test(t)&&/contract manufactur|auftragsfertig/i.test(t))return {decision:'reject',category:null,confidence:0.99,reasons:['CMO bezeichnet hier Contract Manufacturing, keine Marketingrolle'],version:'marketing-de-en-v5'};
   if(/initiativbewerbung|speculative application|open application|talent\s*(?:pool|community)|future (?:talent|opportunities)/i.test(t))return {decision:'reject',category:null,confidence:0.99,reasons:['Talentpool/Initiativbewerbung ohne konkrete offene Stelle'],version:'marketing-de-en-v5'};
-  const excluded = /\b(?:software|backend|frontend|full[ -]?stack|performance|growth)\s+(?:engineer|developer)|\b(?:sales|vertrieb|recruit(?:er|ing)|talent acquisition|public relations|event manager|people.{0,5}culture|HR.{0,5}office)\b/i;
+  const excluded = /\b(?:software|backend|frontend|full[ -]?stack|performance|growth)\s+(?:engineer|developer)|\b(?:sales|vertrieb(?:smitarbeiter(?:in)?|sberater(?:in)?|ler(?:in)?)?|recruit(?:er|ing)|talent acquisition|public relations|event manager|people.{0,5}culture|HR.{0,5}office)\b/i;
   const strong = categories.filter(c => c.core && c.pattern.test(t));
   // Mixed sales titles need direct ownership of multiple marketing channels.
   const mixedGrowth=/growth marketing, social media & sales/i.test(t)&&/leadgenerierung/i.test(tasks)&&
@@ -51,6 +51,9 @@ export function classify(title, description = '') {
   const campaignProject=/projektmanager\s*\/\s*projektassistenz/i.test(t)&&/Betreuung von SEO\s*\/\s*SEA Kampagnen/i.test(tasks)&&/Betreuung\s*\/\s*Beratung von Social-Media-Themen/i.test(tasks);
   if (excluded.test(t)&&!marketingSupportLead&&!mixedGrowth || /\b(?:engineer|developer|entwickler|product manager|decision scientist|data scientist|business development|new business|account executive|customer success|finance|financial|accounting|procurement|sourcing|FP&A|commercial media|IT inhouse|ERP|system administrator)\b/i.test(t)) return { decision:'reject', category:null, confidence:0.99, reasons:['Ausgeschlossene Rollenfamilie im Titel'], version:'marketing-de-en-v5' };
   const titleHits = categories.filter(c => c.pattern.test(t) && (c.id!=='crm-lifecycle'||/\bCRM\b|(?:customer|user|marketing|email) lifecycle|lifecycle marketing|retention marketing/i.test(t)));
+  if(/\bhead of content\b/i.test(t)&&/Content-Strategie für alle unsere Brands/i.test(tasks)&&
+      /Performance aller Kanäle/i.test(tasks)&&/Reichweite, Engagement und Anfragen/i.test(tasks))
+    titleHits.push(categories.find(c=>c.id==='content-marketing'));
   if(/\bcontent\s*&\s*pr\b/i.test(t)&&/social media/i.test(tasks)&&/newsletter/i.test(tasks)&&/website/i.test(tasks))
     titleHits.push(categories.find(c=>c.id==='content-marketing'));
   if(/\bVP Growth\b/i.test(t)&&/performance marketing/i.test(tasks)&&/affiliate/i.test(tasks)&&/\bCRM\b/i.test(tasks)&&/lifecycle/i.test(tasks))
