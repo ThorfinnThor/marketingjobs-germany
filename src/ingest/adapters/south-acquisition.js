@@ -3,6 +3,8 @@ import {collect,expiry,posting,requireData,text} from './corporate.js';
 // Small first-party lists with stable, individually reviewed job paths. Only
 // follow a path if the CURRENT careers page still advertises that exact link.
 const boards={
+  leviapay:{marker:/Karriere bei LEVIAPAY.*Stelle ansehen/i,
+    roles:[['growth','/karriere/growth-marketing-manager',/Growth Marketing Manager/i]]},
   'beyond-products':{
     marker:/Offene Stellen.*Standort Ravensburg/i,
     roles:[['performance','/karriere/performance-marketing-manager',/Performance Marketing Manager/i]]
@@ -51,6 +53,16 @@ function parse(row,html){
   requireData(j.url===row.url&&row.titlePattern.test(j.title),'Stellenidentität widersprüchlich');
   if(![].concat(j.employmentType).includes('FULL_TIME'))return {closed:true};
   Object.assign(job,{date_posted:j.datePosted,valid_through:expiry(j.validThrough)});
+  if(row.company==='leviapay'){
+    const address=j.jobLocation?.address;
+    requireData(j.hiringOrganization?.name==='LEVIAPAY'&&address?.addressCountry==='DE'&&address.addressLocality==='Stuttgart'&&
+      j.jobLocationType==='TELECOMMUTE'&&row.board.includes('Growth Marketing Manager (m/w/d) Marketing Standort: Remote / Stuttgart Anstellung: Vollzeit')&&
+      t.includes('Bereich Marketing Standort Remote / Stuttgart Anstellung Vollzeit')&&
+      html.includes('href="mailto:kontakt@leviapay.com?subject=Bewerbung')&&/Paid- und Organic-Kampagnen/.test(j.description),
+      'LEVIAPAY: Arbeitsort, Umfang oder Bewerbung nicht bestätigt');
+    return {...job,title:'Growth Marketing – Akquise und Lifecycle',locations:[{label:'Stuttgart'}],remote_type:'Remote',
+      description:tasks(text(j.description))};
+  }
   if(row.company==='growsta'){
     requireData(j.hiringOrganization?.name==='Growsta'&&j.jobLocationType==='TELECOMMUTE'&&
       [].concat(j.applicantLocationRequirements).some(l=>l?.['@type']==='Country'&&l.name==='DE')&&

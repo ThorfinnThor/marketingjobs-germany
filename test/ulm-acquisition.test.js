@@ -43,6 +43,22 @@ test('RSU: vollständige Liste, aktive Detailseite, Arbeitszeit und Ulmer Adress
   await assert.rejects(run(src,list+'<a rel="next">weiter</a>',detail),/Seitennavigation/);
 });
 
+test('ARTDECO: separate HRworks employer, markup in title and Bavarian location',async()=>{
+  const s={...src,company_id:'artdeco'};
+  const list='ARTDECO | Stellenportal HRworks <a href="/de?id=01" title="Office <br> Sales"><h2>Office</h2></a>'+
+    '<a href="/de?id=02"><h2>Paid Social &amp; Native Ads</h2></a>';
+  const detail='Bewerben Arbeitszeit Vollzeit Standort '+script({title:'Paid Social & Native Ads',hiringOrganization:{name:'ARTDECO cosmetic'},
+    employmentType:'FULL_TIME',jobLocation:[{address:{addressLocality:'Karlsfeld',addressRegion:'DE-BY'}}],
+    responsibilities:'Du steuerst Paid-Social-Kampagnen mit Schwerpunkt Meta.'});
+  const [raw]=(await run(s,list,detail)).jobs;
+  const n=normalizeJob(raw,s,at);
+  assert.equal(n.category,'paid-social');
+  assert.equal(n.locations[0].city,'Karlsfeld');
+  assert.equal(n.employment_type,'Vollzeit');
+  await assert.rejects(run(s,list,detail.replace('ARTDECO cosmetic','RSU')),/ARTDECO/);
+  await assert.rejects(run(src,list,detail),/HRworks/);
+});
+
 test('Rossi: genuine section, mixed schedule and end of local closing day',async()=>{
   const s={...src,company_id:'rossi-group',allow_source_sections:true};
   const page=script({title:'Head of Performance Marketing',hiringOrganization:{name:'Rossi Group'},description:'Paid Ads',

@@ -5789,6 +5789,19 @@
     "last_modified": null,
     "error": null
   },
+  "artdeco-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:33:44.204Z",
+    "last_success": "2026-12-25T23:33:44.204Z",
+    "complete_snapshot": true,
+    "raw_count": 6,
+    "accepted_count": 1,
+    "observed_ids": [
+      "84a1cd"
+    ],
+    "processing_version": "dc8224ace381d9c10585c6163e5a28fe5a2203cb8b298ded31ec19bfffd675cb",
+    "error": null
+  },
   "arvatis-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T21:05:36.552Z",
@@ -10391,6 +10404,30 @@
       }
     }
   },
+  "ecoza-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:33:44.204Z",
+    "last_success": "2026-12-25T23:33:44.204Z",
+    "complete_snapshot": true,
+    "raw_count": 10,
+    "accepted_count": 2,
+    "observed_ids": [
+      "2842707",
+      "2842706",
+      "2838842",
+      "2778905",
+      "2838825",
+      "2758096",
+      "2758095",
+      "2757823",
+      "2701917",
+      "2701828"
+    ],
+    "processing_version": "adad011a6d641808f3b70ac953ab30e38d6a61cb9b44da168da714c0855ad721",
+    "etag": null,
+    "last_modified": null,
+    "error": null
+  },
   "edri-direct": {
     "status": "complete",
     "last_attempt": "2026-12-25T12:40:23.837Z",
@@ -11114,6 +11151,28 @@
     "etag": "\"1ace808541431d4246b7e705f80fffcc\"",
     "last_modified": null,
     "error": null
+  },
+  "eology-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:33:44.204Z",
+    "last_success": "2026-12-25T23:33:44.204Z",
+    "complete_snapshot": true,
+    "raw_count": 2,
+    "accepted_count": 1,
+    "observed_ids": [
+      "66912395",
+      "66154633"
+    ],
+    "processing_version": "5bffd072190892f42efb66cdc30b59d9ddc42375c2b36d35755daedda566548f",
+    "etag": null,
+    "last_modified": null,
+    "error": null,
+    "detail_cache": {
+      "66912395": {
+        "fingerprint": "717abb32900644958c549f61e899c02aa1337c3af5a99400a14ddf341830a029",
+        "verified_at": "2026-12-25T23:33:44.204Z"
+      }
+    }
   },
   "erhardt-fischer-direct": {
     "status": "complete",
@@ -16179,6 +16238,19 @@
       "web-analytics-manager"
     ],
     "processing_version": "a5ba77c9509fbced793a7295a755cb1096fc4b70da87c4f5e56d9314926d23a5",
+    "error": null
+  },
+  "leviapay-direct": {
+    "status": "complete",
+    "last_attempt": "2026-12-25T23:33:44.204Z",
+    "last_success": "2026-12-25T23:33:44.204Z",
+    "complete_snapshot": true,
+    "raw_count": 1,
+    "accepted_count": 1,
+    "observed_ids": [
+      "growth"
+    ],
+    "processing_version": "065daf88bd4347e7c8b4f7955043e2d3b6215e88dade52f519d4f858f7c87d81",
     "error": null
   },
   "lidl-commerce": {

@@ -57,6 +57,20 @@ test('Everlast: remote vacancy must match current card and published ID, never a
   await assert.rejects(load(card.replace('Vollzeit','Teilzeit'),page,source),/Zeit/);
 });
 
+test('LEVIAPAY: Stuttgart und remote sind beide explizit ausgeschrieben',async()=>{
+  const source={...s,company_id:'leviapay'};
+  const list='Karriere bei LEVIAPAY <a href="/karriere/growth-marketing-manager">Growth Marketing Manager (m/w/d)</a> Marketing Standort: Remote / Stuttgart Anstellung: Vollzeit Stelle ansehen</html>';
+  const detail='<h1>Growth Marketing Manager (m/w/d)</h1> Bereich Marketing Standort Remote / Stuttgart Anstellung Vollzeit '+
+    '<a href="mailto:kontakt@leviapay.com?subject=Bewerbung">Jetzt bewerben</a>'+
+    '<script type="application/ld+json">'+JSON.stringify({'@type':'JobPosting',title:'Growth Marketing Manager',url:root+'/growth-marketing-manager',hiringOrganization:{name:'LEVIAPAY'},employmentType:'FULL_TIME',jobLocationType:'TELECOMMUTE',jobLocation:{address:{addressLocality:'Stuttgart',addressCountry:'DE'}},description:'Du steuerst Paid- und Organic-Kampagnen.'})+'</script></html>';
+  const n=normalizeJob((await load(list,detail,source)).jobs[0],source);
+  assert.equal(n.remote_type,'Remote');
+  assert.equal(n.locations[0].city,'Stuttgart');
+  assert.equal(n.category,'growth-marketing');
+  assert.equal(n.classification.decision,'publish');
+  await assert.rejects(load(list.replace('Vollzeit','Teilzeit'),detail,source),/LEVIAPAY/);
+});
+
 test('WIRDUZEN: office and hours agree with structured posting',async()=>{
   const source={...s,company_id:'wirduzen'};
   const list='WIRDUZEN <a href="/karriere/performance-marketing/">Performance Marketing Manager (w/m/d) Gößweinstein & remote Vollzeit</a></html>';

@@ -22208,5 +22208,134 @@
     "robots_reviewed_at": "2026-12-25T23:22:29.039Z",
     "verified_at": "2026-12-25T23:22:29.039Z",
     "focus_fulltime": true
+  },
+  {
+    "id": "artdeco-direct",
+    "company_id": "artdeco",
+    "ats": "native-approved",
+    "detail_template": "ulm-acquisition",
+    "board_identifier": "artdeco",
+    "board_url": "https://karriere.artdeco.com/de",
+    "endpoint": "https://karriere.artdeco.com/de",
+    "allowed_hosts": [
+      "karriere.artdeco.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://artdeco.de/pages/karriere",
+      "target": "https://karriere.artdeco.com/de",
+      "method": "Official careers page links karriere.artdeco.com. Verified HRworks overview and direct structured job with employer identity and Karlsfeld location."
+    },
+    "endpoint_verified_at": "2026-12-25T23:33:44.102Z",
+    "terms_reviewed_at": "2026-12-25T23:33:44.102Z",
+    "terms_urls": [
+      "https://artdeco.de/policies/legal-notice",
+      "https://artdeco.de/policies/terms-of-service"
+    ],
+    "terms_review_method": "Imprint and customer shop terms reviewed. No republication of protected website text, images or product descriptions. HRworks JobPosting facts only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://karriere.artdeco.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:33:44.102Z",
+    "verified_at": "2026-12-25T23:33:44.102Z",
+    "focus_fulltime": true
+  },
+  {
+    "id": "leviapay-direct",
+    "company_id": "leviapay",
+    "ats": "native-approved",
+    "detail_template": "south-acquisition",
+    "board_identifier": "leviapay",
+    "board_url": "https://leviapay.com/karriere",
+    "endpoint": "https://leviapay.com/karriere",
+    "allowed_hosts": [
+      "leviapay.com"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://leviapay.com/karriere",
+      "target": "https://leviapay.com/karriere",
+      "method": "Public German careers list links to the position. JobPosting confirms application, German city, telecommuting and employment type."
+    },
+    "endpoint_verified_at": "2026-12-25T23:33:44.102Z",
+    "terms_reviewed_at": "2026-12-25T23:33:44.102Z",
+    "terms_urls": [
+      "https://leviapay.com/impressum",
+      "https://leviapay.com/agb"
+    ],
+    "terms_review_method": "LEVIA Payment Solutions GmbH imprint and terms checked. Sections 1 and 10 address business users of the payment platform, dashboard, POS apps, terminals and related services. No payment system or platform interface accessed. Public vacancy metadata on careers site only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://leviapay.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:33:44.102Z",
+    "verified_at": "2026-12-25T23:33:44.102Z",
+    "focus_fulltime": true
+  },
+  {
+    "id": "ecoza-direct",
+    "company_id": "ecoza",
+    "ats": "recruitee",
+    "board_identifier": "ecoza",
+    "board_url": "https://karriere.ecoza.de/",
+    "endpoint": "https://karriere.ecoza.de/api/offers.xml",
+    "allowed_hosts": [
+      "karriere.ecoza.de"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.ecoza.de/",
+      "target": "https://karriere.ecoza.de/",
+      "method": "Company site links the careers subdomain directly. Matching Recruitee XML and live public details verified for both positions in Munich."
+    },
+    "endpoint_verified_at": "2026-12-25T23:33:44.102Z",
+    "terms_reviewed_at": "2026-12-25T23:33:44.102Z",
+    "terms_urls": [
+      "https://www.ecoza.de/impressum",
+      "https://www.ecoza.de/agb"
+    ],
+    "terms_review_method": "Company imprint and commercial client terms reviewed. Private page-copying limitation observed. No corporate text or client materials used, only facts from the separate public ATS feed. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://karriere.ecoza.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:33:44.102Z",
+    "verified_at": "2026-12-25T23:33:44.102Z",
+    "focus_fulltime": true
+  },
+  {
+    "id": "eology-direct",
+    "company_id": "eology",
+    "ats": "softgarden",
+    "board_identifier": "eology",
+    "board_url": "https://eology.softgarden.io/de/vacancies",
+    "endpoint": "https://eology.softgarden.io/de/vacancies",
+    "allowed_hosts": [
+      "eology.softgarden.io"
+    ],
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.eology.de/jobs/performance-marketing-jobs/performance-marketing-manager-sea",
+      "target": "https://eology.softgarden.io/de/vacancies",
+      "method": "Official eology jobs list links to the SEA vacancy, whose application leads to eology.softgarden.io job 66912395. Same ID, employer and title verified on current tenant list."
+    },
+    "endpoint_verified_at": "2026-12-25T23:33:44.102Z",
+    "terms_reviewed_at": "2026-12-25T23:33:44.102Z",
+    "terms_urls": [
+      "https://www.eology.de/impressum"
+    ],
+    "terms_review_method": "Employer imprint reviewed. Private page copy restriction observed. No corporate web copy used, public Softgarden job facts only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+    "robots_url": "https://eology.softgarden.io/robots.txt",
+    "robots_reviewed_at": "2026-12-25T23:33:44.102Z",
+    "verified_at": "2026-12-25T23:33:44.102Z",
+    "focus_fulltime": true
   }
 ]

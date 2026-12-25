@@ -42,14 +42,29 @@ function rsuDetail(row,html){
     date_posted:j.datePosted,valid_through:expiry(j.validThrough),description:'Aufgaben: '+tasks};
 }
 
+function artdecoDetail(row,html){
+  const j=posting(html),locations=[].concat(j.jobLocation);
+  requireData(j.hiringOrganization?.name==='ARTDECO cosmetic'&&text(j.title)===row.title&&
+    locations.length===1&&locations[0]?.address?.addressLocality==='Karlsfeld'&&locations[0].address.addressRegion==='DE-BY'&&
+    /\bBewerben\b/.test(text(html)),'ARTDECO: Stelle, Bewerbung oder Ort prüfen');
+  if(j.employmentType!=='FULL_TIME')return null;
+  const tasks=text(j.responsibilities);
+  requireData(/Arbeitszeit Vollzeit Standort/.test(text(html))&&/paid-social-kampagnen/i.test(tasks)&&
+    /Schwerpunkt Meta/i.test(tasks),'ARTDECO: Zeit oder Aufgaben abweichend');
+  return {id:row.id,url:row.url,title:'Paid Social und Native Ads – Schwerpunkt Meta',employment_type:'Vollzeit',
+    locations:[{label:'Karlsfeld',city:'Karlsfeld',country:'DE',region:'Bayern'}],
+    date_posted:j.datePosted,valid_through:expiry(j.validThrough),description:'Aufgaben: '+tasks};
+}
+
 export async function fetchUlmAcquisition(s,client,{body},robots){
   if(s.company_id==='rossi-group')return rossi(s,body);
-  requireData(s.company_id==='rsu'&&/HRworks/i.test(body)&&/RSU Jobs/.test(body)&&
-    !/rel=['"]next['"]|\bpagination\b/i.test(body),'RSU: Liste oder Seitennavigation geändert');
-  const cards=[...body.matchAll(/<a\b[^>]*href=['"]\/de\?id=([a-f0-9]+)['"][^>]*>\s*(?:<span[^>]*><\/span>)?\s*<h2\b[^>]*>([\s\S]*?)<\/h2>/gi)];
+  const art=s.company_id==='artdeco';
+  requireData((art?/ARTDECO \| Stellenportal/.test(body):s.company_id==='rsu'&&/RSU Jobs/.test(body))&&/HRworks/i.test(body)&&
+    !/rel=['"]next['"]|\bpagination\b/i.test(body),'HRworks: Liste oder Seitennavigation geändert');
+  const cards=[...body.matchAll(/<a\b[^>]*href=['"]\/de\?id=([a-f0-9]+)['"](?:[^>"']|"[^"]*"|'[^']*')*>\s*(?:<span[^>]*><\/span>)?\s*<h2\b[^>]*>([\s\S]*?)<\/h2>/gi)];
   requireData(cards.length&&cards.length===new Set([...body.matchAll(/href=['"]\/de\?id=([^'"]+)/gi)].map(m=>m[1])).size&&
-    new Set(cards.map(m=>m[1])).size===cards.length,'RSU: unvollständige Stellenkarten');
+    new Set(cards.map(m=>m[1])).size===cards.length,'HRworks: unvollständige Stellenkarten');
   const list=cards.map(([,id,title])=>({id,title:text(title),url:s.board_url+'?id='+id}))
-    .filter(j=>/newsletter|e-mail-marketing|performance marketing|growth marketing|\bcrm\b/i.test(j.title));
-  return collect(s,client,robots,list,rsuDetail,cards.length,8);
+    .filter(j=>art?/paid social.*native ads/i.test(j.title):/newsletter|e-mail-marketing|performance marketing|growth marketing|\bcrm\b/i.test(j.title));
+  return collect(s,client,robots,list,art?artdecoDetail:rsuDetail,cards.length,8);
 }

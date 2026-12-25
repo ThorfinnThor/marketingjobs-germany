@@ -41736,5 +41736,192 @@
       "evidence_url": "https://everdrop.recruitee.com/o/paid-social-analytics-manager-mwd",
       "status": "checked listing"
     }
+  },
+  {
+    "company_id": "artdeco",
+    "name": "ARTDECO cosmetic GmbH",
+    "employer_type": "consumer_brand",
+    "official_website": "https://artdeco.de/",
+    "careers_url": "https://artdeco.de/pages/karriere",
+    "ats": "native-approved",
+    "board_identifier": "artdeco",
+    "board_url": "https://karriere.artdeco.com/de",
+    "endpoint": "https://karriere.artdeco.com/de",
+    "source_id": "artdeco-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://artdeco.de/pages/karriere",
+      "target": "https://karriere.artdeco.com/de",
+      "method": "Official careers page links karriere.artdeco.com. Verified HRworks overview and direct structured job with employer identity and Karlsfeld location."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:33:44.102Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:33:44.102Z",
+      "urls": [
+        "https://artdeco.de/policies/legal-notice",
+        "https://artdeco.de/policies/terms-of-service"
+      ],
+      "review_method": "Imprint and customer shop terms reviewed. No republication of protected website text, images or product descriptions. HRworks JobPosting facts only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://karriere.artdeco.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Karlsfeld, Bayern",
+      "url": "https://artdeco.de/pages/karriere"
+    },
+    "example_role": {
+      "title": "Paid Social – Meta",
+      "evidence_url": "https://karriere.artdeco.com/de?id=84a1cd",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "leviapay",
+    "name": "LEVIAPAY",
+    "employer_type": "fintech",
+    "official_website": "https://leviapay.com/",
+    "careers_url": "https://leviapay.com/karriere",
+    "ats": "native-approved",
+    "board_identifier": "leviapay",
+    "board_url": "https://leviapay.com/karriere",
+    "endpoint": "https://leviapay.com/karriere",
+    "source_id": "leviapay-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://leviapay.com/karriere",
+      "target": "https://leviapay.com/karriere",
+      "method": "Public German careers list links to the position. JobPosting confirms application, German city, telecommuting and employment type."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:33:44.102Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:33:44.102Z",
+      "urls": [
+        "https://leviapay.com/impressum",
+        "https://leviapay.com/agb"
+      ],
+      "review_method": "LEVIA Payment Solutions GmbH imprint and terms checked. Sections 1 and 10 address business users of the payment platform, dashboard, POS apps, terminals and related services. No payment system or platform interface accessed. Public vacancy metadata on careers site only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://leviapay.com/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Stuttgart, Baden-Württemberg and remote",
+      "url": "https://leviapay.com/karriere"
+    },
+    "example_role": {
+      "title": "Growth Marketing – Akquise und Lifecycle",
+      "evidence_url": "https://leviapay.com/karriere/growth-marketing-manager",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "ecoza",
+    "name": "ECOZA GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.ecoza.de/",
+    "careers_url": "https://www.ecoza.de/",
+    "ats": "recruitee",
+    "board_identifier": "ecoza",
+    "board_url": "https://karriere.ecoza.de/",
+    "endpoint": "https://karriere.ecoza.de/api/offers.xml",
+    "source_id": "ecoza-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.ecoza.de/",
+      "target": "https://karriere.ecoza.de/",
+      "method": "Company site links the careers subdomain directly. Matching Recruitee XML and live public details verified for both positions in Munich."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:33:44.102Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:33:44.102Z",
+      "urls": [
+        "https://www.ecoza.de/impressum",
+        "https://www.ecoza.de/agb"
+      ],
+      "review_method": "Company imprint and commercial client terms reviewed. Private page-copying limitation observed. No corporate text or client materials used, only facts from the separate public ATS feed. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://karriere.ecoza.de/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "München, Bayern",
+      "url": "https://www.ecoza.de/"
+    },
+    "example_role": {
+      "title": "CRM & Klaviyo",
+      "evidence_url": "https://karriere.ecoza.de/o/crm-klaviyo-specialist-e-commerce-mwd",
+      "status": "checked listing"
+    }
+  },
+  {
+    "company_id": "eology",
+    "name": "eology GmbH",
+    "employer_type": "agency",
+    "official_website": "https://www.eology.de/",
+    "careers_url": "https://www.eology.de/jobs/performance-marketing-jobs/performance-marketing-manager-sea",
+    "ats": "softgarden",
+    "board_identifier": "eology",
+    "board_url": "https://eology.softgarden.io/de/vacancies",
+    "endpoint": "https://eology.softgarden.io/de/vacancies",
+    "source_id": "eology-direct",
+    "official_link_verified": true,
+    "official_link_evidence": {
+      "url": "https://www.eology.de/jobs/performance-marketing-jobs/performance-marketing-manager-sea",
+      "target": "https://eology.softgarden.io/de/vacancies",
+      "method": "Official eology jobs list links to the SEA vacancy, whose application leads to eology.softgarden.io job 66912395. Same ID, employer and title verified on current tenant list."
+    },
+    "endpoint_verified": true,
+    "verified_at": "2026-12-25T23:33:44.102Z",
+    "status": "active_metadata_only",
+    "publication_mode": "metadata-only-approved",
+    "blockers": [],
+    "requires_current_marketing_job": false,
+    "terms": {
+      "status": "metadata-only-reviewed",
+      "reviewed_at": "2026-12-25T23:33:44.102Z",
+      "urls": [
+        "https://www.eology.de/impressum"
+      ],
+      "review_method": "Employer imprint reviewed. Private page copy restriction observed. No corporate web copy used, public Softgarden job facts only. Facts, independently written short job labels, derived tags and source links only. No rights to republish text, branding, images or original descriptions assumed.",
+      "full_description_republication": false
+    },
+    "robots": {
+      "url": "https://eology.softgarden.io/robots.txt",
+      "policy": "checked_at_import"
+    },
+    "de_connection": {
+      "evidence": "Volkach and Würzburg, Bayern",
+      "url": "https://www.eology.de/jobs/performance-marketing-jobs/performance-marketing-manager-sea"
+    },
+    "example_role": {
+      "title": "Performance Marketing – SEA",
+      "evidence_url": "https://eology.softgarden.io/job/66912395?l=de",
+      "status": "checked listing"
+    }
   }
 ]
