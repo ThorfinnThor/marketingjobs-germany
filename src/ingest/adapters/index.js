@@ -19,6 +19,7 @@ import {fetchJobicy} from './jobicy.js';
 import {fetchBite} from './bite.js';
 import {fetchRegional} from './regional-native.js';
 import {fetchSouthern} from './southern-expansion.js';
+import {collections,fetchCollection} from './employer-collections.js';
 import {fetchEmployer} from './employer-native.js';
 import {fetchTrade} from './trade-industry.js';
 import {fetchCommerce} from './regional-commerce.js';
@@ -36,6 +37,8 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   if(!detailBoard&&previous.complete_snapshot && previous.etag) headers['if-none-match']=previous.etag;
   else if(!detailBoard&&previous.complete_snapshot && previous.last_modified) headers['if-modified-since']=previous.last_modified;
   const response=await client.get(source.endpoint,{hosts:source.allowed_hosts,headers});
+  if(source.ats==='native-approved'&&Object.hasOwn(collections,source.detail_template))
+    return fetchCollection(source,client,response,checkRobots,previous,now);
   if(source.ats==='bite-public')return source.company_id==='roma'?fetchRoma(source,client,response,checkRobots,previous,now):fetchBite(source,client,response,checkRobots);
   if(source.ats==='employer-native')return fetchEmployer(source,client,response,checkRobots,previous,now);
   if(source.ats==='regional-commerce')return ['scheel-native','fahrrad-inline','unimess-native'].includes(source.detail_template)?fetchLocalRetail(source,client,response,checkRobots,previous,now):source.detail_template==='falch-native'?fetchFalch(source,client,response,checkRobots,previous,now):fetchCommerce(source,client,response,checkRobots,previous,now);

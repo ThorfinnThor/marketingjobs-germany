@@ -7167,5 +7167,162 @@
     "robots_url": "https://boards-api.greenhouse.io/robots.txt",
     "robots_reviewed_at": "2026-12-25T11:53:06.514Z",
     "verified_at": "2026-12-25T11:53:06.514Z"
+  },
+  {
+    "id": "wanzl-direct",
+    "company_id": "wanzl",
+    "ats": "native-approved",
+    "detail_template": "wanzl-dvinci",
+    "board_identifier": "wanzl",
+    "board_url": "https://www.wanzl.com/de_DE/karriere/Jobs",
+    "endpoint": "https://wanzl-karriere.dvinci-hr.com/jobPublication/list.json?fields=small",
+    "allowed_hosts": [
+      "www.wanzl.com",
+      "wanzl-karriere.dvinci-hr.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.wanzl.com/de_DE/karriere/Jobs",
+      "target": "https://wanzl-karriere.dvinci-hr.com/jobPublication/list.json?fields=small",
+      "method": "Official employer widget embeds this exact d.vinci jobPublication collection. Public listing and matching detail identity verified. All divisions listed in the widget."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T11:57:27.808Z",
+    "terms_reviewed_at": "2026-12-25T11:57:27.808Z",
+    "terms_urls": [
+      "https://www.wanzl.com/de_DE/Impressum",
+      "https://www.wanzl.com/de_DE/Allgemeine-Geschaftsbedingungen"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://wanzl-karriere.dvinci-hr.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T11:57:27.808Z",
+    "verified_at": "2026-12-25T11:57:27.808Z"
+  },
+  {
+    "id": "mey-direct",
+    "company_id": "mey",
+    "ats": "native-approved",
+    "detail_template": "mey-dvinci",
+    "board_identifier": "mey",
+    "board_url": "https://www.mey.com/de/karriere/karriere-stellenangebote",
+    "endpoint": "https://mey.dvinci-hr.com/jobPublication/list.json?fields=small&orgUnitId=2&targetGroup=PROFESSIONALS&targetGroup=ABSOLVENTEN&targetGroup=SONSTIGES",
+    "allowed_hosts": [
+      "www.mey.com",
+      "mey.dvinci-hr.com"
+    ],
+    "official_link_evidence": {
+      "url": "https://www.mey.com/de/karriere/karriere-stellenangebote",
+      "target": "https://mey.dvinci-hr.com/jobPublication/list.json?fields=small&orgUnitId=2&targetGroup=PROFESSIONALS&targetGroup=ABSOLVENTEN&targetGroup=SONSTIGES",
+      "method": "Official employer widget embeds this exact d.vinci jobPublication collection. Public listing and matching detail identity verified. Headquarters filter, not store vacancies."
+    },
+    "enabled": true,
+    "check_empty_daily": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T11:57:27.808Z",
+    "terms_reviewed_at": "2026-12-25T11:57:27.808Z",
+    "terms_urls": [
+      "https://www.mey.com/de/legal/agb",
+      "https://www.mey.com/de/agb",
+      "https://www.mey.com/de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://mey.dvinci-hr.com/robots.txt",
+    "robots_reviewed_at": "2026-12-25T11:57:27.808Z",
+    "verified_at": "2026-12-25T11:57:27.808Z"
+  },
+  {
+    "id": "flix-direct",
+    "company_id": "feed-837a79566eb24f6e",
+    "ats": "native-approved",
+    "detail_template": "flix-cards",
+    "board_identifier": "flix",
+    "board_url": "https://flix.careers/jobs",
+    "endpoint": "https://flix.careers/jobs",
+    "allowed_hosts": [
+      "flix.careers"
+    ],
+    "official_link_evidence": {
+      "url": "https://flix.careers/jobs",
+      "target": "https://flix.careers/jobs",
+      "method": "Official Flix jobs and application pages. All employer cards reconciled to total. Location and language copies combined via the shared employer position ID."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T11:57:27.808Z",
+    "terms_reviewed_at": "2026-12-25T11:57:27.808Z",
+    "terms_urls": [
+      "https://flix.careers/imprint/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://flix.careers/robots.txt",
+    "robots_reviewed_at": "2026-12-25T11:57:27.808Z",
+    "verified_at": "2026-12-25T11:57:27.808Z"
+  },
+  {
+    "id": "check24-direct",
+    "company_id": "check24-native",
+    "ats": "native-approved",
+    "detail_template": "check24-marketing",
+    "board_identifier": "check24",
+    "board_url": "https://jobs.check24.de/de/teams/marketing-kommunikation/",
+    "endpoint": "https://jobs.check24.de/de/jobs/?categories=marketing-kommunikation",
+    "allowed_hosts": [
+      "jobs.check24.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://jobs.check24.de/de/teams/marketing-kommunikation/",
+      "target": "https://jobs.check24.de/de/jobs/?categories=marketing-kommunikation",
+      "method": "Employer links this exact marketing collection. Checked team count, role headers, location and application identity on corporate pages."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T11:57:27.808Z",
+    "terms_reviewed_at": "2026-12-25T11:57:27.808Z",
+    "terms_urls": [
+      "https://www.check24.de/unternehmen/impressum/"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://jobs.check24.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T11:57:27.808Z",
+    "verified_at": "2026-12-25T11:57:27.808Z"
+  },
+  {
+    "id": "aboutyou-direct",
+    "company_id": "about-you",
+    "ats": "native-approved",
+    "detail_template": "aboutyou-marketing",
+    "board_identifier": "aboutyou",
+    "board_url": "https://corporate.aboutyou.de/de/career/jobs",
+    "endpoint": "https://corporate.aboutyou.de/de/career/marketing",
+    "allowed_hosts": [
+      "corporate.aboutyou.de"
+    ],
+    "official_link_evidence": {
+      "url": "https://corporate.aboutyou.de/de/career/jobs",
+      "target": "https://corporate.aboutyou.de/de/career/marketing",
+      "method": "Employer links this exact marketing collection. Checked team count, role headers, location and application identity on corporate pages."
+    },
+    "enabled": true,
+    "approval": "metadata-only-approved",
+    "reuse": "metadata-only",
+    "official_link_verified": true,
+    "endpoint_verified_at": "2026-12-25T11:57:27.808Z",
+    "terms_reviewed_at": "2026-12-25T11:57:27.808Z",
+    "terms_urls": [
+      "https://corporate.aboutyou.de/de/impressum"
+    ],
+    "terms_review_method": "Checked employer career page, imprint and applicable usage notices. No explicit general restriction on factual metadata, automation or non-private use identified in the checked material. No right to republish original copy or media assumed. Factual metadata, own summary and direct link only.",
+    "robots_url": "https://corporate.aboutyou.de/robots.txt",
+    "robots_reviewed_at": "2026-12-25T11:57:27.808Z",
+    "verified_at": "2026-12-25T11:57:27.808Z"
   }
 ]
