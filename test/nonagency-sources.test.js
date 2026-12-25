@@ -19,6 +19,12 @@ test('HAMMER uses distinct verified CMS records on one real URL without fabricat
  const rows=parseEmployerList(h,hammer).jobs.map(j=>normalizeJob(j,hammer));assert.equal(activeJobs(rows).length,2);assert.ok(rows.every(j=>j.source_url===s.board_url&&!j.source_url.includes('#')));assert.ok(rows.every(j=>!j.tags.includes('Google Ads')));
  const again=normalizeJob({...parseEmployerList(h,hammer).jobs[0],id:'alias'},hammer);assert.equal(activeJobs([...rows,again]).length,2);
  assert.throws(()=>parseEmployerList(h.replace('vor Ort in Neu-Ulm','vor Ort in Berlin'),hammer),/Einsatzort/);
+ const rebuilt=h.replace('ABCDEFG','AA00000').replace('HIJKLMN','BB00000');
+ const revised=parseEmployerList(rebuilt,hammer).jobs.map(j=>normalizeJob(j,hammer));
+ assert.equal(activeJobs(revised).length,2);
+ assert.deepEqual(revised.map(j=>j.source_inline_id),['ABCDEFG','HIJKLMN']);
+ assert.throws(()=>parseEmployerList(rebuilt.replace('Neu-Ulm, München','München'),hammer),/Einsatzort/);
+ assert.throws(()=>parseEmployerList(rebuilt+h,hammer),/uneindeutige/);
  const forged=normalizeJob({id:'bad',title:'Another marketing manager',url:s.board_url,inline_id:'HIJKLMN',description:'Deine Aufgaben: Kampagnen.',locations:[{city:'Ulm',country:'DE'}]},hammer);assert.equal(forged.source_inline_id,undefined);
 });
 test('A HAMMER contact address alone is never a workplace',()=>{

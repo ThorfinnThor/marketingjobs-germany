@@ -27,12 +27,23 @@ export function parseEmployerList(html,source){
  }else if(type==='hammer-inline'){
   if(!text(html).includes('Unsere offenen Stellen:')||!html.includes('</html>'))fail('HAMMER: vollständige Inline-Liste fehlt');
   const heads=[...html.matchAll(/<h3\b[^>]*data-content-type="heading"[^>]*>([\s\S]*?)<\/h3>/g)];
-  jobs=heads.map((m,i)=>{const id=[...html.slice(Math.max(0,m.index-320),m.index).matchAll(/data-pb-style="([A-Z0-9]+)"/g)].at(-1)?.[1];if(!id)fail('HAMMER: stabile CMS-Stellenidentität fehlt');const body=text(html.slice(m.index,heads[i+1]?.index||html.indexOf('</main>',m.index))),known=source.inline_positions?.[id],j=raw(id,m[1],source.board_url,source);if(!shouldFetchMarketingDetail(j.title))return j;
-   const description=sections(body,/Deine Aufgaben\s*:/i,/Das (?:bringst du mit|solltest du mitbringen)\s*:/i,/Das erwartet dich bei uns\s*:/i);
+  const seen=new Set(),positions=source.inline_positions||{};
+  jobs=heads.map((m,i)=>{
+   const id=[...html.slice(Math.max(0,m.index-320),m.index).matchAll(/data-pb-style="([A-Z0-9]+)"/g)].at(-1)?.[1];
+   if(!id)fail('HAMMER: CMS-Stellenidentität fehlt');
+   const body=text(html.slice(m.index,heads[i+1]?.index||html.indexOf('</main>',m.index))),j=raw(id,m[1],source.board_url,source);
+   // The page builder regenerates style IDs. Preserve the observed ID for
+   // ingestion, but only distinguish reviewed sections on this shared URL.
+   const matches=Object.keys(positions).filter(key=>positions[key].title===j.title);
+   const key=positions[id]?id:matches[0],known=positions[key];
+   if(matches.length>1||known&&seen.has(key))fail('HAMMER: uneindeutige Stellenabschnitte');
+   if(known)seen.add(key);
    if(known&&text(known.title)!==j.title)fail('HAMMER: geprüfter Inline-Titel verändert');
+   if(!shouldFetchMarketingDetail(j.title))return j;
+   const description=sections(body,/Deine Aufgaben\s*:/i,/Das (?:bringst du mit|solltest du mitbringen)\s*:/i,/Das erwartet dich bei uns\s*:/i);
    let cities=[];if(/vor Ort in Neu-Ulm/i.test(body))cities=['Neu-Ulm'];else{const places=body.match(/Einsatzort\s*:\s*\n([^\n]+)/i)?.[1];if(places)cities=places.split(',').map(v=>v.trim());}
-   if(known&&(!cities.length||cities.some(c=>!known.cities.includes(c))))fail('HAMMER: konkreter Einsatzort verändert');
-   return {...j,description,...(known?{inline_id:id}:{}),locations:cities.map(city=>({label:city,city,country:'DE'})),remote_type:cities.length&&/Home[ -]?Office/i.test(body)?'Hybrid':null,employment_type:/Werkstudent/i.test(j.title)?'Werkstudent':null};
+   if(known&&(!cities.length||cities.length!==known.cities.length||known.cities.some(c=>!cities.includes(c))))fail('HAMMER: konkreter Einsatzort verändert');
+   return {...j,description,...(known?{inline_id:key}:{}),locations:cities.map(city=>({label:city,city,country:'DE'})),remote_type:cities.length&&/Home[ -]?Office/i.test(body)?'Hybrid':null,employment_type:/Werkstudent/i.test(j.title)?'Werkstudent':null};
   });
  }else if(type==='diehl-marketing'){
   const count=text(html).match(/Es wurden (\d+) Jobs gefunden/),anchors=[...html.matchAll(/<a\b[^>]*href="([^"?#]*\/vacancies\/[^"?#]+)"[^>]*>([\s\S]*?)<\/a>/g)];

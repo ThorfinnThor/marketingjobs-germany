@@ -5,6 +5,10 @@ import {PartialError} from '../http.js';
 // job location, deadline, tasks or publication status. Each profile is tied
 // to one reviewed employer URL. A changed card must not look like a closure.
 const boards={
+ 'scheppach':['https://www.scheppach.com/karriere/',/^Karriere \| Scheppach$/,
+  /<li class="sp-job" /g,/<h3 class="sp-job-title">([^<]+)<\/h3>/,/class="sp-job-link" href="([^"]+)"/,/^\/karriere\/stelle\/[A-F0-9-]{36}$/],
+ 'braun-steine':['https://karriere.braun-steine.de/jobs/',/^Jobs \| Karriere \| braun-steine$/,
+  /<a href="(?=\/Stellenausschreibungen\/)/g,/<div class="block__body__title h2">\s*([^<]+)<\/div>/,/^([^"]+)"/,/^\/Stellenausschreibungen\/[\w-]+\.php$/],
  'molino':['https://www.molino.de/karriere/',/^Karriere bei Molino .*Molino GmbH$/i,
   /<a class="job-link rv(?: d\d+)?" /g,/^href="[^"]+"><h2>([^<]+)<\/h2>/,/^href="([^"]+)"/,/^\/karriere\/[\w-]+\/$/],
  'buehler-ulm':['https://buehlerulm.de/karriere/',/Bühler.*Ulm/i,

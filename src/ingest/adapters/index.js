@@ -1,5 +1,6 @@
 import {fetchDfa,fetchHensoldt} from './donau-marketing.js';
-import {fetchSouthAgency} from './south-agencies.js';
+import {fetchMahle} from './mahle.js';
+import {fetchSouthAgency,langenauJobs} from './south-agencies.js';
 import {fetchTchibo} from './tchibo.js';
 import {fetchRewe} from './rewe.js';
 import {fetchSixt} from './sixt.js';
@@ -56,12 +57,17 @@ export async function fetchBoard(source,client,previous={},checkRobots=async()=>
   else if(!detailBoard&&previous.complete_snapshot && previous.last_modified) headers['if-modified-since']=previous.last_modified;
   const response=await client.get(source.endpoint,{hosts:source.allowed_hosts,headers});
   if(source.ats==='native-approved'&&source.detail_template==='retail-media-de')return fetchMarketingSearch(source,client,response,checkRobots);
+  if(source.ats==='native-approved'&&source.detail_template==='mahle-de')return fetchMahle(source,client,response,checkRobots);
   if(source.ats==='yubhub-api')return fetchYubhub(source,client,response,checkRobots,now);
   if(source.ats==='bite-public'&&source.detail_template==='esta-positions')return fetchEsta(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&['iller-positions','swabia-watch'].includes(source.detail_template))return fetchIller(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='dfa-jobs')return fetchDfa(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='hensoldt-de')return fetchHensoldt(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='agency-south')return fetchSouthAgency(source,client,response,checkRobots);
+  if(source.ats==='native-approved'&&source.detail_template==='langenau-inline'){
+    const jobs=langenauJobs(response.body,source);
+    return {status:'complete',jobs,raw_count:jobs.length};
+  }
   if(source.ats==='native-approved'&&source.detail_template==='tchibo-list')return fetchTchibo(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='rewe-marketing')return fetchRewe(source,client,response,checkRobots);
   if(source.ats==='native-approved'&&source.detail_template==='sixt-marketing')return fetchSixt(source,client,response,checkRobots);

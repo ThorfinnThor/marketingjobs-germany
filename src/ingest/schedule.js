@@ -3,15 +3,17 @@
 // Personio XML uses two requests per tenant incl. robots. Split tenants by
 // their permanent board name, so adding a source cannot move other boards
 // between daily slots and a burst of new vacancies stays within the limit.
-const networks=new Set(['personio-html','ashby','greenhouse','softgarden','recruitee']);
+const networks=new Set(['personio-html','ashby','greenhouse','softgarden']);
 const regional=new Set(['native-approved','bite-public']);
 const schedules=new Map([
   ['17 3 * * *','platforms'],['17 6 * * *','platforms-mz'],
   ['17 9 * * *','networks'],
   ['17 12 * * *','discovery'],
-  ['17 15 * * *','employers'],['17 21 * * *','regional']
+  ['17 15 * * *','employers'],['17 18 * * *','additional'],['17 21 * * *','regional']
 ]);
 export function dailyGroup({ats,detail_template,board_identifier}){
+  if(ats==='recruitee'||ats==='personio'&&/^[e-grs]/i.test(board_identifier||'')||
+    ats==='native-approved'&&['mahle-de','solidus-pdf','langenau-inline'].includes(detail_template))return 'additional';
   if(ats==='personio')return /^[m-z]/i.test(board_identifier||'')?'platforms-mz':'platforms';
   if(networks.has(ats))return 'networks';
   // Reserve room for Arbeitnow's full traversal (up to 40 pages + robots).

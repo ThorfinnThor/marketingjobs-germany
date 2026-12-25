@@ -11,7 +11,9 @@ import {normalizeJob} from '../src/lib/normalize.js';
 test('daily workflow crons partition enabled sources exactly once and use one bounded refresh step',async()=>{
  const workflow=await readFile(new URL('../.github/workflows/publish.yml',import.meta.url),'utf8');
  const times=[...workflow.matchAll(/- cron: '([^']+)'/g)].map(m=>m[1]);
- assert.deepEqual(times.map(t=>resolveGroup(t)),['platforms','platforms-mz','networks','discovery','employers','regional']);
+ assert.deepEqual(times.map(t=>resolveGroup(t)),['platforms','platforms-mz','networks','discovery','employers','additional','regional']);
+ assert.equal(dailyGroup({ats:'recruitee'}),'additional');
+ assert.equal(dailyGroup({ats:'native-approved',detail_template:'mahle-de'}),'additional');
  assert.equal(dailyGroup({ats:'yubhub-api'}),'discovery');
  for(const t of times){
    const group=resolveGroup(t);
@@ -42,7 +44,8 @@ test('XML slots are stable by board name and have room for a full robots and fee
  for(const name of ['1-team','alpha','Laden'])assert.equal(group(name),'platforms');
  for(const name of ['markt','Zentrale'])assert.equal(group(name),'platforms-mz');
  const sources=JSON.parse(await readFile(new URL('../data/sources.json',import.meta.url),'utf8'));
- for(const slot of ['platforms','platforms-mz']){
+ for(const name of ['energy','First','Go','raum','Solar'])assert.equal(group(name),'additional');
+ for(const slot of ['platforms','platforms-mz','additional']){
   const boards=sources.filter(s=>s.enabled&&dailyGroup(s)===slot);
   assert.ok(boards.length>0&&boards.length*2<=300,slot+' cannot accommodate all board and robots checks');
  }

@@ -29,6 +29,7 @@ on:
           - networks
           - discovery
           - employers
+          - additional
           - regional
       force_deploy:
         description: Deploy even if public content is unchanged
@@ -40,6 +41,7 @@ on:
     - cron: '17 9 * * *'
     - cron: '17 12 * * *'
     - cron: '17 15 * * *'
+    - cron: '17 18 * * *'
     - cron: '17 21 * * *'
 permissions:
   contents: read

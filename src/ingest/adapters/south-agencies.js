@@ -5,6 +5,28 @@ import {PartialError} from '../http.js';
 const label=x=>plain(x||'').replace(/[\u200b\u00ad]/g,'').replace(/\s+/g,' ').trim();
 const visible=h=>h.replace(/<(script|svg|style)\b[^>]*>[\s\S]*?<\/\1>/gi,'');
 const fail=m=>{throw new PartialError('Agenturportal: '+m);};
+export function langenauJobs(html,s){
+ const root='https://lea-napierala.de/jobs',h=visible(html);
+ if(s.company_id!=='lea-napierala'||s.board_url!==root||s.endpoint!==root||!s.allow_source_sections||
+    !h.includes('rel="canonical" href="'+root+'"')||!h.includes('</html>'))fail('Langenau: Jobseite verändert');
+ // The next list advertises filled roles for future expressions of interest.
+ const section=h.match(/<h2[^>]*>offene stellen<\/h2>\s*<ul class="numbered-list"[^>]*>([\s\S]*?)<\/ul>\s*<h2[^>]*>gerade besetzt/);
+ const choices=h.match(/<form method="post" action="\/jobs"[^>]*>[\s\S]*?<select id="blitzbewerbung-stelle" name="stelle">([\s\S]*?)<\/select>/);
+ if(!section||!choices||!h.includes('id="blitz"'))fail('Langenau: offene Stellen und Bewerbung nicht bestätigt');
+ const cards=[...section[1].matchAll(/<li id="(job-[a-z-]+)" class="numbered-row"[^>]*>([\s\S]*?)<\/li>/g)];
+ if(!cards.length||new Set(cards.map(m=>m[1])).size!==cards.length||
+   (section[1].match(/<li\b/g)||[]).length!==cards.length)fail('Langenau: unvollständige Übersicht');
+ return cards.map(([,id,body])=>{
+   const title=label(body.match(/<h3>([^<]+)<\/h3>/)?.[1]);
+   if(!title||!body.includes('href="#blitz"')||!choices[1].includes('value="'+title+'"'))fail('Langenau: Bewerbungsoption fehlt');
+   const card={id,title,url:root+'#'+id,section_id:id,locations:[],description:''};
+   if(!shouldFetchMarketingDetail(title))return card;
+   const role=body.match(/<p class="kicker">wmd \/\/ vollzeit oder teilzeit \/\/ langenau \+ remote-anteil<\/p>\s*<p>([^<]{40,})<\/p>/);
+   if(!role||id!=='job-content'||title!=='content creator:in social media')fail('Langenau: Stellenprofil prüfen');
+   return {...card,title:'Content Creator:in Social Media (w/m/d)',locations:[{city:'Langenau',country:'DE'}],
+     language:'de',remote_type:'Hybrid',employment_type:'Voll- oder Teilzeit',description:'Deine Aufgaben:\n'+label(role[1])};
+ });
+}
 const profiles={
  onetwosocial:{url:'https://www.1-2-social.de/karriere/',city:'München',name:/OneTwoSocial/,apply:/Wir freuen uns auf deine Bewerbung!/,
    marker:/job type-job status-publish/g,link:/<a class="darken embed-responsive-item" href="(https:\/\/www\.1-2-social\.de\/jobs\/[^"]+)"[^>]*>\s*<div class="entry-summary">\s*<h3 class="entry-title">([^<]+)<span class="gender">/g},

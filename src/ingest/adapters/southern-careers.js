@@ -6,6 +6,7 @@ import {reusableDetail} from '../detail-cache.js';
 import {PartialError} from '../http.js';
 
 export const southernBoards={
+ 'solidus-pdf':['solidus','https://www.solidus.info/karriere/'],
  'waldsee-pdf':['3d-model','https://www.3d-model.com/de-de/unternehmen/karriere'],
  'klassik-hrworks':['feed-48a80b4f2e0aa3f2','https://jobs.klassikradio.de/de'],
  'vfb-pdf':['vfb-stuttgart','https://www.vfb.de/de/1893/aktuell/jobs/jobs/'],
@@ -21,7 +22,20 @@ export function parseSouthernList(html,s,xml){
  if(!company||company!==s.company_id||site!==s.endpoint||!h.includes('</html>')||h.includes('rel="next"'))
    fail('Stellenübersicht unvollständig');
  let count,jobs;
- if(s.detail_template==='waldsee-pdf'){
+ if(s.detail_template==='solidus-pdf'){
+   if(!h.includes('OFFENE STELLEN</h2>')||!h.includes('Arbeiten bei Solidus'))fail('Solidus: Stellenbereich fehlt');
+   const cards=new Map();
+   const links=[...h.matchAll(/<a [^>]*href="([^"]+\.pdf)"[^>]*>([\s\S]*?)<\/a>/g)];
+   if(links.length!==(h.match(/href="[^"]+\.pdf"/g)||[]).length)fail('Solidus: PDF-Link fehlt');
+   for(const [,url,body] of links){
+     const title=text(body).match(/^Stellenbeschreibung (.+)$/)?.[1];
+     if(!title||!/^https:\/\/www\.solidus\.info\/wp-content\/uploads\/\d{4}\/\d\d\/Stellenanzeige[-_][\w-]+\.pdf$/.test(url)||
+       cards.has(url)&&cards.get(url).title!==title)fail('Solidus: unklare PDF-Zuordnung');
+     // The employer repeats one identical card in both responsive listings.
+     cards.set(url,item(hash(url).slice(0,20),title,url));
+   }
+   jobs=[...cards.values()];count=cards.size;
+ }else if(s.detail_template==='waldsee-pdf'){
    const section=h.split('Schau dir unsere aktuellen Stellenangebote an')[1]?.split('Theorie trifft Praxis');
    if(section?.length!==2)fail('Bad Waldsee: Abschnitt nicht bestätigt');
    const part=section[0];
@@ -106,6 +120,8 @@ export function reviewedVfbPosting(bytes,r,s){
  const digest=createHash('sha256').update(bytes).digest('hex');
  const approval=s.reviewed_pdfs?.find(v=>v.url===r.url&&v.sha256===digest&&v.list_title===r.title);
  if(!approval)return {...r,needs_detail_review:true};
+ if(s.detail_template==='solidus-pdf')return {...r,title:approval.title,locations:[{city:'Tuttlingen',country:'DE'}],
+   employment_type:approval.employment_type,description:'Deine Aufgaben:\n'+approval.tasks};
  if(s.detail_template==='waldsee-pdf')return {...r,title:approval.title,locations:[{city:'Bad Waldsee',country:'DE'}],
    employment_type:approval.employment_type,description:'Deine Aufgaben:\n'+approval.tasks};
  return {...r,title:approval.title,locations:[{city:'Stuttgart',country:'DE'}],employment_type:'Vollzeit',
@@ -113,7 +129,7 @@ export function reviewedVfbPosting(bytes,r,s){
 }
 
 export async function fetchSouthern(s,client,first,robots,previous={},now){
- const isRadio=s.detail_template==='klassik-hrworks',isPdf=['vfb-pdf','waldsee-pdf'].includes(s.detail_template);
+ const isRadio=s.detail_template==='klassik-hrworks',isPdf=['vfb-pdf','waldsee-pdf','solidus-pdf'].includes(s.detail_template);
  let xml;
  if(isRadio){
    const u='https://jobs.klassikradio.de/post-offer-sitemap.xml';

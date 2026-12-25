@@ -32,6 +32,21 @@ function observedNativeDetail(html,raw,source){
   };
   if(!actual||actual.origin!==expected.origin||actual.pathname!==expected.pathname||title!==raw.title||!html.includes(`href="/job/${raw.id}/apply"`))throw new Error('Personio-HTML Detailidentität nicht bestätigt');
   const description=section(/<div\b[^>]*class="page_jobDescription__[^"]*"[^>]*>/g),place=plain(section(/<div\b[^>]*class="[^"]*JobAttributes_jobMetaItemLocation__[^"]*"[^>]*>/g));
+  if(source.detail_template==='academy-native-personio'){
+    const iun=source.board_identifier==='iun'&&expected.origin==='https://iun.jobs.personio.com';
+    const academy=source.board_identifier==='ai-academy'&&expected.origin==='https://ai-academy.jobs.personio.com';
+    const body=plain(description).replace(/\s+/g,' ').trim();
+    const role=iun?body.match(/Diese spannenden Aufgaben erwarten dich: (.{40,}?) Das zeichnet dich aus: (.{30,}?) Wir bieten dir:/):
+      body.match(/Das machst du bei uns (.{40,}?) Das bringst du mit (.{30,}?) Das bekommst du von uns/);
+    const location=place.replace(/\s+/g,' ').trim(),visible=plain(html).replace(/\s+/g,' ');
+    if(!role||!html.includes('</html>')||expected.pathname!=='/job/'+raw.id||
+       !(iun&&location==='Ismaning, Mobile Arbeit'&&visible.includes('Ismaning, Mobile Arbeit Vollzeit Befristet Auf diese Stelle bewerben')||
+         academy&&location==='Köln'&&/Praktikum/.test(title)&&visible.includes('Köln Vollzeit Praktikum/Werkstudium Auf diese Stelle bewerben')))
+      throw new Error('Bildungsanbieter: Stellenprofil oder Ort nicht bestätigt');
+    return {...raw,locations:[{city:iun?'Ismaning':'Köln',country:'DE'}],
+      description:'Deine Aufgaben:\n'+role[1]+'\nDein Profil:\n'+role[2],
+      employment_type:iun?'Vollzeit':'Praktikum',date_posted:null,valid_through:null,remote_type:null};
+  }
   if(source.detail_template==='frankfurt-native-personio'){
     const gen=expected.origin==='https://gen-up.jobs.personio.de'&&source.board_identifier==='gen-up';
     const clear=expected.origin==='https://eclear.jobs.personio.de'&&source.board_identifier==='eclear';
@@ -90,7 +105,7 @@ export function parsePersonioDetail(html,raw,source={}) {
   const records=blocks.flatMap(([,text])=>{const v=JSON.parse(text);return Array.isArray(v)?v:v['@graph']||[v];});
   const job=records.find(j=>j['@type']==='JobPosting');
   if(!job?.title||!job.description){
-    if(['verified-native-personio','apo-native-personio','orca-native-personio','wenko-native-personio','frankfurt-native-personio'].includes(source.detail_template))return observedNativeDetail(html,raw,source);
+    if(['verified-native-personio','apo-native-personio','orca-native-personio','wenko-native-personio','frankfurt-native-personio','academy-native-personio'].includes(source.detail_template))return observedNativeDetail(html,raw,source);
     throw new Error('Personio-Detail ohne JobPosting-Inhalt');
   }
   if(plain(job.title)!==raw.title)throw new Error('Titelkonflikt Personio-Board/Detail');

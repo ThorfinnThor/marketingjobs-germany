@@ -94,7 +94,8 @@ export function classify(title, description = '') {
   const launchContent=/content specialist/i.test(t)&&/product launches/i.test(tasks)&&/own channels/i.test(tasks)&&/linkedin|youtube/i.test(tasks);
   if(launchContent)titleHits.push(categories.find(c=>c.id==='content-marketing'));
   const testedAds=/content creator/i.test(t)&&/ad creatives/i.test(tasks)&&/meta ads/i.test(tasks)&&/varianten/i.test(tasks)&&/testen/i.test(tasks);
-  const marketingTask=testedAds||adProduction||digitalAssets||socialPublishing||launchContent||/marketing|kampagn|campaign|\bSEO\b|social.media|brand|marken|Gesicht unserer Marke|zielgruppen|lead.gener|newsletter|landing.?page|mediaplan|mediastrateg|werbewirk/i.test(tasks);
+  const socialProduction=/content creator/i.test(t)&&/social[ -]media/i.test(t)&&/\breels\b/i.test(tasks)&&/\bstories\b/i.test(tasks)&&/konzipier/i.test(tasks)&&/schneiden/i.test(tasks)&&/kanal/i.test(tasks);
+  const marketingTask=socialProduction||testedAds||adProduction||digitalAssets||socialPublishing||launchContent||/marketing|kampagn|campaign|\bSEO\b|social.media|brand|marken|Gesicht unserer Marke|zielgruppen|lead.gener|newsletter|landing.?page|mediaplan|mediastrateg|werbewirk/i.test(tasks);
   if(/\bsocial strategist\b/i.test(t)&&/facebook|instagram|tiktok/i.test(tasks)&&/brand voice|social media/i.test(tasks))
     titleHits.push(categories.find(c=>c.id==='social-media-marketing'));
   if(creative&&(!coreTask||!/creatives?|werbemittel|werbeanzeigen|\bads\b|kampagn|campaign|a\s*\/\s*b/i.test(tasks))&&!(broaderTitle&&marketingTask))return {decision:'reject',category:null,confidence:0.95,reasons:['Kreativrolle ohne belegte Marketing-Aufgabe'],version:'marketing-de-en-v5'};
