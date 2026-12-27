@@ -1462,9 +1462,9 @@
     "error": null
   },
   "allnatura-direct": {
-    "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "status": "not_modified",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 1,
@@ -1642,8 +1642,8 @@
   },
   "anfragenfluss-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 34,
     "accepted_count": 1,
@@ -5445,8 +5445,8 @@
   },
   "artdeco-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 6,
     "accepted_count": 1,
@@ -6187,9 +6187,9 @@
     "error": null
   },
   "baramundi-direct": {
-    "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "status": "not_modified",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 9,
     "accepted_count": 1,
@@ -6247,16 +6247,16 @@
   },
   "bechtle-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 459,
     "accepted_count": 0,
     "observed_ids": [
-      "1380564457",
       "813317802",
+      "1376903757",
       "1376918057",
-      "1376903757"
+      "1380564457"
     ],
     "processing_version": "ed06f712d9570d8e2406bcc913ddf24d16ac53dd90e9f75776f67288f8b3bbce",
     "error": null
@@ -6384,8 +6384,8 @@
   },
   "bestsecret-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 61,
     "accepted_count": 1,
@@ -6417,8 +6417,8 @@
   },
   "beyond-products-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -6754,10 +6754,10 @@
   },
   "bmw-group-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
-    "raw_count": 909,
+    "raw_count": 908,
     "accepted_count": 14,
     "observed_ids": [
       "202447",
@@ -6766,15 +6766,15 @@
       "203642",
       "202768",
       "203604",
-      "201000",
-      "203832",
       "202266",
-      "199198",
-      "203772",
-      "201732",
       "202265",
+      "203772",
       "201582",
-      "200674"
+      "201732",
+      "203832",
+      "201000",
+      "200674",
+      "199198"
     ],
     "processing_version": "ab4a689466cb9b071170221db7240d81ecf456bc26c10915133374629c1dcbbb",
     "error": null
@@ -6864,8 +6864,8 @@
   },
   "bosch-native-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 2,
     "accepted_count": 2,
@@ -6878,8 +6878,8 @@
   },
   "bosch-rexroth-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -6891,8 +6891,8 @@
   },
   "bosch-thermotechnik-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -7026,8 +7026,8 @@
   },
   "breuninger-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 146,
     "accepted_count": 7,
@@ -7045,8 +7045,8 @@
   },
   "bsh-hausgeraete-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 4,
     "accepted_count": 1,
@@ -8981,8 +8981,8 @@
   },
   "daimler-truck-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 280,
     "accepted_count": 1,
@@ -9089,8 +9089,8 @@
   },
   "dcyphr-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -9732,9 +9732,9 @@
     "error": null
   },
   "diva-e-direct": {
-    "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "status": "not_modified",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 12,
     "accepted_count": 2,
@@ -9759,10 +9759,10 @@
   },
   "dm-drogerie-markt-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
-    "raw_count": 4280,
+    "raw_count": 4273,
     "accepted_count": 3,
     "observed_ids": [
       "275988",
@@ -10036,8 +10036,8 @@
   },
   "eberspaecher-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 5,
     "accepted_count": 0,
@@ -10097,8 +10097,8 @@
   },
   "ecoza-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 10,
     "accepted_count": 2,
@@ -10709,10 +10709,10 @@
   },
   "enbw-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
-    "raw_count": 147,
+    "raw_count": 148,
     "accepted_count": 0,
     "observed_ids": [],
     "processing_version": "a0674bc081ce1ff8fbc87a04adf672407d25a383796987ab90aed53fa76b796a",
@@ -10845,8 +10845,8 @@
   },
   "eology-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 2,
     "accepted_count": 1,
@@ -10861,7 +10861,7 @@
     "detail_cache": {
       "66912395": {
         "fingerprint": "717abb32900644958c549f61e899c02aa1337c3af5a99400a14ddf341830a029",
-        "verified_at": "2026-12-26T05:54:34.376Z"
+        "verified_at": "2026-12-27T05:46:32.138Z"
       }
     }
   },
@@ -11168,8 +11168,8 @@
   },
   "everdrop-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 6,
     "accepted_count": 1,
@@ -11188,8 +11188,8 @@
   },
   "everlast-consulting-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -11430,8 +11430,8 @@
   },
   "festo-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 3,
     "accepted_count": 0,
@@ -12728,8 +12728,8 @@
   },
   "growsta-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -13716,8 +13716,8 @@
   },
   "huebner-lee-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -15680,8 +15680,8 @@
   },
   "lang-consulting-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 2,
     "accepted_count": 2,
@@ -15693,9 +15693,9 @@
     "error": null
   },
   "laserhub-direct": {
-    "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "status": "not_modified",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 6,
     "accepted_count": 1,
@@ -15713,9 +15713,9 @@
     "error": null
   },
   "lavita-direct": {
-    "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "status": "not_modified",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 9,
     "accepted_count": 1,
@@ -15772,8 +15772,8 @@
   },
   "lebenskraftpur-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 36,
     "accepted_count": 1,
@@ -16018,8 +16018,8 @@
   },
   "leviapay-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -16063,8 +16063,8 @@
   },
   "liebherr-native-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 8,
     "accepted_count": 4,
@@ -16889,10 +16889,10 @@
   },
   "mercedes-benz-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
-    "raw_count": 910,
+    "raw_count": 903,
     "accepted_count": 8,
     "observed_ids": [
       "mer0004agn",
@@ -17428,8 +17428,8 @@
   },
   "moby-digg-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 5,
     "accepted_count": 1,
@@ -20652,8 +20652,8 @@
   },
   "porsche-ag-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 590,
     "accepted_count": 5,
@@ -20981,8 +20981,8 @@
   },
   "puma-se-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 650,
     "accepted_count": 11,
@@ -21980,8 +21980,8 @@
   },
   "rossi-group-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 3,
     "accepted_count": 1,
@@ -22019,8 +22019,8 @@
   },
   "rsu-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 12,
     "accepted_count": 1,
@@ -22334,8 +22334,8 @@
   },
   "schwarz-corporate-solutions-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 179,
     "accepted_count": 3,
@@ -23325,8 +23325,8 @@
   },
   "sp-consulting-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -26095,9 +26095,9 @@
     }
   },
   "vetain-direct": {
-    "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "status": "not_modified",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 6,
     "accepted_count": 1,
@@ -26798,8 +26798,8 @@
   },
   "wellster-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 5,
     "accepted_count": 2,
@@ -26815,8 +26815,8 @@
   },
   "welzhofer-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -27078,8 +27078,8 @@
   },
   "wirduzen-direct": {
     "status": "complete",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
-    "last_success": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
+    "last_success": "2026-12-27T05:46:32.138Z",
     "complete_snapshot": true,
     "raw_count": 1,
     "accepted_count": 1,
@@ -27661,7 +27661,7 @@
   },
   "zeiss-group-direct": {
     "status": "error",
-    "last_attempt": "2026-12-26T05:54:34.376Z",
+    "last_attempt": "2026-12-27T05:46:32.138Z",
     "last_success": "2026-12-25T22:23:53.636Z",
     "complete_snapshot": true,
     "raw_count": 100,
